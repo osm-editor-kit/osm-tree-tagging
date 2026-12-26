@@ -38,7 +38,7 @@ editsFor(tags, hit.choice, 'de')
 
 | Function | What it does |
 |----------|--------------|
-| `searchTrees(text, { lang, also?, limit?, within? })` | Genera, species, cultivars and groups ("Kirsche"), best first. Names are shown in `lang`; those of `also` are found as well (default: German and English). Empty text: the most common ones. `within` a genus: its species; within a species: its cultivars |
+| `searchTrees(text, { lang, also?, limit?, within?, leafType? })` | Genera, species, cultivars and groups ("Kirsche"), best first. Names are shown in `lang`; those of `also` are found as well (default: German and English). Empty text: the most common ones. `within` a genus: its species; within a species: its cultivars. `leafType` (`broadleaved`, `needleleaved`): only such trees, unless none has the name |
 | `loadNames(lang)` | Adds the names of a language, see below |
 | `editsFor(tags, choice, lang)` | The tag changes of a choice; `value: undefined` removes the key. `choice` `undefined` clears the kind of tree |
 | `withLeaves(tags, edits)` | The edits of a choice and `leaf_type`, `leaf_cycle` with them, as one change. For trees and tree rows, not for a stump |

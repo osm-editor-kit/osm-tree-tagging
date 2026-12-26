@@ -17,7 +17,7 @@ import { Card, ExternalLink } from './ui.tsx'
 
 const route = getRouteApi('/family-tree')
 
-const TITLES = ['Group', 'Family', 'Genus', 'Species', 'Cultivar']
+const TITLES = ['Leaves', 'Family', 'Genus', 'Species', 'Cultivar']
 const FEW = 10
 const ROW = 48
 const COLUMN = 180
@@ -28,7 +28,8 @@ const LABEL = 22
 function nodeOf(tags: TagRecord) {
   const { taxon, cultivar } = readTags(tags)
   const species = nodeById(taxon?.latin)
-  return (cultivar && species?.children.find(({ name }) => sameText(name, cultivar))) || species
+  const found = (cultivar && species?.children.find(({ name }) => sameText(name, cultivar))) || species // prettier-ignore
+  return found ?? roots.find(({ leafType }) => leafType && leafType === tags.leaf_type)
 }
 
 type Placed = { key: string; node?: Node; more?: Node | 'roots'; hidden: number; y: number }
@@ -81,7 +82,8 @@ export function TreePage() {
     <Card aria-label="Family tree">
       <p className="max-w-3xl text-sm text-gray-600 dark:text-gray-400">
         How the trees of the list are related. Pick a branch to follow it; the thicker it is, the
-        more of these trees OpenStreetMap has. The package itself starts at the genus.
+        more of these trees OpenStreetMap has. The package knows the leaves, the genus and what is
+        below it.
       </p>
       {selected && <Details node={selected} tags={tags} />}
       <div
@@ -239,7 +241,9 @@ function NodeButton(props: {
 }
 
 /** Cultivars are counted in the extract of Germany only (docs/data.md) */
-const countedIn = ({ rank }: Node) => (rank === 'cultivar' ? 'in Germany' : 'in OpenStreetMap')
+const countedIn = ({ rank }: Node) => (rank === 'cultivar' ? 'in Germany' : rank === 'leaves' ? 'in OpenStreetMap with their genus' : 'in OpenStreetMap') // prettier-ignore
+
+const WINTER: Record<string, string> = { deciduous: 'bare', evergreen: 'evergreen' }
 
 /** What the picked branch is, and the tags of it */
 function Details({ node, tags }: { node: Node; tags: TagRecord }) {
@@ -254,10 +258,19 @@ function Details({ node, tags }: { node: Node; tags: TagRecord }) {
           )!,
         }
       : undefined
-  const written = choice && applyEdits(tags, withLeaves(tags, editsFor(tags, choice, 'en')))
-  const own = choice && applyEdits({}, withLeaves({}, editsFor({}, choice, 'en')))
+  const editsOn = (on: TagRecord) =>
+    choice
+      ? withLeaves(on, editsFor(on, choice, 'en'))
+      : node.leafType
+        ? [...editsFor(on, undefined, 'en'), { key: 'leaf_type', value: node.leafType }]
+        : undefined
+  const [ownEdits, writtenEdits] = [editsOn({}), editsOn(tags)]
+  const own = ownEdits && applyEdits({}, ownEdits)
+  const written = writtenEdits && applyEdits(tags, writtenEdits)
+  const winter =
+    choice && own ? (WINTER[own.leaf_cycle ?? ''] ?? 'the name does not say') : undefined
   const below = node.children[0]?.rank
-  const plural = { class: '', family: 'families', genus: 'genera', species: 'species', cultivar: 'cultivars' } // prettier-ignore
+  const plural = { leaves: '', family: 'families', genus: 'genera', species: 'species', cultivar: 'cultivars' } // prettier-ignore
   const single = { ...plural, family: 'family', genus: 'genus', cultivar: 'cultivar' }
   const onMap = treesOnMap(node)
   const facts = [
@@ -294,6 +307,11 @@ function Details({ node, tags }: { node: Node; tags: TagRecord }) {
           </>
         )}
       </p>
+      {winter && (
+        <p className="mt-2">
+          <span className="text-gray-500 dark:text-gray-400">In winter:</span> {winter}
+        </p>
+      )}
       {taxon && (
         <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
           {LANGS.filter((lang) => lang !== 'en' && taxon.names[lang]?.[0]).map((lang) => (

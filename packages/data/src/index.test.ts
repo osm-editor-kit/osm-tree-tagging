@@ -478,3 +478,19 @@ describe('leaves', () => {
     expect(withLeaves(oak, editsFor(oak, undefined, 'de')).map(({ key }) => key)).toEqual(['genus', 'species']) // prettier-ignore
   })
 })
+
+describe('search by leaves', () => {
+  const latinOf = (text: string, leafType: string) =>
+    searchTrees(text, { lang: 'de', leafType }).map(({ choice }) => choice.kind === 'taxon' ? choice.taxon.latin : choice.kind) // prettier-ignore
+  test('needles: conifers only, also before anything is typed', () => {
+    const shown = searchTrees('', { lang: 'de', leafType: 'needleleaved' })
+    expect(shown).toHaveLength(12)
+    for (const { choice } of shown)
+      expect(choice.kind === 'taxon' && choice.taxon.leafType).toBe('needleleaved')
+    expect(latinOf('Tanne', 'needleleaved')).toContain('Abies')
+    expect(latinOf('Tanne', 'broadleaved')).not.toEqual([])
+  })
+  test('a tree with other leaves is found when nothing else is', () => {
+    expect(latinOf('Rotfichte', 'broadleaved')).toContain('Picea abies')
+  })
+})

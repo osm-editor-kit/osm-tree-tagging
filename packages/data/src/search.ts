@@ -105,9 +105,28 @@ export type SearchOptions = {
   limit?: number
   /** Only what is below this genus or species: its species, or its cultivars */
   within?: Taxon
+  /**
+   * Only trees with these leaves: `broadleaved` or `needleleaved`. A typed name that no such tree has is searched among all:
+   * the leaves may have been the mistake
+   */
+  leafType?: string
+}
+
+/** Palms and others whose name does not say it are found when typed, and not suggested */
+const hasLeaves = (choice: Choice, leafType: string, isTyped: boolean) => {
+  const latin = choice.kind === 'group' ? choice.group.genus : choice.kind === 'taxon' ? choice.taxon.latin : choice.cultivar.species // prettier-ignore
+  const known = taxonByName(latin)?.leafType
+  return known === leafType || (isTyped && !known)
 }
 
 export function searchTrees(typed: string, options: SearchOptions): Hit[] {
+  const hits = searchAmong(typed, options)
+  if (hits.length > 0 || !options.leafType || !typed.trim()) return hits
+  const { leafType: _, ...all } = options
+  return searchAmong(typed, all)
+}
+
+function searchAmong(typed: string, options: SearchOptions): Hit[] {
   const text = typed
     .replace(/['‘’"]/g, ' ')
     .trim()
@@ -151,18 +170,18 @@ const langsOf = ({ lang, also = BASE_LANGS }: SearchOptions): Lang[] => {
 }
 
 function search(query: string, options: SearchOptions): Hit[] {
-  const { lang, limit = 12, within } = options
+  const { lang, limit = 12, within, leafType } = options
   const pool =
     within?.rank === 'species'
       ? bySpecies(within.latin).map(cultivarEntry)
-      : entries(langsOf(options)).filter(({ choice }) => !within || inGenus(choice, within.latin))
+      : entries(langsOf(options)).filter(({ choice }) => (!within || inGenus(choice, within.latin)) && (!leafType || hasLeaves(choice, leafType, !!query))) // prettier-ignore
   if (!query) {
     if (within)
       return pool
         .toSorted((a, b) => b.uses - a.uses)
         .slice(0, limit)
         .map(({ choice, name }) => ({ choice, name }))
-    return suggested(lang, limit)
+    return suggested(lang, limit, leafType)
   }
   return pool
     .flatMap((item) => {
@@ -217,11 +236,20 @@ const FIRST = [
   'Fagus',
   'Aesculus',
 ]
-function suggested(lang: Lang, limit: number): Hit[] {
-  return FIRST.slice(0, limit).flatMap((id): Hit[] => {
+function suggested(lang: Lang, limit: number, leafType: string | undefined): Hit[] {
+  const first = FIRST.flatMap((id): Hit[] => {
     const group = GROUPS.find((item) => item.id === id)
     if (group) return [{ choice: { kind: 'group', group }, name: groupName(group, lang) }]
     const taxon = findTaxon(id)
     return taxon ? [{ choice: { kind: 'taxon', taxon }, name: nameOf(taxon, lang) }] : []
-  })
+  }).filter(({ choice }) => !leafType || hasLeaves(choice, leafType, false))
+  if (!leafType || first.length >= limit) return first.slice(0, limit)
+  // few conifers are among them: the most common genera follow
+  const there = new Set(first.map(({ choice }) => (choice.kind === 'group' ? choice.group.genus : choice.kind === 'taxon' ? choice.taxon.latin : ''))) // prettier-ignore
+  const more = TAXA.filter(
+    (taxon) => taxon.rank === 'genus' && taxon.leafType === leafType && !there.has(taxon.latin),
+  ) // prettier-ignore
+    .toSorted((a, b) => b.uses - a.uses)
+    .map((taxon): Hit => ({ choice: { kind: 'taxon', taxon }, name: nameOf(taxon, lang) }))
+  return [...first, ...more].slice(0, limit)
 }

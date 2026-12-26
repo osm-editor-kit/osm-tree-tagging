@@ -34,6 +34,7 @@ export function TaggingPage() {
   const navigate = route.useNavigate()
   const search = useRef<HTMLInputElement>(null)
   const [query, setQuery] = useState('')
+  const [filter, setFilter] = useState<string>()
   const [asked, setLevel] = useState<Level>('genus')
   const [edits, setEdits] = useState<TagEdit[]>()
 
@@ -52,6 +53,14 @@ export function TaggingPage() {
       replace,
       resetScroll: false,
     })
+  // without a name the leaves are all one knows of the tree: the filter is the tag. With a name it only filters
+  const isNamed = reading.genus !== undefined
+  const leafType = isNamed ? filter : tags.leaf_type
+  const filterBy = (value: string | undefined) => {
+    setFilter(value)
+    if (!isNamed) write([{ key: 'leaf_type', value }])
+    search.current?.focus()
+  }
   const write = (choice: TagEdit[]) => {
     const list = withLeaves(tags, choice)
     setEdits(list)
@@ -93,7 +102,28 @@ export function TaggingPage() {
           onChange={(event) => setQuery(event.target.value)}
           className={`${field} mt-3`}
         />
-        <Hits query={query} within={within} tags={tags} onWrite={write} />
+        {!within && (
+          <div role="group" aria-label="Leaves" className="mt-3 grid grid-cols-2 gap-2">
+            {LEAVES.map(({ value, name }) => (
+              <button
+                key={value}
+                type="button"
+                aria-pressed={leafType === value}
+                onClick={() => filterBy(leafType === value ? undefined : value)}
+                className="cursor-pointer rounded-md px-3 py-1.5 text-sm font-medium outline-1 -outline-offset-1 outline-gray-300 hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-green-600 aria-pressed:bg-green-600/10 aria-pressed:text-green-800 aria-pressed:outline-green-600 dark:outline-white/10 dark:hover:bg-white/5 dark:aria-pressed:text-green-300"
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+        )}
+        <Hits
+          leafType={within ? undefined : leafType}
+          query={query}
+          within={within}
+          tags={tags}
+          onWrite={write}
+        />
       </Card>
       <Card aria-labelledby="tags">
         <h2 id="tags" className="font-semibold">
@@ -110,7 +140,7 @@ export function TaggingPage() {
             void setTags(next, true)
           }}
         />
-        <ReadsAs reading={reading} />
+        <ReadsAs reading={reading} leafType={tags.leaf_type} />
         {edits && (
           <>
             <h3 className="mt-5 text-sm font-semibold">The last choice changed</h3>
@@ -125,6 +155,11 @@ export function TaggingPage() {
     </div>
   )
 }
+
+const LEAVES = [
+  { value: 'broadleaved', name: 'Broadleaved' },
+  { value: 'needleleaved', name: 'Needleleaved' },
+]
 
 const Latin = (props: { children: React.ReactNode }) => (
   <i className="font-normal text-gray-500 dark:text-gray-400">{props.children}</i>
@@ -201,12 +236,17 @@ function TagsInput(props: { tags: TagRecord; onChange: (tags: TagRecord) => void
   )
 }
 
-function ReadsAs(props: { reading: Reading }) {
+function ReadsAs(props: { reading: Reading; leafType: string | undefined }) {
   const { taxon, group, genus, species, cultivar } = props.reading
   const latin = taxon?.latin ?? species ?? genus
   if (!latin)
     return (
-      <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">Reads as: no kind of tree</p>
+      <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
+        Reads as:{' '}
+        {LEAVES.some(({ value }) => value === props.leafType)
+          ? `a ${props.leafType} tree, no more is known`
+          : 'no kind of tree'}
+      </p>
     )
   const names = LANGS.flatMap((lang) => {
     const name = group ? group.names[lang]?.[0] : taxon?.names[lang]?.[0]
@@ -292,18 +332,19 @@ const keyOf = (choice: Choice) =>
   `${choice.kind} ${choice.kind === 'group' ? choice.group.id : latinOf(choice)} ${choice.kind === 'cultivar' ? choice.cultivar.name : ''}`
 
 function Hits(props: {
+  leafType: string | undefined
   query: string
   within: Taxon | undefined
   tags: TagRecord
   onWrite: (edits: TagEdit[]) => void
 }) {
-  const { query, within, tags, onWrite } = props
+  const { leafType, query, within, tags, onWrite } = props
   const text = query.trim()
   const current = chosen(readTags(tags))
   const currentKey = current && keyOf(current.choice)
-  const found = searchTrees(text, { lang: 'en', also: LANGS, limit: within && !text ? 200 : 30, ...(within && { within }) }) // prettier-ignore
+  const found = searchTrees(text, { lang: 'en', also: LANGS, limit: within && !text ? 200 : 30, ...(within && { within }), ...(leafType && { leafType }) }) // prettier-ignore
   // before anything is typed the list is a suggestion: what the tags say comes first
-  const missing = !text && !within && current && !found.some(({ choice }) => keyOf(choice) === currentKey) // prettier-ignore
+  const missing = !text && !within && !leafType && current && !found.some(({ choice }) => keyOf(choice) === currentKey) // prettier-ignore
   const hits = missing ? [current, ...found] : found
   const typed = within?.rank === 'species' ? cultivarEdit(tags, text) : freeEdits(tags, text)
   const offerTyped = text && typed.length > 0 && !hits.some(({ name }) => sameText(name, text))

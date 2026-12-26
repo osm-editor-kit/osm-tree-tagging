@@ -4,21 +4,22 @@ import families from './generated/families.json'
 export type Node = {
   /** Unique, and readable in the address: `Rosaceae`, `Malus domestica`, `Malus domestica 'Boskoop'` */
   id: string
-  rank: 'class' | 'family' | 'genus' | 'species' | 'cultivar'
+  rank: 'leaves' | 'family' | 'genus' | 'species' | 'cultivar'
   name: string
   latin?: string
   uses: number
   taxon?: Taxon
+  leafType?: string
   parent?: Node
   children: Node[]
 }
 
-const CLASSES: Record<string, string> = {
-  Magnoliopsida: 'Broadleaved trees',
-  Pinopsida: 'Conifers',
-  Liliopsida: 'Palms and kin',
-  Ginkgoopsida: 'Ginkgo',
-  Cycadopsida: 'Cycads',
+/** By what one sees first, `leaf_type`; palms and cycads are tagged in both ways and stand for themselves */
+const LEAVES: Record<string, { name: string; classes: string[] }> = {
+  broadleaved: { name: 'Broadleaved', classes: ['Magnoliopsida', 'Ginkgoopsida'] },
+  needleleaved: { name: 'Needleleaved', classes: ['Pinopsida'] },
+  palms: { name: 'Palms and kin', classes: ['Liliopsida'] },
+  cycads: { name: 'Cycads', classes: ['Cycadopsida'] },
 }
 /** The families people have a word for; the others show their scientific name */
 const FAMILIES: Record<string, string> = {
@@ -47,12 +48,13 @@ function add(node: Omit<Node, 'children'>) {
 const ofTaxon = (taxon: Taxon, parent: Node) =>
   add({ id: taxon.latin, rank: taxon.rank, name: nameOf(taxon, 'en'), latin: taxon.latin, uses: taxon.uses, taxon, parent }) // prettier-ignore
 
-export const roots = Object.entries(CLASSES).map(([id, name]) =>
-  add({ id, rank: 'class', name, latin: id, uses: 0 }),
+export const roots = Object.entries(LEAVES).map(([id, { name }]) =>
+  add({ id, rank: 'leaves', name, uses: 0, ...(id.endsWith('leaved') && { leafType: id }) }),
 )
+const rootOf = (of: string) => roots.find(({ id }) => LEAVES[id]!.classes.includes(of))!
 const familyOf = new Map<string, Node>()
 for (const [id, { class: of, genera }] of Object.entries(families)) {
-  const node = add({ id, rank: 'family', name: FAMILIES[id] ?? id, latin: id, uses: 0, parent: nodes.get(of)! }) // prettier-ignore
+  const node = add({ id, rank: 'family', name: FAMILIES[id] ?? id, latin: id, uses: 0, parent: rootOf(of) }) // prettier-ignore
   for (const genus of genera) familyOf.set(genus, node)
 }
 for (const taxon of TAXA) {
@@ -74,7 +76,7 @@ roots.sort((a, b) => b.uses - a.uses)
 
 export const nodeById = (id: string | undefined) => (id ? nodes.get(id) : undefined)
 
-/** From the class down to the node */
+/** From the leaves down to the node */
 export function pathTo(node: Node | undefined): Node[] {
   return node ? [...pathTo(node.parent), node] : []
 }
