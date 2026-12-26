@@ -1,0 +1,4967 @@
+{
+ "Abies": {
+  "label": "pihdat",
+  "wiki": "Pihdat",
+  "also": [
+   "Abies",
+   "jalokuuset",
+   "pihtakuuset"
+  ]
+ },
+ "Abies alba": {
+  "label": "saksanpihta",
+  "wiki": "Saksanpihta",
+  "also": [
+   "Abies alba",
+   "Saksanjalokuusi",
+   "Saksankuusi"
+  ]
+ },
+ "Abies balsamea": {
+  "label": "palsamipihta",
+  "wiki": "Palsamipihta",
+  "also": [
+   "Abies balsamea"
+  ]
+ },
+ "Abies cephalonica": {
+  "label": "kreikanpihta",
+  "wiki": "Kreikanpihta",
+  "also": [
+   "Abies cephalonica"
+  ]
+ },
+ "Abies concolor": {
+  "label": "harmaapihta",
+  "wiki": "Harmaapihta",
+  "also": [
+   "Abies concolor"
+  ]
+ },
+ "Abies grandis": {
+  "label": "jättipihta",
+  "wiki": "Jättipihta",
+  "also": [
+   "Abies grandis"
+  ]
+ },
+ "Abies koreana": {
+  "label": "koreanpihta",
+  "wiki": "Koreanpihta"
+ },
+ "Abies nordmanniana": {
+  "label": "kaukasianpihta",
+  "wiki": "Kaukasianpihta",
+  "also": [
+   "Abies nordmanniana"
+  ]
+ },
+ "Abies pinsapo": {
+  "label": "espanjanpihta",
+  "wiki": "Espanjanpihta",
+  "also": [
+   "Abies pinsapo"
+  ]
+ },
+ "Abies procera": {
+  "label": "aitopihta",
+  "wiki": "Aitopihta",
+  "common": [
+   "Aitopihta"
+  ],
+  "also": [
+   "Abies procera"
+  ]
+ },
+ "Abies veitchii": {
+  "label": "japaninpihta",
+  "wiki": "Japaninpihta",
+  "common": [
+   "japaninpihta"
+  ],
+  "also": [
+   "Abies veitchii"
+  ]
+ },
+ "Acacia": {
+  "label": "akaasiat",
+  "wiki": "Akaasiat",
+  "also": [
+   "Acacia",
+   "Akaasia",
+   "Akaasiapuu",
+   "Akasia",
+   "Akasiapuu",
+   "Akasiat"
+  ]
+ },
+ "Acacia baileyana": {
+  "label": "kulta-akaasia",
+  "wiki": "Kulta-akaasia"
+ },
+ "Acacia dealbata": {
+  "label": "hopea-akaasia",
+  "wiki": "Hopea-akaasia",
+  "also": [
+   "Acacia dealbata",
+   "Hopea-akasia"
+  ]
+ },
+ "Acacia floribunda": {
+  "label": "Acacia floribunda"
+ },
+ "Acacia implexa": {
+  "label": "Acacia implexa"
+ },
+ "Acacia iteaphylla": {
+  "label": "Acacia iteaphylla"
+ },
+ "Acacia mearnsii": {
+  "label": "parkkiakaasia",
+  "wiki": "Parkkiakaasia"
+ },
+ "Acacia melanoxylon": {
+  "label": "Acacia melanoxylon"
+ },
+ "Acacia peuce": {
+  "label": "Acacia peuce"
+ },
+ "Acacia pycnantha": {
+  "label": "Acacia pycnantha"
+ },
+ "Acer": {
+  "label": "vaahterat",
+  "wiki": "Vaahterat"
+ },
+ "Acer × freemanii": {
+  "label": "Acer ×freemanii"
+ },
+ "Acer × neglectum": {
+  "label": "Acer neglectum"
+ },
+ "Acer campestre": {
+  "label": "niverävaahtera",
+  "wiki": "Niverävaahtera"
+ },
+ "Acer circinatum": {
+  "label": "viinivaahtera",
+  "wiki": "Viinivaahtera"
+ },
+ "Acer cissifolium": {
+  "label": "kissusvaahtera",
+  "wiki": "Kissusvaahtera"
+ },
+ "Acer davidii": {
+  "label": "davidinvaahtera",
+  "wiki": "Davidinvaahtera"
+ },
+ "Acer ginnala": {
+  "label": "mongolianvaahtera",
+  "wiki": "Mongolianvaahtera",
+  "also": [
+   "Acer ginnala"
+  ]
+ },
+ "Acer griseum": {
+  "label": "kuparivaahtera",
+  "wiki": "Kuparivaahtera"
+ },
+ "Acer japonicum": {
+  "label": "hokkaidonvaahtera",
+  "wiki": "Hokkaidonvaahtera",
+  "common": [
+   "Hokkaidonvaahtera"
+  ],
+  "also": [
+   "Kääpiöjapaninvaahtera"
+  ]
+ },
+ "Acer monspessulanum": {
+  "label": "ranskanvaahtera",
+  "wiki": "Ranskanvaahtera"
+ },
+ "Acer negundo": {
+  "label": "saarnivaahtera",
+  "wiki": "Saarnivaahtera",
+  "common": [
+   "saarnivaahtera"
+  ]
+ },
+ "Acer opalus": {
+  "wiki": "Italianvaahtera"
+ },
+ "Acer palmatum": {
+  "label": "japaninvaahtera",
+  "wiki": "Japaninvaahtera"
+ },
+ "Acer platanoides": {
+  "label": "metsävaahtera",
+  "wiki": "Metsävaahtera",
+  "common": [
+   "metsävaahtera"
+  ],
+  "also": [
+   "Vaahtera"
+  ]
+ },
+ "Acer pseudoplatanus": {
+  "label": "vuorivaahtera",
+  "wiki": "Vuorivaahtera",
+  "common": [
+   "vuorivaahtera"
+  ]
+ },
+ "Acer rubrum": {
+  "label": "punavaahtera",
+  "wiki": "Punavaahtera"
+ },
+ "Acer saccharinum": {
+  "label": "hopeavaahtera",
+  "wiki": "Hopeavaahtera",
+  "common": [
+   "Hopeavaahtera"
+  ]
+ },
+ "Acer saccharum": {
+  "label": "sokerivaahtera",
+  "wiki": "Sokerivaahtera"
+ },
+ "Acer tataricum": {
+  "label": "pikkuvaahtera",
+  "wiki": "Pikkuvaahtera",
+  "also": [
+   "Acer tataricum"
+  ]
+ },
+ "Acer truncatum": {
+  "label": "liekkivaahtera",
+  "wiki": "Liekkivaahtera"
+ },
+ "Adansonia": {
+  "label": "apinanleipäpuut",
+  "wiki": "Apinanleipäpuut",
+  "common": [
+   "Apinanleipäpuut"
+  ],
+  "also": [
+   "Adansonia"
+  ]
+ },
+ "Adansonia digitata": {
+  "label": "apinanleipäpuu",
+  "wiki": "Apinanleipäpuu",
+  "also": [
+   "Adansonia digitata",
+   "Baobab",
+   "Baobabpuu"
+  ]
+ },
+ "Adansonia grandidieri": {
+  "label": "toliaranapinanleipäpuu",
+  "wiki": "Toliaranapinanleipäpuu"
+ },
+ "Adenanthera": {
+  "label": "Adenanthera"
+ },
+ "Adenanthera pavonina": {
+  "label": "Adenanthera pavonina",
+  "wiki": "Adenanthera pavonina"
+ },
+ "Adonidia": {
+  "label": "joulupalmut",
+  "wiki": "Joulupalmut",
+  "also": [
+   "Adonidia"
+  ]
+ },
+ "Adonidia merrillii": {
+  "label": "joulupalmu",
+  "wiki": "Joulupalmu",
+  "also": [
+   "Adonidia merrillii"
+  ]
+ },
+ "Aesculus": {
+  "label": "hevoskastanjat",
+  "wiki": "Hevoskastanjat",
+  "common": [
+   "Hevoskastanjat"
+  ],
+  "also": [
+   "Aesculus"
+  ]
+ },
+ "Aesculus × carnea": {
+  "label": "punahevoskastanja",
+  "wiki": "Punahevoskastanja",
+  "also": [
+   "Briotii"
+  ]
+ },
+ "Aesculus glabra": {
+  "label": "ohionhevoskastanja",
+  "wiki": "Ohionhevoskastanja"
+ },
+ "Aesculus hippocastanum": {
+  "label": "hevoskastanja",
+  "wiki": "Hevoskastanja",
+  "also": [
+   "Balkaninhevoskastanja"
+  ]
+ },
+ "Aesculus indica": {
+  "label": "Aesculus indica"
+ },
+ "Agonis": {
+  "label": "Agonis"
+ },
+ "Agonis flexuosa": {
+  "label": "Agonis flexuosa"
+ },
+ "Ailanthus": {
+  "label": "jumaltenpuut",
+  "wiki": "Jumaltenpuut",
+  "common": [
+   "Jumaltenpuut"
+  ],
+  "also": [
+   "Ailanthus"
+  ]
+ },
+ "Ailanthus altissima": {
+  "label": "haisujumaltenpuu",
+  "wiki": "Haisujumaltenpuu",
+  "common": [
+   "Haisujumaltenpuu",
+   "jumaltenpuu"
+  ],
+  "also": [
+   "Ailanthus altissima",
+   "jumaltenpuu"
+  ]
+ },
+ "Albizia": {
+  "label": "albitsiat",
+  "wiki": "Albitsiat"
+ },
+ "Albizia julibrissin": {
+  "label": "silkkialbitsia",
+  "wiki": "Silkkialbitsia",
+  "also": [
+   "Albizia julibrissin"
+  ]
+ },
+ "Albizia lebbeck": {
+  "label": "valkoalbitsia",
+  "wiki": "Valkoalbitsia"
+ },
+ "Allocasuarina": {
+  "label": "kasuariiniot",
+  "wiki": "Kasuariiniot"
+ },
+ "Allocasuarina verticillata": {
+  "label": "Allocasuarina verticillata"
+ },
+ "Alnus": {
+  "label": "lepät",
+  "wiki": "Lepät",
+  "also": [
+   "Alnus",
+   "leppä"
+  ]
+ },
+ "Alnus cordata": {
+  "label": "Alnus cordata"
+ },
+ "Alnus glutinosa": {
+  "label": "tervaleppä",
+  "wiki": "Tervaleppä",
+  "common": [
+   "tervaleppä"
+  ],
+  "also": [
+   "Alnus glutinosa"
+  ]
+ },
+ "Alnus incana": {
+  "label": "harmaaleppä",
+  "wiki": "Harmaaleppä",
+  "also": [
+   "Alnus incana"
+  ]
+ },
+ "Alnus japonica": {
+  "label": "Alnus japonica"
+ },
+ "Amelanchier": {
+  "label": "tuomipihlajat",
+  "wiki": "Tuomipihlajat",
+  "also": [
+   "Amelanchier"
+  ]
+ },
+ "Amelanchier × grandiflora": {
+  "label": "Amelanchier ×grandiflora"
+ },
+ "Amelanchier × lamarckii": {
+  "label": "rusotuomipihlaja",
+  "wiki": "Rusotuomipihlaja",
+  "common": [
+   "rusotuomipihlaja"
+  ],
+  "also": [
+   "Amelanchier lamarckii"
+  ]
+ },
+ "Amelanchier arborea": {
+  "label": "Amelanchier arborea"
+ },
+ "Amelanchier canadensis": {
+  "label": "ruotsintuomipihlaja",
+  "wiki": "Ruotsintuomipihlaja"
+ },
+ "Amelanchier laevis": {
+  "label": "sirotuomipihlaja",
+  "wiki": "Sirotuomipihlaja",
+  "common": [
+   "sirotuomipihlaja"
+  ],
+  "also": [
+   "Amelanchier laevis"
+  ]
+ },
+ "Amelanchier ovalis": {
+  "label": "euroopantuomipihlaja",
+  "wiki": "Euroopantuomipihlaja",
+  "common": [
+   "Euroopantuomipihlaja"
+  ]
+ },
+ "Angophora": {
+  "label": "Angophora",
+  "wiki": "Angophora"
+ },
+ "Angophora costata": {
+  "label": "Angophora costata"
+ },
+ "Angophora hispida": {
+  "label": "Angophora hispida"
+ },
+ "Annona": {
+  "label": "annoonat",
+  "wiki": "Annoonat",
+  "also": [
+   "Annona",
+   "annonat",
+   "intiaaniomenat",
+   "kerimoiat",
+   "kirimoijat"
+  ]
+ },
+ "Araucaria": {
+  "label": "araukariat",
+  "wiki": "Araukariat",
+  "common": [
+   "Araukariat"
+  ],
+  "also": [
+   "Araucaria",
+   "araukaariat"
+  ]
+ },
+ "Araucaria angustifolia": {
+  "label": "parananaraukaria",
+  "wiki": "Parananaraukaria",
+  "also": [
+   "Araucaria angustifolia"
+  ]
+ },
+ "Araucaria araucana": {
+  "label": "chilenaraukaria",
+  "wiki": "Chilenaraukaria",
+  "also": [
+   "Araucaria araucana"
+  ]
+ },
+ "Araucaria heterophylla": {
+  "label": "norfolkinaraukaria",
+  "wiki": "Norfolkinaraukaria",
+  "also": [
+   "Araucaria heterophylla",
+   "huonekuusi"
+  ]
+ },
+ "Arbutus": {
+  "label": "mansikkapuut",
+  "wiki": "Mansikkapuut"
+ },
+ "Arbutus unedo": {
+  "label": "lännenmansikkapuu",
+  "wiki": "Lännenmansikkapuu",
+  "also": [
+   "mansikkapuu"
+  ]
+ },
+ "Archontophoenix": {
+  "label": "keisaripalmut",
+  "wiki": "Keisaripalmut",
+  "common": [
+   "Keisaripalmut",
+   "hallitsijapalmut"
+  ],
+  "also": [
+   "hallitsijapalmut"
+  ]
+ },
+ "Archontophoenix alexandrae": {
+  "label": "hopeakeisaripalmu",
+  "wiki": "Hopeakeisaripalmu",
+  "also": [
+   "Archontophoenix alexandrae",
+   "kuningaspalmu"
+  ]
+ },
+ "Areca": {
+  "label": "betelpalmut",
+  "wiki": "Betelpalmut",
+  "common": [
+   "Betelpalmut"
+  ]
+ },
+ "Artocarpus": {
+  "label": "leipäpuut",
+  "wiki": "Leipäpuut",
+  "common": [
+   "Leipäpuut"
+  ],
+  "also": [
+   "Artocarpus"
+  ]
+ },
+ "Artocarpus altilis": {
+  "label": "malaijienleipäpuu",
+  "wiki": "Malaijienleipäpuu",
+  "common": [
+   "Leipäpuu"
+  ],
+  "also": [
+   "Artocarpus altilis",
+   "leipäpuu"
+  ]
+ },
+ "Artocarpus heterophyllus": {
+  "label": "intianleipäpuu",
+  "wiki": "Intianleipäpuu",
+  "also": [
+   "Artocarpus heterophyllus",
+   "jakkihedelmä",
+   "jakkipuu"
+  ]
+ },
+ "Asimina": {
+  "label": "papavit",
+  "wiki": "Papavit"
+ },
+ "Asimina triloba": {
+  "label": "papavi",
+  "wiki": "Papavi",
+  "also": [
+   "Asimina triloba"
+  ]
+ },
+ "Averrhoa": {
+  "label": "rihlahedelmät",
+  "wiki": "Rihlahedelmät",
+  "also": [
+   "Averrhoa"
+  ]
+ },
+ "Averrhoa bilimbi": {
+  "label": "Averrhoa bilimbi",
+  "wiki": "Averrhoa bilimbi"
+ },
+ "Azadirachta": {
+  "label": "neempuut",
+  "wiki": "Neempuut",
+  "also": [
+   "Azadirachta"
+  ]
+ },
+ "Azadirachta indica": {
+  "label": "neempuu",
+  "wiki": "Neempuu",
+  "also": [
+   "Azadirachta indica"
+  ]
+ },
+ "Banksia": {
+  "label": "banksiat",
+  "wiki": "Banksiat",
+  "common": [
+   "Banksiat"
+  ],
+  "also": [
+   "Banksia"
+  ]
+ },
+ "Banksia integrifolia": {
+  "label": "Banksia integrifolia"
+ },
+ "Banksia marginata": {
+  "label": "Banksia marginata"
+ },
+ "Bauhinia": {
+  "label": "bauhiniat",
+  "wiki": "Bauhiniat"
+ },
+ "Bauhinia kalbreyeri": {
+  "label": "Bauhinia kalbreyeri"
+ },
+ "Betula": {
+  "label": "koivut",
+  "wiki": "Koivut",
+  "also": [
+   "koivu"
+  ]
+ },
+ "Betula ermanii": {
+  "label": "kivikoivu",
+  "wiki": "Kivikoivu",
+  "also": [
+   "Betula ermanii"
+  ]
+ },
+ "Betula nigra": {
+  "label": "mustakoivu",
+  "wiki": "Mustakoivu",
+  "common": [
+   "Mustakoivu"
+  ],
+  "also": [
+   "Betula nigra"
+  ]
+ },
+ "Betula papyrifera": {
+  "label": "paperikoivu",
+  "wiki": "Paperikoivu",
+  "also": [
+   "Betula papyrifera"
+  ]
+ },
+ "Betula pendula": {
+  "label": "rauduskoivu",
+  "wiki": "Rauduskoivu",
+  "also": [
+   "riippakoivu"
+  ]
+ },
+ "Betula platyphylla": {
+  "label": "Betula platyphylla"
+ },
+ "Betula populifolia": {
+  "label": "poppelikoivu",
+  "wiki": "Poppelikoivu",
+  "common": [
+   "Poppelikoivu"
+  ],
+  "also": [
+   "Betula populifolia"
+  ]
+ },
+ "Betula pubescens": {
+  "label": "hieskoivu",
+  "wiki": "Hieskoivu",
+  "common": [
+   "hieskoivu"
+  ],
+  "also": [
+   "Betula pubescens"
+  ]
+ },
+ "Betula utilis": {
+  "label": "himalajankoivu",
+  "wiki": "Himalajankoivu"
+ },
+ "Brachychiton": {
+  "label": "pullopuut",
+  "wiki": "Pullopuut",
+  "also": [
+   "Brachychiton"
+  ]
+ },
+ "Brachychiton discolor": {
+  "label": "Brachychiton discolor"
+ },
+ "Brachychiton populneus": {
+  "label": "Brachychiton populneus"
+ },
+ "Brachychiton rupestris": {
+  "label": "kalliopullopuu",
+  "wiki": "Kalliopullopuu",
+  "also": [
+   "Brachychiton rupestris"
+  ]
+ },
+ "Broussonetia": {
+  "label": "Broussonetia",
+  "wiki": "Mulperiot (Broussonetia)"
+ },
+ "Broussonetia papyrifera": {
+  "label": "paperimulperio",
+  "wiki": "Paperimulperio"
+ },
+ "Butia": {
+  "label": "butiapalmut",
+  "wiki": "Butiapalmut",
+  "common": [
+   "Butiapalmut"
+  ],
+  "also": [
+   "Butia"
+  ]
+ },
+ "Butia capitata": {
+  "label": "sinibutiapalmu",
+  "wiki": "Sinibutiapalmu",
+  "also": [
+   "Butia capitata"
+  ]
+ },
+ "Buxus": {
+  "label": "puksipuut",
+  "wiki": "Puksipuut",
+  "common": [
+   "Puksipuut"
+  ],
+  "also": [
+   "Buxus",
+   "Koiranpensaat",
+   "Koiranpensas",
+   "Puksipuu"
+  ]
+ },
+ "Buxus sempervirens": {
+  "label": "isopuksipuu",
+  "wiki": "Isopuksipuu",
+  "also": [
+   "Reunuspuksipuu"
+  ]
+ },
+ "Caesalpinia": {
+  "label": "kesalpiniat",
+  "wiki": "Kesalpiniat"
+ },
+ "Caesalpinia ferrea": {
+  "label": "Caesalpinia ferrea"
+ },
+ "Caesalpinia peltophoroides": {
+  "label": "Caesalpinia peltophoroides"
+ },
+ "Caesalpinia pluviosa": {
+  "label": "Caesalpinia pluviosa"
+ },
+ "Calliandra": {
+  "label": "kalliandrat",
+  "wiki": "Kalliandrat",
+  "also": [
+   "Calliandra"
+  ]
+ },
+ "Calliandra brevipes": {
+  "label": "Calliandra brevipes"
+ },
+ "Callistemon": {
+  "label": "lamppuharjat",
+  "wiki": "Lamppuharjat",
+  "also": [
+   "Callistemon"
+  ]
+ },
+ "Callistemon citrinus": {
+  "label": "Callistemon citrinus"
+ },
+ "Callistemon salignus": {
+  "label": "Callistemon salignus"
+ },
+ "Callistemon viminalis": {
+  "label": "Callistemon viminalis"
+ },
+ "Callitris": {
+  "label": "sädesypressit",
+  "wiki": "Sädesypressit"
+ },
+ "Callitris preissii": {
+  "label": "Callitris preissii"
+ },
+ "Calocedrus": {
+  "label": "tuoksusetrit",
+  "wiki": "Tuoksusetrit"
+ },
+ "Calocedrus decurrens": {
+  "label": "oregonintuoksusetri",
+  "wiki": "Oregonintuoksusetri"
+ },
+ "Camellia": {
+  "label": "kameliat",
+  "wiki": "Kameliat",
+  "also": [
+   "Camellia"
+  ]
+ },
+ "Camellia japonica": {
+  "label": "kamelia",
+  "wiki": "Kamelia",
+  "common": [
+   "Kamelia"
+  ],
+  "also": [
+   "Camellia japonica"
+  ]
+ },
+ "Camellia sasanqua": {
+  "label": "Camellia sasanqua"
+ },
+ "Camellia sinensis": {
+  "label": "teepensas",
+  "wiki": "Teepensas",
+  "common": [
+   "Teepensas"
+  ],
+  "also": [
+   "Camellia sinensis"
+  ]
+ },
+ "Cananga": {
+  "label": "Ilangiat"
+ },
+ "Cananga odorata": {
+  "label": "tuoksuilangia",
+  "wiki": "Tuoksuilangia",
+  "also": [
+   "Cananga odorata",
+   "Rohtoilangia",
+   "Ylang-ylang"
+  ]
+ },
+ "Carica": {
+  "label": "papaijat",
+  "wiki": "Papaijat",
+  "also": [
+   "Carica"
+  ]
+ },
+ "Carica papaya": {
+  "label": "tarhapapaija",
+  "wiki": "Tarhapapaija",
+  "also": [
+   "Carica papaya",
+   "papaija"
+  ]
+ },
+ "Carpinus": {
+  "label": "valkopyökit",
+  "wiki": "Valkopyökit",
+  "common": [
+   "Valkopyökit"
+  ],
+  "also": [
+   "valkopyökki"
+  ]
+ },
+ "Carpinus betulus": {
+  "label": "euroopanvalkopyökki",
+  "wiki": "Euroopanvalkopyökki",
+  "common": [
+   "euroopanvalkopyökki",
+   "valkopyökki"
+  ]
+ },
+ "Carpinus caroliniana": {
+  "label": "amerikanvalkopyökki",
+  "wiki": "Amerikanvalkopyökki"
+ },
+ "Carya": {
+  "label": "hikkorit",
+  "wiki": "Hikkorit",
+  "common": [
+   "Hikkorit"
+  ]
+ },
+ "Carya cordiformis": {
+  "label": "karvashikkori",
+  "wiki": "Karvashikkori"
+ },
+ "Carya illinoinensis": {
+  "label": "pekaanipähkinä",
+  "wiki": "Pekaanipähkinä",
+  "also": [
+   "Carya illinoensis",
+   "Carya illinoinensis",
+   "Carya illinoënsis",
+   "Pekaanihikkori"
+  ]
+ },
+ "Carya ovata": {
+  "label": "valkohikkori",
+  "wiki": "Valkohikkori"
+ },
+ "Cassia": {
+  "label": "kassiat",
+  "wiki": "Kassiat"
+ },
+ "Cassia fistula": {
+  "label": "kultasadekassia",
+  "wiki": "Kultasadekassia",
+  "common": [
+   "Kultasadekassia"
+  ]
+ },
+ "Cassia javanica": {
+  "label": "jaavankassia",
+  "wiki": "Jaavankassia"
+ },
+ "Castanea": {
+  "label": "kastanjat",
+  "wiki": "Kastanjat",
+  "common": [
+   "Kastanjat"
+  ]
+ },
+ "Castanea dentata": {
+  "label": "amerikankastanja",
+  "wiki": "Amerikankastanja",
+  "also": [
+   "Castanea dentata"
+  ]
+ },
+ "Castanea sativa": {
+  "label": "jalokastanja",
+  "wiki": "Jalokastanja",
+  "also": [
+   "Kastanja"
+  ]
+ },
+ "Casuarina": {
+  "label": "kasuariinat",
+  "wiki": "Kasuariinat"
+ },
+ "Casuarina cunninghamiana": {
+  "label": "jokikasuariina",
+  "wiki": "Jokikasuariina"
+ },
+ "Casuarina equisetifolia": {
+  "label": "jouhikasuariina",
+  "wiki": "Jouhikasuariina"
+ },
+ "Casuarina glauca": {
+  "label": "Casuarina glauca"
+ },
+ "Catalpa": {
+  "label": "trumpettipuut",
+  "wiki": "Trumpettipuut",
+  "common": [
+   "Trumpettipuut"
+  ],
+  "also": [
+   "Catalpa"
+  ]
+ },
+ "Catalpa bignonioides": {
+  "label": "alabamantrumpettipuu",
+  "wiki": "Alabamantrumpettipuu"
+ },
+ "Catalpa bungei": {
+  "label": "Catalpa bungei"
+ },
+ "Catalpa speciosa": {
+  "label": "Catalpa speciosa",
+  "common": [
+   "Loistotrumpettipuu"
+  ]
+ },
+ "Cecropia": {
+  "label": "muurahaispuut",
+  "wiki": "Muurahaispuut"
+ },
+ "Cecropia peltata": {
+  "label": "muurahaispuu",
+  "wiki": "Muurahaispuu"
+ },
+ "Cedrela": {
+  "label": "setrelat",
+  "wiki": "Setrelat"
+ },
+ "Cedrus": {
+  "label": "setrit",
+  "wiki": "Setrit",
+  "common": [
+   "Setrit"
+  ],
+  "also": [
+   "Cedrus",
+   "Seetri",
+   "Seetrit"
+  ]
+ },
+ "Cedrus atlantica": {
+  "label": "atlassetri",
+  "wiki": "Atlassetri"
+ },
+ "Cedrus deodara": {
+  "label": "himalajansetri",
+  "wiki": "Himalajansetri",
+  "also": [
+   "Cedrus deodara"
+  ]
+ },
+ "Cedrus libani": {
+  "label": "libanoninsetri",
+  "wiki": "Libanoninsetri",
+  "also": [
+   "Cedrus libani"
+  ]
+ },
+ "Ceiba": {
+  "label": "kapokkipuut",
+  "wiki": "Kapokkipuut"
+ },
+ "Ceiba pentandra": {
+  "label": "amazoninkapokkipuu",
+  "wiki": "Amazoninkapokkipuu",
+  "also": [
+   "Ceiba pentandra",
+   "Kapokkipuu",
+   "kuitukapokkipuu"
+  ]
+ },
+ "Ceiba speciosa": {
+  "label": "pullokapokkipuu",
+  "wiki": "Pullokapokkipuu",
+  "common": [
+   "Pullokapokkipuu"
+  ]
+ },
+ "Celtis": {
+  "label": "keltikset",
+  "wiki": "Keltikset"
+ },
+ "Celtis australis": {
+  "label": "euroopankeltis",
+  "wiki": "Euroopankeltis"
+ },
+ "Celtis laevigata": {
+  "label": "Celtis laevigata"
+ },
+ "Celtis occidentalis": {
+  "label": "Celtis occidentalis"
+ },
+ "Celtis sinensis": {
+  "label": "Celtis sinensis"
+ },
+ "Cephalotaxus": {
+  "label": "rypälekuuset",
+  "wiki": "Rypälekuuset"
+ },
+ "Cephalotaxus harringtonia": {
+  "label": "Cephalotaxus harringtonii",
+  "also": [
+   "Cephalotaxus harringtonia"
+  ]
+ },
+ "Ceratonia": {
+  "label": "johanneksenleipäpuut",
+  "wiki": "Johanneksenleipäpuut",
+  "common": [
+   "Johanneksenleipäpuut"
+  ]
+ },
+ "Ceratonia siliqua": {
+  "label": "johanneksenleipäpuu",
+  "wiki": "Johanneksenleipäpuu"
+ },
+ "Cercidiphyllum": {
+  "label": "katsurat",
+  "wiki": "Katsurat",
+  "also": [
+   "Cercidiphyllum"
+  ]
+ },
+ "Cercidiphyllum japonicum": {
+  "label": "pikkulehtikatsura",
+  "wiki": "Pikkulehtikatsura",
+  "also": [
+   "katsura"
+  ]
+ },
+ "Cercis": {
+  "label": "juudaksenpuut",
+  "wiki": "Juudaksenpuut"
+ },
+ "Cercis canadensis": {
+  "label": "amerikanjuudaksenpuu",
+  "wiki": "Amerikanjuudaksenpuu",
+  "also": [
+   "Cercis canadensis",
+   "nuppupuu"
+  ]
+ },
+ "Cercis siliquastrum": {
+  "label": "juudaksenpuu",
+  "wiki": "Juudaksenpuu",
+  "also": [
+   "Cercis siliquastrum",
+   "Palestiinanjuudaksenpuu"
+  ]
+ },
+ "Chamaecyparis": {
+  "label": "valesypressit",
+  "wiki": "Valesypressit",
+  "common": [
+   "Valesypressit"
+  ],
+  "also": [
+   "Chamaecyparis"
+  ]
+ },
+ "Chamaecyparis lawsoniana": {
+  "label": "lawsoninsypressi",
+  "wiki": "Lawsoninsypressi",
+  "also": [
+   "Chamaecyparis lawsoniana",
+   "Huonekataja"
+  ]
+ },
+ "Chamaecyparis nootkatensis": {
+  "label": "Chamaecyparis nootkatensis"
+ },
+ "Chamaecyparis obtusa": {
+  "label": "japaninsypressi",
+  "wiki": "Japaninsypressi",
+  "also": [
+   "hinoki",
+   "hinokisypressi"
+  ]
+ },
+ "Chamaecyparis pisifera": {
+  "label": "hernesypressi",
+  "wiki": "Hernesypressi"
+ },
+ "Chamaerops": {
+  "label": "Kääpiöpalmut",
+  "also": [
+   "Chamaerops"
+  ]
+ },
+ "Chamaerops humilis": {
+  "label": "kääpiöpalmu",
+  "wiki": "Kääpiöpalmu",
+  "also": [
+   "Chamaerops humilis"
+  ]
+ },
+ "Chionanthus": {
+  "label": "partapuut",
+  "wiki": "Partapuut",
+  "also": [
+   "Chionanthus"
+  ]
+ },
+ "Chionanthus retusus": {
+  "label": "Chionanthus retusus"
+ },
+ "Chrysophyllum": {
+  "label": "tähtiomenat",
+  "wiki": "Tähtiomenat"
+ },
+ "Chrysophyllum viridifolium": {
+  "label": "Chrysophyllum viridifolium"
+ },
+ "Cinnamomum": {
+  "label": "kanelipuut",
+  "wiki": "Kanelipuut",
+  "also": [
+   "Cinnamomum"
+  ]
+ },
+ "Cinnamomum camphora": {
+  "label": "kamferipuu",
+  "wiki": "Kamferipuu",
+  "common": [
+   "Kamferipuu"
+  ],
+  "also": [
+   "Cinnamomum camphora"
+  ]
+ },
+ "Citrus": {
+  "label": "sitruspuut",
+  "wiki": "Sitruspuut",
+  "also": [
+   "Citrus",
+   "Sitrus"
+  ]
+ },
+ "Citrus × aurantium": {
+  "label": "pomeranssi",
+  "wiki": "Pomeranssi",
+  "common": [
+   "Pomeranssi",
+   "hapanappelsiini"
+  ],
+  "also": [
+   "Citrus aurantium",
+   "hapanappelsiini",
+   "pomeranssinkuori"
+  ]
+ },
+ "Citrus × limon": {
+  "label": "sitruuna",
+  "wiki": "Sitruuna",
+  "also": [
+   "Citrus limon"
+  ]
+ },
+ "Citrus × sinensis": {
+  "label": "appelsiini",
+  "wiki": "Appelsiini",
+  "common": [
+   "appelsiini"
+  ],
+  "also": [
+   "Citrus sinensis"
+  ]
+ },
+ "Cladrastis": {
+  "label": "lakkipuut",
+  "wiki": "Lakkipuut",
+  "also": [
+   "Cladrastis"
+  ]
+ },
+ "Cladrastis kentukea": {
+  "label": "lakkipuu",
+  "wiki": "Lakkipuu"
+ },
+ "Coccoloba": {
+  "label": "norsunkorvat",
+  "wiki": "Norsunkorvat",
+  "also": [
+   "Coccoloba"
+  ]
+ },
+ "Coccoloba uvifera": {
+  "label": "norsunkorva",
+  "wiki": "Norsunkorva",
+  "also": [
+   "Coccoloba uvifera"
+  ]
+ },
+ "Cocos": {
+  "label": "Kookospalmut"
+ },
+ "Cocos nucifera": {
+  "label": "kookospalmu",
+  "wiki": "Kookospalmu",
+  "common": [
+   "Kookospalmu"
+  ],
+  "also": [
+   "Cocos nucifera"
+  ]
+ },
+ "Coffea": {
+  "label": "kahvipensaat",
+  "wiki": "Kahvipensaat",
+  "common": [
+   "Kahvipensaat"
+  ],
+  "also": [
+   "Coffea"
+  ]
+ },
+ "Coprosma": {
+  "label": "Koprosmat"
+ },
+ "Coprosma repens": {
+  "label": "Coprosma repens"
+ },
+ "Cordia": {
+  "label": "karhepuut",
+  "wiki": "Karhepuut"
+ },
+ "Cordia sebestena": {
+  "label": "punakarhepuu",
+  "wiki": "Punakarhepuu"
+ },
+ "Cordyline": {
+  "label": "liljapuut",
+  "wiki": "Liljapuut"
+ },
+ "Cordyline australis": {
+  "label": "Cordyline australis"
+ },
+ "Cornus": {
+  "label": "kanukat",
+  "wiki": "Kanukat",
+  "common": [
+   "Kanukat"
+  ],
+  "also": [
+   "Cornus"
+  ]
+ },
+ "Cornus florida": {
+  "label": "lännenkukkakanukka",
+  "wiki": "Lännenkukkakanukka"
+ },
+ "Cornus kousa": {
+  "label": "Cornus kousa"
+ },
+ "Cornus mas": {
+  "label": "punamarjakanukka",
+  "wiki": "Punamarjakanukka",
+  "common": [
+   "Punamarjakanukka"
+  ]
+ },
+ "Cornus sanguinea": {
+  "label": "Mustamarjakanukka",
+  "wiki": "Pikikanukka",
+  "also": [
+   "Cornus sanguinea"
+  ]
+ },
+ "Corylus": {
+  "label": "pähkinäpensaat",
+  "wiki": "Pähkinäpensaat",
+  "common": [
+   "Pähkinäpensaat"
+  ],
+  "also": [
+   "Corylus"
+  ]
+ },
+ "Corylus avellana": {
+  "label": "euroopanpähkinäpensas",
+  "wiki": "Euroopanpähkinäpensas",
+  "common": [
+   "euroopanpähkinäpensas"
+  ],
+  "also": [
+   "Corylus avellana",
+   "hasselpähkinä"
+  ]
+ },
+ "Corylus colurna": {
+  "label": "turkinpähkinäpensas",
+  "wiki": "Turkinpähkinäpensas",
+  "also": [
+   "Corylus colurna",
+   "turkinpähkinä"
+  ]
+ },
+ "Corylus maxima": {
+  "label": "isopähkinäpensas",
+  "wiki": "Isopähkinäpensas",
+  "common": [
+   "Isopähkinäpensas"
+  ],
+  "also": [
+   "Corylus maxima"
+  ]
+ },
+ "Corymbia": {
+  "label": "huiskiloeukalyptukset",
+  "wiki": "Huiskiloeukalyptukset",
+  "also": [
+   "Corymbia"
+  ]
+ },
+ "Corymbia citriodora": {
+  "label": "Corymbia citriodora"
+ },
+ "Corymbia eximia": {
+  "label": "Corymbia eximia"
+ },
+ "Corymbia ficifolia": {
+  "label": "Corymbia ficifolia"
+ },
+ "Corymbia maculata": {
+  "label": "Corymbia maculata"
+ },
+ "Cotinus": {
+  "label": "peruukkipensaat",
+  "wiki": "Peruukkipensaat",
+  "common": [
+   "Peruukkipensaat"
+  ]
+ },
+ "Cotinus coggygria": {
+  "label": "puuteriperuukkipensas",
+  "wiki": "Puuteriperuukkipensas"
+ },
+ "Cotoneaster": {
+  "label": "tuhkapensaat",
+  "wiki": "Tuhkapensaat"
+ },
+ "Crataegus": {
+  "label": "orapihlajat",
+  "wiki": "Orapihlajat",
+  "common": [
+   "Orapihlajat"
+  ],
+  "also": [
+   "Orapihlaja"
+  ]
+ },
+ "Crataegus × media": {
+  "label": "ruusuorapihlaja",
+  "common": [
+   "ruusuorapihlaja"
+  ]
+ },
+ "Crataegus crus-galli": {
+  "label": "Crataegus crus-galli"
+ },
+ "Crataegus douglasii": {
+  "label": "mustamarjaorapihlaja",
+  "wiki": "Mustamarjaorapihlaja",
+  "common": [
+   "mustamarjaorapihlaja"
+  ],
+  "also": [
+   "Crataegus douglasii"
+  ]
+ },
+ "Crataegus laevigata": {
+  "label": "pyöröorapihlaja",
+  "wiki": "Pyöröorapihlaja",
+  "common": [
+   "pyöröorapihlaja"
+  ],
+  "also": [
+   "Crataegus laevigata"
+  ]
+ },
+ "Crataegus monogyna": {
+  "label": "tylppöorapihlaja",
+  "wiki": "Tylppöorapihlaja",
+  "common": [
+   "tylppöorapihlaja"
+  ],
+  "also": [
+   "Crataegus monogyna",
+   "tylppäliuskaorapihlaja",
+   "tylppäorapihlaja"
+  ]
+ },
+ "Crataegus pedicellata": {
+  "label": "Crataegus pedicellata"
+ },
+ "Crataegus persimilis": {
+  "label": "Crataegus persimilis"
+ },
+ "Cryptomeria": {
+  "label": "Sugit",
+  "also": [
+   "Cryptomeria"
+  ]
+ },
+ "Cryptomeria japonica": {
+  "label": "sugi",
+  "wiki": "Sugi",
+  "also": [
+   "Cryptomeria japonica",
+   "Japanin setri",
+   "Japaninsetri"
+  ]
+ },
+ "Cunninghamia": {
+  "label": "keihäskuuset",
+  "wiki": "Keihäskuuset",
+  "common": [
+   "Keihäskuuset"
+  ]
+ },
+ "Cupressus": {
+  "label": "sypressit",
+  "wiki": "Sypressit",
+  "common": [
+   "Sypressit"
+  ],
+  "also": [
+   "Cupressus",
+   "sypressi"
+  ]
+ },
+ "Cupressus arizonica": {
+  "label": "arizonansypressi",
+  "wiki": "Arizonansypressi",
+  "also": [
+   "Cupressus arizonica"
+  ]
+ },
+ "Cupressus lusitanica": {
+  "label": "Cupressus lusitanica"
+ },
+ "Cupressus macrocarpa": {
+  "label": "montereynsypressi",
+  "wiki": "Montereynsypressi",
+  "also": [
+   "Cupressus macrocarpa"
+  ]
+ },
+ "Cupressus sempervirens": {
+  "label": "välimerensypressi",
+  "wiki": "Välimerensypressi",
+  "also": [
+   "Cupressus sempervirens"
+  ]
+ },
+ "Cycas": {
+  "label": "kruunukävykit",
+  "wiki": "Kruunukävykit",
+  "also": [
+   "Cycas",
+   "Kruunukävykkikasvit",
+   "Käpypalmukasvit"
+  ]
+ },
+ "Cycas revoluta": {
+  "label": "japaninkruunukävykki",
+  "wiki": "Japaninkruunukävykki",
+  "also": [
+   "Cycas revoluta",
+   "Japaninkäpypalmu"
+  ]
+ },
+ "Cydonia": {
+  "label": "Kvittenit"
+ },
+ "Cydonia oblonga": {
+  "label": "kvitteni",
+  "wiki": "Kvitteni",
+  "also": [
+   "Cydonia oblonga"
+  ]
+ },
+ "Davidia": {
+  "label": "Kyyhkyspuut",
+  "also": [
+   "Davidia"
+  ]
+ },
+ "Davidia involucrata": {
+  "label": "kyyhkyspuu",
+  "wiki": "Kyyhkyspuu",
+  "also": [
+   "nenäliinapuu"
+  ]
+ },
+ "Delonix": {
+  "label": "liekkipuut",
+  "wiki": "Liekkipuut",
+  "also": [
+   "Delonix"
+  ]
+ },
+ "Delonix regia": {
+  "label": "liekkipuu",
+  "wiki": "Liekkipuu",
+  "also": [
+   "Delonix regia"
+  ]
+ },
+ "Diospyros": {
+  "label": "eebenpuut",
+  "wiki": "Eebenpuut",
+  "also": [
+   "Diospyros"
+  ]
+ },
+ "Diospyros kaki": {
+  "label": "kaki",
+  "wiki": "Kaki",
+  "common": [
+   "Kaki",
+   "kakiluumu",
+   "persimon"
+  ],
+  "also": [
+   "kakiluumu",
+   "persimon",
+   "persimoni",
+   "sharon"
+  ]
+ },
+ "Diospyros lotus": {
+  "label": "taateliluumu",
+  "wiki": "Taateliluumu"
+ },
+ "Diospyros virginiana": {
+  "label": "amerikanpersimoni",
+  "wiki": "Amerikanpersimoni",
+  "common": [
+   "Amerikanpersimoni"
+  ],
+  "also": [
+   "Diospyros virginiana"
+  ]
+ },
+ "Dipterocarpus": {
+  "label": "siipipuut",
+  "wiki": "Siipipuut",
+  "also": [
+   "Dipterocarpus"
+  ]
+ },
+ "Dipterocarpus alatus": {
+  "label": "Dipterocarpus alatus",
+  "wiki": "Indokiinansiipipuu"
+ },
+ "Dracaena": {
+  "label": "traakkipuut",
+  "wiki": "Traakkipuut",
+  "common": [
+   "Traakkipuut eli lohikäärmepuut"
+  ],
+  "also": [
+   "Dracaena",
+   "lohikäärmepuut"
+  ]
+ },
+ "Dracaena draco": {
+  "label": "kanariantraakkipuu",
+  "wiki": "Kanariantraakkipuu",
+  "common": [
+   "Kanariantraakkipuu"
+  ],
+  "also": [
+   "Dracaena draco"
+  ]
+ },
+ "Drimys": {
+  "label": "Drimys"
+ },
+ "Drimys winteri": {
+  "label": "kanelo",
+  "wiki": "Kanelo",
+  "also": [
+   "canelo"
+  ]
+ },
+ "Durio": {
+  "label": "duriot",
+  "wiki": "Duriot"
+ },
+ "Durio zibethinus": {
+  "label": "durio",
+  "wiki": "Durio"
+ },
+ "Dypsis": {
+  "label": "Dypsis"
+ },
+ "Dypsis lutescens": {
+  "label": "Dypsis lutescens"
+ },
+ "Elaeagnus": {
+  "label": "hopeapensaat",
+  "wiki": "Hopeapensaat",
+  "common": [
+   "Hopeapensaat"
+  ],
+  "also": [
+   "Kilsepensaat"
+  ]
+ },
+ "Elaeagnus angustifolia": {
+  "label": "idänhopeapensas",
+  "wiki": "Idänhopeapensas",
+  "common": [
+   "idänhopeapensas"
+  ]
+ },
+ "Elaeis": {
+  "label": "öljypalmut",
+  "wiki": "Öljypalmut",
+  "also": [
+   "öljypalmu"
+  ]
+ },
+ "Elaeis guineensis": {
+  "label": "öljypalmu",
+  "wiki": "Öljypalmu",
+  "also": [
+   "Elaeis guineensis",
+   "afrikanöljypalmu"
+  ]
+ },
+ "Elaeocarpus": {
+  "label": "Elaeocarpus"
+ },
+ "Elaeocarpus sylvestris": {
+  "label": "Elaeocarpus sylvestris"
+ },
+ "Embothrium": {
+  "label": "Embothrium"
+ },
+ "Embothrium coccineum": {
+  "label": "Embothrium coccineum"
+ },
+ "Eriobotrya": {
+  "label": "nahkamispelit",
+  "wiki": "Nahkamispelit",
+  "common": [
+   "Nahkamispelit"
+  ]
+ },
+ "Eriobotrya japonica": {
+  "label": "japaninmispeli",
+  "wiki": "Japaninmispeli",
+  "also": [
+   "Eriobotrya japonica",
+   "Lokvatti",
+   "Nispero"
+  ]
+ },
+ "Erythrina": {
+  "label": "korallipuut",
+  "wiki": "Korallipuut",
+  "common": [
+   "Korallipuut"
+  ]
+ },
+ "Erythrina crista-galli": {
+  "label": "kukonkorallipuu",
+  "wiki": "Kukonkorallipuu",
+  "also": [
+   "Erythrina crista-galli"
+  ]
+ },
+ "Eucalyptus": {
+  "label": "eukalyptukset",
+  "wiki": "Eukalyptukset",
+  "also": [
+   "Eucalyptus",
+   "Eukalyptus",
+   "Kuumepuut"
+  ]
+ },
+ "Eucalyptus astringens": {
+  "label": "Eucalyptus astringens"
+ },
+ "Eucalyptus botryoides": {
+  "label": "Eucalyptus botryoides"
+ },
+ "Eucalyptus camaldulensis": {
+  "label": "punaeukalyptus",
+  "wiki": "Punaeukalyptus"
+ },
+ "Eucalyptus cladocalyx": {
+  "label": "Eucalyptus cladocalyx"
+ },
+ "Eucalyptus globulus": {
+  "label": "kuume-eukalyptus",
+  "wiki": "Kuume-eukalyptus",
+  "common": [
+   "Kuumepuu"
+  ],
+  "also": [
+   "Eucalyptus globulus",
+   "kuumepuu"
+  ]
+ },
+ "Eucalyptus gomphocephala": {
+  "label": "Eucalyptus gomphocephala"
+ },
+ "Eucalyptus gunnii": {
+  "label": "Eucalyptus gunnii"
+ },
+ "Eucalyptus leucoxylon": {
+  "label": "Eucalyptus leucoxylon"
+ },
+ "Eucalyptus macrandra": {
+  "label": "Eucalyptus macrandra"
+ },
+ "Eucalyptus mannifera": {
+  "label": "Eucalyptus mannifera"
+ },
+ "Eucalyptus melliodora": {
+  "label": "Eucalyptus melliodora"
+ },
+ "Eucalyptus microcarpa": {
+  "label": "Eucalyptus microcarpa"
+ },
+ "Eucalyptus occidentalis": {
+  "label": "Eucalyptus occidentalis"
+ },
+ "Eucalyptus polyanthemos": {
+  "label": "Eucalyptus polyanthemos"
+ },
+ "Eucalyptus scoparia": {
+  "label": "Eucalyptus scoparia"
+ },
+ "Eucalyptus sideroxylon": {
+  "label": "Eucalyptus sideroxylon"
+ },
+ "Eucalyptus spathulata": {
+  "label": "Eucalyptus spathulata"
+ },
+ "Eucalyptus viminalis": {
+  "label": "Eucalyptus viminalis"
+ },
+ "Eucommia": {
+  "label": "Rohtoparkkipuut",
+  "also": [
+   "Eucommia"
+  ]
+ },
+ "Eucommia ulmoides": {
+  "label": "rohtoparkkipuu",
+  "wiki": "Rohtoparkkipuu",
+  "common": [
+   "Rohtoparkkipuu",
+   "eukommia"
+  ],
+  "also": [
+   "Eucommia ulmoides",
+   "eukommia"
+  ]
+ },
+ "Euonymus": {
+  "label": "sorvarinpensaat",
+  "wiki": "Sorvarinpensaat",
+  "common": [
+   "Sorvarinpensaat"
+  ],
+  "also": [
+   "Euonymus"
+  ]
+ },
+ "Euonymus alatus": {
+  "label": "pallesorvarinpensas",
+  "wiki": "Pallesorvarinpensas",
+  "common": [
+   "Pallesorvarinpensas"
+  ],
+  "also": [
+   "Euonymus alatus"
+  ]
+ },
+ "Euonymus europaeus": {
+  "label": "euroopansorvarinpensas",
+  "wiki": "Euroopansorvarinpensas",
+  "common": [
+   "euroopansorvarinpensas"
+  ],
+  "also": [
+   "Euonymus europaeus",
+   "Sorvarinpaatsama"
+  ]
+ },
+ "Fagus": {
+  "label": "pyökit",
+  "wiki": "Pyökit",
+  "also": [
+   "Fagus",
+   "kehtopyökit",
+   "kehtopyökki",
+   "pyökki"
+  ]
+ },
+ "Fagus grandifolia": {
+  "label": "amerikanpyökki",
+  "wiki": "Amerikanpyökki",
+  "also": [
+   "Fagus grandifolia"
+  ]
+ },
+ "Fagus sylvatica": {
+  "label": "euroopanpyökki",
+  "wiki": "Euroopanpyökki",
+  "also": [
+   "pyökki"
+  ]
+ },
+ "Ficus": {
+  "label": "viikunat",
+  "wiki": "Viikunat",
+  "also": [
+   "Ficus",
+   "fiikukset",
+   "marjaviikunat"
+  ]
+ },
+ "Ficus benghalensis": {
+  "label": "banianiviikuna",
+  "wiki": "Banianiviikuna",
+  "common": [
+   "Banianiviikuna"
+  ],
+  "also": [
+   "Ficus benghalensis",
+   "banian",
+   "banianviikuna"
+  ]
+ },
+ "Ficus benjamina": {
+  "label": "limoviikuna",
+  "wiki": "Limoviikuna",
+  "also": [
+   "Ficus benjamina"
+  ]
+ },
+ "Ficus carica": {
+  "label": "aitoviikuna",
+  "wiki": "Aitoviikuna",
+  "also": [
+   "Ficus carica"
+  ]
+ },
+ "Ficus elastica": {
+  "label": "kumiviikuna",
+  "wiki": "Kumiviikuna",
+  "common": [
+   "Kumiviikuna",
+   "huonekumipuu"
+  ],
+  "also": [
+   "Ficus elastica",
+   "Huonekumipuu"
+  ]
+ },
+ "Ficus macrophylla": {
+  "label": "Ficus macrophylla"
+ },
+ "Ficus microcarpa": {
+  "label": "varjoviikuna",
+  "wiki": "Varjoviikuna",
+  "also": [
+   "Ficus microcarpa",
+   "Ficus retusa",
+   "Malaganviikuna"
+  ]
+ },
+ "Ficus religiosa": {
+  "label": "temppeliviikuna",
+  "wiki": "Temppeliviikuna",
+  "also": [
+   "bodhipuu",
+   "pipal",
+   "pyhäviikuna"
+  ]
+ },
+ "Filicium": {
+  "label": "Filicium"
+ },
+ "Filicium decipiens": {
+  "label": "Filicium decipiens"
+ },
+ "Firmiana": {
+  "label": "Firmiana"
+ },
+ "Firmiana simplex": {
+  "label": "Firmiana simplex"
+ },
+ "Fraxinus": {
+  "label": "saarnet",
+  "wiki": "Saarnet",
+  "common": [
+   "Saarnet"
+  ]
+ },
+ "Fraxinus americana": {
+  "label": "valkosaarni",
+  "wiki": "Valkosaarni",
+  "common": [
+   "Valkosaarni"
+  ]
+ },
+ "Fraxinus angustifolia": {
+  "label": "etelänsaarni",
+  "wiki": "Etelänsaarni"
+ },
+ "Fraxinus chinensis": {
+  "label": "Fraxinus chinensis"
+ },
+ "Fraxinus excelsior": {
+  "label": "saarni",
+  "wiki": "Saarni",
+  "common": [
+   "lehtosaarni"
+  ],
+  "also": [
+   "Fraxinus excelsior",
+   "Lehtosaarni",
+   "Metsäsaarni"
+  ]
+ },
+ "Fraxinus nigra": {
+  "label": "Fraxinus nigra"
+ },
+ "Fraxinus ornus": {
+  "label": "mannasaarni",
+  "wiki": "Mannasaarni",
+  "also": [
+   "Fraxinus ornus"
+  ]
+ },
+ "Fraxinus pennsylvanica": {
+  "label": "punasaarni",
+  "wiki": "Punasaarni",
+  "common": [
+   "punasaarni"
+  ]
+ },
+ "Fraxinus uhdei": {
+  "label": "Fraxinus uhdei"
+ },
+ "Fraxinus velutina": {
+  "label": "samettisaarni",
+  "wiki": "Samettisaarni",
+  "also": [
+   "Fraxinus velutina"
+  ]
+ },
+ "Gevuina": {
+  "label": "Gevuina"
+ },
+ "Gevuina avellana": {
+  "label": "Gevuina avellana"
+ },
+ "Ginkgo": {
+  "label": "neidonhiuspuut",
+  "wiki": "Neidonhiuspuut",
+  "common": [
+   "Neidonhiuspuut"
+  ],
+  "also": [
+   "Ginkgo"
+  ]
+ },
+ "Ginkgo biloba": {
+  "label": "neidonhiuspuu",
+  "wiki": "Neidonhiuspuu",
+  "common": [
+   "Neidonhiuspuu"
+  ],
+  "also": [
+   "Ginkgo biloba"
+  ]
+ },
+ "Gleditsia": {
+  "label": "kolmioat",
+  "wiki": "Kolmioat"
+ },
+ "Gleditsia triacanthos": {
+  "label": "Kolmioka",
+  "wiki": "Lännenkolmioka",
+  "common": [
+   "Kolmioka"
+  ]
+ },
+ "Grevillea": {
+  "label": "silkkipuut",
+  "wiki": "Silkkipuut",
+  "also": [
+   "Grevillea"
+  ]
+ },
+ "Grevillea robusta": {
+  "label": "kultasilkkipuu",
+  "wiki": "Kultasilkkipuu"
+ },
+ "Gymnocladus": {
+  "label": "papupuut",
+  "wiki": "Papupuut"
+ },
+ "Gymnocladus dioicus": {
+  "label": "Gymnocladus dioicus"
+ },
+ "Hakea": {
+  "label": "sailikit",
+  "wiki": "Sailikit"
+ },
+ "Hakea laurina": {
+  "label": "Hakea laurina"
+ },
+ "Hamamelis": {
+  "label": "taikapähkinät",
+  "wiki": "Taikapähkinät",
+  "common": [
+   "Taikapähkinät"
+  ]
+ },
+ "Hamamelis × intermedia": {
+  "label": "Hamamelis ×intermedia"
+ },
+ "Hamamelis virginiana": {
+  "label": "amerikantaikapähkinä",
+  "wiki": "Amerikantaikapähkinä",
+  "also": [
+   "Hamamelis virginiana",
+   "taikapähkinä"
+  ]
+ },
+ "Handroanthus": {
+  "label": "lieskapuut",
+  "also": [
+   "Handroanthus"
+  ]
+ },
+ "Handroanthus chrysanthus": {
+  "label": "Handroanthus chrysanthus"
+ },
+ "Handroanthus heptaphyllus": {
+  "label": "Handroanthus heptaphyllus"
+ },
+ "Handroanthus serratifolius": {
+  "label": "Handroanthus serratifolius"
+ },
+ "Hevea": {
+  "label": "kautsupuut",
+  "wiki": "Kautsupuut"
+ },
+ "Hevea brasiliensis": {
+  "label": "parakautsupuu",
+  "wiki": "Parakautsupuu",
+  "common": [
+   "Parakautsupuu"
+  ],
+  "also": [
+   "Hevea brasiliensis",
+   "Kumipuu"
+  ]
+ },
+ "Hibiscus": {
+  "label": "hibiskukset",
+  "wiki": "Hibiskukset",
+  "common": [
+   "Hibiskukset"
+  ],
+  "also": [
+   "Hibiscus"
+  ]
+ },
+ "Hibiscus × rosa-sinensis": {
+  "label": "kiinanruusu",
+  "wiki": "Kiinanruusu",
+  "also": [
+   "Hibiscus rosa sinensis",
+   "Hibiscus rosa-sinensis"
+  ]
+ },
+ "Hibiscus syriacus": {
+  "label": "sinihibiskus",
+  "wiki": "Sinihibiskus",
+  "common": [
+   "Sinihibiskus"
+  ]
+ },
+ "Hippophae": {
+  "label": "tyrnit",
+  "wiki": "Tyrnit"
+ },
+ "Hippophae rhamnoides": {
+  "label": "tyrni",
+  "wiki": "Tyrni",
+  "also": [
+   "Hippophaë rhamnoides",
+   "hopeatyrni"
+  ]
+ },
+ "Ilex": {
+  "label": "orjanlaakerit",
+  "wiki": "Orjanlaakerit",
+  "common": [
+   "Orjanlaakerit"
+  ],
+  "also": [
+   "Ilex"
+  ]
+ },
+ "Ilex aquifolium": {
+  "label": "orjanlaakeri",
+  "wiki": "Orjanlaakeri",
+  "also": [
+   "Ilex aquifolium",
+   "euroopanorjanlaakeri",
+   "piikkipaatsama"
+  ]
+ },
+ "Ilex paraguariensis": {
+  "label": "matee",
+  "wiki": "Matee",
+  "common": [
+   "Matee"
+  ],
+  "also": [
+   "Ilex paraguariensis"
+  ]
+ },
+ "Ilex rotunda": {
+  "label": "Ilex rotunda"
+ },
+ "Jacaranda": {
+  "label": "jakarandat",
+  "wiki": "Jakarandat",
+  "also": [
+   "Jacaranda"
+  ]
+ },
+ "Jacaranda mimosifolia": {
+  "label": "jakaranda",
+  "wiki": "Jakaranda",
+  "also": [
+   "Jacaranda mimosifolia"
+  ]
+ },
+ "Jubaea": {
+  "label": "Jubaea"
+ },
+ "Jubaea chilensis": {
+  "label": "chilenviinipalmu",
+  "wiki": "Chilenviinipalmu",
+  "also": [
+   "Chilenviinipalmu"
+  ]
+ },
+ "Juglans": {
+  "label": "jalopähkinät",
+  "wiki": "Jalopähkinät"
+ },
+ "Juglans cinerea": {
+  "label": "amerikanjalopähkinä",
+  "wiki": "Amerikanjalopähkinä",
+  "common": [
+   "amerikanjalopähkinä"
+  ],
+  "also": [
+   "Juglans cinerea"
+  ]
+ },
+ "Juglans nigra": {
+  "label": "mustajalopähkinä",
+  "wiki": "Mustajalopähkinä"
+ },
+ "Juglans regia": {
+  "label": "saksanpähkinä",
+  "wiki": "Saksanpähkinä"
+ },
+ "Juniperus": {
+  "label": "katajat",
+  "wiki": "Katajat",
+  "also": [
+   "Juniperus"
+  ]
+ },
+ "Juniperus chinensis": {
+  "label": "kiinankataja",
+  "wiki": "Kiinankataja",
+  "common": [
+   "Kiinankataja"
+  ],
+  "also": [
+   "Juniperus Chinensis"
+  ]
+ },
+ "Juniperus communis": {
+  "label": "kataja",
+  "wiki": "Kataja",
+  "also": [
+   "Juniperus communis",
+   "kotikataja"
+  ]
+ },
+ "Juniperus phoenicea": {
+  "label": "foinikiankataja",
+  "wiki": "Foinikiankataja"
+ },
+ "Juniperus scopulorum": {
+  "label": "Juniperus scopulorum"
+ },
+ "Juniperus thurifera": {
+  "label": "Juniperus thurifera",
+  "common": [
+   "Espanjankataja"
+  ]
+ },
+ "Juniperus virginiana": {
+  "label": "kynäkataja",
+  "wiki": "Kynäkataja",
+  "common": [
+   "Kynäkataja"
+  ],
+  "also": [
+   "Juniperus virginiana",
+   "Sabina virginiana"
+  ]
+ },
+ "Karpatiosorbus devoniensis": {
+  "label": "Karpatiosorbus devoniensis"
+ },
+ "Koelreuteria": {
+  "label": "rakkopuut",
+  "wiki": "Rakkopuut"
+ },
+ "Koelreuteria paniculata": {
+  "label": "rakkopuu",
+  "wiki": "Rakkopuu"
+ },
+ "Labramia": {
+  "label": "Labramia"
+ },
+ "Labramia bojeri": {
+  "label": "Labramia bojeri"
+ },
+ "Laburnum": {
+  "label": "kultasateet",
+  "wiki": "Kultasateet",
+  "common": [
+   "Kultasateet",
+   "kultasadepensaat"
+  ],
+  "also": [
+   "Laburnum",
+   "kultasadepensaat"
+  ]
+ },
+ "Laburnum anagyroides": {
+  "label": "etelänkultasade",
+  "wiki": "Etelänkultasade",
+  "common": [
+   "etelänkultasade"
+  ],
+  "also": [
+   "Laburnum anagyroides"
+  ]
+ },
+ "Lagerstroemia": {
+  "label": "kutriot",
+  "wiki": "Kutriot",
+  "also": [
+   "Lagerstroemia"
+  ]
+ },
+ "Lagerstroemia indica": {
+  "label": "kiinankutrio",
+  "wiki": "Kiinankutrio",
+  "also": [
+   "Lagerstroemia indica"
+  ]
+ },
+ "Lagerstroemia speciosa": {
+  "label": "kuningatarkutrio",
+  "wiki": "Kuningatarkutrio"
+ },
+ "Lagunaria": {
+  "label": "Lagunaria"
+ },
+ "Lagunaria patersonia": {
+  "label": "Lagunaria patersonia"
+ },
+ "Larix": {
+  "label": "lehtikuuset",
+  "wiki": "Lehtikuuset",
+  "also": [
+   "Larix",
+   "Lehtikuusi"
+  ]
+ },
+ "Larix decidua": {
+  "label": "euroopanlehtikuusi",
+  "wiki": "Euroopanlehtikuusi",
+  "also": [
+   "Larix decidua"
+  ]
+ },
+ "Larix kaempferi": {
+  "label": "japaninlehtikuusi",
+  "wiki": "Japaninlehtikuusi",
+  "also": [
+   "Larix kaempferi"
+  ]
+ },
+ "Larix laricina": {
+  "label": "kanadanlehtikuusi",
+  "wiki": "Kanadanlehtikuusi"
+ },
+ "Larix sibirica": {
+  "label": "siperianlehtikuusi",
+  "wiki": "Siperianlehtikuusi",
+  "also": [
+   "Larix sibirica"
+  ]
+ },
+ "Laurus": {
+  "label": "Laakeripuut",
+  "wiki": "Laakerit",
+  "also": [
+   "Laurus"
+  ]
+ },
+ "Laurus nobilis": {
+  "label": "laakeripuu",
+  "wiki": "Laakeripuu",
+  "also": [
+   "Laurus nobilis",
+   "Välimerenlaakeripuu"
+  ]
+ },
+ "Leptospermum": {
+  "label": "Ruusumyrtit",
+  "also": [
+   "Leptospermum"
+  ]
+ },
+ "Leptospermum laevigatum": {
+  "label": "Leptospermum laevigatum"
+ },
+ "Leucaena": {
+  "label": "lyijypuut",
+  "wiki": "Lyijypuut",
+  "also": [
+   "Leucaena"
+  ]
+ },
+ "Leucaena leucocephala": {
+  "label": "lyijypuu",
+  "wiki": "Lyijypuu"
+ },
+ "Libocedrus": {
+  "label": "Libocedrus",
+  "wiki": "Libocedrus"
+ },
+ "Licania": {
+  "label": "Licania"
+ },
+ "Licania tomentosa": {
+  "label": "Licania tomentosa"
+ },
+ "Ligustrum": {
+  "label": "likusterit",
+  "wiki": "Likusterit",
+  "also": [
+   "Ligustrum",
+   "Likusterimarja"
+  ]
+ },
+ "Ligustrum japonicum": {
+  "label": "Ligustrum japonicum"
+ },
+ "Ligustrum lucidum": {
+  "label": "Ligustrum lucidum"
+ },
+ "Ligustrum vulgare": {
+  "label": "aitalikusteri",
+  "wiki": "Aitalikusteri"
+ },
+ "Liquidambar": {
+  "label": "ambrapuut",
+  "wiki": "Ambrapuut"
+ },
+ "Liquidambar formosana": {
+  "label": "Liquidambar formosana"
+ },
+ "Liquidambar styraciflua": {
+  "label": "lännenambrapuu",
+  "wiki": "Lännenambrapuu",
+  "also": [
+   "Liquidambar styraciflua"
+  ]
+ },
+ "Liriodendron": {
+  "label": "tulppaanipuut",
+  "wiki": "Tulppaanipuut",
+  "common": [
+   "Tulppaanipuut"
+  ],
+  "also": [
+   "Liriodendron"
+  ]
+ },
+ "Liriodendron tulipifera": {
+  "label": "lännentulppaanipuu",
+  "wiki": "Lännentulppaanipuu",
+  "common": [
+   "Lännentulppaanipuu",
+   "tulppaanipuu"
+  ],
+  "also": [
+   "Liriodendron tulipifera",
+   "tulppaanipuu"
+  ]
+ },
+ "Litchi": {
+  "label": "Litchi"
+ },
+ "Livistona": {
+  "label": "sädepalmut",
+  "wiki": "Sädepalmut"
+ },
+ "Livistona chinensis": {
+  "label": "kiinansädepalmu",
+  "wiki": "Kiinansädepalmu",
+  "also": [
+   "Livistona chinensis"
+  ]
+ },
+ "Lophostemon": {
+  "label": "Lophostemon",
+  "wiki": "Lophostemon"
+ },
+ "Lophostemon confertus": {
+  "label": "Lophostemon confertus"
+ },
+ "Luma": {
+  "label": "Luma"
+ },
+ "Luma apiculata": {
+  "label": "Luma apiculata",
+  "wiki": "Luma apiculata"
+ },
+ "Lysiloma": {
+  "label": "Lysiloma"
+ },
+ "Lysiloma latisiliquum": {
+  "label": "Lysiloma latisiliquum"
+ },
+ "Maackia": {
+  "label": "maakkiat",
+  "wiki": "Maakkiat",
+  "also": [
+   "Maackia"
+  ]
+ },
+ "Maackia amurensis": {
+  "label": "Jokimaakkia",
+  "wiki": "Maakkia",
+  "common": [
+   "Maakkia"
+  ],
+  "also": [
+   "Maackia amurensis",
+   "maakkia"
+  ]
+ },
+ "Macadamia": {
+  "label": "makadamiat",
+  "wiki": "Makadamiat",
+  "also": [
+   "Australian pähkinä",
+   "Macadamia integrifolia",
+   "Macadamia tetraphylla",
+   "Makadamiapähkinä"
+  ]
+ },
+ "Maclura": {
+  "label": "mulperiot",
+  "wiki": "Mulperiot"
+ },
+ "Maclura pomifera": {
+  "label": "värimulperi",
+  "wiki": "Värimulperio",
+  "common": [
+   "Värimulperi"
+  ]
+ },
+ "Magnolia": {
+  "label": "magnoliat",
+  "wiki": "Magnoliat",
+  "common": [
+   "Magnoliat"
+  ]
+ },
+ "Magnolia acuminata": {
+  "label": "poppelimagnolia",
+  "wiki": "Poppelimagnolia",
+  "common": [
+   "Poppelimagnolia"
+  ]
+ },
+ "Magnolia denudata": {
+  "label": "Magnolia denudata"
+ },
+ "Magnolia grandiflora": {
+  "label": "kuningasmagnolia",
+  "wiki": "Kuningasmagnolia"
+ },
+ "Magnolia kobus": {
+  "label": "japaninmagnolia",
+  "wiki": "Japaninmagnolia"
+ },
+ "Magnolia liliiflora": {
+  "label": "Magnolia liliiflora"
+ },
+ "Magnolia stellata": {
+  "label": "Magnolia stellata"
+ },
+ "Magnolia tripetala": {
+  "label": "Magnolia tripetala"
+ },
+ "Magnolia virginiana": {
+  "label": "Magnolia virginiana"
+ },
+ "Malus": {
+  "label": "omenapuut",
+  "wiki": "Omenapuut",
+  "common": [
+   "Omenapuut"
+  ],
+  "also": [
+   "Malus"
+  ]
+ },
+ "Malus × adstringens": {
+  "label": "Malus adstringens"
+ },
+ "Malus × floribunda": {
+  "label": "Malus floribunda"
+ },
+ "Malus × purpurea": {
+  "label": "Malus ×purpurea"
+ },
+ "Malus × zumi": {
+  "label": "Malus zumi"
+ },
+ "Malus baccata": {
+  "label": "marjaomenapuu",
+  "wiki": "Marjaomenapuu",
+  "common": [
+   "marjaomenapuu"
+  ],
+  "also": [
+   "Malus baccata"
+  ]
+ },
+ "Malus domestica": {
+  "label": "tarhaomenapuu",
+  "wiki": "Tarhaomenapuu",
+  "common": [
+   "tarhaomenapuu"
+  ]
+ },
+ "Malus niedzwetzkyana": {
+  "label": "Malus niedzwetzkyana"
+ },
+ "Malus sargentii": {
+  "label": "pikkuhelmiomenapuu",
+  "wiki": "Pikkuhelmiomenapuu",
+  "also": [
+   "Malus sargentii",
+   "Malus toringo var. sargentii",
+   "marjaomenapensas"
+  ]
+ },
+ "Malus sieversii": {
+  "label": "aasianomenapuu",
+  "wiki": "Aasianomenapuu",
+  "also": [
+   "Malus sieversii"
+  ]
+ },
+ "Malus spectabilis": {
+  "label": "kiinanomenapuu",
+  "wiki": "Kiinanomenapuu"
+ },
+ "Malus sylvestris": {
+  "label": "metsäomenapuu",
+  "wiki": "Metsäomenapuu",
+  "common": [
+   "metsäomenapuu"
+  ]
+ },
+ "Malus toringo": {
+  "label": "japaninmarjaomenapuu",
+  "common": [
+   "japaninmarjaomenapuu"
+  ],
+  "also": [
+   "Malus toringo"
+  ]
+ },
+ "Malus trilobata": {
+  "label": "Malus trilobata"
+ },
+ "Malus tschonoskii": {
+  "label": "Malus tschonoskii"
+ },
+ "Mangifera": {
+  "label": "mangopuut",
+  "wiki": "Mangopuut",
+  "also": [
+   "Mangifera",
+   "mangot"
+  ]
+ },
+ "Mangifera indica": {
+  "label": "mango",
+  "wiki": "Mango",
+  "also": [
+   "mangopuu"
+  ]
+ },
+ "Maytenus": {
+  "label": "kelastit",
+  "wiki": "Kelastit"
+ },
+ "Maytenus boaria": {
+  "label": "Maytenus boaria"
+ },
+ "Melaleuca": {
+  "label": "kaarnamyrtit",
+  "wiki": "Kaarnamyrtit"
+ },
+ "Melaleuca armillaris": {
+  "label": "Melaleuca armillaris"
+ },
+ "Melaleuca ericifolia": {
+  "label": "Melaleuca ericifolia"
+ },
+ "Melaleuca lanceolata": {
+  "label": "Melaleuca lanceolata"
+ },
+ "Melaleuca linariifolia": {
+  "label": "Melaleuca linariifolia"
+ },
+ "Melaleuca nesophila": {
+  "label": "Melaleuca nesophila"
+ },
+ "Melaleuca styphelioides": {
+  "label": "Melaleuca styphelioides"
+ },
+ "Melia": {
+  "label": "meeliat",
+  "wiki": "Meeliat"
+ },
+ "Melia azedarach": {
+  "label": "meelia",
+  "wiki": "Meelia"
+ },
+ "Mespilus": {
+  "label": "mispelit",
+  "wiki": "Mispelit",
+  "also": [
+   "Mespilus"
+  ]
+ },
+ "Mespilus germanica": {
+  "label": "mispeli",
+  "wiki": "Mispeli",
+  "common": [
+   "Mispeli"
+  ],
+  "also": [
+   "Crataegus germanica",
+   "Mespilus germanica"
+  ]
+ },
+ "Mesua": {
+  "label": "Viiriöt",
+  "also": [
+   "Mesua"
+  ]
+ },
+ "Mesua ferrea": {
+  "label": "rautaviiriö",
+  "wiki": "Rautaviiriö"
+ },
+ "Metasequoia": {
+  "label": "kiinanpunapuut",
+  "wiki": "Kiinanpunapuut"
+ },
+ "Metasequoia glyptostroboides": {
+  "label": "kiinanpunapuu",
+  "wiki": "Kiinanpunapuu",
+  "common": [
+   "Kiinanpunapuu"
+  ],
+  "also": [
+   "Metasequoia glyptostroboides"
+  ]
+ },
+ "Metrosideros": {
+  "label": "hehkupuut",
+  "wiki": "Hehkupuut",
+  "also": [
+   "Metrosideros"
+  ]
+ },
+ "Metrosideros excelsa": {
+  "label": "Metrosideros excelsa"
+ },
+ "Monoon": {
+  "label": "Monoon"
+ },
+ "Monoon longifolium": {
+  "label": "Monoon longifolium"
+ },
+ "Moringa": {
+  "label": "moringat",
+  "wiki": "Moringat",
+  "also": [
+   "Moringa"
+  ]
+ },
+ "Moringa oleifera": {
+  "label": "ceyloninmoringa",
+  "wiki": "Ceyloninmoringa",
+  "also": [
+   "Moringa oleifera"
+  ]
+ },
+ "Morus": {
+  "label": "mulperit",
+  "wiki": "Mulperit",
+  "also": [
+   "mulperipuut",
+   "silkkiäispuut"
+  ]
+ },
+ "Morus alba": {
+  "label": "valkomulperi",
+  "wiki": "Valkomulperi",
+  "also": [
+   "Morus alba"
+  ]
+ },
+ "Morus bombycis": {
+  "label": "Morus bombycis"
+ },
+ "Morus kagayamae": {
+  "label": "Morus kagayamae"
+ },
+ "Morus nigra": {
+  "label": "mustamulperi",
+  "wiki": "Mustamulperi",
+  "also": [
+   "Morus nigra"
+  ]
+ },
+ "Musa": {
+  "label": "banaanit",
+  "wiki": "Banaanit",
+  "also": [
+   "Musa"
+  ]
+ },
+ "Myoporum": {
+  "label": "rasterikit",
+  "wiki": "Rasterikit",
+  "also": [
+   "Myoporum",
+   "rasteripuut"
+  ]
+ },
+ "Myoporum insulare": {
+  "label": "Myoporum insulare"
+ },
+ "Myrica": {
+  "label": "suomyrtit",
+  "wiki": "Suomyrtit"
+ },
+ "Myrica rubra": {
+  "label": "Myrica rubra"
+ },
+ "Nerium": {
+  "label": "Nerium"
+ },
+ "Nerium oleander": {
+  "label": "oleanteri",
+  "wiki": "Oleanteri",
+  "common": [
+   "Oleanterit"
+  ],
+  "also": [
+   "Nerium oleander"
+  ]
+ },
+ "Nothofagus": {
+  "label": "etelänpyökit",
+  "wiki": "Etelänpyökit",
+  "also": [
+   "Nothofagus"
+  ]
+ },
+ "Nothofagus dombeyi": {
+  "label": "Nothofagus dombeyi"
+ },
+ "Nothofagus obliqua": {
+  "label": "kiilaetelänpyökki",
+  "wiki": "Kiilaetelänpyökki"
+ },
+ "Nyssa": {
+  "label": "tupelot",
+  "wiki": "Tupelot"
+ },
+ "Nyssa sylvatica": {
+  "label": "mustatupelo",
+  "wiki": "Mustatupelo"
+ },
+ "Olea": {
+  "label": "öljypuut",
+  "wiki": "Oliivit",
+  "also": [
+   "Olea",
+   "oliivipuut"
+  ]
+ },
+ "Olea europaea": {
+  "label": "oliivi",
+  "wiki": "Oliivi",
+  "also": [
+   "oliivipuu",
+   "öljyoliivi",
+   "öljyoliivipuu",
+   "öljypuu"
+  ]
+ },
+ "Osmanthus": {
+  "label": "Osmanthus",
+  "wiki": "Osmanthus"
+ },
+ "Osmanthus fragrans": {
+  "label": "Osmanthus fragrans",
+  "wiki": "Osmanthus fragrans"
+ },
+ "Ostrya": {
+  "label": "humalapyökit",
+  "wiki": "Humalapyökit"
+ },
+ "Ostrya carpinifolia": {
+  "label": "euroopanhumalapyökki",
+  "wiki": "Euroopanhumalapyökki"
+ },
+ "Ostrya virginiana": {
+  "label": "amerikanhumalapyökki",
+  "wiki": "Amerikanhumalapyökki",
+  "common": [
+   "Amerikanhumalapyökki"
+  ]
+ },
+ "Pachira": {
+  "label": "Pachira"
+ },
+ "Pachira aquatica": {
+  "label": "kastanjasutipuu",
+  "wiki": "Kastanjasutipuu",
+  "also": [
+   "Pachira aquatica",
+   "Sutipuu"
+  ]
+ },
+ "Parkinsonia": {
+  "label": "Parkinsonia"
+ },
+ "Parkinsonia florida": {
+  "label": "Parkinsonia florida"
+ },
+ "Parrotia": {
+  "label": "parrotiat",
+  "wiki": "Parrotiat"
+ },
+ "Parrotia persica": {
+  "label": "persianparrotia",
+  "wiki": "Persianparrotia",
+  "also": [
+   "parrotia",
+   "rautapuu"
+  ]
+ },
+ "Paulownia": {
+  "label": "keisaripuut",
+  "wiki": "Keisaripuut"
+ },
+ "Paulownia tomentosa": {
+  "label": "keisaripuu",
+  "wiki": "Keisaripuu",
+  "common": [
+   "Keisaripuu"
+  ],
+  "also": [
+   "Paulownia tomentosa"
+  ]
+ },
+ "Peltophorum": {
+  "label": "Peltophorum"
+ },
+ "Peltophorum pterocarpum": {
+  "label": "Peltophorum pterocarpum"
+ },
+ "Persea": {
+  "label": "avokadot",
+  "wiki": "Avokadot",
+  "common": [
+   "Avokadot"
+  ],
+  "also": [
+   "Persea"
+  ]
+ },
+ "Persea americana": {
+  "label": "avokado",
+  "wiki": "Avokado",
+  "common": [
+   "hedelmäavokado"
+  ],
+  "also": [
+   "Alligaattoripäärynä",
+   "Persea americana",
+   "hedelmäavokado"
+  ]
+ },
+ "Phellodendron": {
+  "label": "korkkipuut",
+  "wiki": "Korkkipuut",
+  "common": [
+   "Korkkipuut"
+  ]
+ },
+ "Phellodendron amurense": {
+  "label": "amurinkorkkipuu",
+  "wiki": "Amurinkorkkipuu",
+  "also": [
+   "Korkkipuu"
+  ]
+ },
+ "Phellodendron japonicum": {
+  "label": "Phellodendron japonicum"
+ },
+ "Phillyrea": {
+  "label": "piipensaat",
+  "wiki": "Piipensaat"
+ },
+ "Phoenix": {
+  "label": "taatelit",
+  "wiki": "Taatelit",
+  "also": [
+   "Taatelipalmut"
+  ]
+ },
+ "Phoenix canariensis": {
+  "label": "kanariantaateli",
+  "wiki": "Kanariantaateli",
+  "also": [
+   "Kanariantaatelipalmu",
+   "Phoenix canariensis"
+  ]
+ },
+ "Phoenix dactylifera": {
+  "label": "välimerentaateli",
+  "wiki": "Välimerentaateli",
+  "common": [
+   "välimerentaateli"
+  ],
+  "also": [
+   "Phoenix dactylifera",
+   "taateli",
+   "taatelipalmu"
+  ]
+ },
+ "Phoenix roebelenii": {
+  "label": "Phoenix roebelenii"
+ },
+ "Phoenix sylvestris": {
+  "label": "Phoenix sylvestris"
+ },
+ "Photinia": {
+  "label": "punamarjat",
+  "wiki": "Punamarjat",
+  "also": [
+   "Photinia"
+  ]
+ },
+ "Photinia serratifolia": {
+  "label": "sahapunamarja",
+  "wiki": "Sahapunamarja"
+ },
+ "Phytolacca": {
+  "label": "kermesmarjat",
+  "wiki": "Kermesmarjat"
+ },
+ "Phytolacca dioica": {
+  "label": "Phytolacca dioica"
+ },
+ "Picea": {
+  "label": "kuuset",
+  "wiki": "Kuuset",
+  "common": [
+   "kuuset"
+  ],
+  "also": [
+   "Picea",
+   "suomukuuset"
+  ]
+ },
+ "Picea abies": {
+  "label": "metsäkuusi",
+  "wiki": "Metsäkuusi",
+  "also": [
+   "Picea abies",
+   "euroopankuusi",
+   "kuusi",
+   "näre"
+  ]
+ },
+ "Picea glauca": {
+  "label": "valkokuusi",
+  "wiki": "Valkokuusi",
+  "also": [
+   "Picea glauca"
+  ]
+ },
+ "Picea mariana": {
+  "label": "mustakuusi",
+  "wiki": "Mustakuusi",
+  "also": [
+   "Picea mariana"
+  ]
+ },
+ "Picea obovata": {
+  "label": "siperiankuusi",
+  "wiki": "Siperiankuusi",
+  "common": [
+   "Siperiankuusi"
+  ],
+  "also": [
+   "Picea abies ssp. obovata",
+   "Picea obovata"
+  ]
+ },
+ "Picea omorika": {
+  "label": "serbiankuusi",
+  "wiki": "Serbiankuusi",
+  "also": [
+   "Picea omorika"
+  ]
+ },
+ "Picea orientalis": {
+  "label": "idänkuusi",
+  "wiki": "Idänkuusi",
+  "also": [
+   "Picea orientalis"
+  ]
+ },
+ "Picea pungens": {
+  "label": "okakuusi",
+  "wiki": "Okakuusi",
+  "also": [
+   "Hopeakuusi",
+   "Picea pungens",
+   "Sinikuusi"
+  ]
+ },
+ "Picea sitchensis": {
+  "label": "sitkankuusi",
+  "wiki": "Sitkankuusi",
+  "also": [
+   "Picea sitchensis",
+   "Sitkakuusi"
+  ]
+ },
+ "Pinus": {
+  "label": "männyt",
+  "wiki": "Männyt",
+  "common": [
+   "Männyt"
+  ]
+ },
+ "Pinus banksiana": {
+  "label": "banksinmänty",
+  "wiki": "Banksinmänty",
+  "also": [
+   "Pinus banksiana"
+  ]
+ },
+ "Pinus canariensis": {
+  "label": "kanarianmänty",
+  "wiki": "Kanarianmänty",
+  "also": [
+   "Pinus canariensis"
+  ]
+ },
+ "Pinus cembra": {
+  "label": "sembramänty",
+  "wiki": "Sembramänty",
+  "common": [
+   "Sembramänty",
+   "siperiansembra"
+  ],
+  "also": [
+   "Alppisembra",
+   "Pinus cembra",
+   "Siperiansembra"
+  ]
+ },
+ "Pinus contorta": {
+  "label": "kontortamänty",
+  "wiki": "Kontortamänty",
+  "also": [
+   "Murraynmänty",
+   "Pinus contorta"
+  ]
+ },
+ "Pinus echinata": {
+  "label": "lyhytneulasmänty",
+  "wiki": "Lyhytneulasmänty"
+ },
+ "Pinus halepensis": {
+  "label": "alepponmänty",
+  "wiki": "Alepponmänty",
+  "also": [
+   "Pinus halepensis",
+   "aleponmänty"
+  ]
+ },
+ "Pinus mugo": {
+  "label": "vuorimänty",
+  "wiki": "Vuorimänty",
+  "also": [
+   "Pinus mugo"
+  ]
+ },
+ "Pinus nigra": {
+  "label": "euroopanmustamänty",
+  "wiki": "Euroopanmustamänty",
+  "common": [
+   "Mustamänty",
+   "euroopanmustamänty"
+  ],
+  "also": [
+   "Mustamänty",
+   "Pinus nigra"
+  ]
+ },
+ "Pinus palustris": {
+  "label": "pitkäneulasmänty",
+  "wiki": "Pitkäneulasmänty",
+  "common": [
+   "Pitkäneulasmänty"
+  ],
+  "also": [
+   "Pinus palustris"
+  ]
+ },
+ "Pinus peuce": {
+  "label": "makedonianmänty",
+  "wiki": "Makedonianmänty",
+  "common": [
+   "makedonianmänty",
+   "peuke"
+  ],
+  "also": [
+   "Pinus peuce"
+  ]
+ },
+ "Pinus pinaster": {
+  "label": "rannikkomänty",
+  "wiki": "Rannikkomänty",
+  "also": [
+   "Pinus pinaster"
+  ]
+ },
+ "Pinus pinea": {
+  "label": "pinja",
+  "wiki": "Pinja",
+  "also": [
+   "Pinus pinea"
+  ]
+ },
+ "Pinus ponderosa": {
+  "label": "keltamänty",
+  "wiki": "Keltamänty",
+  "also": [
+   "Pinus ponderosa"
+  ]
+ },
+ "Pinus radiata": {
+  "label": "montereynmänty",
+  "wiki": "Montereynmänty",
+  "also": [
+   "Pinus radiata",
+   "Radiatamänty"
+  ]
+ },
+ "Pinus resinosa": {
+  "label": "amerikanpunamänty",
+  "wiki": "Amerikanpunamänty",
+  "also": [
+   "Pinus resinosa"
+  ]
+ },
+ "Pinus rigida": {
+  "label": "pikimänty",
+  "wiki": "Pikimänty",
+  "also": [
+   "Pinus rigida"
+  ]
+ },
+ "Pinus strobus": {
+  "label": "strobusmänty",
+  "wiki": "Strobusmänty",
+  "also": [
+   "Pinus strobus"
+  ]
+ },
+ "Pinus sylvestris": {
+  "label": "mänty",
+  "wiki": "Mänty",
+  "also": [
+   "Pinus sylvestris",
+   "honka",
+   "metsämänty",
+   "petäjä"
+  ]
+ },
+ "Pinus taeda": {
+  "label": "loblollymänty",
+  "wiki": "Loblollymänty",
+  "also": [
+   "Pinus taeda"
+  ]
+ },
+ "Pinus thunbergii": {
+  "label": "japaninmustamänty",
+  "wiki": "Japaninmustamänty",
+  "also": [
+   "Pinus thunbergii"
+  ]
+ },
+ "Pinus wallichiana": {
+  "label": "kyynelmänty",
+  "wiki": "Kyynelmänty",
+  "also": [
+   "Pinus wallichiana"
+  ]
+ },
+ "Pistacia": {
+  "label": "pistaasit",
+  "wiki": "Pistaasit",
+  "also": [
+   "Pistacia"
+  ]
+ },
+ "Pistacia chinensis": {
+  "label": "Pistacia chinensis"
+ },
+ "Pithecellobium": {
+  "label": "Pithecellobium"
+ },
+ "Pithecellobium dulce": {
+  "label": "Pithecellobium dulce"
+ },
+ "Pittosporum": {
+  "label": "kielopuut",
+  "wiki": "Kielopuut",
+  "also": [
+   "Pittosporum"
+  ]
+ },
+ "Pittosporum tenuifolium": {
+  "label": "Pittosporum tenuifolium"
+ },
+ "Pittosporum undulatum": {
+  "label": "aaltokielopuu",
+  "wiki": "Aaltokielopuu"
+ },
+ "Platanus": {
+  "label": "plataanit",
+  "wiki": "Plataanit",
+  "also": [
+   "Platanus"
+  ]
+ },
+ "Platanus × hispanica": {
+  "label": "puistoplataani",
+  "wiki": "Puistoplataani"
+ },
+ "Platanus occidentalis": {
+  "label": "amerikanplataani",
+  "wiki": "Amerikanplataani",
+  "common": [
+   "Amerikanplataani"
+  ],
+  "also": [
+   "Platanus occidentalis",
+   "lännenplataani"
+  ]
+ },
+ "Platanus orientalis": {
+  "label": "idänplataani",
+  "wiki": "Idänplataani",
+  "also": [
+   "Platanus orientalis"
+  ]
+ },
+ "Platanus racemosa": {
+  "label": "Platanus racemosa"
+ },
+ "Platycladus": {
+  "label": "Platycladus"
+ },
+ "Platycladus orientalis": {
+  "label": "idäntuija",
+  "wiki": "Idäntuija",
+  "also": [
+   "Idäntuijat",
+   "Platycladus orientalis"
+  ]
+ },
+ "Plumeria": {
+  "label": "temppelipuut",
+  "wiki": "Temppelipuut",
+  "also": [
+   "Plumeria"
+  ]
+ },
+ "Plumeria obtusa": {
+  "label": "bahamantemppelipuu",
+  "wiki": "Bahamantemppelipuu"
+ },
+ "Podocarpus": {
+  "label": "podokarpukset",
+  "wiki": "Podokarpukset",
+  "common": [
+   "podokarpukset"
+  ],
+  "also": [
+   "Podocarpus",
+   "podokarpit"
+  ]
+ },
+ "Podocarpus macrophyllus": {
+  "label": "Podocarpus macrophyllus"
+ },
+ "Podocarpus salignus": {
+  "label": "Podocarpus salignus"
+ },
+ "Populus": {
+  "label": "poppelit",
+  "wiki": "Poppelit",
+  "also": [
+   "haavat"
+  ]
+ },
+ "Populus × berolinensis": {
+  "label": "berliininpoppeli",
+  "common": [
+   "berliininpoppeli"
+  ],
+  "also": [
+   "Populus ×berolinensis"
+  ]
+ },
+ "Populus × canadensis": {
+  "label": "kanadanpoppeli",
+  "wiki": "Kanadanpoppeli"
+ },
+ "Populus × canescens": {
+  "label": "harmaapoppeli",
+  "wiki": "Harmaapoppeli",
+  "common": [
+   "Harmaapoppeli"
+  ],
+  "also": [
+   "Populus canescens"
+  ]
+ },
+ "Populus alba": {
+  "label": "hopeapoppeli",
+  "wiki": "Hopeapoppeli",
+  "common": [
+   "Hopeapoppeli"
+  ]
+ },
+ "Populus balsamifera": {
+  "label": "palsamipoppeli",
+  "wiki": "Palsamipoppeli",
+  "common": [
+   "palsamipoppeli"
+  ],
+  "also": [
+   "Populus balsamifera"
+  ]
+ },
+ "Populus deltoides": {
+  "label": "amerikanmustapoppeli",
+  "wiki": "Amerikanmustapoppeli",
+  "common": [
+   "Amerikanmustapoppeli"
+  ]
+ },
+ "Populus grandidentata": {
+  "label": "Populus grandidentata"
+ },
+ "Populus nigra": {
+  "label": "mustapoppeli",
+  "wiki": "Mustapoppeli",
+  "common": [
+   "Mustapoppeli"
+  ]
+ },
+ "Populus simonii": {
+  "label": "kiinanpoppeli",
+  "wiki": "Kiinanpoppeli"
+ },
+ "Populus tremula": {
+  "label": "metsähaapa",
+  "wiki": "Metsähaapa",
+  "also": [
+   "Haapa"
+  ]
+ },
+ "Populus tremuloides": {
+  "label": "amerikanhaapa",
+  "wiki": "Amerikanhaapa",
+  "also": [
+   "Populus tremuloides"
+  ]
+ },
+ "Populus trichocarpa": {
+  "label": "jättipoppeli",
+  "wiki": "Jättipoppeli",
+  "common": [
+   "jättipoppeli"
+  ],
+  "also": [
+   "Populus balsamifera ssp. trichocarpa",
+   "Populus trichocarpa"
+  ]
+ },
+ "Prosopis": {
+  "label": "meskitet",
+  "wiki": "Meskitet",
+  "common": [
+   "Meskitet"
+  ],
+  "also": [
+   "Prosopis"
+  ]
+ },
+ "Prosopis chilensis": {
+  "label": "Prosopis chilensis"
+ },
+ "Prunus": {
+  "label": "tuomet",
+  "wiki": "Tuomet",
+  "also": [
+   "Prunus",
+   "kirsikat",
+   "luumut"
+  ]
+ },
+ "Prunus × hillieri": {
+  "label": "Prunus ×hillieri"
+ },
+ "Prunus × schmittii": {
+  "label": "Prunus ×schmittii"
+ },
+ "Prunus × subhirtella": {
+  "label": "Prunus ×subhirtella"
+ },
+ "Prunus × yedoensis": {
+  "label": "yoshinonkirsikka",
+  "wiki": "Yoshinonkirsikka",
+  "also": [
+   "Prunus speciosa × Prunus itosakura",
+   "Prunus × yedoensis"
+  ]
+ },
+ "Prunus armeniaca": {
+  "label": "aprikoosi",
+  "wiki": "Aprikoosi",
+  "also": [
+   "Prunus armeniaca",
+   "hedelmäaprikoosi"
+  ]
+ },
+ "Prunus avium": {
+  "label": "imeläkirsikka",
+  "wiki": "Imeläkirsikka",
+  "also": [
+   "Linnunkirsikkapuu",
+   "Prunus avium"
+  ]
+ },
+ "Prunus cerasifera": {
+  "label": "kirsikkaluumu",
+  "wiki": "Kirsikkaluumu",
+  "common": [
+   "Kirsikkaluumu",
+   "kirsikkaluumupuu"
+  ],
+  "also": [
+   "Myrobalaani"
+  ]
+ },
+ "Prunus cerasus": {
+  "label": "hapankirsikka",
+  "wiki": "Hapankirsikka",
+  "common": [
+   "hapankirsikka"
+  ],
+  "also": [
+   "Prunus cerasus"
+  ]
+ },
+ "Prunus domestica": {
+  "label": "luumu",
+  "wiki": "Luumu",
+  "common": [
+   "tarhaluumupuu"
+  ],
+  "also": [
+   "Prunus domestica",
+   "luumupuu",
+   "tarhaluumupuu"
+  ]
+ },
+ "Prunus dulcis": {
+  "label": "manteli",
+  "common": [
+   "tarhamanteli"
+  ],
+  "also": [
+   "Amygdalus communis",
+   "Makeamanteli",
+   "Mantelipuu",
+   "Manteliöljy",
+   "Prunus amygdalus",
+   "Prunus dulcis",
+   "Tarhamanteli"
+  ]
+ },
+ "Prunus fruticosa": {
+  "label": "Prunus fruticosa"
+ },
+ "Prunus insititia": {
+  "label": "kriikuna",
+  "wiki": "Kriikuna"
+ },
+ "Prunus itosakura": {
+  "label": "Prunus itosakura"
+ },
+ "Prunus japonica": {
+  "label": "Prunus japonica"
+ },
+ "Prunus laurocerasus": {
+  "label": "laakerikirsikka",
+  "wiki": "Laakerikirsikka",
+  "common": [
+   "Laakerikirsikka"
+  ]
+ },
+ "Prunus lusitanica": {
+  "label": "Prunus lusitanica"
+ },
+ "Prunus maackii": {
+  "label": "tuohituomi",
+  "wiki": "Tuohituomi",
+  "common": [
+   "Tuohituomi"
+  ]
+ },
+ "Prunus mahaleb": {
+  "label": "veikselinkirsikka",
+  "wiki": "Veikselinkirsikka",
+  "also": [
+   "Mahlebi"
+  ]
+ },
+ "Prunus mume": {
+  "label": "japaninaprikoosi",
+  "wiki": "Japaninaprikoosi",
+  "common": [
+   "Japaninaprikoosi"
+  ],
+  "also": [
+   "Prunus mume",
+   "Ume"
+  ]
+ },
+ "Prunus padus": {
+  "label": "tuomi",
+  "wiki": "Tuomi",
+  "common": [
+   "lehtotuomi"
+  ],
+  "also": [
+   "lehtotuomi",
+   "metsätuomi"
+  ]
+ },
+ "Prunus pensylvanica": {
+  "label": "pilvikirsikka",
+  "wiki": "Pilvikirsikka",
+  "common": [
+   "pilvikirsikka"
+  ],
+  "also": [
+   "Prunus pensylvanica"
+  ]
+ },
+ "Prunus persica": {
+  "label": "persikka",
+  "wiki": "Persikka",
+  "common": [
+   "Persikka",
+   "tarhapersikka"
+  ],
+  "also": [
+   "tarhapersikka"
+  ]
+ },
+ "Prunus sargentii": {
+  "label": "rusokirsikka",
+  "wiki": "Rusokirsikka",
+  "common": [
+   "rusokirsikka"
+  ],
+  "also": [
+   "Prunus sargentii"
+  ]
+ },
+ "Prunus serotina": {
+  "label": "kiiltotuomi",
+  "wiki": "Kiiltotuomi",
+  "common": [
+   "Kiiltotuomi"
+  ],
+  "also": [
+   "Prunus serotina"
+  ]
+ },
+ "Prunus serrula": {
+  "label": "Prunus serrula"
+ },
+ "Prunus serrulata": {
+  "label": "Prunus serrulata"
+ },
+ "Prunus spinosa": {
+  "label": "oratuomi",
+  "wiki": "Oratuomi",
+  "common": [
+   "oratuomi"
+  ],
+  "also": [
+   "Prunus spinosa"
+  ]
+ },
+ "Prunus virginiana": {
+  "label": "virginiantuomi",
+  "wiki": "Virginiantuomi",
+  "common": [
+   "virginiantuomi"
+  ],
+  "also": [
+   "Prunus virginiana"
+  ]
+ },
+ "Pseudotsuga": {
+  "label": "douglaskuuset",
+  "wiki": "Douglaskuuset",
+  "common": [
+   "Douglaskuuset"
+  ],
+  "also": [
+   "Pseudotsuga"
+  ]
+ },
+ "Pseudotsuga menziesii": {
+  "label": "lännendouglaskuusi",
+  "wiki": "Lännendouglaskuusi",
+  "also": [
+   "douglaskuusi",
+   "oregoninmänty",
+   "oregonmänty"
+  ]
+ },
+ "Psidium": {
+  "label": "guavat",
+  "wiki": "Guavat"
+ },
+ "Psidium guajava": {
+  "label": "guava",
+  "wiki": "Guava",
+  "also": [
+   "Psidium guajava",
+   "Psidium guayava"
+  ]
+ },
+ "Pterocarya": {
+  "label": "siipipähkinät",
+  "wiki": "Siipipähkinät",
+  "common": [
+   "Siipipähkinät"
+  ]
+ },
+ "Pterocarya fraxinifolia": {
+  "label": "kaukasiansiipipähkinä",
+  "wiki": "Kaukasiansiipipähkinä"
+ },
+ "Pterocarya stenoptera": {
+  "label": "kiinansiipipähkinä",
+  "wiki": "Kiinansiipipähkinä"
+ },
+ "Punica": {
+  "label": "granaattiomenat",
+  "wiki": "Granaattiomenat"
+ },
+ "Punica granatum": {
+  "label": "granaattiomena",
+  "wiki": "Granaattiomena",
+  "common": [
+   "Granaattiomena"
+  ],
+  "also": [
+   "Punica granatum",
+   "granaattiomenapuu"
+  ]
+ },
+ "Pyrus": {
+  "label": "päärynäpuut",
+  "wiki": "Päärynäpuut",
+  "also": [
+   "Pyrus",
+   "päärynä",
+   "päärynät"
+  ]
+ },
+ "Pyrus calleryana": {
+  "label": "Pyrus calleryana"
+ },
+ "Pyrus caucasica": {
+  "label": "Pyrus caucasica"
+ },
+ "Pyrus communis": {
+  "label": "päärynä",
+  "wiki": "Päärynä",
+  "common": [
+   "Päärynä",
+   "satopäärynäpuu"
+  ],
+  "also": [
+   "Pyrus communis",
+   "päärynäpuu",
+   "tarhapäärynä"
+  ]
+ },
+ "Pyrus pyraster": {
+  "label": "Pyrus pyraster",
+  "common": [
+   "Villipäärynä"
+  ]
+ },
+ "Pyrus pyrifolia": {
+  "label": "omenapäärynä",
+  "wiki": "Omenapäärynä",
+  "also": [
+   "Hiekkapäärynä",
+   "Japaninpäärynä",
+   "Pyrus pyrifolia"
+  ]
+ },
+ "Pyrus regelii": {
+  "label": "Pyrus regelii"
+ },
+ "Pyrus salicifolia": {
+  "label": "Pyrus salicifolia",
+  "common": [
+   "Hopeapäärynä",
+   "pajunlehtipäärynä"
+  ]
+ },
+ "Quercus": {
+  "label": "tammet",
+  "wiki": "Tammet",
+  "common": [
+   "Tammet"
+  ],
+  "also": [
+   "tammi"
+  ]
+ },
+ "Quercus × hispanica": {
+  "label": "Quercus hispanica"
+ },
+ "Quercus × schochiana": {
+  "label": "Quercus schochiana"
+ },
+ "Quercus acutissima": {
+  "label": "Quercus acutissima"
+ },
+ "Quercus agrifolia": {
+  "label": "Quercus agrifolia"
+ },
+ "Quercus alba": {
+  "label": "rinnevalkotammi",
+  "wiki": "Rinnevalkotammi",
+  "also": [
+   "Valkotammi"
+  ]
+ },
+ "Quercus bicolor": {
+  "label": "jokivalkotammi",
+  "wiki": "Jokivalkotammi",
+  "common": [
+   "Valkojokitammi"
+  ]
+ },
+ "Quercus castaneifolia": {
+  "label": "Quercus castaneifolia"
+ },
+ "Quercus cerris": {
+  "label": "turkintammi",
+  "wiki": "Turkintammi",
+  "common": [
+   "Turkintammi"
+  ]
+ },
+ "Quercus coccinea": {
+  "label": "purppuratammi",
+  "wiki": "Purppuratammi",
+  "also": [
+   "Quercus coccinea"
+  ]
+ },
+ "Quercus faginea": {
+  "label": "pyökkitammi",
+  "wiki": "Pyökkitammi"
+ },
+ "Quercus frainetto": {
+  "label": "unkarintammi",
+  "wiki": "Unkarintammi"
+ },
+ "Quercus fusiformis": {
+  "label": "Quercus fusiformis"
+ },
+ "Quercus ilex": {
+  "label": "rautatammi",
+  "wiki": "Rautatammi"
+ },
+ "Quercus imbricaria": {
+  "label": "Quercus imbricaria"
+ },
+ "Quercus macranthera": {
+  "label": "vuoritammi",
+  "wiki": "Vuoritammi",
+  "also": [
+   "Quercus machranthera",
+   "Quercus macranthera"
+  ]
+ },
+ "Quercus macrocarpa": {
+  "label": "takiaistammi",
+  "wiki": "Takiaistammi",
+  "common": [
+   "Takiaistammi"
+  ],
+  "also": [
+   "Quercus macrocarpa"
+  ]
+ },
+ "Quercus muehlenbergii": {
+  "label": "Quercus muehlenbergii"
+ },
+ "Quercus myrsinifolia": {
+  "label": "Quercus myrsinifolia"
+ },
+ "Quercus palustris": {
+  "label": "otatammi",
+  "wiki": "Otatammi",
+  "also": [
+   "Suotammi"
+  ]
+ },
+ "Quercus petraea": {
+  "label": "talvitammi",
+  "wiki": "Talvitammi"
+ },
+ "Quercus phellos": {
+  "label": "pajutammi",
+  "wiki": "Pajutammi"
+ },
+ "Quercus pubescens": {
+  "label": "nukkatammi",
+  "wiki": "Nukkatammi"
+ },
+ "Quercus robur": {
+  "label": "tammi",
+  "wiki": "Tammi",
+  "also": [
+   "metsätammi"
+  ]
+ },
+ "Quercus rubra": {
+  "label": "punatammi",
+  "wiki": "Punatammi",
+  "common": [
+   "punatammi"
+  ]
+ },
+ "Quercus suber": {
+  "label": "korkkitammi",
+  "wiki": "Korkkitammi",
+  "common": [
+   "Korkkitammi"
+  ]
+ },
+ "Quercus virginiana": {
+  "label": "virginiantammi",
+  "wiki": "Virginiantammi",
+  "also": [
+   "Quercus virginiana"
+  ]
+ },
+ "Quillaja": {
+  "label": "suopapuut",
+  "wiki": "Suopapuut",
+  "also": [
+   "Quillaja"
+  ]
+ },
+ "Quillaja saponaria": {
+  "label": "suopapuu",
+  "wiki": "Suopapuu",
+  "also": [
+   "Quillaja saponaria"
+  ]
+ },
+ "Rhamnus": {
+  "label": "ristipaatsamat",
+  "wiki": "Ristipaatsamat",
+  "also": [
+   "Rhamnus",
+   "paatsamat"
+  ]
+ },
+ "Rhamnus alaternus": {
+  "label": "Rhamnus alaternus"
+ },
+ "Rhamnus cathartica": {
+  "label": "orapaatsama",
+  "wiki": "Orapaatsama",
+  "common": [
+   "orapaatsama"
+  ],
+  "also": [
+   "Rhamnus cathartica",
+   "Rhamnus catharticus"
+  ]
+ },
+ "Rhododendron": {
+  "label": "alppiruusut",
+  "wiki": "Alppiruusut",
+  "also": [
+   "Rhodedandron",
+   "Rhododendron",
+   "alppiruusu",
+   "atsalea"
+  ]
+ },
+ "Rhododendron catawbiense": {
+  "label": "virginianalppiruusu",
+  "wiki": "Virginianalppiruusu"
+ },
+ "Rhus": {
+  "label": "sumakit",
+  "wiki": "Sumakit",
+  "common": [
+   "Sumakit"
+  ],
+  "also": [
+   "Rhus"
+  ]
+ },
+ "Rhus typhina": {
+  "label": "samettisumakki",
+  "wiki": "Samettisumakki",
+  "common": [
+   "Samettisumakki"
+  ],
+  "also": [
+   "Rhus typhina"
+  ]
+ },
+ "Ribes": {
+  "label": "herukat",
+  "wiki": "Herukat",
+  "also": [
+   "Viinimarja",
+   "Viinimarjat"
+  ]
+ },
+ "Ribes rubrum": {
+  "label": "lännenpunaherukka",
+  "wiki": "Lännenpunaherukka",
+  "common": [
+   "lännenpunaherukka",
+   "punaherukka"
+  ],
+  "also": [
+   "Ribes rubrum",
+   "punaherukka",
+   "punainen viinimarja",
+   "punaviinimarja"
+  ]
+ },
+ "Robinia": {
+  "label": "valeakaasiat",
+  "wiki": "Valeakaasiat"
+ },
+ "Robinia pseudoacacia": {
+  "label": "valeakaasia",
+  "wiki": "Valeakaasia",
+  "common": [
+   "Valkovaleakaasia",
+   "valeakaasia"
+  ],
+  "also": [
+   "Valkovaleakaasia",
+   "Valkovaleakasia"
+  ]
+ },
+ "Roystonea": {
+  "label": "Roystonea"
+ },
+ "Roystonea borinquena": {
+  "label": "Roystonea borinquena"
+ },
+ "Roystonea oleracea": {
+  "label": "Roystonea oleracea"
+ },
+ "Roystonea regia": {
+  "label": "kuubankuningaspalmu",
+  "wiki": "Kuubankuningaspalmu"
+ },
+ "Sabal": {
+  "label": "palmetot",
+  "wiki": "Palmetot"
+ },
+ "Sabal palmetto": {
+  "label": "Sabal palmetto"
+ },
+ "Salix": {
+  "label": "pajut",
+  "wiki": "Pajut",
+  "also": [
+   "Paju"
+  ]
+ },
+ "Salix × rubens": {
+  "label": "Salix rubens"
+ },
+ "Salix alba": {
+  "label": "valkosalava",
+  "wiki": "Valkosalava",
+  "common": [
+   "valkopaju",
+   "valkosalava"
+  ],
+  "also": [
+   "Salix alba",
+   "valkopaju"
+  ]
+ },
+ "Salix babylonica": {
+  "label": "Itkupaju",
+  "wiki": "Itkusalava",
+  "common": [
+   "Itkupaju"
+  ],
+  "also": [
+   "Salix babylonica"
+  ]
+ },
+ "Salix caprea": {
+  "label": "raita",
+  "wiki": "Raita",
+  "also": [
+   "Metsäraita",
+   "Salix caprea"
+  ]
+ },
+ "Salix cinerea": {
+  "label": "tuhkapaju",
+  "wiki": "Tuhkapaju",
+  "common": [
+   "tuhkapaju"
+  ],
+  "also": [
+   "Salix cinerea"
+  ]
+ },
+ "Salix fragilis": {
+  "label": "Salava",
+  "common": [
+   "Salava",
+   "piilipuu"
+  ],
+  "also": [
+   "Piilipuu",
+   "Salix fragilis"
+  ]
+ },
+ "Salix matsudana": {
+  "label": "Salix matsudana"
+ },
+ "Salix nigra": {
+  "label": "Salix nigra"
+ },
+ "Salix viminalis": {
+  "label": "koripaju",
+  "wiki": "Koripaju",
+  "common": [
+   "koripaju"
+  ]
+ },
+ "Samanea": {
+  "label": "Samanea"
+ },
+ "Samanea saman": {
+  "label": "sadepuu",
+  "wiki": "Sadepuu"
+ },
+ "Sambucus": {
+  "label": "seljat",
+  "wiki": "Seljat",
+  "common": [
+   "Seljat"
+  ],
+  "also": [
+   "Sambucus"
+  ]
+ },
+ "Sambucus nigra": {
+  "label": "mustaselja",
+  "wiki": "Mustaselja",
+  "common": [
+   "mustaselja"
+  ],
+  "also": [
+   "Sambucus nigra"
+  ]
+ },
+ "Santalum": {
+  "label": "santelit",
+  "wiki": "Santelit"
+ },
+ "Schinus": {
+  "label": "roseepippurit",
+  "wiki": "Roseepippurit"
+ },
+ "Schinus areira": {
+  "label": "Schinus areira"
+ },
+ "Schinus molle": {
+  "label": "perunroseepippuri",
+  "wiki": "Perunroseepippuri",
+  "also": [
+   "Perunpippuripuu",
+   "Roseepippuri",
+   "Rosepippuri",
+   "Rosépippuri",
+   "Ruusupippuri",
+   "Schinus molle"
+  ]
+ },
+ "Schinus terebinthifolia": {
+  "label": "brasilianroseepippuri",
+  "wiki": "Brasilianroseepippuri",
+  "also": [
+   "Schinus terebinthifolia"
+  ]
+ },
+ "Senna": {
+  "label": "sennat",
+  "wiki": "Sennat"
+ },
+ "Senna siamea": {
+  "label": "Senna siamea"
+ },
+ "Sequoia": {
+  "label": "punapuut",
+  "wiki": "Punapuut"
+ },
+ "Sequoia sempervirens": {
+  "label": "jättiläispunapuu",
+  "wiki": "Jättiläispunapuu",
+  "also": [
+   "Sequoia sempervirens",
+   "kalifornianpunapuu",
+   "punapuu"
+  ]
+ },
+ "Sequoiadendron": {
+  "label": "Mammuttipetäjät"
+ },
+ "Sequoiadendron giganteum": {
+  "label": "mammuttipetäjä",
+  "wiki": "Mammuttipetäjä",
+  "also": [
+   "Sequoia gigantea",
+   "Sequoiadendron giganteum"
+  ]
+ },
+ "Sophora": {
+  "label": "helmipalot",
+  "wiki": "Helmipalot"
+ },
+ "Sophora cassioides": {
+  "label": "Sophora cassioides"
+ },
+ "Sorbus": {
+  "label": "pihlajat",
+  "wiki": "Pihlajat"
+ },
+ "Sorbus × thuringiaca": {
+  "label": "Sorbus ×thuringiaca"
+ },
+ "Sorbus alnifolia": {
+  "label": "Sorbus alnifolia"
+ },
+ "Sorbus americana": {
+  "label": "amerikanpihlaja",
+  "wiki": "Amerikanpihlaja",
+  "also": [
+   "Sorbus americana"
+  ]
+ },
+ "Sorbus aria": {
+  "label": "saksanpihlaja",
+  "common": [
+   "saksanpihlaja"
+  ],
+  "also": [
+   "Sorbus aria"
+  ]
+ },
+ "Sorbus aucuparia": {
+  "label": "kotipihlaja",
+  "wiki": "Kotipihlaja",
+  "also": [
+   "Sorbus aucuparia",
+   "pihlaja",
+   "pohjanpihlaja"
+  ]
+ },
+ "Sorbus austriaca": {
+  "label": "Sorbus austriaca"
+ },
+ "Sorbus commixta": {
+  "label": "Sorbus commixta"
+ },
+ "Sorbus decora": {
+  "label": "Sorbus decora"
+ },
+ "Sorbus discolor": {
+  "label": "Sorbus discolor"
+ },
+ "Sorbus domestica": {
+  "label": "välimerenpihlaja",
+  "wiki": "Välimerenpihlaja",
+  "common": [
+   "Välimerenpihlaja"
+  ],
+  "also": [
+   "Sorbus domestica"
+  ]
+ },
+ "Sorbus hybrida": {
+  "label": "suomenpihlaja",
+  "common": [
+   "suomenpihlaja"
+  ],
+  "also": [
+   "Sorbus hybrida"
+  ]
+ },
+ "Sorbus intermedia": {
+  "label": "ruotsinpihlaja",
+  "common": [
+   "ruotsinpihlaja"
+  ]
+ },
+ "Sorbus latifolia": {
+  "label": "Sorbus latifolia"
+ },
+ "Sorbus torminalis": {
+  "label": "etelänpihlaja",
+  "wiki": "Etelänpihlaja",
+  "common": [
+   "Etelänpihlaja"
+  ]
+ },
+ "Spathodea": {
+  "label": "Tulppaanitrumpetit",
+  "also": [
+   "Spathodea"
+  ]
+ },
+ "Spathodea campanulata": {
+  "label": "tulppaanitrumpetti",
+  "wiki": "Tulppaanitrumpetti"
+ },
+ "Spondias": {
+  "label": "Spondias",
+  "wiki": "Spondias"
+ },
+ "Spondias dulcis": {
+  "label": "otaheiteomena",
+  "wiki": "Otaheiteomena"
+ },
+ "Staphylea": {
+  "label": "kotapähkinät",
+  "wiki": "Kotapähkinät",
+  "common": [
+   "Kotapähkinät"
+  ]
+ },
+ "Staphylea pinnata": {
+  "label": "Staphylea pinnata",
+  "common": [
+   "Euroopankotapähkinä"
+  ]
+ },
+ "Styphnolobium": {
+  "label": "pagodipuut",
+  "wiki": "Pagodipuut"
+ },
+ "Styphnolobium japonicum": {
+  "label": "japaninpagodipuu",
+  "wiki": "Japaninpagodipuu"
+ },
+ "Syagrus": {
+  "label": "Syagrus"
+ },
+ "Syagrus romanzoffiana": {
+  "label": "Syagrus romanzoffiana"
+ },
+ "Syagrus sancona": {
+  "label": "Syagrus sancona"
+ },
+ "Syringa": {
+  "label": "syreenit",
+  "wiki": "Syreenit",
+  "common": [
+   "Syreenit"
+  ],
+  "also": [
+   "Syringa"
+  ]
+ },
+ "Syringa reticulata": {
+  "label": "likusterisyreeni",
+  "common": [
+   "likusterisyreeni"
+  ],
+  "also": [
+   "Syringa reticulata"
+  ]
+ },
+ "Syringa vulgaris": {
+  "label": "pihasyreeni",
+  "wiki": "Pihasyreeni",
+  "common": [
+   "pihasyreeni"
+  ],
+  "also": [
+   "Syringa vulgaris"
+  ]
+ },
+ "Syzygium": {
+  "label": "jambolaanit",
+  "wiki": "Jambolaanit",
+  "common": [
+   "Jambolaanit"
+  ],
+  "also": [
+   "Syzygium"
+  ]
+ },
+ "Syzygium cumini": {
+  "label": "jaavanjambolaani",
+  "wiki": "Jaavanjambolaani"
+ },
+ "Tabebuia": {
+  "label": "soihtupuut",
+  "wiki": "Soihtupuut",
+  "also": [
+   "Tabebuia"
+  ]
+ },
+ "Tabebuia impetiginosa": {
+  "label": "Tabebuia impetiginosa"
+ },
+ "Tabebuia rosea": {
+  "label": "Tabebuia rosea"
+ },
+ "Tamarindus": {
+  "label": "Tamarindus"
+ },
+ "Tamarindus indica": {
+  "label": "tamarindipuu",
+  "wiki": "Tamarindipuu",
+  "also": [
+   "tamarindi"
+  ]
+ },
+ "Tamarix": {
+  "label": "tamariskit",
+  "wiki": "Tamariskit"
+ },
+ "Tamarix gallica": {
+  "label": "Tamarix gallica"
+ },
+ "Tamarix tetrandra": {
+  "label": "Tamarix tetrandra"
+ },
+ "Taxodium": {
+  "label": "suosypressit",
+  "wiki": "Suosypressit",
+  "common": [
+   "Suosypressit"
+  ],
+  "also": [
+   "Suosypressi",
+   "Taxodium"
+  ]
+ },
+ "Taxodium distichum": {
+  "label": "floridansuosypressi",
+  "wiki": "Floridansuosypressi",
+  "also": [
+   "Taxodium distichum",
+   "suosypressi"
+  ]
+ },
+ "Taxus": {
+  "label": "marjakuuset",
+  "wiki": "Marjakuuset",
+  "also": [
+   "Taxus"
+  ]
+ },
+ "Taxus baccata": {
+  "label": "euroopanmarjakuusi",
+  "wiki": "Euroopanmarjakuusi",
+  "common": [
+   "euroopanmarjakuusi"
+  ],
+  "also": [
+   "Jukapuu",
+   "Jukko",
+   "Jukkopuu",
+   "Marjakuusi",
+   "Taxus baccata"
+  ]
+ },
+ "Taxus cuspidata": {
+  "label": "japaninmarjakuusi",
+  "wiki": "Japaninmarjakuusi",
+  "common": [
+   "japaninmarjakuusi"
+  ],
+  "also": [
+   "Taxus cuspidata"
+  ]
+ },
+ "Tecoma": {
+  "label": "tekomat",
+  "wiki": "Tekomat"
+ },
+ "Tecoma stans": {
+  "label": "keltatekoma",
+  "wiki": "Keltatekoma",
+  "also": [
+   "Tecoma stans"
+  ]
+ },
+ "Tectona": {
+  "label": "Tectona",
+  "wiki": "Tectona"
+ },
+ "Tectona grandis": {
+  "label": "tiikki",
+  "wiki": "Tiikki",
+  "common": [
+   "Tiikki"
+  ],
+  "also": [
+   "Tectona grandis"
+  ]
+ },
+ "Terminalia": {
+  "label": "ketapanit",
+  "wiki": "Ketapanit",
+  "common": [
+   "Ketapanit"
+  ],
+  "also": [
+   "Terminalia"
+  ]
+ },
+ "Terminalia catappa": {
+  "label": "manteliketapani",
+  "wiki": "Manteliketapani"
+ },
+ "Tetradium": {
+  "label": "Herupuut"
+ },
+ "Tetradium daniellii": {
+  "label": "Tetradium daniellii"
+ },
+ "Theobroma": {
+  "label": "kaakaopuut",
+  "wiki": "Kaakaopuut",
+  "also": [
+   "Theobroma"
+  ]
+ },
+ "Theobroma cacao": {
+  "label": "kaakaopuu",
+  "wiki": "Kaakaopuu",
+  "also": [
+   "Theobroma cacao"
+  ]
+ },
+ "Thevetia": {
+  "label": "Keltaoleanterit",
+  "also": [
+   "Thevetia"
+  ]
+ },
+ "Thevetia peruviana": {
+  "label": "Thevetia peruviana"
+ },
+ "Thuja": {
+  "label": "tuijat",
+  "wiki": "Tuijat",
+  "common": [
+   "Tuijat"
+  ],
+  "also": [
+   "Thuja",
+   "siipituijat"
+  ]
+ },
+ "Thuja occidentalis": {
+  "label": "kanadantuija",
+  "wiki": "Kanadantuija"
+ },
+ "Thuja plicata": {
+  "label": "jättituija",
+  "wiki": "Jättituija"
+ },
+ "Thuja standishii": {
+  "label": "Thuja standishii"
+ },
+ "Thujopsis": {
+  "label": "Hibatuijat"
+ },
+ "Thujopsis dolabrata": {
+  "label": "hibatuija",
+  "wiki": "Hibatuija",
+  "also": [
+   "Hibatuijat",
+   "Thujopsis dolabrata"
+  ]
+ },
+ "Tilia": {
+  "label": "lehmukset",
+  "wiki": "Lehmukset"
+ },
+ "Tilia × euchlora": {
+  "label": "kriminlehmus",
+  "wiki": "Kriminlehmus",
+  "common": [
+   "Kriminlehmus"
+  ]
+ },
+ "Tilia × europaea": {
+  "label": "puistolehmus",
+  "wiki": "Puistolehmus"
+ },
+ "Tilia × flavescens": {
+  "label": "Tilia ×flavescens"
+ },
+ "Tilia americana": {
+  "label": "amerikanlehmus",
+  "wiki": "Amerikanlehmus"
+ },
+ "Tilia cordata": {
+  "label": "metsälehmus",
+  "wiki": "Metsälehmus",
+  "also": [
+   "Niinipuu"
+  ]
+ },
+ "Tilia platyphyllos": {
+  "label": "isolehtilehmus",
+  "wiki": "Isolehtilehmus"
+ },
+ "Tilia tomentosa": {
+  "label": "hopealehmus",
+  "wiki": "Hopealehmus"
+ },
+ "Tipuana": {
+  "label": "Tipuana"
+ },
+ "Tipuana tipu": {
+  "label": "Tipuana tipu"
+ },
+ "Toona": {
+  "label": "toonapuut",
+  "wiki": "Toonapuut"
+ },
+ "Toona sinensis": {
+  "label": "Toona sinensis"
+ },
+ "Torreya": {
+  "label": "torreiat",
+  "wiki": "Torreiat",
+  "also": [
+   "Torreya"
+  ]
+ },
+ "Trachycarpus": {
+  "label": "kuitupalmut",
+  "wiki": "Kuitupalmut"
+ },
+ "Trachycarpus fortunei": {
+  "label": "kuitupalmu",
+  "wiki": "Kuitupalmu",
+  "common": [
+   "Kuitupalmu"
+  ]
+ },
+ "Triadica": {
+  "label": "Vietnaminpensaat",
+  "also": [
+   "Triadica",
+   "talipuut"
+  ]
+ },
+ "Triadica sebifera": {
+  "label": "kiinantalipuu",
+  "wiki": "Kiinantalipuu"
+ },
+ "Tristaniopsis": {
+  "label": "Tristaniopsis"
+ },
+ "Tristaniopsis laurina": {
+  "label": "Tristaniopsis laurina"
+ },
+ "Tsuga": {
+  "label": "hemlokit",
+  "wiki": "Hemlokit",
+  "also": [
+   "Tsuga"
+  ]
+ },
+ "Tsuga canadensis": {
+  "label": "kanadanhemlokki",
+  "wiki": "Kanadanhemlokki",
+  "also": [
+   "Tsuga canadensis"
+  ]
+ },
+ "Tsuga heterophylla": {
+  "label": "lännenhemlokki",
+  "wiki": "Lännenhemlokki",
+  "also": [
+   "Tsuga heterophylla"
+  ]
+ },
+ "Uapaca": {
+  "label": "Musukit",
+  "also": [
+   "Uapaca"
+  ]
+ },
+ "Uapaca bojeri": {
+  "label": "Uapaca bojeri"
+ },
+ "Ulmus": {
+  "label": "jalavat",
+  "wiki": "Jalavat",
+  "common": [
+   "Jalavat"
+  ],
+  "also": [
+   "Ulmus"
+  ]
+ },
+ "Ulmus americana": {
+  "label": "Ulmus americana",
+  "wiki": "Valkojalava"
+ },
+ "Ulmus crassifolia": {
+  "label": "Ulmus crassifolia"
+ },
+ "Ulmus davidiana": {
+  "label": "Ulmus davidiana"
+ },
+ "Ulmus glabra": {
+  "label": "vuorijalava",
+  "wiki": "Vuorijalava"
+ },
+ "Ulmus laevis": {
+  "label": "kynäjalava",
+  "wiki": "Kynäjalava",
+  "also": [
+   "Ulmus laevis",
+   "kyneppää"
+  ]
+ },
+ "Ulmus minor": {
+  "label": "lehtojalava",
+  "wiki": "Lehtojalava",
+  "common": [
+   "Lehtojalava"
+  ],
+  "also": [
+   "Ulmus minor"
+  ]
+ },
+ "Ulmus parvifolia": {
+  "label": "Ulmus parvifolia",
+  "common": [
+   "Kiinanjalava"
+  ]
+ },
+ "Ulmus procera": {
+  "label": "Ulmus procera",
+  "common": [
+   "Englanninjalava"
+  ]
+ },
+ "Ulmus pumila": {
+  "label": "siperianjalava",
+  "wiki": "Siperianjalava",
+  "also": [
+   "Ulmus pumila"
+  ]
+ },
+ "Vachellia": {
+  "label": "palloakaasiat",
+  "wiki": "Palloakaasiat"
+ },
+ "Vachellia nilotica": {
+  "label": "hartsiakaasia",
+  "wiki": "Hartsiakaasia",
+  "also": [
+   "Vachellia nilotica"
+  ]
+ },
+ "Vachellia tortilis": {
+  "label": "Vachellia tortilis"
+ },
+ "Viburnum": {
+  "label": "heidet",
+  "wiki": "Heidet",
+  "common": [
+   "Heidet"
+  ]
+ },
+ "Viburnum tinus": {
+  "label": "laakeriheisi",
+  "wiki": "Laakeriheisi",
+  "common": [
+   "Laakeriheisi"
+  ],
+  "also": [
+   "Viburnum tinus"
+  ]
+ },
+ "Washingtonia": {
+  "label": "presidentinpalmut",
+  "wiki": "Presidentinpalmut",
+  "common": [
+   "Presidentinpalmut"
+  ],
+  "also": [
+   "Washingtonia"
+  ]
+ },
+ "Washingtonia filifera": {
+  "label": "presidentinpalmu",
+  "wiki": "Presidentinpalmu",
+  "common": [
+   "Presidentinpalmu"
+  ]
+ },
+ "Washingtonia robusta": {
+  "label": "bulevardipalmu",
+  "wiki": "Bulevardipalmu",
+  "common": [
+   "Bulevardipalmu"
+  ],
+  "also": [
+   "Washingtonia robusta"
+  ]
+ },
+ "Wisteria": {
+  "label": "sinisateet",
+  "wiki": "Sinisateet"
+ },
+ "Wisteria floribunda": {
+  "label": "japaninsinisade",
+  "wiki": "Japaninsinisade",
+  "common": [
+   "Japaninsinisade",
+   "ryöppysinisade"
+  ],
+  "also": [
+   "Wisteria floribunda"
+  ]
+ },
+ "Wodyetia": {
+  "label": "Wodyetia"
+ },
+ "Wodyetia bifurcata": {
+  "label": "Wodyetia bifurcata"
+ },
+ "Xanthorrhoea": {
+  "label": "heinäpuut",
+  "wiki": "Heinäpuut",
+  "also": [
+   "Xanthorrhoea"
+  ]
+ },
+ "Yucca": {
+  "label": "jukat",
+  "wiki": "Jukat",
+  "common": [
+   "Jukat"
+  ],
+  "also": [
+   "Yucca"
+  ]
+ },
+ "Zelkova": {
+  "label": "selkovat",
+  "wiki": "Selkovat"
+ },
+ "Zelkova carpinifolia": {
+  "label": "Zelkova carpinifolia"
+ },
+ "Zelkova serrata": {
+  "label": "idänselkova",
+  "wiki": "Idänselkova",
+  "also": [
+   "Zelkova serrata"
+  ]
+ },
+ "Ziziphus": {
+  "label": "jujubat",
+  "wiki": "Jujubat",
+  "also": [
+   "Ziziphus"
+  ]
+ },
+ "Ziziphus mauritiana": {
+  "label": "intianjujuba",
+  "wiki": "Intianjujuba"
+ }
+}

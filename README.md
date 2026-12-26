@@ -7,7 +7,7 @@ Genus, species and cultivars of trees for OpenStreetMap editors: search by the n
 | Path | Role |
 |------|------|
 | `packages/data` | [`@osm-editor-kit/tree-taxonomy-data`](packages/data/README.md): names, search and tagging rules (ESM-only, no dependencies) |
-| `apps/demo` | Preview page: try the search, see the tags, browse the whole list |
+| `apps/demo` | Preview page: try the search and see the tags (they are in the address, so a case can be shared), follow the family tree, browse the whole list |
 | `scripts`, `sources` | Build the data from OSM usage, GBIF and Wikidata |
 | [`docs/tagging.md`](docs/tagging.md) | `genus`, `species`, `taxon` and cultivars in OSM: the discussion, the practice, our conclusion |
 | [`docs/data.md`](docs/data.md) | Sources, rules, licences and limits of the list |
@@ -25,12 +25,14 @@ bun run dev:demo   # http://localhost:5193
 
 ## Update the data
 
-Once or twice a year, or when names are missing. Steps 2 and 3 ask GBIF and Wikidata.
+Once or twice a year, or when names are missing. The steps between the first and the last ask GBIF, Wikidata, Wikipedia and taginfo.
 
 ```bash
 bun run data-usage <germany-latest.osm.pbf> de   # needs osmium
 bun run data-references
 bun run data-cultivars
+bun run data-build
+bun run data-names --osm   # needs the list of the build before
 bun run data-build
 ```
 

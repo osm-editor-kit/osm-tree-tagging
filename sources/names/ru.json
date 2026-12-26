@@ -1,0 +1,5847 @@
+{
+ "Abies": {
+  "label": "пихта",
+  "wiki": "Пихта",
+  "also": [
+   "Abies",
+   "Абиес",
+   "пихты"
+  ]
+ },
+ "Abies alba": {
+  "label": "Пихта белая",
+  "wiki": "Пихта белая",
+  "also": [
+   "Abies abies",
+   "Abies alba",
+   "Abies candicans",
+   "Abies duplex",
+   "Abies minor",
+   "Abies nobilis",
+   "Abies picea",
+   "Abies rinzii",
+   "Picea kukunaria",
+   "Picea rinzi",
+   "Picea tenuifolia",
+   "Pinus abies",
+   "Pinus baldensis",
+   "Pinus lucida",
+   "Белая пихта",
+   "Пихта гребенчатая"
+  ]
+ },
+ "Abies balsamea": {
+  "label": "Пихта бальзамическая",
+  "wiki": "Пихта бальзамическая",
+  "also": [
+   "Abies balsamea",
+   "Pinus balsamea"
+  ]
+ },
+ "Abies cephalonica": {
+  "label": "Пихта кефалинийская",
+  "wiki": "Пихта кефалинийская",
+  "also": [
+   "Abies cephalonica",
+   "Пихта греческая",
+   "Пихта кефаллинийская"
+  ]
+ },
+ "Abies concolor": {
+  "label": "Пихта одноцветная",
+  "wiki": "Пихта одноцветная",
+  "also": [
+   "Abies concolor"
+  ]
+ },
+ "Abies grandis": {
+  "label": "Пихта великая",
+  "wiki": "Пихта великая",
+  "also": [
+   "Abies grandis",
+   "Пихта грандиозная"
+  ]
+ },
+ "Abies koreana": {
+  "label": "Пихта корейская",
+  "wiki": "Пихта корейская"
+ },
+ "Abies nordmanniana": {
+  "label": "Пихта Нордмана",
+  "wiki": "Пихта Нордмана",
+  "also": [
+   "Abies nordmanniana",
+   "Пихта кавказская"
+  ]
+ },
+ "Abies pinsapo": {
+  "label": "Пихта испанская",
+  "wiki": "Пихта испанская",
+  "also": [
+   "Abies pinsapo"
+  ]
+ },
+ "Abies procera": {
+  "label": "Пихта благородная",
+  "wiki": "Пихта благородная",
+  "also": [
+   "Abies procera"
+  ]
+ },
+ "Abies veitchii": {
+  "label": "Пихта Вича",
+  "wiki": "Пихта Вича",
+  "also": [
+   "Abies veitchii"
+  ]
+ },
+ "Acacia": {
+  "label": "акация",
+  "wiki": "Акация",
+  "also": [
+   "Acacia",
+   "Acacieae",
+   "акантовое дерево",
+   "акациевые",
+   "акации"
+  ]
+ },
+ "Acacia baileyana": {
+  "label": "Акация Бейли",
+  "wiki": "Акация Бейли",
+  "also": [
+   "Acacia baileyana"
+  ]
+ },
+ "Acacia dealbata": {
+  "label": "Акация серебристая",
+  "wiki": "Акация серебристая",
+  "also": [
+   "Acacia dealbata",
+   "Акация беловатая",
+   "Акация подбеленная",
+   "Акация подбелённая",
+   "Мимоза серебристая"
+  ]
+ },
+ "Acacia floribunda": {
+  "label": "Acacia floribunda"
+ },
+ "Acacia implexa": {
+  "label": "Acacia implexa"
+ },
+ "Acacia iteaphylla": {
+  "label": "Acacia iteaphylla"
+ },
+ "Acacia mearnsii": {
+  "label": "Acacia mearnsii"
+ },
+ "Acacia melanoxylon": {
+  "label": "Акация чёрная",
+  "wiki": "Акация чёрная",
+  "also": [
+   "Акация чёрнодревесная",
+   "Акация чёрнодревная"
+  ]
+ },
+ "Acacia peuce": {
+  "label": "Acacia peuce"
+ },
+ "Acacia pycnantha": {
+  "label": "Акация густоцветковая",
+  "wiki": "Акация густоцветковая"
+ },
+ "Acer": {
+  "label": "клён",
+  "wiki": "Клён",
+  "also": [
+   "ацер",
+   "клен"
+  ]
+ },
+ "Acer × freemanii": {
+  "label": "Acer ×freemanii"
+ },
+ "Acer × neglectum": {
+  "label": "Acer neglectum"
+ },
+ "Acer buergerianum": {
+  "label": "Клён трёхраздельный",
+  "wiki": "Клён трёхраздельный",
+  "also": [
+   "Acer lingii",
+   "Acer subtrilobum",
+   "Acer trifidum",
+   "Acer trinerve",
+   "Клен трехраздельный"
+  ]
+ },
+ "Acer campestre": {
+  "label": "Клён полевой",
+  "wiki": "Клён полевой",
+  "also": [
+   "Клен полевой",
+   "Клён равнинный",
+   "Неклен",
+   "Неклён",
+   "Неклён полевой",
+   "Паклён",
+   "Поклёнок",
+   "Чернокленина"
+  ]
+ },
+ "Acer cappadocicum": {
+  "label": "Клён колхидский",
+  "wiki": "Клён колхидский"
+ },
+ "Acer circinatum": {
+  "label": "Клён завитой",
+  "wiki": "Клён завитой"
+ },
+ "Acer cissifolium": {
+  "label": "Клён виноградолистный",
+  "wiki": "Клён виноградолистный",
+  "also": [
+   "Acer cissifolium",
+   "Клен виноградолистный",
+   "Клен ладанниколистный",
+   "Клён ладанниколистный",
+   "Клён циссусолистный"
+  ]
+ },
+ "Acer davidii": {
+  "label": "Клён Давида",
+  "wiki": "Клён Давида"
+ },
+ "Acer ginnala": {
+  "label": "Acer ginnala",
+  "wiki": "Клён приречный"
+ },
+ "Acer griseum": {
+  "label": "Клён серый",
+  "wiki": "Клён серый"
+ },
+ "Acer japonicum": {
+  "label": "Клён японский",
+  "wiki": "Клён японский",
+  "common": [
+   "Клён японский"
+  ],
+  "also": [
+   "Клен японский",
+   "Клены японские",
+   "Клёны японские"
+  ]
+ },
+ "Acer monspessulanum": {
+  "label": "Клён трёхлопастный",
+  "wiki": "Клён трёхлопастный",
+  "common": [
+   "Клён трёхлопастный"
+  ],
+  "also": [
+   "Клен трехлопастный",
+   "Клён монпелийский"
+  ]
+ },
+ "Acer negundo": {
+  "label": "клён ясенелистный",
+  "wiki": "Клён ясенелистный",
+  "common": [
+   "Клён ясенелистный"
+  ],
+  "also": [
+   "Клён ясенелистный",
+   "американский клён",
+   "клен ясенелистный",
+   "клён американский",
+   "клён калифорнийский"
+  ]
+ },
+ "Acer opalus": {
+  "label": "Клён итальянский",
+  "wiki": "Клён итальянский",
+  "also": [
+   "Acer opalus",
+   "Клен итальянский",
+   "Клён опаловый"
+  ]
+ },
+ "Acer palmatum": {
+  "label": "Клён дланевидный",
+  "wiki": "Клён дланевидный"
+ },
+ "Acer platanoides": {
+  "label": "Клён остролистный",
+  "wiki": "Клён остролистный",
+  "also": [
+   "Клен остролистный",
+   "Клен платановидный",
+   "Клен платанолистный",
+   "Клён платановидный",
+   "Клён платанолистный",
+   "Остролистный клен",
+   "Остролистный клён"
+  ]
+ },
+ "Acer pseudoplatanus": {
+  "label": "клён белый",
+  "wiki": "Клён белый",
+  "common": [
+   "Клён белый"
+  ],
+  "also": [
+   "Клен ложноплатановый",
+   "Клён ложноплатановый",
+   "Явор",
+   "белый клён",
+   "платан"
+  ]
+ },
+ "Acer rubrum": {
+  "label": "клён красный",
+  "wiki": "Клён красный",
+  "also": [
+   "клен красный",
+   "красный клен",
+   "красный клён"
+  ]
+ },
+ "Acer saccharinum": {
+  "label": "Клён серебристый",
+  "wiki": "Клён серебристый",
+  "common": [
+   "Клён серебристый"
+  ],
+  "also": [
+   "Клен серебристый",
+   "Серебристый клен",
+   "Серебристый клён"
+  ]
+ },
+ "Acer saccharum": {
+  "label": "Клён сахарный",
+  "wiki": "Клён сахарный",
+  "also": [
+   "Клен сахарный",
+   "Сахарный клен",
+   "Сахарный клён"
+  ]
+ },
+ "Acer tataricum": {
+  "label": "Клён татарский",
+  "wiki": "Клён татарский",
+  "also": [
+   "Acer tataricum",
+   "Клен татарский",
+   "Татарский клен",
+   "Татарский клён",
+   "Черноклён",
+   "лимок",
+   "неклён",
+   "паклён",
+   "серёжник",
+   "черноклен",
+   "черноклён"
+  ]
+ },
+ "Acer truncatum": {
+  "label": "Клён усечённый",
+  "wiki": "Клён усечённый",
+  "common": [
+   "Клён усечённый"
+  ],
+  "also": [
+   "Acer truncatum",
+   "Клен усеченный",
+   "Клен усечённый"
+  ]
+ },
+ "Adansonia": {
+  "label": "Адансония",
+  "wiki": "Адансония",
+  "also": [
+   "Adansonia"
+  ]
+ },
+ "Adansonia digitata": {
+  "label": "баобаб",
+  "wiki": "Баобаб африканский",
+  "also": [
+   "Adansonia digitata",
+   "Адансония африканская",
+   "Адансония пальчатая",
+   "Баобаб африканский"
+  ]
+ },
+ "Adansonia grandidieri": {
+  "label": "Адансония Грандидье",
+  "wiki": "Адансония Грандидье",
+  "also": [
+   "Adansonia grandidieri",
+   "Баобаб Грандидье"
+  ]
+ },
+ "Adenanthera": {
+  "label": "Adenanthera"
+ },
+ "Adenanthera pavonina": {
+  "label": "Аденантера павлинья",
+  "wiki": "Аденантера павлинья"
+ },
+ "Adonidia": {
+  "label": "Adonidia"
+ },
+ "Adonidia merrillii": {
+  "label": "Adonidia merrillii"
+ },
+ "Aesculus": {
+  "label": "конский каштан",
+  "wiki": "Конский каштан",
+  "common": [
+   "Конский каштан"
+  ],
+  "also": [
+   "Aesculus",
+   "Желудник",
+   "Каштан конский",
+   "Эскулус"
+  ]
+ },
+ "Aesculus × carnea": {
+  "label": "Конский каштан мясо-красный",
+  "wiki": "Конский каштан мясо-красный"
+ },
+ "Aesculus flava": {
+  "label": "Конский каштан жёлтый",
+  "wiki": "Конский каштан жёлтый",
+  "also": [
+   "Конский каштан восьмитычинковый",
+   "Конский каштан желтый"
+  ]
+ },
+ "Aesculus glabra": {
+  "label": "Конский каштан голый",
+  "wiki": "Конский каштан голый"
+ },
+ "Aesculus hippocastanum": {
+  "label": "конский каштан обыкновенный",
+  "wiki": "Конский каштан обыкновенный",
+  "also": [
+   "Каштан конский обыкновенный"
+  ]
+ },
+ "Aesculus indica": {
+  "label": "Aesculus indica"
+ },
+ "Aesculus pavia": {
+  "label": "Конский каштан красный",
+  "wiki": "Конский каштан красный",
+  "also": [
+   "Конский каштан павия"
+  ]
+ },
+ "Agonis": {
+  "label": "Агонис",
+  "wiki": "Агонис"
+ },
+ "Agonis flexuosa": {
+  "label": "Agonis flexuosa"
+ },
+ "Ailanthus": {
+  "label": "Айлант",
+  "wiki": "Айлант",
+  "common": [
+   "Айлант"
+  ],
+  "also": [
+   "Ailanthus",
+   "Айлантус"
+  ]
+ },
+ "Ailanthus altissima": {
+  "label": "Айлант высочайший",
+  "wiki": "Айлант высочайший",
+  "common": [
+   "Айлант высочайший"
+  ],
+  "also": [
+   "Ailanthus altissima"
+  ]
+ },
+ "Albizia": {
+  "label": "Альбиция",
+  "wiki": "Альбиция",
+  "also": [
+   "Albizia"
+  ]
+ },
+ "Albizia julibrissin": {
+  "label": "Альбиция ленкоранская",
+  "wiki": "Альбиция ленкоранская",
+  "also": [
+   "Acacia julibrissin",
+   "Albizia julibrissin",
+   "Ленкоральская акация",
+   "Ленкоранская акация"
+  ]
+ },
+ "Albizia lebbeck": {
+  "label": "Albizia lebbeck"
+ },
+ "Allocasuarina": {
+  "label": "Аллоказуарина",
+  "wiki": "Аллоказуарина",
+  "common": [
+   "Аллоказуарина"
+  ],
+  "also": [
+   "Allocasuarina"
+  ]
+ },
+ "Allocasuarina verticillata": {
+  "label": "Allocasuarina verticillata"
+ },
+ "Alnus": {
+  "label": "Ольха",
+  "wiki": "Ольха",
+  "common": [
+   "ольха"
+  ],
+  "also": [
+   "Alder",
+   "Alnus"
+  ]
+ },
+ "Alnus cordata": {
+  "label": "Ольха сердцевидная",
+  "wiki": "Ольха сердцевидная",
+  "also": [
+   "Alnus cordata",
+   "Ольха итальянская"
+  ]
+ },
+ "Alnus glutinosa": {
+  "label": "Ольха чёрная",
+  "wiki": "Ольха чёрная",
+  "common": [
+   "Ольха чёрная"
+  ],
+  "also": [
+   "Alnus glutinosa",
+   "Ольха европейская",
+   "Ольха клейкая",
+   "Ольха черная",
+   "Черная ольха"
+  ]
+ },
+ "Alnus incana": {
+  "label": "Ольха серая",
+  "wiki": "Ольха серая",
+  "also": [
+   "Alnus incana",
+   "Елоха",
+   "Ольха белая",
+   "Серая oльха",
+   "Серая Ольха"
+  ]
+ },
+ "Alnus japonica": {
+  "label": "Ольха японская",
+  "wiki": "Ольха японская",
+  "also": [
+   "Alnus japonica"
+  ]
+ },
+ "Amelanchier": {
+  "label": "ирга",
+  "wiki": "Ирга",
+  "also": [
+   "Amelanchier",
+   "Амеланхиер",
+   "Армуд",
+   "Коринка",
+   "Пирус"
+  ]
+ },
+ "Amelanchier × grandiflora": {
+  "label": "Amelanchier × grandiflora"
+ },
+ "Amelanchier × lamarckii": {
+  "label": "Ирга Ламарка",
+  "wiki": "Ирга Ламарка"
+ },
+ "Amelanchier arborea": {
+  "label": "Amelanchier arborea"
+ },
+ "Amelanchier canadensis": {
+  "label": "Ирга канадская",
+  "wiki": "Ирга канадская"
+ },
+ "Amelanchier laevis": {
+  "label": "Amelanchier laevis"
+ },
+ "Amelanchier ovalis": {
+  "label": "Ирга круглолистная",
+  "wiki": "Ирга круглолистная",
+  "common": [
+   "Ирга круглолистная"
+  ],
+  "also": [
+   "Amelanchier ovalis",
+   "Ирга обыкновенная",
+   "Ирга овальная",
+   "Ирга овальнолистная"
+  ]
+ },
+ "Angophora": {
+  "label": "Ангофора",
+  "wiki": "Ангофора",
+  "also": [
+   "Angophora"
+  ]
+ },
+ "Angophora costata": {
+  "label": "Angophora costata"
+ },
+ "Angophora hispida": {
+  "label": "Angophora hispida"
+ },
+ "Annona": {
+  "label": "Аннона",
+  "wiki": "Аннона",
+  "also": [
+   "Annona",
+   "Анона"
+  ]
+ },
+ "Araucaria": {
+  "label": "араукария",
+  "wiki": "Араукария",
+  "common": [
+   "Араукария"
+  ],
+  "also": [
+   "Araucaria"
+  ]
+ },
+ "Araucaria angustifolia": {
+  "label": "Араукария бразильская",
+  "wiki": "Араукария бразильская",
+  "also": [
+   "Araucaria angustifolia",
+   "Араукария узколистная"
+  ]
+ },
+ "Araucaria araucana": {
+  "label": "Араукария чилийская",
+  "wiki": "Араукария чилийская",
+  "also": [
+   "Araucaria araucana"
+  ]
+ },
+ "Araucaria heterophylla": {
+  "label": "Араукария разнолистная",
+  "wiki": "Араукария разнолистная",
+  "also": [
+   "Araucaria heterophylla",
+   "Норфолкская сосна"
+  ]
+ },
+ "Arbutus": {
+  "label": "Земляничное дерево",
+  "wiki": "Земляничное дерево"
+ },
+ "Arbutus unedo": {
+  "label": "Земляничное дерево крупноплодное",
+  "wiki": "Земляничное дерево крупноплодное",
+  "also": [
+   "Arbutus unedo",
+   "Арбутус обыкновенный",
+   "Земляничник крупноплодный",
+   "Земляничник обыкновенный",
+   "Земляничное дерево",
+   "Земляничное дерево обыкновенное"
+  ]
+ },
+ "Archontophoenix": {
+  "label": "Archontophoenix",
+  "wiki": "Архонтофеникс"
+ },
+ "Archontophoenix alexandrae": {
+  "label": "Archontophoenix alexandrae",
+  "wiki": "Архонтофеникс Александры"
+ },
+ "Areca": {
+  "label": "Арека",
+  "wiki": "Арека",
+  "also": [
+   "Areca"
+  ]
+ },
+ "Artocarpus": {
+  "label": "артокарпус",
+  "wiki": "Артокарпус",
+  "also": [
+   "хлебное дерево"
+  ]
+ },
+ "Artocarpus altilis": {
+  "label": "хлебное дерево",
+  "wiki": "Хлебное дерево",
+  "also": [
+   "Artocarpus altilis"
+  ]
+ },
+ "Artocarpus heterophyllus": {
+  "label": "Джекфрут",
+  "wiki": "Джекфрут",
+  "also": [
+   "Artocarpus heterophyllus"
+  ]
+ },
+ "Asimina": {
+  "label": "Азимина",
+  "wiki": "Азимина",
+  "also": [
+   "Asimina"
+  ]
+ },
+ "Asimina triloba": {
+  "label": "Азимина трёхлопастная",
+  "wiki": "Азимина трёхлопастная",
+  "also": [
+   "Asimina triloba",
+   "Азимина трехлопастная"
+  ]
+ },
+ "Averrhoa": {
+  "label": "Аверроа",
+  "wiki": "Аверроа"
+ },
+ "Averrhoa bilimbi": {
+  "label": "Билимби",
+  "wiki": "Билимби",
+  "also": [
+   "Averrhoa bilimbi"
+  ]
+ },
+ "Azadirachta": {
+  "label": "Азадирахта",
+  "wiki": "Азадирахта",
+  "also": [
+   "Azadirachta"
+  ]
+ },
+ "Azadirachta indica": {
+  "label": "Ним",
+  "wiki": "Ним (дерево)",
+  "also": [
+   "Azadirachta indica",
+   "Азадирахта индийская",
+   "Дерево ним",
+   "Ниим"
+  ]
+ },
+ "Banksia": {
+  "label": "Банксия",
+  "wiki": "Банксия",
+  "common": [
+   "Банксия"
+  ],
+  "also": [
+   "Banksia"
+  ]
+ },
+ "Banksia integrifolia": {
+  "label": "Banksia integrifolia"
+ },
+ "Banksia marginata": {
+  "label": "Banksia marginata"
+ },
+ "Bauhinia": {
+  "label": "Баугиния",
+  "wiki": "Баугиния"
+ },
+ "Bauhinia kalbreyeri": {
+  "label": "Bauhinia kalbreyeri"
+ },
+ "Betula": {
+  "label": "берёза",
+  "wiki": "Берёза",
+  "also": [
+   "береза"
+  ]
+ },
+ "Betula ermanii": {
+  "label": "Берёза Эрмана",
+  "wiki": "Берёза Эрмана",
+  "also": [
+   "Betula ermanii",
+   "Береза Эрмана",
+   "Берёза граболистная",
+   "Берёза ильмолистная",
+   "Берёза каменная",
+   "Берёза камчатская",
+   "Берёза японская вишнёвая",
+   "Каменушка"
+  ]
+ },
+ "Betula nigra": {
+  "label": "Берёза чёрная",
+  "wiki": "Берёза чёрная",
+  "also": [
+   "Betula nigra",
+   "Береза речная",
+   "Берёза речная"
+  ]
+ },
+ "Betula papyrifera": {
+  "label": "Берёза бумажная",
+  "wiki": "Берёза бумажная",
+  "also": [
+   "Betula papyrifera",
+   "Береза бумажная",
+   "Берёза американская белая",
+   "Берёза канойская"
+  ]
+ },
+ "Betula pendula": {
+  "label": "берёза повислая",
+  "wiki": "Берёза повислая",
+  "also": [
+   "береза бородавчатая",
+   "береза повислая",
+   "берёза бородавчатая",
+   "берёза европейская белая",
+   "берёза плакучая",
+   "берёза повисшая",
+   "берёза поникающая"
+  ]
+ },
+ "Betula platyphylla": {
+  "label": "Берёза плосколистная",
+  "wiki": "Берёза плосколистная",
+  "common": [
+   "Берёза плосколистная"
+  ],
+  "also": [
+   "Betula platyphylla",
+   "Берёза азиатская",
+   "Берёза японская белая"
+  ]
+ },
+ "Betula populifolia": {
+  "label": "Берёза тополелистная",
+  "wiki": "Берёза тополелистная",
+  "also": [
+   "Betula populifolia"
+  ]
+ },
+ "Betula pubescens": {
+  "label": "Берёза пушистая",
+  "wiki": "Берёза пушистая",
+  "common": [
+   "Берёза пушистая"
+  ],
+  "also": [
+   "Betula alba",
+   "Betula czerepanovii",
+   "Betula pubescens",
+   "Betula tortuosa",
+   "Береза белая",
+   "Береза пушистая",
+   "Берёза Черепанова",
+   "Берёза белая",
+   "Берёза извилистая",
+   "Берёза опушённая"
+  ]
+ },
+ "Betula utilis": {
+  "label": "Берёза полезная",
+  "wiki": "Берёза полезная"
+ },
+ "Brachychiton": {
+  "label": "Брахихитон",
+  "wiki": "Брахихитон",
+  "also": [
+   "Brachychiton",
+   "Бранхихитон"
+  ]
+ },
+ "Brachychiton discolor": {
+  "label": "Brachychiton discolor"
+ },
+ "Brachychiton populneus": {
+  "label": "Брахихитон разнолистный",
+  "also": [
+   "Brachychiton populneum"
+  ]
+ },
+ "Brachychiton rupestris": {
+  "label": "Брахихитон наскальный",
+  "wiki": "Брахихитон наскальный",
+  "also": [
+   "Brachychiton rupestris"
+  ]
+ },
+ "Broussonetia": {
+  "label": "Бруссонетия",
+  "wiki": "Бруссонетия"
+ },
+ "Broussonetia papyrifera": {
+  "label": "Бруссонетия бумажная",
+  "wiki": "Бруссонетия бумажная"
+ },
+ "Butia": {
+  "label": "Бутия",
+  "wiki": "Бутия (растение)",
+  "also": [
+   "Butia",
+   "Буция"
+  ]
+ },
+ "Butia capitata": {
+  "label": "Бутия головчатая",
+  "also": [
+   "Желейная пальма",
+   "Мармеладная пальма"
+  ]
+ },
+ "Buxus": {
+  "label": "Самшит",
+  "wiki": "Самшит",
+  "common": [
+   "Самшит (Samshi't)"
+  ],
+  "also": [
+   "Buxus",
+   "Буксус"
+  ]
+ },
+ "Buxus sempervirens": {
+  "label": "Самшит вечнозелёный",
+  "wiki": "Самшит вечнозелёный",
+  "also": [
+   "Самшит вечнозеленый"
+  ]
+ },
+ "Caesalpinia": {
+  "label": "Цезальпиния",
+  "wiki": "Цезальпиния"
+ },
+ "Caesalpinia ferrea": {
+  "label": "Caesalpinia ferrea"
+ },
+ "Caesalpinia peltophoroides": {
+  "label": "Caesalpinia peltophoroides"
+ },
+ "Caesalpinia pluviosa": {
+  "label": "Caesalpinia pluviosa"
+ },
+ "Calliandra": {
+  "label": "Calliandra"
+ },
+ "Calliandra brevipes": {
+  "label": "Calliandra brevipes"
+ },
+ "Callistemon": {
+  "label": "Каллистемон",
+  "wiki": "Каллистемон",
+  "also": [
+   "Callistemon",
+   "Красивотычиночник",
+   "Краснотычиночник"
+  ]
+ },
+ "Callistemon citrinus": {
+  "label": "Callistemon citrinus"
+ },
+ "Callistemon salignus": {
+  "label": "Каллистемон ивовый"
+ },
+ "Callistemon viminalis": {
+  "label": "Каллистемон сплетённый",
+  "wiki": "Каллистемон сплетённый",
+  "also": [
+   "Callistemon viminalis",
+   "Melaleuca viminalis",
+   "Каллистемон сплетенный",
+   "Красивотычиночник сплетенный",
+   "Красивотычиночник сплетённый",
+   "Краснотычиночник сплетенный",
+   "Краснотычиночник сплетённый"
+  ]
+ },
+ "Callitris": {
+  "label": "Каллитрис",
+  "wiki": "Каллитрис",
+  "also": [
+   "Callitris"
+  ]
+ },
+ "Callitris preissii": {
+  "label": "Callitris preissii"
+ },
+ "Calocedrus": {
+  "label": "Calocedrus",
+  "wiki": "Калоцедрус"
+ },
+ "Calocedrus decurrens": {
+  "label": "Калоцедрус низбегающий",
+  "wiki": "Калоцедрус низбегающий"
+ },
+ "Camellia": {
+  "label": "камелия",
+  "wiki": "Камелия",
+  "also": [
+   "Camellia",
+   "камелии"
+  ]
+ },
+ "Camellia japonica": {
+  "label": "Камелия японская",
+  "wiki": "Камелия японская"
+ },
+ "Camellia sasanqua": {
+  "label": "камелия сасанква",
+  "wiki": "Камелия сасанква",
+  "also": [
+   "Camellia sasanqua",
+   "камелия эвгенольная"
+  ]
+ },
+ "Camellia sinensis": {
+  "label": "чай",
+  "wiki": "Чай (растение)",
+  "also": [
+   "Camellia sinensis",
+   "Thea assamica",
+   "Thea sinensis",
+   "Камелия китайская",
+   "Китайская камелия",
+   "Чай китайский",
+   "Чайный куст"
+  ]
+ },
+ "Cananga": {
+  "label": "Кананга",
+  "wiki": "Кананга (растение)"
+ },
+ "Cananga odorata": {
+  "label": "Иланг-иланг",
+  "wiki": "Иланг-иланг",
+  "also": [
+   "Cananga odorata",
+   "Аланг-иланг"
+  ]
+ },
+ "Carica": {
+  "label": "Дынное дерево",
+  "wiki": "Дынное дерево (род)",
+  "also": [
+   "Carica",
+   "Карика",
+   "дынные деревья",
+   "карики"
+  ]
+ },
+ "Carica papaya": {
+  "label": "папайя",
+  "wiki": "Папайя",
+  "also": [
+   "Carica papaya",
+   "Дынное дерево",
+   "Папайа"
+  ]
+ },
+ "Carpinus": {
+  "label": "Граб",
+  "wiki": "Граб",
+  "common": [
+   "Граб"
+  ]
+ },
+ "Carpinus betulus": {
+  "label": "Граб обыкновенный",
+  "wiki": "Граб обыкновенный",
+  "common": [
+   "Граб обыкновенный"
+  ],
+  "also": [
+   "Граб европейский",
+   "Граб кавказский"
+  ]
+ },
+ "Carpinus caroliniana": {
+  "label": "Граб каролинский",
+  "wiki": "Граб каролинский",
+  "also": [
+   "Carpinus caroliniana"
+  ]
+ },
+ "Carya": {
+  "label": "Кария",
+  "wiki": "Гикори",
+  "common": [
+   "Гикори"
+  ],
+  "also": [
+   "Гикори"
+  ]
+ },
+ "Carya cordiformis": {
+  "label": "Кария сердцевидная",
+  "wiki": "Кария сердцевидная",
+  "also": [
+   "Carya cordiformis",
+   "Гикори горький"
+  ]
+ },
+ "Carya illinoinensis": {
+  "label": "Пекан обыкновенный",
+  "wiki": "Пекан обыкновенный",
+  "also": [
+   "Carya illinoensis",
+   "Carya illinoinensis",
+   "Гикори пекан",
+   "Кария иллинойская",
+   "Кария иллинойсская",
+   "Кария пекан"
+  ]
+ },
+ "Carya ovata": {
+  "label": "Кария яйцевидная",
+  "wiki": "Кария яйцевидная",
+  "also": [
+   "Carya ovata",
+   "Гикори лохматый"
+  ]
+ },
+ "Cassia": {
+  "label": "Кассия",
+  "wiki": "Кассия (растение)",
+  "also": [
+   "Cassia"
+  ]
+ },
+ "Cassia fistula": {
+  "label": "Кассия трубчатая",
+  "wiki": "Кассия трубчатая",
+  "also": [
+   "Cassia fistula"
+  ]
+ },
+ "Cassia javanica": {
+  "label": "Cassia javanica"
+ },
+ "Castanea": {
+  "label": "каштан",
+  "wiki": "Каштан",
+  "common": [
+   "Каштан"
+  ],
+  "also": [
+   "Chestnut"
+  ]
+ },
+ "Castanea dentata": {
+  "label": "каштан американский",
+  "wiki": "Каштан американский",
+  "also": [
+   "Castanea dentata",
+   "Каштан зубчатый"
+  ]
+ },
+ "Castanea sativa": {
+  "label": "каштан посевной",
+  "wiki": "Каштан посевной",
+  "also": [
+   "Каштан благородный",
+   "Каштан европейский",
+   "Каштан съедобный"
+  ]
+ },
+ "Casuarina": {
+  "label": "Казуарина",
+  "wiki": "Казуарина",
+  "also": [
+   "Casuarina",
+   "Казуарины"
+  ]
+ },
+ "Casuarina cunninghamiana": {
+  "label": "Casuarina cunninghamiana"
+ },
+ "Casuarina equisetifolia": {
+  "label": "Казуарина хвощевидная",
+  "wiki": "Казуарина хвощевидная",
+  "also": [
+   "Casuarina equisetifolia",
+   "Казуарина хвощелистная"
+  ]
+ },
+ "Casuarina glauca": {
+  "label": "Casuarina glauca"
+ },
+ "Catalpa": {
+  "label": "Катальпа",
+  "wiki": "Катальпа",
+  "also": [
+   "Catalpa"
+  ]
+ },
+ "Catalpa bignonioides": {
+  "label": "Катальпа бигнониевидная",
+  "wiki": "Катальпа бигнониевидная"
+ },
+ "Catalpa bungei": {
+  "label": "Catalpa bungei",
+  "wiki": "Катальпа Бунге"
+ },
+ "Catalpa speciosa": {
+  "label": "Catalpa speciosa",
+  "wiki": "Катальпа прекрасная"
+ },
+ "Cecropia": {
+  "label": "Цекропия",
+  "wiki": "Цекропия",
+  "also": [
+   "Cecropia"
+  ]
+ },
+ "Cecropia peltata": {
+  "label": "Цекропия щитовидная",
+  "wiki": "Цекропия щитовидная"
+ },
+ "Cedrela": {
+  "label": "Цедрела",
+  "wiki": "Цедрела",
+  "also": [
+   "Cedrela"
+  ]
+ },
+ "Cedrus": {
+  "label": "Кедр",
+  "wiki": "Кедр",
+  "common": [
+   "Кедр"
+  ],
+  "also": [
+   "Cedrus",
+   "Кедры"
+  ]
+ },
+ "Cedrus atlantica": {
+  "label": "кедр атласский",
+  "wiki": "Кедр атласский",
+  "also": [
+   "Cedrus libani var. atlantica",
+   "атласский кедр"
+  ]
+ },
+ "Cedrus deodara": {
+  "label": "Кедр гималайский",
+  "wiki": "Кедр гималайский",
+  "also": [
+   "Cedrus deodara",
+   "Гималайский кедр"
+  ]
+ },
+ "Cedrus libani": {
+  "label": "Кедр ливанский",
+  "wiki": "Кедр ливанский",
+  "also": [
+   "Cedrus libani",
+   "Ливанский кедр"
+  ]
+ },
+ "Ceiba": {
+  "label": "Сейба",
+  "wiki": "Сейба",
+  "also": [
+   "Ceiba"
+  ]
+ },
+ "Ceiba pentandra": {
+  "label": "Хлопковое дерево",
+  "wiki": "Сейба пятитычинковая",
+  "also": [
+   "Ceiba pentandra",
+   "Капок"
+  ]
+ },
+ "Ceiba speciosa": {
+  "label": "Сейба великолепная",
+  "wiki": "Сейба великолепная"
+ },
+ "Celtis": {
+  "label": "каркас (дерево)",
+  "wiki": "Каркас (дерево)",
+  "also": [
+   "каркас",
+   "селтис"
+  ]
+ },
+ "Celtis australis": {
+  "label": "Каркас южный",
+  "wiki": "Каркас южный"
+ },
+ "Celtis laevigata": {
+  "label": "Celtis laevigata"
+ },
+ "Celtis occidentalis": {
+  "label": "Каркас западный",
+  "wiki": "Каркас западный",
+  "also": [
+   "Celtis occidentalis"
+  ]
+ },
+ "Celtis sinensis": {
+  "label": "Каркас китайский",
+  "wiki": "Каркас китайский",
+  "also": [
+   "Celtis sinensis"
+  ]
+ },
+ "Cephalotaxus": {
+  "label": "Cephalotaxus"
+ },
+ "Cephalotaxus harringtonia": {
+  "label": "Головчатый тис Гаррингтона",
+  "also": [
+   "Cephalotaxus harringtonia"
+  ]
+ },
+ "Ceratonia": {
+  "label": "Цератония",
+  "wiki": "Цератония",
+  "also": [
+   "Рожковое дерево"
+  ]
+ },
+ "Ceratonia siliqua": {
+  "label": "рожковое дерево",
+  "wiki": "Рожковое дерево",
+  "common": [
+   "кэроб",
+   "рожковое дерево",
+   "цареградские рожки"
+  ],
+  "also": [
+   "кэроб",
+   "цареградские стручки",
+   "цератония стручковая"
+  ]
+ },
+ "Cercidiphyllum": {
+  "label": "Багрянник",
+  "wiki": "Церцидифиллюм",
+  "also": [
+   "Cercidiphyllaceae",
+   "Cercidiphyllum",
+   "Церцидифилловые",
+   "Церцидифиллум"
+  ]
+ },
+ "Cercidiphyllum japonicum": {
+  "label": "Багрянник японский",
+  "wiki": "Багрянник японский",
+  "also": [
+   "Круглолистник"
+  ]
+ },
+ "Cercis": {
+  "label": "Церцис",
+  "wiki": "Багрянник",
+  "also": [
+   "Cercis",
+   "Багряник"
+  ]
+ },
+ "Cercis canadensis": {
+  "label": "Церцис канадский",
+  "wiki": "Багрянник канадский",
+  "also": [
+   "Cercis canadensis"
+  ]
+ },
+ "Cercis siliquastrum": {
+  "label": "багрянник европейский",
+  "wiki": "Багрянник европейский",
+  "also": [
+   "Cercis siliquastrum",
+   "Иудино дерево",
+   "церцис европейский"
+  ]
+ },
+ "Chamaecyparis": {
+  "label": "Кипарисовик",
+  "wiki": "Кипарисовик",
+  "common": [
+   "Кипарисовик"
+  ],
+  "also": [
+   "Chamaecyparis",
+   "Хамеципарис"
+  ]
+ },
+ "Chamaecyparis lawsoniana": {
+  "label": "кипарисовик Лавсона",
+  "wiki": "Кипарисовик Лоусона",
+  "also": [
+   "Chamaecyparis lawsoniana"
+  ]
+ },
+ "Chamaecyparis nootkatensis": {
+  "label": "Chamaecyparis nootkatensis"
+ },
+ "Chamaecyparis obtusa": {
+  "label": "Кипарисовик туполистный",
+  "wiki": "Кипарисовик туполистный"
+ },
+ "Chamaecyparis pisifera": {
+  "label": "Кипарисовик горохоплодный",
+  "wiki": "Кипарисовик горохоплодный"
+ },
+ "Chamaerops": {
+  "label": "Chamaerops"
+ },
+ "Chamaerops humilis": {
+  "label": "Хамеропс",
+  "wiki": "Хамеропс",
+  "also": [
+   "Хамеропс приземистый"
+  ]
+ },
+ "Chionanthus": {
+  "label": "Снежноцвет",
+  "wiki": "Снежноцвет",
+  "also": [
+   "Chionanthus",
+   "Linociera",
+   "Линосьера",
+   "Снеговец",
+   "Хионантус"
+  ]
+ },
+ "Chionanthus retusus": {
+  "label": "Chionanthus retusus"
+ },
+ "Chrysophyllum": {
+  "label": "Chrysophyllum",
+  "wiki": "Хризофиллум"
+ },
+ "Chrysophyllum viridifolium": {
+  "label": "Chrysophyllum viridifolium",
+  "wiki": "Chrysophyllum viridifolium",
+  "also": [
+   "Крисофиллам виридифолиам"
+  ]
+ },
+ "Cinnamomum": {
+  "label": "коричник",
+  "wiki": "Коричник",
+  "also": [
+   "Cinnamomum",
+   "коричные деревья",
+   "коричный лавр"
+  ]
+ },
+ "Cinnamomum camphora": {
+  "label": "Камфорное дерево",
+  "wiki": "Коричник камфорный",
+  "common": [
+   "Камфорное дерево",
+   "камфорный лавр"
+  ],
+  "also": [
+   "Cinnamomum camphora",
+   "Камфорный лавр",
+   "Коричник камфорный",
+   "Лавр камфорный"
+  ]
+ },
+ "Citrus": {
+  "label": "цитрус",
+  "wiki": "Цитрус",
+  "also": [
+   "Citroideae",
+   "Citrus",
+   "цитрусовые культуры"
+  ]
+ },
+ "Citrus × aurantium": {
+  "label": "Померанец",
+  "wiki": "Померанец",
+  "also": [
+   "Citrus aurantium",
+   "Померанцевое дерево"
+  ]
+ },
+ "Citrus × limon": {
+  "label": "лимон",
+  "wiki": "Лимон",
+  "also": [
+   "Citrus limon",
+   "лимон (вид)",
+   "лимон (растение)",
+   "лимонное дерево"
+  ]
+ },
+ "Citrus × sinensis": {
+  "label": "апельсин",
+  "wiki": "Апельсин",
+  "also": [
+   "Citrus sinensis"
+  ]
+ },
+ "Cladrastis": {
+  "label": "Cladrastis",
+  "wiki": "Кладрастис"
+ },
+ "Cladrastis kentukea": {
+  "label": "Cladrastis kentukea",
+  "wiki": "Кладрастис кентуккийский"
+ },
+ "Coccoloba": {
+  "label": "Кокколоба",
+  "wiki": "Кокколоба",
+  "also": [
+   "Coccoloba"
+  ]
+ },
+ "Coccoloba uvifera": {
+  "label": "Кокколоба ягодоносная",
+  "wiki": "Кокколоба ягодоносная",
+  "also": [
+   "Coccoloba uvifera",
+   "Морской виноград"
+  ]
+ },
+ "Cocos": {
+  "label": "кокос",
+  "also": [
+   "Cocos"
+  ]
+ },
+ "Cocos nucifera": {
+  "label": "кокосовая пальма",
+  "wiki": "Кокосовая пальма",
+  "common": [
+   "Кокосовая пальма"
+  ],
+  "also": [
+   "кокос"
+  ]
+ },
+ "Coffea": {
+  "label": "кофе",
+  "wiki": "Кофе (род)",
+  "common": [
+   "Кофейное дерево"
+  ],
+  "also": [
+   "Coffea",
+   "Кофейное дерево"
+  ]
+ },
+ "Coprosma": {
+  "label": "Копросма",
+  "wiki": "Копросма",
+  "also": [
+   "Coprosma"
+  ]
+ },
+ "Coprosma repens": {
+  "label": "Coprosma repens"
+ },
+ "Cordia": {
+  "label": "кордия",
+  "wiki": "Кордия",
+  "also": [
+   "Cordia"
+  ]
+ },
+ "Cordia sebestena": {
+  "label": "Cordia sebestena"
+ },
+ "Cordyline": {
+  "label": "кордилина",
+  "wiki": "Кордилина",
+  "also": [
+   "Cordyline"
+  ]
+ },
+ "Cordyline australis": {
+  "label": "Кордилина южная",
+  "wiki": "Кордилина южная",
+  "also": [
+   "Cordyline australis",
+   "Южная кордилина"
+  ]
+ },
+ "Cornus": {
+  "label": "Кизил",
+  "wiki": "Кизил",
+  "common": [
+   "Кизил"
+  ],
+  "also": [
+   "Cornus",
+   "дёрен",
+   "свидина"
+  ]
+ },
+ "Cornus florida": {
+  "label": "Cornus florida",
+  "wiki": "Кизил цветущий"
+ },
+ "Cornus kousa": {
+  "label": "Cornus kousa",
+  "wiki": "Кизил японский"
+ },
+ "Cornus mas": {
+  "label": "Кизил обыкновенный",
+  "wiki": "Кизил обыкновенный",
+  "common": [
+   "Дёрен мужской",
+   "Кизил мужской",
+   "Кизил обыкновенный"
+  ],
+  "also": [
+   "Cornus mas",
+   "Дёрен мужской",
+   "Кизил мужской",
+   "дёрен"
+  ]
+ },
+ "Cornus sanguinea": {
+  "label": "кизил кроваво-красный",
+  "wiki": "Кизил кроваво-красный",
+  "also": [
+   "Cornus sanguinea",
+   "дёрен кроваво-красный",
+   "свиди́на кроваво-красная"
+  ]
+ },
+ "Corylus": {
+  "label": "лещина",
+  "wiki": "Лещина",
+  "also": [
+   "Corylus",
+   "лесной орех",
+   "орешник"
+  ]
+ },
+ "Corylus avellana": {
+  "label": "Лещина обыкновенная",
+  "wiki": "Лещина обыкновенная",
+  "common": [
+   "Лещина обыкновенная"
+  ],
+  "also": [
+   "Corylus avellana"
+  ]
+ },
+ "Corylus colurna": {
+  "label": "лещина древовидная",
+  "wiki": "Лещина древовидная",
+  "also": [
+   "Corylus colurna",
+   "Лещина грузинская",
+   "Лещина медвежья",
+   "Медвежий орех",
+   "Орешник древовидный",
+   "Орешник медвежий",
+   "Турецкий орех",
+   "орех медвежий"
+  ]
+ },
+ "Corylus maxima": {
+  "label": "Лещина крупная",
+  "wiki": "Лещина крупная",
+  "also": [
+   "Corylus maxima",
+   "ломбардский орех",
+   "фундук"
+  ]
+ },
+ "Corymbia": {
+  "label": "Corymbia"
+ },
+ "Corymbia citriodora": {
+  "label": "Corymbia citriodora",
+  "wiki": "Эвкалипт лимонный"
+ },
+ "Corymbia eximia": {
+  "label": "Corymbia eximia"
+ },
+ "Corymbia ficifolia": {
+  "label": "Corymbia ficifolia"
+ },
+ "Corymbia maculata": {
+  "label": "Corymbia maculata"
+ },
+ "Cotinus": {
+  "label": "Скумпия",
+  "wiki": "Скумпия",
+  "also": [
+   "Cotinus"
+  ]
+ },
+ "Cotinus coggygria": {
+  "label": "Скумпия кожевенная",
+  "wiki": "Скумпия кожевенная",
+  "also": [
+   "Скумпия обыкновенная"
+  ]
+ },
+ "Cotoneaster": {
+  "label": "кизильник",
+  "wiki": "Кизильник"
+ },
+ "Crataegus": {
+  "label": "боярышник",
+  "wiki": "Боярышник",
+  "common": [
+   "Боярышник"
+  ]
+ },
+ "Crataegus × media": {
+  "label": "Crataegus × media",
+  "wiki": "Crataegus ×media"
+ },
+ "Crataegus crus-galli": {
+  "label": "Боярышник петушья шпора",
+  "wiki": "Боярышник петушья шпора"
+ },
+ "Crataegus douglasii": {
+  "label": "Боярышник Дугласа",
+  "wiki": "Боярышник Дугласа"
+ },
+ "Crataegus laevigata": {
+  "label": "Боярышник обыкновенный",
+  "wiki": "Боярышник обыкновенный",
+  "common": [
+   "Боярышник обыкновенный"
+  ],
+  "also": [
+   "Crataegus laevigata",
+   "Crataegus oxyacantha",
+   "Crataegus oxycantha",
+   "Боярышник сглаженный"
+  ]
+ },
+ "Crataegus monogyna": {
+  "label": "Боярышник однопестичный",
+  "wiki": "Боярышник однопестичный",
+  "also": [
+   "Crataegus monogyna"
+  ]
+ },
+ "Crataegus pedicellata": {
+  "label": "Crataegus pedicellata"
+ },
+ "Crataegus persimilis": {
+  "label": "Crataegus persimilis"
+ },
+ "Cryptomeria": {
+  "label": "Криптомерия"
+ },
+ "Cryptomeria japonica": {
+  "label": "Криптомерия японская",
+  "wiki": "Криптомерия",
+  "also": [
+   "Cryptomeria japonica",
+   "Cupressus japonica",
+   "Кипарис японский",
+   "Криптомерия",
+   "Суги"
+  ]
+ },
+ "Cunninghamia": {
+  "label": "Cunninghamia",
+  "wiki": "Куннингамия"
+ },
+ "Cupressus": {
+  "label": "Кипарис",
+  "wiki": "Кипарис",
+  "also": [
+   "Cupressus",
+   "Кипарисы"
+  ]
+ },
+ "Cupressus arizonica": {
+  "label": "Кипарис аризонский",
+  "wiki": "Кипарис аризонский",
+  "also": [
+   "Cupressus arizonica"
+  ]
+ },
+ "Cupressus lusitanica": {
+  "label": "Кипарис мексиканский",
+  "wiki": "Кипарис мексиканский"
+ },
+ "Cupressus macrocarpa": {
+  "label": "Кипарис крупноплодный",
+  "wiki": "Кипарис крупноплодный",
+  "also": [
+   "Cupressus macrocarpa"
+  ]
+ },
+ "Cupressus sempervirens": {
+  "label": "Кипарис вечнозелёный",
+  "wiki": "Кипарис вечнозелёный",
+  "also": [
+   "Cupressus sempervirens"
+  ]
+ },
+ "Cycas": {
+  "label": "саговник",
+  "wiki": "Саговник",
+  "also": [
+   "Cycas",
+   "саговая пальма",
+   "цикас"
+  ]
+ },
+ "Cycas revoluta": {
+  "label": "Саговник поникающий",
+  "wiki": "Саговник поникающий",
+  "also": [
+   "Cycas revoluta",
+   "саговая пальма",
+   "цикас поникающий"
+  ]
+ },
+ "Cydonia": {
+  "label": "Айва",
+  "common": [
+   "Айва"
+  ],
+  "also": [
+   "Cydonia",
+   "Цидония"
+  ]
+ },
+ "Cydonia oblonga": {
+  "label": "Айва продолговатая",
+  "wiki": "Айва",
+  "also": [
+   "Cydonia oblonga",
+   "Айва",
+   "Айва обыкновенная",
+   "Цидония"
+  ]
+ },
+ "Davidia": {
+  "label": "давидия",
+  "also": [
+   "Davidia"
+  ]
+ },
+ "Davidia involucrata": {
+  "label": "Давидия",
+  "wiki": "Давидия",
+  "also": [
+   "Davidia involucrata",
+   "Давидия обёрточная",
+   "Давидия покрывальная"
+  ]
+ },
+ "Delonix": {
+  "label": "Делоникс",
+  "wiki": "Делоникс",
+  "also": [
+   "Delonix"
+  ]
+ },
+ "Delonix regia": {
+  "label": "Делоникс королевский",
+  "wiki": "Делоникс королевский",
+  "also": [
+   "Delonix regia",
+   "Пойнциана королевская",
+   "огненное дерево"
+  ]
+ },
+ "Diospyros": {
+  "label": "хурма",
+  "wiki": "Хурма",
+  "also": [
+   "Diospyros",
+   "Ebenus",
+   "диоспирос",
+   "эбенус"
+  ]
+ },
+ "Diospyros kaki": {
+  "label": "хурма восточная",
+  "wiki": "Хурма восточная",
+  "also": [
+   "Diospyros chinensis",
+   "каки",
+   "хурма китайская",
+   "хурма японская"
+  ]
+ },
+ "Diospyros lotus": {
+  "label": "хурма кавказская",
+  "wiki": "Хурма кавказская",
+  "also": [
+   "Diospyros lotus"
+  ]
+ },
+ "Diospyros virginiana": {
+  "label": "Хурма виргинская",
+  "wiki": "Хурма виргинская",
+  "common": [
+   "Хурма вирджинская"
+  ],
+  "also": [
+   "Diospyros mosieri",
+   "Diospyros virginiana"
+  ]
+ },
+ "Dipterocarpus": {
+  "label": "Диптерокарпус",
+  "wiki": "Диптерокарпус",
+  "also": [
+   "Двукрылоплодник"
+  ]
+ },
+ "Dipterocarpus alatus": {
+  "label": "двукрылоплодник крылатый",
+  "wiki": "Диптерокарпус крылатый"
+ },
+ "Dracaena": {
+  "label": "Драцена",
+  "wiki": "Драцена",
+  "common": [
+   "Драцена"
+  ],
+  "also": [
+   "Dracaena",
+   "Драконка",
+   "драконки",
+   "драцены"
+  ]
+ },
+ "Dracaena draco": {
+  "label": "Драконово дерево",
+  "wiki": "Драконово дерево",
+  "also": [
+   "Dracaena draco",
+   "Драконник",
+   "Драцена драконовая"
+  ]
+ },
+ "Drimys": {
+  "label": "Drimys"
+ },
+ "Drimys winteri": {
+  "label": "Дримис Винтера",
+  "wiki": "Дримис Винтера"
+ },
+ "Durio": {
+  "label": "Дуриан",
+  "wiki": "Дуриан"
+ },
+ "Durio zibethinus": {
+  "label": "Дуриан цибетиновый",
+  "wiki": "Дуриан цибетиновый",
+  "also": [
+   "Durio zibethinus",
+   "Дурьян"
+  ]
+ },
+ "Dypsis": {
+  "label": "Дипсис",
+  "wiki": "Дипсис",
+  "also": [
+   "Dypsis"
+  ]
+ },
+ "Dypsis lutescens": {
+  "label": "Дипсис желтоватый",
+  "wiki": "Дипсис желтоватый",
+  "also": [
+   "Chrysalidocarpus lutescens",
+   "Dypsis lutescens",
+   "Хризалидокарпус желтоватый",
+   "пальма арека"
+  ]
+ },
+ "Elaeagnus": {
+  "label": "Лох",
+  "wiki": "Лох (растение)",
+  "common": [
+   "Лох"
+  ],
+  "also": [
+   "Eleagnus",
+   "Джигида",
+   "Пшат"
+  ]
+ },
+ "Elaeagnus angustifolia": {
+  "label": "лох узколистный",
+  "wiki": "Лох узколистный",
+  "common": [
+   "Лох узколистный"
+  ],
+  "also": [
+   "Лох восточный",
+   "Маслён",
+   "дикая маслина"
+  ]
+ },
+ "Elaeis": {
+  "label": "Масличная пальма (род)",
+  "wiki": "Масличная пальма (род)"
+ },
+ "Elaeis guineensis": {
+  "label": "Масличная пальма",
+  "wiki": "Масличная пальма"
+ },
+ "Elaeocarpus": {
+  "label": "Элеокарпус",
+  "wiki": "Элеокарпус",
+  "common": [
+   "Элеокарпус"
+  ],
+  "also": [
+   "Elaeocarpus"
+  ]
+ },
+ "Elaeocarpus sylvestris": {
+  "label": "Elaeocarpus sylvestris"
+ },
+ "Embothrium": {
+  "label": "Embothrium"
+ },
+ "Embothrium coccineum": {
+  "label": "Embothrium coccineum"
+ },
+ "Eriobotrya": {
+  "label": "эриоботрия",
+  "wiki": "Эриоботрия",
+  "also": [
+   "Eriobotrya",
+   "мушмула японская",
+   "японская мушмула"
+  ]
+ },
+ "Eriobotrya japonica": {
+  "label": "мушмула японская обыкновенная",
+  "wiki": "Мушмула японская",
+  "also": [
+   "Eriobotrya japonica",
+   "локва",
+   "мушмула",
+   "мушмула японская",
+   "шесек",
+   "эриоботрия японская",
+   "японская мушмула обыкновенная"
+  ]
+ },
+ "Erythrina": {
+  "label": "Эритрина",
+  "wiki": "Эритрина",
+  "also": [
+   "Erythrina"
+  ]
+ },
+ "Erythrina crista-galli": {
+  "label": "Эритрина петушиный гребень",
+  "wiki": "Эритрина петушиный гребень",
+  "also": [
+   "Erythrina crista-galli"
+  ]
+ },
+ "Eucalyptus": {
+  "label": "Эвкалипт",
+  "wiki": "Эвкалипт",
+  "also": [
+   "Eucalyptus",
+   "Eucalyptus hybrid",
+   "Дивное дерево",
+   "Евкалипт",
+   "Камедистое дерево",
+   "Камедное дерево",
+   "Камедные деревья",
+   "Эвкалипты"
+  ]
+ },
+ "Eucalyptus astringens": {
+  "label": "Eucalyptus astringens"
+ },
+ "Eucalyptus botryoides": {
+  "label": "Eucalyptus botryoides"
+ },
+ "Eucalyptus camaldulensis": {
+  "label": "Эвкалипт камальдульский",
+  "wiki": "Эвкалипт камальдульский",
+  "also": [
+   "Eucalyptus camaldulensis",
+   "Речная красная камедь"
+  ]
+ },
+ "Eucalyptus cladocalyx": {
+  "label": "Eucalyptus cladocalyx"
+ },
+ "Eucalyptus globulus": {
+  "label": "Эвкалипт шаровидный",
+  "wiki": "Эвкалипт шаровидный",
+  "common": [
+   "Бесстыдница",
+   "Эвкалипт шариковый",
+   "Эвкалипт шаровидный"
+  ],
+  "also": [
+   "Eucalyptus globulus",
+   "Эвкалипт клейкий",
+   "Эвкалипт шариковый"
+  ]
+ },
+ "Eucalyptus gomphocephala": {
+  "label": "Eucalyptus gomphocephala"
+ },
+ "Eucalyptus gunnii": {
+  "label": "Эвкалипт Ганна",
+  "wiki": "Эвкалипт Ганна",
+  "also": [
+   "Eucalyptus gunnii"
+  ]
+ },
+ "Eucalyptus leucoxylon": {
+  "label": "Эвкалипт белодревесный",
+  "wiki": "Эвкалипт белодревесный",
+  "also": [
+   "Eucalyptus leucoxylon"
+  ]
+ },
+ "Eucalyptus macrandra": {
+  "label": "Eucalyptus macrandra"
+ },
+ "Eucalyptus mannifera": {
+  "label": "Эвкалипт манноносный",
+  "wiki": "Эвкалипт манноносный",
+  "also": [
+   "Eucalyptus mannifera"
+  ]
+ },
+ "Eucalyptus melliodora": {
+  "label": "Эвкалипт мёдопахнущий",
+  "wiki": "Эвкалипт мёдопахнущий"
+ },
+ "Eucalyptus microcarpa": {
+  "label": "Eucalyptus microcarpa"
+ },
+ "Eucalyptus occidentalis": {
+  "label": "Eucalyptus occidentalis"
+ },
+ "Eucalyptus polyanthemos": {
+  "label": "Эвкалипт обильноцветковый",
+  "wiki": "Эвкалипт обильноцветковый",
+  "also": [
+   "Eucalyptus polyanthemos"
+  ]
+ },
+ "Eucalyptus scoparia": {
+  "label": "Эвкалипт мётловидный",
+  "wiki": "Эвкалипт мётловидный",
+  "also": [
+   "Eucalyptus scoparia",
+   "Эвкалипт метловидный"
+  ]
+ },
+ "Eucalyptus sideroxylon": {
+  "label": "Эвкалипт железнодревесный",
+  "wiki": "Эвкалипт железнодревесный",
+  "also": [
+   "Eucalyptus sideroxylon"
+  ]
+ },
+ "Eucalyptus spathulata": {
+  "label": "Eucalyptus spathulata"
+ },
+ "Eucalyptus viminalis": {
+  "label": "Эвкалипт прутовидный",
+  "wiki": "Эвкалипт прутовидный"
+ },
+ "Eucommia": {
+  "label": "Eucommia"
+ },
+ "Eucommia ulmoides": {
+  "label": "Эвкоммия",
+  "wiki": "Эвкоммия",
+  "also": [
+   "Eucommia ulmoides",
+   "Eucommiaceae",
+   "Эвкоммиевые",
+   "Эвкоммия вязолистная",
+   "Эвкоммия ильмовидная",
+   "Эйкомия",
+   "Эйкоммия",
+   "Эукоммиевые"
+  ]
+ },
+ "Euonymus": {
+  "label": "бересклет",
+  "wiki": "Бересклет",
+  "common": [
+   "Бересклет"
+  ],
+  "also": [
+   "Euonimus",
+   "Euonymus"
+  ]
+ },
+ "Euonymus alatus": {
+  "label": "бересклет крылатый",
+  "wiki": "Бересклет крылатый",
+  "also": [
+   "Celastrus alatus",
+   "Celastrus striatus",
+   "Euonymus alata",
+   "Euonymus alatus",
+   "Euonymus arakianus",
+   "Euonymus ellipticus",
+   "Euonymus kawachianus",
+   "Euonymus loeseneri",
+   "Euonymus rotundatus",
+   "Euonymus sacrosanctus",
+   "Euonymus striatus",
+   "Euonymus subtriflorus",
+   "Euonymus thunbergianus",
+   "Melanocarya alata"
+  ]
+ },
+ "Euonymus europaeus": {
+  "label": "Бересклет европейский",
+  "wiki": "Бересклет европейский",
+  "also": [
+   "Euonymus europaea",
+   "Euonymus europaeus",
+   "Бруслина"
+  ]
+ },
+ "Fagus": {
+  "label": "бук",
+  "wiki": "Бук",
+  "also": [
+   "Fagus"
+  ]
+ },
+ "Fagus grandifolia": {
+  "label": "Бук крупнолистный",
+  "wiki": "Бук крупнолистный",
+  "also": [
+   "Fagus grandifolia"
+  ]
+ },
+ "Fagus sylvatica": {
+  "label": "бук европейский",
+  "wiki": "Бук европейский",
+  "also": [
+   "бук лесной",
+   "европейский бук",
+   "лесной бук"
+  ]
+ },
+ "Ficus": {
+  "label": "фикус",
+  "wiki": "Фикус",
+  "also": [
+   "Ficus",
+   "фикусы"
+  ]
+ },
+ "Ficus benghalensis": {
+  "label": "Фикус бенгальский",
+  "wiki": "Фикус бенгальский",
+  "also": [
+   "Ficus benghalensis",
+   "Баньян",
+   "Индийская смоковница",
+   "Ньягродха"
+  ]
+ },
+ "Ficus benjamina": {
+  "label": "Фикус Бенджамина",
+  "wiki": "Фикус бенджамина",
+  "also": [
+   "Ficus benjamina"
+  ]
+ },
+ "Ficus carica": {
+  "label": "инжир",
+  "wiki": "Инжир",
+  "also": [
+   "Ficus carica",
+   "Викус колхидский",
+   "Винная ягода",
+   "Дерево винноягодное",
+   "Дерево десносмоковное",
+   "Инжир колхидский",
+   "Инжир обыкновенный",
+   "Смирнская ягода",
+   "Смоква",
+   "Смоковница",
+   "Смоковница гирканская",
+   "Фига",
+   "Фиги",
+   "Фиговое дерево",
+   "Фиговые деревья",
+   "Фикус гирканский",
+   "Фикус карийский",
+   "Фикус карика"
+  ]
+ },
+ "Ficus elastica": {
+  "label": "фикус каучуконосный",
+  "wiki": "Фикус каучуконосный",
+  "also": [
+   "Ficus elastica",
+   "резиновое дерево",
+   "фикус эластичный"
+  ]
+ },
+ "Ficus macrophylla": {
+  "label": "Ficus macrophylla",
+  "wiki": "Фикус крупнолистный"
+ },
+ "Ficus microcarpa": {
+  "label": "Ficus microcarpa",
+  "wiki": "Фикус мелкоплодный"
+ },
+ "Ficus religiosa": {
+  "label": "фикус священный",
+  "wiki": "Фикус священный",
+  "also": [
+   "Ficus religiosa",
+   "дерево бодхи",
+   "фикус религиозный"
+  ]
+ },
+ "Filicium": {
+  "label": "Filicium"
+ },
+ "Filicium decipiens": {
+  "label": "Filicium decipiens"
+ },
+ "Firmiana": {
+  "label": "фирмиана",
+  "wiki": "Фирмиана",
+  "also": [
+   "Firmiana"
+  ]
+ },
+ "Firmiana simplex": {
+  "label": "Фирмиана простая",
+  "wiki": "Фирмиана простая"
+ },
+ "Fraxinus": {
+  "label": "ясень",
+  "wiki": "Ясень",
+  "common": [
+   "Ясень"
+  ]
+ },
+ "Fraxinus americana": {
+  "label": "Ясень американский",
+  "wiki": "Ясень американский",
+  "also": [
+   "Fraxinus biltmoreana"
+  ]
+ },
+ "Fraxinus angustifolia": {
+  "label": "Fraxinus angustifolia",
+  "wiki": "Ясень узколистный"
+ },
+ "Fraxinus chinensis": {
+  "label": "Ясень китайский",
+  "wiki": "Ясень китайский",
+  "also": [
+   "Fraxinus chinensis"
+  ]
+ },
+ "Fraxinus excelsior": {
+  "label": "ясень обыкновенный",
+  "wiki": "Ясень обыкновенный",
+  "common": [
+   "Ясень обыкновенный"
+  ],
+  "also": [
+   "Fraxinus excelsior",
+   "Ясень высокий"
+  ]
+ },
+ "Fraxinus nigra": {
+  "label": "Fraxinus nigra"
+ },
+ "Fraxinus ornus": {
+  "label": "Ясень манновый",
+  "wiki": "Ясень манновый",
+  "also": [
+   "Fraxinus ornus",
+   "Ясень белый",
+   "Ясень манный"
+  ]
+ },
+ "Fraxinus pennsylvanica": {
+  "label": "Ясень пенсильванский",
+  "wiki": "Ясень пенсильванский"
+ },
+ "Fraxinus uhdei": {
+  "label": "Fraxinus uhdei"
+ },
+ "Fraxinus velutina": {
+  "label": "Fraxinus velutina"
+ },
+ "Gevuina": {
+  "label": "Gevuina"
+ },
+ "Gevuina avellana": {
+  "label": "Авелланский орех",
+  "wiki": "Авелланский орех",
+  "also": [
+   "Gevuina avellana",
+   "Гевуина",
+   "Гевуина авелланская",
+   "Чилийская лещина",
+   "Чилийский лесной орех"
+  ]
+ },
+ "Ginkgo": {
+  "label": "гинкго",
+  "wiki": "Гинкго",
+  "common": [
+   "Гинкго"
+  ],
+  "also": [
+   "Ginkgo"
+  ]
+ },
+ "Ginkgo biloba": {
+  "label": "гинкго двулопастный",
+  "wiki": "Гинкго двулопастной",
+  "also": [
+   "EGb 761",
+   "Ginkgo biloba",
+   "гингко",
+   "гинкго (растения)",
+   "гинкго билоба",
+   "гинко",
+   "гинко билоба"
+  ]
+ },
+ "Gleditsia": {
+  "label": "Гледичия",
+  "wiki": "Гледичия",
+  "also": [
+   "Gleditsia"
+  ]
+ },
+ "Gleditsia triacanthos": {
+  "label": "Гледичия трёхколючковая",
+  "wiki": "Гледичия трёхколючковая",
+  "also": [
+   "Гледичия трехколючковая"
+  ]
+ },
+ "Grevillea": {
+  "label": "Гревиллея",
+  "wiki": "Гревиллея",
+  "also": [
+   "Grevillea"
+  ]
+ },
+ "Grevillea robusta": {
+  "label": "Гревиллея крупная",
+  "wiki": "Гревиллея крупная",
+  "also": [
+   "Grevillea robusta"
+  ]
+ },
+ "Gymnocladus": {
+  "label": "Гимнокладус",
+  "wiki": "Гимнокладус",
+  "also": [
+   "Бундук"
+  ]
+ },
+ "Gymnocladus dioicus": {
+  "label": "Гимнокладус двудомный",
+  "wiki": "Гимнокладус двудомный"
+ },
+ "Hakea": {
+  "label": "хакея",
+  "wiki": "Хакея",
+  "also": [
+   "Hakea"
+  ]
+ },
+ "Hakea laurina": {
+  "label": "Hakea laurina",
+  "wiki": "Хакея лавровая"
+ },
+ "Hamamelis": {
+  "label": "гамамелис",
+  "wiki": "Гамамелис"
+ },
+ "Hamamelis × intermedia": {
+  "label": "Hamamelis ×intermedia",
+  "also": [
+   "Hamamelis intermedia",
+   "Hamamelis x intermedia"
+  ]
+ },
+ "Hamamelis virginiana": {
+  "label": "Гамамелис вирджинский",
+  "wiki": "Гамамелис виргинский",
+  "also": [
+   "Hamamelis virginiana",
+   "Гамамелис виргинский"
+  ]
+ },
+ "Handroanthus": {
+  "label": "Handroanthus",
+  "wiki": "Хандроантус"
+ },
+ "Handroanthus chrysanthus": {
+  "label": "Handroanthus chrysanthus",
+  "wiki": "Хандроантус золотистоцветковый",
+  "common": [
+   "Арагвайский орех"
+  ]
+ },
+ "Handroanthus heptaphyllus": {
+  "label": "Handroanthus heptaphyllus"
+ },
+ "Handroanthus serratifolius": {
+  "label": "Handroanthus serratifolius"
+ },
+ "Hevea": {
+  "label": "Гевея",
+  "wiki": "Гевея",
+  "also": [
+   "Caoutchoua",
+   "Hevea",
+   "Micrandra",
+   "Siphonanthus",
+   "Siphonia",
+   "Гивея",
+   "Хевея"
+  ]
+ },
+ "Hevea brasiliensis": {
+  "label": "Гевея бразильская",
+  "wiki": "Гевея бразильская",
+  "common": [
+   "Гевея бразильская"
+  ],
+  "also": [
+   "Hevea brasiliensis",
+   "Siphonia brasiliensis",
+   "Бразильская гевея",
+   "Каучуковое дерево"
+  ]
+ },
+ "Hibiscus": {
+  "label": "Гибискус",
+  "wiki": "Гибискус",
+  "common": [
+   "Гибискус"
+  ],
+  "also": [
+   "Hibiscus",
+   "Африканская мальва",
+   "Букум",
+   "Розан"
+  ]
+ },
+ "Hibiscus × rosa-sinensis": {
+  "label": "Гибискус китайский",
+  "wiki": "Гибискус китайский",
+  "also": [
+   "Hibiscus rosa-sinensis",
+   "Бунгарайя",
+   "Гибискус китайская роза",
+   "Китайская роза",
+   "Китайский гибискус",
+   "Китайский розан"
+  ]
+ },
+ "Hibiscus syriacus": {
+  "label": "Гибискус сирийский",
+  "wiki": "Гибискус сирийский",
+  "also": [
+   "Hibiscus syriacus"
+  ]
+ },
+ "Hippophae": {
+  "label": "облепиха",
+  "wiki": "Облепиха"
+ },
+ "Hippophae rhamnoides": {
+  "label": "Облепиха крушиновидная",
+  "wiki": "Облепиха крушиновидная",
+  "also": [
+   "Hippóphaë rhamnoídes",
+   "Облепиха крушинная",
+   "Облепиха крушиновая",
+   "Облепиха обыкновенная",
+   "Таловый тёрн",
+   "облепиха крушиновая"
+  ]
+ },
+ "Ilex": {
+  "label": "падуб",
+  "wiki": "Падуб",
+  "common": [
+   "Падуб"
+  ],
+  "also": [
+   "Ilex",
+   "остролист"
+  ]
+ },
+ "Ilex aquifolium": {
+  "label": "Падуб остролистный",
+  "wiki": "Падуб остролистный",
+  "also": [
+   "Ilex aquifolium",
+   "Падуб обыкновенный"
+  ]
+ },
+ "Ilex paraguariensis": {
+  "label": "Падуб парагвайский",
+  "wiki": "Падуб парагвайский",
+  "common": [
+   "Падуб парагвайский"
+  ],
+  "also": [
+   "Ilex paraguariensis"
+  ]
+ },
+ "Ilex rotunda": {
+  "label": "Ilex rotunda"
+ },
+ "Jacaranda": {
+  "label": "жакаранда",
+  "wiki": "Жакаранда",
+  "also": [
+   "Jacaranda",
+   "Jacaránda",
+   "джакаранда",
+   "якаранда"
+  ]
+ },
+ "Jacaranda mimosifolia": {
+  "label": "Jacaranda mimosifolia",
+  "wiki": "Жакаранда мимозолистная"
+ },
+ "Jubaea": {
+  "label": "юбея",
+  "also": [
+   "Jubaea"
+  ]
+ },
+ "Jubaea chilensis": {
+  "label": "Юбея чилийская",
+  "wiki": "Юбея",
+  "also": [
+   "Jubaea chilensis",
+   "Jubaea spectabilis",
+   "Слоновая пальма",
+   "Юбея замечательная"
+  ]
+ },
+ "Juglans": {
+  "label": "орех",
+  "wiki": "Орех (род)"
+ },
+ "Juglans cinerea": {
+  "label": "Орех серый",
+  "wiki": "Орех серый"
+ },
+ "Juglans nigra": {
+  "label": "Орех чёрный",
+  "wiki": "Орех чёрный",
+  "also": [
+   "Орех черный",
+   "Чёрный орех"
+  ]
+ },
+ "Juglans regia": {
+  "label": "Орех грецкий",
+  "wiki": "Орех грецкий",
+  "also": [
+   "Juglans regia",
+   "Грецкий орех",
+   "Орех валахский",
+   "Орех волошский",
+   "Орех греческий",
+   "Орех царский",
+   "Персидский орех"
+  ]
+ },
+ "Juniperus": {
+  "label": "можжевельник",
+  "wiki": "Можжевельник",
+  "also": [
+   "Juniperus",
+   "Можжевельники"
+  ]
+ },
+ "Juniperus chinensis": {
+  "label": "Можжевельник китайский",
+  "wiki": "Можжевельник китайский",
+  "common": [
+   "Можжевельник китайский"
+  ],
+  "also": [
+   "Juniperus cabiancae",
+   "Juniperus cernua",
+   "Juniperus chinensis",
+   "Juniperus dimorpha",
+   "Juniperus flagelliformis",
+   "Juniperus fortunei",
+   "Juniperus jacobii",
+   "Juniperus keteleeri",
+   "Juniperus reevesiana",
+   "Juniperus sheppardii",
+   "Juniperus sinensis",
+   "Juniperus sphaerica",
+   "Juniperus sphaerica var. sheppardii",
+   "Juniperus struthiacea",
+   "Juniperus thunbergii",
+   "Juniperus virginica"
+  ]
+ },
+ "Juniperus communis": {
+  "label": "Можжевельник обыкновенный",
+  "wiki": "Можжевельник обыкновенный",
+  "also": [
+   "Juniperus albanica",
+   "Juniperus argaea",
+   "Juniperus borealis",
+   "Juniperus caucasica",
+   "Juniperus communis",
+   "Juniperus compressa",
+   "Juniperus cracovia",
+   "Juniperus dealbata",
+   "Juniperus depressa",
+   "Juniperus difformis",
+   "Juniperus echinoformis",
+   "Juniperus elliptica",
+   "Juniperus fastigiata",
+   "Juniperus hemisphaerica",
+   "Juniperus hibernica",
+   "Juniperus hispanica",
+   "Juniperus interrupta",
+   "Juniperus kanitzii",
+   "Juniperus microphylla",
+   "Juniperus niemannii",
+   "Juniperus oblongopendula",
+   "Juniperus reflexa",
+   "Juniperus saxatilis",
+   "Juniperus suecica",
+   "Juniperus taurica",
+   "Juniperus uralensis",
+   "Juniperus vulgaris",
+   "Juniperus withmanniana",
+   "Sabina dealbata",
+   "Thuiaecarpus juniperinus"
+  ]
+ },
+ "Juniperus phoenicea": {
+  "label": "Можжевельник красноплодный",
+  "wiki": "Можжевельник красноплодный"
+ },
+ "Juniperus scopulorum": {
+  "label": "Можжевельник скальный",
+  "wiki": "Можжевельник скальный"
+ },
+ "Juniperus thurifera": {
+  "label": "Можжевельник ладанный",
+  "wiki": "Можжевельник ладанный",
+  "also": [
+   "Juniperus thurifera"
+  ]
+ },
+ "Juniperus virginiana": {
+  "label": "Можжевельник вирджинский",
+  "wiki": "Можжевельник виргинский",
+  "common": [
+   "Можжевельник виргинский"
+  ],
+  "also": [
+   "Juniperus virginiana",
+   "Sabina virginiana",
+   "Можжевельник виргинский"
+  ]
+ },
+ "Karpatiosorbus devoniensis": {
+  "label": "Karpatiosorbus devoniensis"
+ },
+ "Koelreuteria": {
+  "label": "Кёльрейтерия",
+  "wiki": "Кёльрейтерия",
+  "also": [
+   "Koelreuteria"
+  ]
+ },
+ "Koelreuteria paniculata": {
+  "label": "Кёльрейтерия метельчатая",
+  "wiki": "Кёльрейтерия метельчатая",
+  "also": [
+   "Ложное мыльное дерево"
+  ]
+ },
+ "Labramia": {
+  "label": "Labramia"
+ },
+ "Labramia bojeri": {
+  "label": "Labramia bojeri"
+ },
+ "Laburnum": {
+  "label": "Лабурнум",
+  "wiki": "Бобовник",
+  "common": [
+   "Бобовник"
+  ],
+  "also": [
+   "Laburnum"
+  ]
+ },
+ "Laburnum anagyroides": {
+  "label": "Бобовник анагировидный",
+  "wiki": "Бобовник анагировидный",
+  "common": [
+   "Бобовник анагировидный"
+  ]
+ },
+ "Lagerstroemia": {
+  "label": "Лагерстрёмия",
+  "wiki": "Лагерстрёмия",
+  "also": [
+   "Lagerstroemia"
+  ]
+ },
+ "Lagerstroemia indica": {
+  "label": "Лагерстрёмия индийская",
+  "wiki": "Лагерстрёмия индийская",
+  "also": [
+   "Lagerstroemia indica",
+   "Индийская сирень",
+   "Лагерстромия индийская"
+  ]
+ },
+ "Lagerstroemia speciosa": {
+  "label": "Lagerstroemia speciosa",
+  "wiki": "Лагерстрёмия изящная"
+ },
+ "Lagunaria": {
+  "label": "Lagunaria"
+ },
+ "Lagunaria patersonia": {
+  "label": "Lagunaria patersonia",
+  "also": [
+   "Lagunaria patersonii"
+  ]
+ },
+ "Larix": {
+  "label": "Лиственница",
+  "wiki": "Лиственница",
+  "also": [
+   "Larix"
+  ]
+ },
+ "Larix decidua": {
+  "label": "лиственница европейская",
+  "wiki": "Лиственница европейская",
+  "also": [
+   "Larix decidua",
+   "Лиственица европейская",
+   "Лиственница опадающая"
+  ]
+ },
+ "Larix kaempferi": {
+  "label": "Лиственница тонкочешуйчатая",
+  "wiki": "Лиственница Кемпфера",
+  "also": [
+   "Larix kaempferi"
+  ]
+ },
+ "Larix laricina": {
+  "label": "Лиственница американская",
+  "wiki": "Лиственница американская"
+ },
+ "Larix sibirica": {
+  "label": "Лиственница сибирская",
+  "wiki": "Лиственница сибирская",
+  "also": [
+   "Larix sibirica",
+   "Лиственица сибирская",
+   "Лиственница архангельская"
+  ]
+ },
+ "Laurus": {
+  "label": "лавр",
+  "wiki": "Лавр",
+  "also": [
+   "Laurus"
+  ]
+ },
+ "Laurus nobilis": {
+  "label": "Лавр благородный",
+  "wiki": "Лавр благородный",
+  "also": [
+   "Laurus nobilis",
+   "Благородный лавр",
+   "Лавровое дерево"
+  ]
+ },
+ "Leptospermum": {
+  "label": "Тонкосемянник",
+  "wiki": "Тонкосемянник"
+ },
+ "Leptospermum laevigatum": {
+  "label": "Тонкосемянник гладкий",
+  "wiki": "Тонкосемянник гладкий",
+  "also": [
+   "Leptospermum laevigatum"
+  ]
+ },
+ "Leucaena": {
+  "label": "Леуцена",
+  "wiki": "Леуцена",
+  "also": [
+   "Leucaena"
+  ]
+ },
+ "Leucaena leucocephala": {
+  "label": "Леуцена светлоголовчатая",
+  "wiki": "Леуцена светлоголовчатая",
+  "also": [
+   "Leucaena leucocephala"
+  ]
+ },
+ "Libocedrus": {
+  "label": "Libocedrus",
+  "wiki": "Либоцедрус"
+ },
+ "Licania": {
+  "label": "Ликания",
+  "wiki": "Ликания",
+  "also": [
+   "Licania"
+  ]
+ },
+ "Licania tomentosa": {
+  "label": "Licania tomentosa"
+ },
+ "Ligustrum": {
+  "label": "Бирючина",
+  "wiki": "Бирючина",
+  "also": [
+   "Ligustrum"
+  ]
+ },
+ "Ligustrum japonicum": {
+  "label": "Бирючина японская",
+  "wiki": "Бирючина японская"
+ },
+ "Ligustrum lucidum": {
+  "label": "Ligustrum lucidum",
+  "wiki": "Бирючина блестящая"
+ },
+ "Ligustrum vulgare": {
+  "label": "Бирючина обыкновенная",
+  "wiki": "Бирючина обыкновенная"
+ },
+ "Liquidambar": {
+  "label": "Ликвидамбар",
+  "wiki": "Ликвидамбар"
+ },
+ "Liquidambar formosana": {
+  "label": "Ликвидамбар формозский",
+  "wiki": "Ликвидамбар формозский",
+  "also": [
+   "Ликвидамбар тайваньский"
+  ]
+ },
+ "Liquidambar styraciflua": {
+  "label": "Ликвидамбар смолоносный",
+  "wiki": "Ликвидамбар смолоносный",
+  "also": [
+   "Liquidambar styraciflua",
+   "Амбровое дерево",
+   "Ликвидамбр смолоносный"
+  ]
+ },
+ "Liriodendron": {
+  "label": "Лириодендрон",
+  "wiki": "Лириодендрон",
+  "common": [
+   "Лириодендрон (Тюльпанное дерево)"
+  ],
+  "also": [
+   "Liriodendron",
+   "Тюльпанное дерево"
+  ]
+ },
+ "Liriodendron tulipifera": {
+  "label": "Лириодендрон тюльпановый",
+  "wiki": "Лириодендрон тюльпановый",
+  "also": [
+   "Liriodendron tulipifera",
+   "Тюльпановое дерево"
+  ]
+ },
+ "Litchi": {
+  "label": "Litchi"
+ },
+ "Livistona": {
+  "label": "Ливистона",
+  "wiki": "Ливистона",
+  "also": [
+   "Livistona"
+  ]
+ },
+ "Livistona chinensis": {
+  "label": "Livistona chinensis",
+  "wiki": "Ливистона китайская"
+ },
+ "Lophostemon": {
+  "label": "Lophostemon"
+ },
+ "Lophostemon confertus": {
+  "label": "Lophostemon confertus"
+ },
+ "Luma": {
+  "label": "Лума",
+  "wiki": "Лума",
+  "also": [
+   "Luma",
+   "Люма"
+  ]
+ },
+ "Luma apiculata": {
+  "label": "Лума остроконечная",
+  "wiki": "Лума остроконечная",
+  "also": [
+   "Luma apiculata",
+   "Арраян",
+   "Люма остроконечная"
+  ]
+ },
+ "Lysiloma": {
+  "label": "Lysiloma"
+ },
+ "Lysiloma latisiliquum": {
+  "label": "Lysiloma latisiliquum"
+ },
+ "Maackia": {
+  "label": "Maackia",
+  "wiki": "Маакия"
+ },
+ "Maackia amurensis": {
+  "label": "Маакия амурская",
+  "wiki": "Маакия амурская",
+  "also": [
+   "Акатник амурский",
+   "Акация Маака",
+   "Кладрастис амурский"
+  ]
+ },
+ "Macadamia": {
+  "label": "Макадамия",
+  "wiki": "Макадамия",
+  "also": [
+   "Macadamia",
+   "Австралийский орех",
+   "Киндаль"
+  ]
+ },
+ "Maclura": {
+  "label": "Маклюра",
+  "wiki": "Маклюра",
+  "common": [
+   "Маклюра"
+  ],
+  "also": [
+   "Maclura"
+  ]
+ },
+ "Maclura pomifera": {
+  "label": "Маклюра оранжевая",
+  "wiki": "Маклюра оранжевая",
+  "also": [
+   "Maclura aurantiaca",
+   "Маклюра яблоконосная"
+  ]
+ },
+ "Magnolia": {
+  "label": "магнолия",
+  "wiki": "Магнолия",
+  "also": [
+   "магнолии"
+  ]
+ },
+ "Magnolia acuminata": {
+  "label": "Магнолия длиннозаострённая",
+  "wiki": "Магнолия длиннозаострённая",
+  "also": [
+   "Magnolia acuminata",
+   "Магнолия длиннозаостренная"
+  ]
+ },
+ "Magnolia denudata": {
+  "label": "Магнолия обнаженная",
+  "wiki": "Магнолия голая",
+  "also": [
+   "Magnolia denudata",
+   "Магнолия голая"
+  ]
+ },
+ "Magnolia grandiflora": {
+  "label": "Магнолия крупноцветковая",
+  "wiki": "Магнолия крупноцветковая",
+  "common": [
+   "Магнолия крупноцветковая"
+  ]
+ },
+ "Magnolia kobus": {
+  "label": "Магнолия кобус",
+  "wiki": "Магнолия кобус",
+  "also": [
+   "Магнолия кобуси"
+  ]
+ },
+ "Magnolia liliiflora": {
+  "label": "Магнолия лилиецветная",
+  "wiki": "Магнолия лилиецветная"
+ },
+ "Magnolia stellata": {
+  "label": "Магнолия звёздчатая",
+  "wiki": "Магнолия звёздчатая",
+  "also": [
+   "Magnolia stellata",
+   "Магнолия звездчатая"
+  ]
+ },
+ "Magnolia tripetala": {
+  "label": "Магнолия трёхлепестная",
+  "wiki": "Магнолия трёхлепестная",
+  "also": [
+   "Magnolia tripetala",
+   "Магнолия трехлепестная"
+  ]
+ },
+ "Magnolia virginiana": {
+  "label": "Магнолия виргинская",
+  "wiki": "Магнолия виргинская",
+  "also": [
+   "Magnolia virginiana"
+  ]
+ },
+ "Malus": {
+  "label": "яблоня",
+  "wiki": "Яблоня",
+  "common": [
+   "Яблоня"
+  ],
+  "also": [
+   "Malus",
+   "яблони"
+  ]
+ },
+ "Malus × adstringens": {
+  "label": "Malus adstringens"
+ },
+ "Malus × floribunda": {
+  "label": "Malus × floribunda"
+ },
+ "Malus × purpurea": {
+  "label": "Malus ×purpurea"
+ },
+ "Malus × zumi": {
+  "label": "Malus zumi"
+ },
+ "Malus baccata": {
+  "label": "Яблоня ягодная",
+  "wiki": "Яблоня ягодная",
+  "also": [
+   "Malus baccata"
+  ]
+ },
+ "Malus domestica": {
+  "label": "Malus domestica",
+  "wiki": "Яблоня домашняя",
+  "also": [
+   "домашняя яблоня",
+   "садовая яблоня",
+   "яблоня домашня",
+   "яблоня садовая"
+  ]
+ },
+ "Malus niedzwetzkyana": {
+  "label": "Яблоня Недзвецкого",
+  "wiki": "Яблоня Недзвецкого"
+ },
+ "Malus sargentii": {
+  "label": "Malus sargentii"
+ },
+ "Malus sieversii": {
+  "label": "Яблоня Сиверса",
+  "wiki": "Яблоня Сиверса",
+  "also": [
+   "Malus sieversii"
+  ]
+ },
+ "Malus spectabilis": {
+  "label": "Яблоня замечательная",
+  "wiki": "Яблоня замечательная",
+  "also": [
+   "Malus spectabilis"
+  ]
+ },
+ "Malus sylvestris": {
+  "label": "Яблоня лесная",
+  "wiki": "Яблоня лесная"
+ },
+ "Malus toringo": {
+  "label": "Malus toringo"
+ },
+ "Malus trilobata": {
+  "label": "Malus trilobata"
+ },
+ "Malus tschonoskii": {
+  "label": "Malus tschonoskii"
+ },
+ "Mangifera": {
+  "label": "манго",
+  "wiki": "Манго (растение)",
+  "also": [
+   "Mangifera"
+  ]
+ },
+ "Mangifera indica": {
+  "label": "мангифера индийская",
+  "wiki": "Манго индийское",
+  "also": [
+   "Mangifera indica",
+   "манго (вид)",
+   "манго (растение)",
+   "манго индийское",
+   "манговое дерево"
+  ]
+ },
+ "Maytenus": {
+  "label": "майтенус",
+  "wiki": "Майтенус"
+ },
+ "Maytenus boaria": {
+  "label": "Maytenus boaria"
+ },
+ "Melaleuca": {
+  "label": "Чайное дерево",
+  "wiki": "Чайное дерево"
+ },
+ "Melaleuca armillaris": {
+  "label": "Melaleuca armillaris"
+ },
+ "Melaleuca ericifolia": {
+  "label": "Мелалеука вересколистная"
+ },
+ "Melaleuca lanceolata": {
+  "label": "Melaleuca lanceolata"
+ },
+ "Melaleuca linariifolia": {
+  "label": "Melaleuca linariifolia"
+ },
+ "Melaleuca nesophila": {
+  "label": "Melaleuca nesophila"
+ },
+ "Melaleuca styphelioides": {
+  "label": "Мелалеука стифелиевая"
+ },
+ "Melia": {
+  "label": "Мелия",
+  "wiki": "Мелия (род)"
+ },
+ "Melia azedarach": {
+  "label": "Мелия азедарах",
+  "wiki": "Мелия ацедарах",
+  "also": [
+   "Melia azedarach"
+  ]
+ },
+ "Mespilus": {
+  "label": "Мушмула",
+  "wiki": "Мушмула",
+  "common": [
+   "Мушмула",
+   "Хучили не оф."
+  ],
+  "also": [
+   "Mespilus"
+  ]
+ },
+ "Mespilus germanica": {
+  "label": "Мушмула германская",
+  "wiki": "Мушмула германская",
+  "common": [
+   "Мушмула германская"
+  ],
+  "also": [
+   "Mespilus germanica",
+   "Мушмула обыкновенная"
+  ]
+ },
+ "Mesua": {
+  "label": "Mesua",
+  "wiki": "Мезуя"
+ },
+ "Mesua ferrea": {
+  "label": "Мезуя железная",
+  "wiki": "Мезуя железная",
+  "also": [
+   "Mesua ferrea",
+   "Меза железная",
+   "Цейлонское железное дерево"
+  ]
+ },
+ "Metasequoia glyptostroboides": {
+  "label": "Метасеквойя",
+  "wiki": "Метасеквойя",
+  "common": [
+   "Метасеквойя"
+  ],
+  "also": [
+   "Metasequoia glyptostroboides",
+   "Метасеквойя глиптостробоидная",
+   "Метасеквойя древнейшая"
+  ]
+ },
+ "Metrosideros": {
+  "label": "Метросидерос",
+  "wiki": "Метросидерос",
+  "also": [
+   "Metrosideros",
+   "Похутукава"
+  ]
+ },
+ "Metrosideros excelsa": {
+  "label": "Похутукава",
+  "wiki": "Похутукава",
+  "also": [
+   "Metrosideros excelsa",
+   "Metrosideros excelsus",
+   "Метросидерос войлочный"
+  ]
+ },
+ "Monoon": {
+  "label": "Monoon"
+ },
+ "Monoon longifolium": {
+  "label": "Monoon longifolium"
+ },
+ "Moringa": {
+  "label": "Моринга",
+  "wiki": "Моринга",
+  "also": [
+   "Moringa",
+   "Моринговые"
+  ]
+ },
+ "Moringa oleifera": {
+  "label": "Моринга масличная",
+  "wiki": "Моринга масличная",
+  "also": [
+   "Moringa oleifera"
+  ]
+ },
+ "Morus": {
+  "label": "шелковица",
+  "wiki": "Шелковица",
+  "also": [
+   "Morus",
+   "Тутовник",
+   "Тутовое дерево",
+   "Тютина"
+  ]
+ },
+ "Morus alba": {
+  "label": "шелковица белая",
+  "wiki": "Шелковица белая",
+  "also": [
+   "Morus alba",
+   "šelkovica belaja"
+  ]
+ },
+ "Morus bombycis": {
+  "label": "Morus bombycis"
+ },
+ "Morus kagayamae": {
+  "label": "Morus kagayamae"
+ },
+ "Morus nigra": {
+  "label": "шелковица чёрная",
+  "wiki": "Шелковица чёрная",
+  "also": [
+   "Morus nigra",
+   "шелковица черная"
+  ]
+ },
+ "Musa": {
+  "label": "банан",
+  "wiki": "Банан (род)",
+  "common": [
+   "банан"
+  ],
+  "also": [
+   "Musa",
+   "Банан (род)",
+   "Бананы (род)",
+   "бананы"
+  ]
+ },
+ "Myoporum": {
+  "label": "Миопорум",
+  "wiki": "Миопорум"
+ },
+ "Myoporum insulare": {
+  "label": "Myoporum insulare"
+ },
+ "Myrica": {
+  "label": "Восковница",
+  "wiki": "Восковница",
+  "also": [
+   "Myrica"
+  ]
+ },
+ "Myrica rubra": {
+  "label": "Восковница красная",
+  "wiki": "Восковница красная",
+  "also": [
+   "Myrica rubra",
+   "Восковник красный",
+   "Красная восковница"
+  ]
+ },
+ "Nerium": {
+  "label": "Nerium"
+ },
+ "Nerium oleander": {
+  "label": "Олеандр",
+  "wiki": "Олеандр",
+  "common": [
+   "Олеандр"
+  ],
+  "also": [
+   "Nerium oleander",
+   "Олеандр обыкновенный"
+  ]
+ },
+ "Nothofagus": {
+  "label": "нотофагус",
+  "wiki": "Нотофагус",
+  "also": [
+   "Nothofagaceae",
+   "Nothofagus",
+   "Нотофаговые",
+   "Нотофагусовые",
+   "Южный бук"
+  ]
+ },
+ "Nothofagus dombeyi": {
+  "label": "Nothofagus dombeyi",
+  "wiki": "Нотофагус Домбе"
+ },
+ "Nothofagus obliqua": {
+  "label": "Нотофагус косой",
+  "wiki": "Нотофагус косой"
+ },
+ "Nyssa": {
+  "label": "Нисса",
+  "wiki": "Нисса (растение)"
+ },
+ "Nyssa sylvatica": {
+  "label": "Нисса лесная",
+  "wiki": "Нисса лесная"
+ },
+ "Olea": {
+  "label": "Маслина",
+  "wiki": "Маслина",
+  "also": [
+   "Olea",
+   "Маслины",
+   "Олива",
+   "Олива (растение)"
+  ]
+ },
+ "Olea europaea": {
+  "label": "Олива европейская",
+  "wiki": "Олива европейская",
+  "also": [
+   "Маслина европейская",
+   "Маслина культурная",
+   "Олива",
+   "Оливка",
+   "Оливки",
+   "Оливковое дерево"
+  ]
+ },
+ "Osmanthus": {
+  "label": "Османтус",
+  "wiki": "Османтус",
+  "also": [
+   "Osmanthus"
+  ]
+ },
+ "Osmanthus fragrans": {
+  "label": "Osmanthus fragrans",
+  "wiki": "Османтус душистый"
+ },
+ "Ostrya": {
+  "label": "Хмелеграб",
+  "wiki": "Хмелеграб"
+ },
+ "Ostrya carpinifolia": {
+  "label": "Хмелеграб обыкновенный",
+  "wiki": "Хмелеграб обыкновенный",
+  "also": [
+   "Ostrya carpinifolia",
+   "Ostrya virginiana",
+   "Хмелеграб американский"
+  ]
+ },
+ "Ostrya virginiana": {
+  "label": "Хмелеграб виргинский",
+  "wiki": "Хмелеграб виргинский"
+ },
+ "Pachira": {
+  "label": "Пахира",
+  "wiki": "Пахира",
+  "also": [
+   "Pachira"
+  ]
+ },
+ "Pachira aquatica": {
+  "label": "Пахира водная",
+  "wiki": "Пахира водная",
+  "also": [
+   "Pachira aquatica"
+  ]
+ },
+ "Parkinsonia": {
+  "label": "Parkinsonia",
+  "wiki": "Паркинсония"
+ },
+ "Parkinsonia florida": {
+  "label": "Parkinsonia florida"
+ },
+ "Parrotia": {
+  "label": "Парротия",
+  "wiki": "Парротия"
+ },
+ "Parrotia persica": {
+  "label": "Парротия персидская",
+  "also": [
+   "железное дерево"
+  ]
+ },
+ "Paulownia": {
+  "label": "Павловния",
+  "wiki": "Павловния",
+  "also": [
+   "Paulownia",
+   "Адамово дерево",
+   "Павлония"
+  ]
+ },
+ "Paulownia tomentosa": {
+  "label": "Павловния войлочная",
+  "wiki": "Павловния войлочная",
+  "also": [
+   "Paulownia tomentosa"
+  ]
+ },
+ "Peltophorum": {
+  "label": "Peltophorum",
+  "wiki": "Пельтофорум"
+ },
+ "Peltophorum pterocarpum": {
+  "label": "Peltophorum pterocarpum"
+ },
+ "Persea": {
+  "label": "Персея",
+  "wiki": "Персея",
+  "also": [
+   "Persea"
+  ]
+ },
+ "Persea americana": {
+  "label": "авокадо",
+  "wiki": "Авокадо",
+  "also": [
+   "Persea americana",
+   "агакат",
+   "аллигаторова груша",
+   "персея американская"
+  ]
+ },
+ "Phellodendron": {
+  "label": "Бархат",
+  "wiki": "Бархат (растение)",
+  "also": [
+   "Бархатное дерево",
+   "Феллодендрон"
+  ]
+ },
+ "Phellodendron amurense": {
+  "label": "Бархат амурский",
+  "wiki": "Бархат амурский",
+  "also": [
+   "Амурский бархат",
+   "Бархатное дерево"
+  ]
+ },
+ "Phellodendron japonicum": {
+  "label": "Бархат японский"
+ },
+ "Phillyrea": {
+  "label": "Филлирея",
+  "wiki": "Филлирея",
+  "also": [
+   "Филирея"
+  ]
+ },
+ "Phoenix": {
+  "label": "финиковая пальма",
+  "wiki": "Финиковая пальма",
+  "also": [
+   "Phoenix",
+   "Феникс",
+   "Финик",
+   "Финиковые пальмы"
+  ]
+ },
+ "Phoenix canariensis": {
+  "label": "Финик канарский",
+  "wiki": "Финик канарский",
+  "also": [
+   "Phoenix canariensis",
+   "Финиковая пальма канарская"
+  ]
+ },
+ "Phoenix dactylifera": {
+  "label": "финик пальчатый",
+  "wiki": "Финик пальчатый",
+  "also": [
+   "Phoenix dactylifera"
+  ]
+ },
+ "Phoenix roebelenii": {
+  "label": "Phoenix roebelenii",
+  "wiki": "Финик Робелена"
+ },
+ "Phoenix sylvestris": {
+  "label": "Phoenix sylvestris",
+  "wiki": "Финик лесной"
+ },
+ "Photinia": {
+  "label": "Фотиния",
+  "wiki": "Фотиния",
+  "common": [
+   "Фотиния"
+  ],
+  "also": [
+   "Photinia"
+  ]
+ },
+ "Photinia serratifolia": {
+  "label": "Photinia serratifolia"
+ },
+ "Phytolacca": {
+  "label": "Лаконос",
+  "wiki": "Лаконос",
+  "also": [
+   "Phytolacca",
+   "Фитолакка"
+  ]
+ },
+ "Phytolacca dioica": {
+  "label": "Лаконос двудомный",
+  "wiki": "Лаконос двудомный"
+ },
+ "Picea": {
+  "label": "ель",
+  "wiki": "Ель",
+  "also": [
+   "Picea",
+   "ели"
+  ]
+ },
+ "Picea abies": {
+  "label": "Ель обыкновенная",
+  "wiki": "Ель обыкновенная",
+  "also": [
+   "Picea abies",
+   "Ель европейская",
+   "Обыкновенная ель"
+  ]
+ },
+ "Picea glauca": {
+  "label": "Ель сизая",
+  "wiki": "Ель сизая",
+  "also": [
+   "Picea glauca",
+   "Ель белая",
+   "Ель канадская"
+  ]
+ },
+ "Picea mariana": {
+  "label": "Ель чёрная",
+  "wiki": "Ель чёрная",
+  "also": [
+   "Picea mariana",
+   "Picea nigra",
+   "Ель черная",
+   "Чёрная ель"
+  ]
+ },
+ "Picea obovata": {
+  "label": "Ель сибирская",
+  "wiki": "Ель сибирская",
+  "common": [
+   "Ель сибирская"
+  ],
+  "also": [
+   "Picea obovata",
+   "Сибирская ель"
+  ]
+ },
+ "Picea omorika": {
+  "label": "Ель сербская",
+  "wiki": "Ель сербская",
+  "also": [
+   "Picea omorika",
+   "Сербская ель"
+  ]
+ },
+ "Picea orientalis": {
+  "label": "Ель восточная",
+  "wiki": "Ель восточная",
+  "also": [
+   "Picea orientalis"
+  ]
+ },
+ "Picea pungens": {
+  "label": "Ель голубая",
+  "wiki": "Ель голубая",
+  "also": [
+   "Picea pungens",
+   "Голубая ель",
+   "Ель колючая"
+  ]
+ },
+ "Picea sitchensis": {
+  "label": "Ель ситхинская",
+  "wiki": "Ель ситхинская",
+  "also": [
+   "Picea sitchensis"
+  ]
+ },
+ "Pinus": {
+  "label": "сосна",
+  "wiki": "Сосна",
+  "common": [
+   "Сосна"
+  ]
+ },
+ "Pinus banksiana": {
+  "label": "Сосна Банкса",
+  "wiki": "Сосна Банкса",
+  "also": [
+   "Pinus banksiana"
+  ]
+ },
+ "Pinus canariensis": {
+  "label": "Сосна канарская",
+  "wiki": "Сосна канарская",
+  "also": [
+   "Pinus canariensis"
+  ]
+ },
+ "Pinus cembra": {
+  "label": "Европейский кедр",
+  "wiki": "Сосна кедровая европейская",
+  "common": [
+   "Европейская кедровая сосна"
+  ],
+  "also": [
+   "Pinus cembra",
+   "Кедр европейский",
+   "Сосна европейская",
+   "Сосна кедровая",
+   "Сосна кедровая европейская"
+  ]
+ },
+ "Pinus contorta": {
+  "label": "Сосна скрученная широкохвойная",
+  "wiki": "Сосна скрученная",
+  "also": [
+   "Pinus contorta"
+  ]
+ },
+ "Pinus echinata": {
+  "label": "Сосна короткохвойная",
+  "wiki": "Сосна короткохвойная",
+  "also": [
+   "Pinus echinata"
+  ]
+ },
+ "Pinus halepensis": {
+  "label": "Сосна алеппская",
+  "wiki": "Сосна алеппская",
+  "also": [
+   "Pinus halepensis",
+   "Алеппская сосна",
+   "Иерусалимская сосна"
+  ]
+ },
+ "Pinus mugo": {
+  "label": "Сосна горная",
+  "wiki": "Сосна стланиковая европейская",
+  "also": [
+   "Pinus mugo"
+  ]
+ },
+ "Pinus nigra": {
+  "label": "Сосна чёрная",
+  "wiki": "Сосна чёрная",
+  "common": [
+   "Сосна чёрная"
+  ],
+  "also": [
+   "Abies marylandica",
+   "Abies novae-angliae",
+   "Pinus banatica",
+   "Pinus laricio",
+   "Pinus nigra",
+   "Pinus nigricans",
+   "Сосна австрийская",
+   "Сосна черная",
+   "Чёрная сосна"
+  ]
+ },
+ "Pinus palustris": {
+  "label": "Сосна болотная",
+  "wiki": "Сосна болотная",
+  "common": [
+   "Сосна болотная"
+  ],
+  "also": [
+   "Pinus palustris"
+  ]
+ },
+ "Pinus peuce": {
+  "label": "Сосна румелийская",
+  "wiki": "Сосна румелийская",
+  "also": [
+   "Pinus peuce",
+   "Сосна балканская",
+   "Сосна македонская"
+  ]
+ },
+ "Pinus pinaster": {
+  "label": "Сосна приморская",
+  "wiki": "Сосна приморская",
+  "also": [
+   "Pinus pinaster",
+   "Приморская сосна"
+  ]
+ },
+ "Pinus pinea": {
+  "label": "Сосна итальянская",
+  "wiki": "Сосна пиния",
+  "also": [
+   "Pinus pinea",
+   "Итальянская сосна",
+   "Пиния",
+   "Сосна итальянская",
+   "Сосна пиния"
+  ]
+ },
+ "Pinus ponderosa": {
+  "label": "Сосна жёлтая",
+  "wiki": "Сосна жёлтая",
+  "also": [
+   "Pinus ponderosa",
+   "Сосна желтая",
+   "Сосна тяжёлая"
+  ]
+ },
+ "Pinus radiata": {
+  "label": "Сосна лучистая",
+  "wiki": "Сосна лучистая",
+  "also": [
+   "Pinus radiata"
+  ]
+ },
+ "Pinus resinosa": {
+  "label": "Сосна смолистая",
+  "wiki": "Сосна смолистая",
+  "also": [
+   "Pinus resinosa"
+  ]
+ },
+ "Pinus rigida": {
+  "label": "Сосна жёсткая",
+  "wiki": "Сосна жёсткая",
+  "also": [
+   "Pinus rigida"
+  ]
+ },
+ "Pinus strobus": {
+  "label": "Сосна веймутова",
+  "wiki": "Сосна веймутова",
+  "also": [
+   "Pinus strobus",
+   "Ваймутова сосна",
+   "Веймутова сосна",
+   "Сосна Веймута",
+   "Сосна белая восточная"
+  ]
+ },
+ "Pinus sylvestris": {
+  "label": "сосна обыкновенная",
+  "wiki": "Сосна обыкновенная",
+  "also": [
+   "Pinus silvestris",
+   "Pinus sylvestris",
+   "Сосна обычная"
+  ]
+ },
+ "Pinus taeda": {
+  "label": "Сосна ладанная",
+  "wiki": "Сосна ладанная",
+  "also": [
+   "Pinus taeda"
+  ]
+ },
+ "Pinus thunbergii": {
+  "label": "Японская чёрная сосна",
+  "wiki": "Сосна Тунберга"
+ },
+ "Pinus wallichiana": {
+  "label": "Сосна гималайская",
+  "wiki": "Сосна гималайская",
+  "also": [
+   "Pinus wallichiana",
+   "Сосна Валлиха",
+   "Сосна Уоллича",
+   "Сосна бутанская",
+   "Сосна веймутова гималайская"
+  ]
+ },
+ "Pistacia": {
+  "label": "фисташка",
+  "wiki": "Фисташка",
+  "also": [
+   "Pistacia",
+   "фисташки",
+   "фисташковое дерево"
+  ]
+ },
+ "Pistacia chinensis": {
+  "label": "Pistacia chinensis"
+ },
+ "Pithecellobium": {
+  "label": "Pithecellobium",
+  "wiki": "Питецеллобиум"
+ },
+ "Pithecellobium dulce": {
+  "label": "Pithecellobium dulce",
+  "wiki": "Питецеллобиум сладкий"
+ },
+ "Pittosporum": {
+  "label": "Смолосемянник",
+  "wiki": "Смолосемянник",
+  "also": [
+   "Pittosporum",
+   "Питтоспорум"
+  ]
+ },
+ "Pittosporum tenuifolium": {
+  "label": "Pittosporum tenuifolium"
+ },
+ "Pittosporum undulatum": {
+  "label": "Pittosporum undulatum"
+ },
+ "Platanus": {
+  "label": "Платан",
+  "wiki": "Платан",
+  "also": [
+   "Platanaceae",
+   "Platanus",
+   "Платановые",
+   "Платаны"
+  ]
+ },
+ "Platanus × hispanica": {
+  "label": "Платан клёнолистный",
+  "wiki": "Платан кленолистный",
+  "also": [
+   "Платан гибридный"
+  ]
+ },
+ "Platanus occidentalis": {
+  "label": "Платан западный",
+  "wiki": "Платан западный",
+  "also": [
+   "Platanus occidentalis"
+  ]
+ },
+ "Platanus orientalis": {
+  "label": "Платан восточный",
+  "wiki": "Платан восточный",
+  "also": [
+   "Platanus orientalis",
+   "Восточный платан"
+  ]
+ },
+ "Platanus racemosa": {
+  "label": "Платан кистистый",
+  "wiki": "Платан кистистый",
+  "also": [
+   "Platanus racemosa"
+  ]
+ },
+ "Platycladus": {
+  "label": "Platycladus",
+  "wiki": "Плосковеточник",
+  "also": [
+   "Биота",
+   "Платикладус",
+   "Плосковеточник"
+  ]
+ },
+ "Platycladus orientalis": {
+  "label": "Плосковеточник восточный",
+  "wiki": "Плосковеточник восточный",
+  "also": [
+   "Biota orientalis",
+   "Platycladus orientalis",
+   "Platycladus stricta",
+   "Retinispora juniperoides",
+   "Thuja chengii",
+   "Thuja orientalis",
+   "Биота восточная",
+   "Восточная туя",
+   "Плосковеточник восточный",
+   "Туя восточная"
+  ]
+ },
+ "Plumeria": {
+  "label": "Плюмерия",
+  "wiki": "Плюмерия",
+  "also": [
+   "Plumeria"
+  ]
+ },
+ "Plumeria obtusa": {
+  "label": "Плюмерия тупая",
+  "wiki": "Плюмерия тупая",
+  "also": [
+   "Plumeria obtusa",
+   "Плюмерия туполистная"
+  ]
+ },
+ "Podocarpus": {
+  "label": "Подокарп",
+  "wiki": "Подокарп",
+  "common": [
+   "Подокарп"
+  ],
+  "also": [
+   "Podocarpus",
+   "Ногоплодник",
+   "Подокарпус"
+  ]
+ },
+ "Podocarpus macrophyllus": {
+  "label": "Подокарп крупнолистный",
+  "wiki": "Подокарп крупнолистный",
+  "also": [
+   "Podocarpus macrophyllus"
+  ]
+ },
+ "Podocarpus salignus": {
+  "label": "Podocarpus salignus",
+  "wiki": "Подокарп ивовый"
+ },
+ "Populus": {
+  "label": "тополь",
+  "wiki": "Тополь"
+ },
+ "Populus × berolinensis": {
+  "label": "Тополь берлинский",
+  "wiki": "Тополь берлинский",
+  "also": [
+   "Populus berolinensis"
+  ]
+ },
+ "Populus × canadensis": {
+  "label": "тополь канадский",
+  "wiki": "Тополь канадский"
+ },
+ "Populus × canescens": {
+  "label": "тополь сереющий",
+  "wiki": "Тополь сереющий",
+  "common": [
+   "Тополь сереющий"
+  ],
+  "also": [
+   "Populus canescens"
+  ]
+ },
+ "Populus alba": {
+  "label": "тополь белый",
+  "wiki": "Тополь белый",
+  "common": [
+   "Тополь белый"
+  ],
+  "also": [
+   "белый тополь",
+   "тополь Бахофена",
+   "тополь Болле",
+   "тополь серебристый",
+   "тополь снежнобелый"
+  ]
+ },
+ "Populus balsamifera": {
+  "label": "Тополь бальзамический",
+  "wiki": "Тополь бальзамический",
+  "also": [
+   "Populus balsamifera"
+  ]
+ },
+ "Populus deltoides": {
+  "label": "Тополь дельтовидный",
+  "wiki": "Тополь дельтовидный",
+  "also": [
+   "Тополь угловатый"
+  ]
+ },
+ "Populus grandidentata": {
+  "label": "Populus grandidentata",
+  "wiki": "Тополь крупнозубчатый"
+ },
+ "Populus nigra": {
+  "label": "тополь чёрный",
+  "wiki": "Тополь чёрный",
+  "common": [
+   "Тополь чёрный"
+  ],
+  "also": [
+   "осокорь",
+   "тополь черный",
+   "чёрный тополь"
+  ]
+ },
+ "Populus simonii": {
+  "label": "Тополь Симона",
+  "wiki": "Тополь Симона"
+ },
+ "Populus tremula": {
+  "label": "Осина",
+  "wiki": "Осина",
+  "also": [
+   "Осина обыкновенная",
+   "Осины",
+   "Тополь дрожащий"
+  ]
+ },
+ "Populus tremuloides": {
+  "label": "Тополь осинообразный",
+  "wiki": "Тополь осинообразный",
+  "also": [
+   "Populus tremuloides"
+  ]
+ },
+ "Populus trichocarpa": {
+  "label": "Populus trichocarpa",
+  "wiki": "Тополь волосистоплодный"
+ },
+ "Prosopis": {
+  "label": "Прозопис",
+  "wiki": "Прозопис",
+  "also": [
+   "Мимозка"
+  ]
+ },
+ "Prosopis chilensis": {
+  "label": "Prosopis chilensis"
+ },
+ "Prunus": {
+  "label": "слива",
+  "wiki": "Слива",
+  "also": [
+   "Prunus"
+  ]
+ },
+ "Prunus × hillieri": {
+  "label": "Prunus × hillieri"
+ },
+ "Prunus × schmittii": {
+  "label": "Prunus × schmittii"
+ },
+ "Prunus × subhirtella": {
+  "label": "Вишня короткощетинистая"
+ },
+ "Prunus × yedoensis": {
+  "label": "Королевская вишня",
+  "also": [
+   "Prunus speciosa × Prunus itosakura"
+  ]
+ },
+ "Prunus armeniaca": {
+  "label": "Абрикос обыкновенный",
+  "wiki": "Абрикос обыкновенный",
+  "also": [
+   "Armeniaca vulgaris",
+   "Prunus armeniaca",
+   "Абрикосовое дерево",
+   "Абрикосы",
+   "Армениака",
+   "Арменикус",
+   "Жердёлы",
+   "Кайса",
+   "Урюк",
+   "Цурюк"
+  ]
+ },
+ "Prunus avium": {
+  "label": "Черешня",
+  "wiki": "Черешня",
+  "also": [
+   "Cerasus avium",
+   "Prunus avium",
+   "Вишня птичья",
+   "Дикая вишня"
+  ]
+ },
+ "Prunus cerasifera": {
+  "label": "Алыча",
+  "wiki": "Алыча",
+  "also": [
+   "Prunus divaricata",
+   "Алуча",
+   "Алыча вишневидная",
+   "Алыча культурная",
+   "Алыча растопыренная",
+   "Мирабель",
+   "Слива вишнёвоплодная",
+   "Слива растопыренная",
+   "Ткемали"
+  ]
+ },
+ "Prunus cerasus": {
+  "label": "Вишня обыкновенная",
+  "wiki": "Вишня обыкновенная",
+  "also": [
+   "Cerasus vulgaris",
+   "Prunus cerasus",
+   "Prunus vulgaris",
+   "Вишня кислая",
+   "Вишня садовая"
+  ]
+ },
+ "Prunus domestica": {
+  "label": "слива домашняя",
+  "wiki": "Слива домашняя",
+  "also": [
+   "Prunus domestica",
+   "слива (вид)"
+  ]
+ },
+ "Prunus dulcis": {
+  "label": "миндаль",
+  "also": [
+   "Amygdalus communis",
+   "Prunus amygdalus",
+   "Prunus dulcis",
+   "амигдалус коммунис",
+   "миндаль обыкновенный",
+   "миндальное дерево"
+  ]
+ },
+ "Prunus fruticosa": {
+  "label": "Вишня кустарниковая",
+  "wiki": "Вишня кустарниковая",
+  "also": [
+   "Prunus fruticosa",
+   "Вишня степная"
+  ]
+ },
+ "Prunus insititia": {
+  "label": "тернослива",
+  "wiki": "Тернослива"
+ },
+ "Prunus itosakura": {
+  "label": "Prunus itosakura"
+ },
+ "Prunus japonica": {
+  "label": "Prunus japonica"
+ },
+ "Prunus laurocerasus": {
+  "label": "Лавровишня",
+  "wiki": "Лавровишня лекарственная",
+  "common": [
+   "Лавровишня"
+  ],
+  "also": [
+   "Prunus laurocerasus"
+  ]
+ },
+ "Prunus lusitanica": {
+  "label": "Лавровишня португальская",
+  "wiki": "Лавровишня португальская"
+ },
+ "Prunus maackii": {
+  "label": "Черёмуха Маака",
+  "wiki": "Черёмуха Маака",
+  "also": [
+   "Вишня железистая",
+   "Вишня железистолистная",
+   "Медвежья ягода",
+   "Церападус железистолистный",
+   "Черёмуха медвежья"
+  ]
+ },
+ "Prunus mahaleb": {
+  "label": "Антипка",
+  "wiki": "Махалебка обыкновенная"
+ },
+ "Prunus mume": {
+  "label": "Слива японская",
+  "wiki": "Абрикос японский",
+  "common": [
+   "Слива японская"
+  ],
+  "also": [
+   "Prunus mume",
+   "Японская слива"
+  ]
+ },
+ "Prunus padus": {
+  "label": "Черёмуха обыкновенная",
+  "wiki": "Черёмуха обыкновенная",
+  "also": [
+   "Padus",
+   "Padus avium",
+   "Padus racemosa",
+   "Prunus racemosa",
+   "Prunus seoulensis",
+   "Обыкновенная черёмуха",
+   "Черемуха обыкновенная",
+   "Черемуха птичья",
+   "Черемшина",
+   "Черёмуха кистевая",
+   "Черёмуха птичья"
+  ]
+ },
+ "Prunus pensylvanica": {
+  "label": "Черёмуха пенсильванская",
+  "wiki": "Черёмуха пенсильванская"
+ },
+ "Prunus persica": {
+  "label": "персик обыкновенный",
+  "wiki": "Персик обыкновенный",
+  "common": [
+   "Персик"
+  ],
+  "also": [
+   "персик"
+  ]
+ },
+ "Prunus sargentii": {
+  "label": "Prunus sargentii",
+  "also": [
+   "Prunus sachalinensis",
+   "Вишня сахалинская"
+  ]
+ },
+ "Prunus serotina": {
+  "label": "Черёмуха поздняя",
+  "wiki": "Черёмуха поздняя",
+  "also": [
+   "Padus serotina",
+   "Prunus serotina",
+   "Американская вишня",
+   "Поздняя черемуха",
+   "Поздняя черёмуха",
+   "Черемуха поздняя"
+  ]
+ },
+ "Prunus serrula": {
+  "label": "Prunus serrula"
+ },
+ "Prunus serrulata": {
+  "label": "Вишня мелкопильчатая",
+  "wiki": "Вишня мелкопильчатая",
+  "also": [
+   "сакура",
+   "черемуха мелкопильчатая",
+   "черёмуха мелкопильчатая"
+  ]
+ },
+ "Prunus spinosa": {
+  "label": "тёрн",
+  "wiki": "Тёрн",
+  "common": [
+   "Тёрн"
+  ],
+  "also": [
+   "Prunus spinosa",
+   "Слива колючая",
+   "Терн",
+   "Терн колючий",
+   "Терновник",
+   "Терновый куст"
+  ]
+ },
+ "Prunus virginiana": {
+  "label": "Черёмуха виргинская",
+  "wiki": "Черёмуха виргинская",
+  "also": [
+   "Padus virginiana",
+   "Prunus virginiana",
+   "Виргинская черёмуха",
+   "Вирджинская черёмуха",
+   "Черёмуха вирджинская"
+  ]
+ },
+ "Pseudotsuga": {
+  "label": "Псевдотсуга",
+  "wiki": "Псевдотсуга",
+  "also": [
+   "Pseudotsuga",
+   "Ель Дугласа",
+   "Лжетсуга"
+  ]
+ },
+ "Pseudotsuga menziesii": {
+  "label": "Псевдотсуга Мензиса",
+  "wiki": "Псевдотсуга Мензиса",
+  "also": [
+   "Дугласова пихта",
+   "дугласия тиссолистная",
+   "дугласова ель",
+   "лжетсуга Мензиса",
+   "орегонская сосна",
+   "пихта Дугласа"
+  ]
+ },
+ "Psidium": {
+  "label": "псидиум",
+  "wiki": "Псидиум",
+  "also": [
+   "Psidium",
+   "гойяба",
+   "гуава"
+  ]
+ },
+ "Psidium guajava": {
+  "label": "Гуайява",
+  "wiki": "Гуайява",
+  "also": [
+   "Psidium guajava",
+   "Psidium guayava",
+   "Гваява",
+   "Гуава обыкновенная",
+   "Гуаява"
+  ]
+ },
+ "Pterocarya": {
+  "label": "Лапина",
+  "wiki": "Лапина (растение)",
+  "also": [
+   "Pterocarya",
+   "Крылоорешник",
+   "Птерокария"
+  ]
+ },
+ "Pterocarya fraxinifolia": {
+  "label": "Лапина ясенелистная",
+  "wiki": "Лапина ясенелистная"
+ },
+ "Pterocarya stenoptera": {
+  "label": "Лапина узкорылая"
+ },
+ "Punica": {
+  "label": "гранат",
+  "wiki": "Гранат (растение)",
+  "also": [
+   "Punica",
+   "Punicoideae",
+   "Socotria",
+   "Гранатник",
+   "Гранатовое дерево"
+  ]
+ },
+ "Punica granatum": {
+  "label": "Гранат обыкновенный",
+  "wiki": "Гранат обыкновенный"
+ },
+ "Pyrus": {
+  "label": "груша",
+  "wiki": "Груша",
+  "also": [
+   "Pyrus"
+  ]
+ },
+ "Pyrus calleryana": {
+  "label": "Pyrus calleryana"
+ },
+ "Pyrus caucasica": {
+  "label": "Груша кавказская"
+ },
+ "Pyrus communis": {
+  "label": "груша обыкновенная",
+  "wiki": "Груша обыкновенная",
+  "common": [
+   "Груша обыкновенная"
+  ],
+  "also": [
+   "Pyrus communis",
+   "Груша садовая",
+   "ди́кая груша"
+  ]
+ },
+ "Pyrus pyraster": {
+  "label": "Груша лесная",
+  "wiki": "Груша лесная",
+  "common": [
+   "Груша лесная"
+  ],
+  "also": [
+   "Pyrus pyraster"
+  ]
+ },
+ "Pyrus pyrifolia": {
+  "label": "Груша грушелистная",
+  "wiki": "Груша грушелистная",
+  "also": [
+   "Pyrus pyrifolia"
+  ]
+ },
+ "Pyrus regelii": {
+  "label": "Pyrus regelii",
+  "wiki": "Груша Регеля"
+ },
+ "Pyrus salicifolia": {
+  "label": "Pyrus salicifolia",
+  "wiki": "Груша иволистная"
+ },
+ "Quercus": {
+  "label": "дуб",
+  "wiki": "Дуб",
+  "common": [
+   "Дуб"
+  ]
+ },
+ "Quercus × hispanica": {
+  "label": "Quercus hispanica"
+ },
+ "Quercus × schochiana": {
+  "label": "Quercus schochiana"
+ },
+ "Quercus acutissima": {
+  "label": "Дуб острейший",
+  "wiki": "Дуб острейший",
+  "also": [
+   "Quercus acutissima"
+  ]
+ },
+ "Quercus agrifolia": {
+  "label": "Quercus agrifolia",
+  "wiki": "Дуб траволистный"
+ },
+ "Quercus alba": {
+  "label": "Дуб белый",
+  "wiki": "Дуб белый"
+ },
+ "Quercus bicolor": {
+  "label": "Дуб двуцветный",
+  "wiki": "Дуб двуцветный",
+  "common": [
+   "Дуб двуцветный"
+  ]
+ },
+ "Quercus castaneifolia": {
+  "label": "Дуб каштанолистный",
+  "wiki": "Дуб каштанолистный",
+  "common": [
+   "Дуб каштанолистный"
+  ],
+  "also": [
+   "Quercus castaneifolia"
+  ]
+ },
+ "Quercus cerris": {
+  "wiki": "Дуб австрийский"
+ },
+ "Quercus coccinea": {
+  "label": "Quercus coccinea"
+ },
+ "Quercus faginea": {
+  "label": "Дуб португальский",
+  "wiki": "Дуб португальский",
+  "also": [
+   "Quercus faginea",
+   "Португальский дуб"
+  ]
+ },
+ "Quercus frainetto": {
+  "label": "Дуб Фрайнетто",
+  "wiki": "Дуб Фрайнетто",
+  "also": [
+   "Дуб венгерский"
+  ]
+ },
+ "Quercus fusiformis": {
+  "label": "Quercus fusiformis"
+ },
+ "Quercus ilex": {
+  "label": "Дуб каменный",
+  "wiki": "Дуб каменный",
+  "also": [
+   "Каменный дуб"
+  ]
+ },
+ "Quercus imbricaria": {
+  "label": "Quercus imbricaria",
+  "wiki": "Дуб черепитчатый"
+ },
+ "Quercus macranthera": {
+  "label": "Дуб крупнопыльниковый",
+  "wiki": "Дуб крупнопыльниковый",
+  "also": [
+   "Quercus macranthera"
+  ]
+ },
+ "Quercus macrocarpa": {
+  "label": "Quercus macrocarpa",
+  "wiki": "Дуб крупноплодный"
+ },
+ "Quercus muehlenbergii": {
+  "label": "Quercus muehlenbergii"
+ },
+ "Quercus myrsinifolia": {
+  "label": "Дуб мирзинолистный",
+  "also": [
+   "Quercus myrsinaefolia"
+  ]
+ },
+ "Quercus palustris": {
+  "label": "Дуб болотный",
+  "wiki": "Дуб болотный"
+ },
+ "Quercus petraea": {
+  "label": "Дуб скальный",
+  "wiki": "Дуб скальный"
+ },
+ "Quercus pubescens": {
+  "label": "Дуб пушистый",
+  "wiki": "Дуб пушистый",
+  "also": [
+   "Дуб анатолийский",
+   "Дуб купчавый"
+  ]
+ },
+ "Quercus robur": {
+  "label": "дуб черешчатый",
+  "wiki": "Дуб черешчатый",
+  "also": [
+   "Дуб английский",
+   "Дуб имеретинский",
+   "Дуб летний",
+   "Дуб обыкновенный",
+   "Обыкновенный дуб"
+  ]
+ },
+ "Quercus rubra": {
+  "label": "Дуб красный",
+  "wiki": "Дуб красный",
+  "also": [
+   "Дуб северный",
+   "Красный дуб"
+  ]
+ },
+ "Quercus suber": {
+  "label": "Дуб пробковый",
+  "wiki": "Дуб пробковый",
+  "common": [
+   "Дуб пробковый"
+  ],
+  "also": [
+   "Пробковый дуб"
+  ]
+ },
+ "Quercus virginiana": {
+  "label": "Quercus virginiana",
+  "wiki": "Дуб виргинский"
+ },
+ "Quillaja": {
+  "label": "Квиллайя",
+  "wiki": "Квиллайя",
+  "also": [
+   "квилаха"
+  ]
+ },
+ "Quillaja saponaria": {
+  "label": "Квиллайя мыльная",
+  "wiki": "Квиллайя мыльная",
+  "also": [
+   "Quillaja saponaria",
+   "Квилаха мыльная",
+   "Квилаха настоящая",
+   "Квиллайя настоящая"
+  ]
+ },
+ "Rhamnus": {
+  "label": "Жостер",
+  "wiki": "Жостер",
+  "also": [
+   "Жёстер"
+  ]
+ },
+ "Rhamnus alaternus": {
+  "label": "Rhamnus alaternus",
+  "wiki": "Жостер вечнозелёный"
+ },
+ "Rhamnus cathartica": {
+  "label": "Крушина слабительная",
+  "wiki": "Жостер слабительный",
+  "common": [
+   "Крушина слабительная"
+  ],
+  "also": [
+   "Rhamnus cathartica",
+   "Rhamnus catharticus",
+   "Жостер слабительный",
+   "Жостёр",
+   "Жёстер"
+  ]
+ },
+ "Rhododendron": {
+  "label": "рододендрон",
+  "wiki": "Рододендрон",
+  "also": [
+   "Rhododendron",
+   "Rhododendron aechmophyllum",
+   "Азалия",
+   "Альпийская роза"
+  ]
+ },
+ "Rhododendron catawbiense": {
+  "label": "Рододендрон кэтевбинский",
+  "wiki": "Рододендрон кэтевбинский"
+ },
+ "Rhus": {
+  "label": "Сумах",
+  "wiki": "Сумах",
+  "common": [
+   "Сумах"
+  ],
+  "also": [
+   "Rhus",
+   "Сумак",
+   "Сумахи",
+   "желтник",
+   "уксусное дерево"
+  ]
+ },
+ "Rhus typhina": {
+  "label": "Сумах оленерогий",
+  "wiki": "Сумах оленерогий",
+  "also": [
+   "Rhus typhina",
+   "Сумах коротковолосый",
+   "Сумах пушистый",
+   "Сумах уксусный",
+   "уксусное дерево"
+  ]
+ },
+ "Ribes": {
+  "label": "смородина",
+  "wiki": "Смородина",
+  "also": [
+   "крыжовниковые",
+   "сморода"
+  ]
+ },
+ "Ribes rubrum": {
+  "label": "смородина красная",
+  "wiki": "Смородина красная",
+  "also": [
+   "Ribes rubrum",
+   "Красная смородина",
+   "Смородина обыкновенная",
+   "Смородина садовая"
+  ]
+ },
+ "Robinia": {
+  "label": "Робиния",
+  "wiki": "Робиния",
+  "also": [
+   "Лжеакация"
+  ]
+ },
+ "Robinia pseudoacacia": {
+  "label": "Робиния псевдоакация",
+  "wiki": "Робиния ложноакациевая",
+  "common": [
+   "Белая акация",
+   "Лжеакация",
+   "Робиния лжеакация",
+   "Робиния обыкновенная",
+   "Робиния псевдоакация",
+   "Робиния-лжеакация"
+  ],
+  "also": [
+   "Robinia pseudacacia",
+   "Белая акация",
+   "Лжеакация",
+   "Робиния лжеакация",
+   "Робиния обыкновенная",
+   "Робиния-лжеакация"
+  ]
+ },
+ "Roystonea": {
+  "label": "Королевская пальма",
+  "wiki": "Ройстоунея",
+  "also": [
+   "Roystonea",
+   "Roystoneeae",
+   "Ройстонея"
+  ]
+ },
+ "Roystonea borinquena": {
+  "label": "Roystonea borinquena"
+ },
+ "Roystonea oleracea": {
+  "label": "Roystonea oleracea"
+ },
+ "Roystonea regia": {
+  "label": "Roystonea regia",
+  "wiki": "Ройстения королевская"
+ },
+ "Sabal": {
+  "label": "Сабаль",
+  "wiki": "Сабаль",
+  "also": [
+   "Sabal",
+   "Сабал"
+  ]
+ },
+ "Sabal palmetto": {
+  "label": "Сабаль пальметто",
+  "wiki": "Сабаль пальмовидный"
+ },
+ "Salix": {
+  "label": "ива",
+  "wiki": "Ива",
+  "also": [
+   "Salix",
+   "Верба",
+   "Ивы",
+   "Лози́на",
+   "Плакучая ива",
+   "Ракита",
+   "Тальник"
+  ]
+ },
+ "Salix × rubens": {
+  "label": "Salix rubens"
+ },
+ "Salix alba": {
+  "label": "ива белая",
+  "wiki": "Ива белая",
+  "common": [
+   "Ива белая"
+  ],
+  "also": [
+   "Salix alba",
+   "Ива белая",
+   "Ива серебристая",
+   "ветла",
+   "ива серебристая"
+  ]
+ },
+ "Salix babylonica": {
+  "label": "Ива вавилонская",
+  "wiki": "Ива вавилонская",
+  "common": [
+   "Ива вавилонская"
+  ],
+  "also": [
+   "Salix babylonica",
+   "Ива плакучая"
+  ]
+ },
+ "Salix caprea": {
+  "label": "ива козья",
+  "wiki": "Ива козья",
+  "also": [
+   "Salix caprea",
+   "Salix coaetanea",
+   "бредина",
+   "козья ива"
+  ]
+ },
+ "Salix cinerea": {
+  "label": "ива пепельная",
+  "wiki": "Ива пепельная",
+  "common": [
+   "Ива пепельная"
+  ],
+  "also": [
+   "Salix cinerea",
+   "ива зопниковидная",
+   "ива пепельно-серая",
+   "ива серая",
+   "чернолоз"
+  ]
+ },
+ "Salix fragilis": {
+  "label": "ива ломкая",
+  "wiki": "Ива ломкая",
+  "common": [
+   "Ива ломкая"
+  ],
+  "also": [
+   "Salix fragilis",
+   "ломкая ива"
+  ]
+ },
+ "Salix matsudana": {
+  "label": "Ива Матсуды",
+  "wiki": "Ива Матсуды",
+  "also": [
+   "Salix matsudana"
+  ]
+ },
+ "Salix nigra": {
+  "label": "Ива чёрная",
+  "wiki": "Ива чёрная",
+  "also": [
+   "Salix nigra"
+  ]
+ },
+ "Salix viminalis": {
+  "label": "ива прутовидная",
+  "wiki": "Ива прутовидная",
+  "common": [
+   "Белотал",
+   "Верболоз",
+   "Ива корзиночная",
+   "Ива прутовидная",
+   "Кузовица",
+   "Лоза"
+  ],
+  "also": [
+   "белотал",
+   "ива блестящая",
+   "ива истинно-прутьевая",
+   "ива корзиночная",
+   "ива лозная",
+   "ива настоящая прутовидная",
+   "ива полупрутовидная",
+   "ива русская",
+   "ива рыжеватая",
+   "ива шишковидная"
+  ]
+ },
+ "Samanea": {
+  "label": "Samanea",
+  "wiki": "Samanea"
+ },
+ "Samanea saman": {
+  "label": "Samanea saman",
+  "wiki": "Питецеллобиум саман"
+ },
+ "Sambucus": {
+  "label": "бузина",
+  "wiki": "Бузина",
+  "common": [
+   "Бузина"
+  ],
+  "also": [
+   "Sambucus"
+  ]
+ },
+ "Sambucus nigra": {
+  "label": "бузина чёрная",
+  "wiki": "Бузина чёрная",
+  "also": [
+   "Sambucus graveolens",
+   "Sambucus nigra",
+   "Sambucus peruviana",
+   "бузина перуанская",
+   "бузина черная",
+   "черная бузина",
+   "чёрная бузина"
+  ]
+ },
+ "Santalum": {
+  "label": "Сантал",
+  "wiki": "Сантал"
+ },
+ "Schinus": {
+  "label": "шинус",
+  "wiki": "Шинус",
+  "also": [
+   "Schinus"
+  ]
+ },
+ "Schinus areira": {
+  "label": "Schinus areira"
+ },
+ "Schinus molle": {
+  "label": "Шинус мягкий",
+  "wiki": "Шинус мягкий",
+  "also": [
+   "Schinus molle",
+   "Перец перуанский",
+   "Перуанский перец"
+  ]
+ },
+ "Schinus terebinthifolia": {
+  "label": "Шинус фисташколистный",
+  "wiki": "Шинус фисташколистный",
+  "also": [
+   "Schinus terebinthifolia",
+   "Бразильский перец",
+   "Перец бразильский"
+  ]
+ },
+ "Senna": {
+  "label": "сенна",
+  "wiki": "Сенна (растение)"
+ },
+ "Senna siamea": {
+  "label": "Senna siamea"
+ },
+ "Sequoia": {
+  "label": "Секвойя",
+  "wiki": "Секвойя"
+ },
+ "Sequoia sempervirens": {
+  "label": "Секвойя вечнозелёная",
+  "wiki": "Sequoia sempervirens",
+  "also": [
+   "Sequoia sempervirens",
+   "Taxodium sempervirens",
+   "секвойя красная",
+   "таксодиум вечнозелёный"
+  ]
+ },
+ "Sequoiadendron": {
+  "label": "Секвойядендрон",
+  "also": [
+   "Sequoiadendron"
+  ]
+ },
+ "Sequoiadendron giganteum": {
+  "label": "Секвойядендрон гигантский",
+  "wiki": "Секвойядендрон гигантский",
+  "also": [
+   "мамонтово дерево"
+  ]
+ },
+ "Sophora": {
+  "label": "Софора",
+  "wiki": "Софора",
+  "also": [
+   "Sophora"
+  ]
+ },
+ "Sophora cassioides": {
+  "label": "Sophora cassioides"
+ },
+ "Sorbus": {
+  "label": "рябина",
+  "wiki": "Рябина"
+ },
+ "Sorbus × thuringiaca": {
+  "label": "Sorbus ×thuringiaca"
+ },
+ "Sorbus alnifolia": {
+  "label": "Рябина ольхолистная",
+  "wiki": "Рябина ольхолистная"
+ },
+ "Sorbus americana": {
+  "label": "Sorbus americana",
+  "wiki": "Рябина американская"
+ },
+ "Sorbus aria": {
+  "label": "Рябина круглолистная",
+  "wiki": "Рябина круглолистная",
+  "common": [
+   "Рябина круглолистная"
+  ],
+  "also": [
+   "Sorbus aria",
+   "Рябина ария",
+   "Рябина мучнистая"
+  ]
+ },
+ "Sorbus aucuparia": {
+  "label": "Рябина обыкновенная",
+  "wiki": "Рябина обыкновенная",
+  "also": [
+   "Sorbus aucuparia",
+   "Обыкновенная рябина"
+  ]
+ },
+ "Sorbus austriaca": {
+  "label": "Sorbus austriaca"
+ },
+ "Sorbus commixta": {
+  "label": "Рябина смешанная",
+  "wiki": "Рябина смешанная"
+ },
+ "Sorbus decora": {
+  "label": "Рябина красивая",
+  "wiki": "Рябина красивая",
+  "also": [
+   "Рябина нарядная"
+  ]
+ },
+ "Sorbus discolor": {
+  "label": "Sorbus discolor"
+ },
+ "Sorbus domestica": {
+  "label": "Рябина домашняя",
+  "wiki": "Рябина домашняя",
+  "also": [
+   "Рябина крупноплодная",
+   "Рябина садовая"
+  ]
+ },
+ "Sorbus hybrida": {
+  "label": "Sorbus hybrida"
+ },
+ "Sorbus intermedia": {
+  "label": "рябина промежуточная",
+  "also": [
+   "Рябина скандинавская",
+   "Рябина средняя",
+   "Рябина шведская",
+   "Шведская рябина"
+  ]
+ },
+ "Sorbus latifolia": {
+  "label": "Sorbus latifolia"
+ },
+ "Sorbus torminalis": {
+  "label": "Рябина глоговина",
+  "wiki": "Рябина глоговина",
+  "common": [
+   "Рябина глоговина"
+  ],
+  "also": [
+   "Берека",
+   "Глоговина",
+   "Медвежья груша"
+  ]
+ },
+ "Spathodea": {
+  "label": "Spathodea",
+  "wiki": "Спатодея"
+ },
+ "Spathodea campanulata": {
+  "label": "Спатодея"
+ },
+ "Spondias": {
+  "label": "Момбин",
+  "wiki": "Момбин",
+  "also": [
+   "Spondias",
+   "Спондиас"
+  ]
+ },
+ "Spondias dulcis": {
+  "label": "Амбарелла",
+  "wiki": "Яблоко Цитеры",
+  "also": [
+   "Spondias cytherea",
+   "Spondias dulcis",
+   "Момбин Цитеры",
+   "Момбин сладкий",
+   "Полинезийская слива",
+   "Спондиас Цитеры",
+   "Яблоко Цитеры"
+  ]
+ },
+ "Staphylea": {
+  "label": "Клекачка",
+  "wiki": "Клекачка",
+  "common": [
+   "Клекачка",
+   "Стафилея"
+  ],
+  "also": [
+   "Staphylea",
+   "Стафилея"
+  ]
+ },
+ "Staphylea pinnata": {
+  "label": "Клекачка перистая",
+  "wiki": "Клекачка перистая",
+  "common": [
+   "Клекачка перистая"
+  ],
+  "also": [
+   "Staphylea pinnata"
+  ]
+ },
+ "Styphnolobium": {
+  "label": "Styphnolobium"
+ },
+ "Styphnolobium japonicum": {
+  "label": "Софора японская",
+  "wiki": "Софора японская"
+ },
+ "Syagrus": {
+  "label": "Syagrus",
+  "wiki": "Сиагрус"
+ },
+ "Syagrus romanzoffiana": {
+  "label": "Сиагрус Романцова",
+  "wiki": "Сиагрус Румянцева"
+ },
+ "Syagrus sancona": {
+  "label": "Syagrus sancona"
+ },
+ "Syringa": {
+  "label": "сирень",
+  "wiki": "Сирень",
+  "common": [
+   "Сирень"
+  ],
+  "also": [
+   "Syrínga"
+  ]
+ },
+ "Syringa reticulata": {
+  "label": "Syringa reticulata",
+  "wiki": "Сирень сетчатая"
+ },
+ "Syringa vulgaris": {
+  "label": "сирень обыкновенная",
+  "wiki": "Сирень обыкновенная"
+ },
+ "Syzygium": {
+  "label": "Сизигиум",
+  "wiki": "Сизигиум",
+  "common": [
+   "Сизигиум"
+  ],
+  "also": [
+   "Syzygium"
+  ]
+ },
+ "Syzygium cumini": {
+  "label": "Джамболан",
+  "wiki": "Джамболан",
+  "also": [
+   "Syzygium cumini",
+   "Сизигиум ямболан",
+   "Ямболан"
+  ]
+ },
+ "Tabebuia": {
+  "label": "Табебуйя",
+  "wiki": "Табебуйя",
+  "also": [
+   "Tabebuia"
+  ]
+ },
+ "Tabebuia impetiginosa": {
+  "label": "Tabebuia impetiginosa"
+ },
+ "Tabebuia rosea": {
+  "label": "Tabebuia rosea"
+ },
+ "Tamarindus": {
+  "label": "тамаринд",
+  "also": [
+   "Tamarindus"
+  ]
+ },
+ "Tamarindus indica": {
+  "label": "Тамаринд",
+  "wiki": "Тамаринд",
+  "also": [
+   "Tamarindus indica",
+   "Тамаринд индийский"
+  ]
+ },
+ "Tamarix": {
+  "label": "гребенщик",
+  "wiki": "Гребенщик",
+  "also": [
+   "астраханская сирень",
+   "бисерник",
+   "божье дерево",
+   "гребенчук",
+   "дженгил",
+   "жидовильник",
+   "тамарикс",
+   "тамариск"
+  ]
+ },
+ "Tamarix gallica": {
+  "label": "Tamarix gallica"
+ },
+ "Tamarix tetrandra": {
+  "label": "Гребенщик четырёхтычинковый",
+  "wiki": "Гребенщик четырёхтычинковый",
+  "also": [
+   "гребенчук четырёхтычинковый",
+   "тамариск четырёхтычинковый"
+  ]
+ },
+ "Taxodium": {
+  "label": "Таксодий",
+  "wiki": "Таксодиум",
+  "common": [
+   "Таксодий"
+  ],
+  "also": [
+   "Taxodium",
+   "Таксодиум"
+  ]
+ },
+ "Taxodium distichum": {
+  "label": "Таксодиум двурядный",
+  "wiki": "Таксодиум двурядный",
+  "also": [
+   "Taxodium distichum",
+   "Болотный кипарис"
+  ]
+ },
+ "Taxus": {
+  "label": "тис",
+  "wiki": "Тис",
+  "also": [
+   "Taxus"
+  ]
+ },
+ "Taxus baccata": {
+  "label": "Тис ягодный",
+  "wiki": "Тис ягодный",
+  "also": [
+   "Taxus baccata",
+   "зеленица",
+   "негниючка",
+   "тисовое дерево",
+   "тёщино дерево",
+   "ягодный тис"
+  ]
+ },
+ "Taxus cuspidata": {
+  "label": "тис остроконечный",
+  "wiki": "Тис остроконечный",
+  "common": [
+   "Тис остроконечный"
+  ],
+  "also": [
+   "Taxus cuspidata",
+   "Тисс остроконечный"
+  ]
+ },
+ "Tecoma": {
+  "label": "Tecoma",
+  "wiki": "Текома"
+ },
+ "Tecoma stans": {
+  "label": "текома прямостоячая",
+  "wiki": "Текома прямостоячая",
+  "also": [
+   "Tecoma stans",
+   "текома прямая"
+  ]
+ },
+ "Tectona": {
+  "label": "Тик (дерево)",
+  "wiki": "Тектона"
+ },
+ "Tectona grandis": {
+  "label": "Тиковое дерево",
+  "wiki": "Тик (дерево)"
+ },
+ "Terminalia": {
+  "label": "Терминалия",
+  "wiki": "Терминалия (растение)",
+  "also": [
+   "Terminalia"
+  ]
+ },
+ "Terminalia catappa": {
+  "label": "Индийский миндаль",
+  "wiki": "Терминалия катаппа",
+  "also": [
+   "Terminalia catappa"
+  ]
+ },
+ "Tetradium": {
+  "label": "Tetradium",
+  "wiki": "Тетрадиум"
+ },
+ "Tetradium daniellii": {
+  "label": "Tetradium daniellii",
+  "wiki": "Тетрадиум Даниэля"
+ },
+ "Theobroma": {
+  "label": "Теоброма",
+  "wiki": "Теоброма",
+  "also": [
+   "Theobroma",
+   "Tribroma"
+  ]
+ },
+ "Theobroma cacao": {
+  "label": "какао",
+  "wiki": "Какао",
+  "also": [
+   "Cacao",
+   "Theobroma cacao",
+   "Какао-дерево",
+   "Шоколадное дерево"
+  ]
+ },
+ "Thevetia": {
+  "label": "Теветия",
+  "wiki": "Теветия"
+ },
+ "Thevetia peruviana": {
+  "label": "Thevetia peruviana"
+ },
+ "Thuja": {
+  "label": "Туя",
+  "wiki": "Туя",
+  "common": [
+   "Туя"
+  ],
+  "also": [
+   "Thuja"
+  ]
+ },
+ "Thuja occidentalis": {
+  "label": "Туя западная",
+  "wiki": "Туя западная"
+ },
+ "Thuja plicata": {
+  "label": "Туя складчатая",
+  "wiki": "Туя складчатая",
+  "also": [
+   "Туя гигантская"
+  ]
+ },
+ "Thuja standishii": {
+  "label": "Туя японская",
+  "wiki": "Туя японская",
+  "also": [
+   "Thuja japonica",
+   "Thuja odorata",
+   "Thuja standishii",
+   "Thujopsis standishii",
+   "Туя Стендиша"
+  ]
+ },
+ "Thujopsis": {
+  "label": "Thujopsis"
+ },
+ "Thujopsis dolabrata": {
+  "label": "Туевик",
+  "wiki": "Туевик",
+  "also": [
+   "Thujopsis dolabrata",
+   "Туевик долотовидный"
+  ]
+ },
+ "Tilia": {
+  "label": "липа",
+  "wiki": "Липа",
+  "also": [
+   "липовое дерево"
+  ]
+ },
+ "Tilia × euchlora": {
+  "label": "Липа крымская"
+ },
+ "Tilia × europaea": {
+  "label": "Липа европейская",
+  "wiki": "Липа европейская",
+  "also": [
+   "Липа обыкновенная"
+  ]
+ },
+ "Tilia × flavescens": {
+  "label": "Tilia ×flavescens"
+ },
+ "Tilia americana": {
+  "label": "Липа американская",
+  "wiki": "Липа американская"
+ },
+ "Tilia cordata": {
+  "label": "липа сердцевидная",
+  "wiki": "Липа сердцевидная",
+  "also": [
+   "Липа мелколистная",
+   "Липа сердцелистная"
+  ]
+ },
+ "Tilia dasystyla": {
+  "label": "Липа опушённостолбиковая",
+  "wiki": "Липа опушённостолбиковая",
+  "also": [
+   "Липа опушенностолбиковая"
+  ]
+ },
+ "Tilia henryana": {
+  "label": "Липа Генри",
+  "wiki": "Липа Генри"
+ },
+ "Tilia platyphyllos": {
+  "label": "Липа крупнолистная",
+  "wiki": "Липа крупнолистная",
+  "also": [
+   "Липа плосколистная"
+  ]
+ },
+ "Tilia tomentosa": {
+  "label": "Липа пушистая",
+  "wiki": "Липа пушистая",
+  "also": [
+   "Липа венгерская",
+   "Липа войлочная",
+   "Липа серебристая"
+  ]
+ },
+ "Tipuana": {
+  "label": "Tipuana"
+ },
+ "Tipuana tipu": {
+  "label": "Tipuana tipu"
+ },
+ "Toona": {
+  "label": "Toona",
+  "wiki": "Туна (растение)"
+ },
+ "Toona sinensis": {
+  "label": "Toona sinensis",
+  "wiki": "Туна китайская"
+ },
+ "Torreya": {
+  "label": "Торрея",
+  "wiki": "Торрея",
+  "also": [
+   "Торрейя"
+  ]
+ },
+ "Trachycarpus": {
+  "label": "Трахикарпус",
+  "wiki": "Трахикарпус",
+  "also": [
+   "Trachycarpus",
+   "Почкоплодник"
+  ]
+ },
+ "Trachycarpus fortunei": {
+  "label": "Трахикарпус форчуна",
+  "wiki": "Трахикарпус Форчуна"
+ },
+ "Triadica": {
+  "label": "Triadica"
+ },
+ "Triadica sebifera": {
+  "label": "Сальное дерево",
+  "wiki": "Сальное дерево",
+  "also": [
+   "Sapium sebiferum",
+   "Triadica sebifera"
+  ]
+ },
+ "Tristaniopsis": {
+  "label": "Tristaniopsis"
+ },
+ "Tristaniopsis laurina": {
+  "label": "Tristaniopsis laurina"
+ },
+ "Tsuga": {
+  "label": "Тсуга",
+  "wiki": "Тсуга",
+  "also": [
+   "Tsuga",
+   "Гемлок"
+  ]
+ },
+ "Tsuga canadensis": {
+  "label": "Тсуга канадская",
+  "wiki": "Тсуга канадская",
+  "also": [
+   "Tsuga canadensis",
+   "Восточный хемлок",
+   "Канадский хемлок"
+  ]
+ },
+ "Tsuga heterophylla": {
+  "label": "Тсуга западная",
+  "wiki": "Тсуга западная",
+  "also": [
+   "Tsuga heterophylla"
+  ]
+ },
+ "Uapaca": {
+  "label": "Уапака",
+  "wiki": "Уапака"
+ },
+ "Uapaca bojeri": {
+  "label": "Uapaca bojeri"
+ },
+ "Ulmus": {
+  "label": "вяз",
+  "wiki": "Вяз",
+  "common": [
+   "Вяз"
+  ],
+  "also": [
+   "илим",
+   "ильм",
+   "карагач"
+  ]
+ },
+ "Ulmus americana": {
+  "label": "Вяз американский",
+  "wiki": "Вяз американский",
+  "also": [
+   "Ulmus americana"
+  ]
+ },
+ "Ulmus crassifolia": {
+  "label": "Ulmus crassifolia"
+ },
+ "Ulmus davidiana": {
+  "label": "Ulmus davidiana",
+  "wiki": "Вяз Давида"
+ },
+ "Ulmus glabra": {
+  "label": "Вяз шершавый",
+  "wiki": "Вяз шершавый",
+  "also": [
+   "Ulmus montana",
+   "Ulmus scabra",
+   "Ulmus sukaczevii",
+   "Вяз голый",
+   "Вяз горный",
+   "Ильм горный"
+  ]
+ },
+ "Ulmus laevis": {
+  "label": "вяз гладкий",
+  "wiki": "Вяз гладкий",
+  "also": [
+   "Ulmus laevis"
+  ]
+ },
+ "Ulmus minor": {
+  "label": "Вяз малый",
+  "wiki": "Вяз малый",
+  "common": [
+   "Вяз малый"
+  ],
+  "also": [
+   "Ulmus campestris",
+   "Ulmus carpinifolia",
+   "Ulmus minor",
+   "Берест",
+   "Берест листоватый",
+   "Вяз граболистный",
+   "Вяз грузинский",
+   "Вяз густой",
+   "Вяз листоватый",
+   "Вяз полевой",
+   "Вяз пробковый",
+   "Вяз равнинный",
+   "Ильм граболистный",
+   "Ильм грузинский",
+   "Ильм листоватый",
+   "Ильм малый",
+   "Ильм полевой",
+   "Ильм пробковый",
+   "Карагач"
+  ]
+ },
+ "Ulmus parvifolia": {
+  "label": "Вяз мелколистный",
+  "wiki": "Вяз китайский",
+  "common": [
+   "Вяз мелколистный"
+  ],
+  "also": [
+   "Ulmus parvifolia"
+  ]
+ },
+ "Ulmus procera": {
+  "label": "Ulmus procera"
+ },
+ "Ulmus pumila": {
+  "label": "Вяз приземистый",
+  "wiki": "Вяз приземистый",
+  "common": [
+   "Вяз приземистый"
+  ],
+  "also": [
+   "Ulmus pumila",
+   "Берест",
+   "Вяз мелколистный",
+   "Вяз перисто-ветвистый",
+   "Вяз перистоветвистый",
+   "Ильм низкий",
+   "Ильм приземистый",
+   "Ильмовник",
+   "Карагач"
+  ]
+ },
+ "Vachellia": {
+  "label": "Вахелия",
+  "wiki": "Вахелия"
+ },
+ "Vachellia nilotica": {
+  "label": "Vachellia nilotica",
+  "wiki": "Акация нильская"
+ },
+ "Vachellia tortilis": {
+  "label": "Vachellia tortilis"
+ },
+ "Viburnum": {
+  "label": "Калина",
+  "wiki": "Калина",
+  "common": [
+   "Калина"
+  ],
+  "also": [
+   "Viburnum"
+  ]
+ },
+ "Viburnum tinus": {
+  "label": "Калина лавролистная",
+  "wiki": "Калина лавролистная",
+  "common": [
+   "Калина лавролистная"
+  ]
+ },
+ "Washingtonia": {
+  "label": "Вашингтония",
+  "wiki": "Вашингтония",
+  "also": [
+   "Washingtonia"
+  ]
+ },
+ "Washingtonia filifera": {
+  "label": "Вашингтония нитеносная",
+  "wiki": "Вашингтония нитеносная"
+ },
+ "Washingtonia robusta": {
+  "label": "Вашингтония крепкая",
+  "wiki": "Вашингтония крепкая"
+ },
+ "Wisteria": {
+  "label": "Глициния",
+  "wiki": "Глициния",
+  "also": [
+   "Висте́рия"
+  ]
+ },
+ "Wisteria floribunda": {
+  "label": "глициния обильноцветущая",
+  "also": [
+   "Wisteria floribunda"
+  ]
+ },
+ "Wodyetia": {
+  "label": "Wodyetia",
+  "wiki": "Лисий хвост (растение)"
+ },
+ "Wodyetia bifurcata": {
+  "label": "Лисий хвост",
+  "also": [
+   "Wodyetia bifurcata",
+   "Водиетия",
+   "Пальма «лисий хвост»",
+   "Пальма лисий хвост"
+  ]
+ },
+ "Xanthorrhoea": {
+  "label": "Ксанторрея",
+  "wiki": "Ксанторрея",
+  "also": [
+   "Xanthorrhoea",
+   "Ксанторреи"
+  ]
+ },
+ "Yucca": {
+  "label": "Юкка",
+  "wiki": "Юкка",
+  "common": [
+   "Юкка"
+  ],
+  "also": [
+   "Yucca"
+  ]
+ },
+ "Zelkova": {
+  "label": "дзельква",
+  "wiki": "Дзельква"
+ },
+ "Zelkova carpinifolia": {
+  "label": "Дзельква граболистная",
+  "wiki": "Дзельква граболистная",
+  "also": [
+   "Zelkova carpinifolia",
+   "Дзельква гирканская",
+   "Дзельква каспийская"
+  ]
+ },
+ "Zelkova serrata": {
+  "label": "Дзельква пильчатая",
+  "wiki": "Дзельква пильчатая"
+ },
+ "Ziziphus": {
+  "label": "Зизифус",
+  "wiki": "Зизифус",
+  "also": [
+   "Ziziphus"
+  ]
+ },
+ "Ziziphus mauritiana": {
+  "label": "Зизифус мавританский",
+  "wiki": "Зизифус мавританский",
+  "also": [
+   "Ziziphus mauritiana"
+  ]
+ }
+}

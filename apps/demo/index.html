@@ -1,90 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="bg-gray-50 dark:bg-gray-950">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tree tagging: search a tree, get its OSM tags</title>
+    <meta name="color-scheme" content="light dark" />
+    <title>Tree tagging: tag suggestions for OpenStreetMap editors</title>
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>"
     />
-    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <header>
-      <div>
-        <h1>Tree tagging</h1>
-        <p>
-          Search a tree by the name you know and see the OpenStreetMap tags. A preview of
-          <a href="https://github.com/osm-editor-kit/osm-tree-tagging"
-            >@osm-editor-kit/tree-taxonomy-data</a
-          >.
-        </p>
-      </div>
-      <label
-        >Names in
-        <select id="lang">
-          <option value="de">German</option>
-          <option value="en">English</option>
-        </select></label
-      >
-    </header>
-    <main>
-      <section aria-labelledby="try">
-        <h2 id="try">Try it</h2>
-        <input
-          id="search"
-          type="search"
-          autocomplete="off"
-          spellcheck="false"
-          aria-label="Search a tree"
-        />
-        <p id="scope" hidden></p>
-        <ol id="hits"></ol>
-      </section>
-      <section aria-labelledby="result">
-        <h2 id="result">Tags</h2>
-        <p>Edit them to see what the package reads. One <code>key=value</code> per line.</p>
-        <textarea id="tags" rows="6" spellcheck="false" aria-label="Tags"></textarea>
-        <p id="reading" role="status"></p>
-        <div id="next"></div>
-        <h3>The last choice changed</h3>
-        <pre id="edits">Nothing yet</pre>
-      </section>
-      <section class="wide" aria-labelledby="list">
-        <h2 id="list">Everything in the list</h2>
-        <p id="stats"></p>
-        <input
-          id="filter"
-          type="search"
-          autocomplete="off"
-          placeholder="Filter the list"
-          aria-label="Filter the list"
-        />
-        <div class="scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>Scientific name</th>
-                <th>German</th>
-                <th>English</th>
-                <th>Also understood</th>
-                <th>Cultivars</th>
-                <th class="number">Trees in OSM</th>
-                <th>Wikidata</th>
-              </tr>
-            </thead>
-            <tbody id="rows"></tbody>
-          </table>
-        </div>
-      </section>
-    </main>
-    <footer>
-      Tree counts: ©
-      <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).
-      Names: <a href="https://www.wikidata.org/">Wikidata</a> (CC0), checked against the
-      <a href="https://www.gbif.org/">GBIF</a> backbone (CC BY 4.0).
-    </footer>
-    <script type="module" src="/src/main.ts"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

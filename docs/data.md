@@ -6,7 +6,7 @@ The list has to be short enough to search, complete enough for a street, a park 
 |---|---|
 | What is offered, in which order? | Use in OSM: worldwide (`sources/usage-world.json`, from taginfo) and among the trees of Germany (`sources/usage-de.json`, from an extract) |
 | Is the scientific name right? | [GBIF Backbone Taxonomy](https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c) and [Wikidata](https://www.wikidata.org/) (`sources/gbif.json`, `wikidata.json`) |
-| What do people call it? | Wikidata labels, corrected by hand (`packages/data/curated`) |
+| What do people call it? | Wikidata, for the languages beside German and English also Wikipedia (`sources/names`), corrected by hand (`packages/data/curated`) |
 
 Values from OSM never go into the list by themselves. `s Black` is used 803 times and is the cut-off end of `Faassen's Black`.
 
@@ -22,6 +22,46 @@ Values from OSM never go into the list by themselves. `s Black` is used 803 time
 
 The numbers of the last build and what to look at by hand are in [review.md](review.md).
 
+## Which languages
+
+Those in which mappers write names of trees. taginfo counts the objects with `species:<lang>`, `genus:<lang>` or `taxon:<lang>` (December 2026):
+
+| Language | Objects | | Language | Objects |
+|---|---|---|---|---|
+| German | 755,000 | | Romanian | 40,000 |
+| English | 741,000 | | Portuguese | 36,000 |
+| Italian | 180,000 | | Russian | 29,000 |
+| French | 139,000 | | Dutch | 29,000 |
+| Polish | 86,000 | | Norwegian | 17,000 |
+| Spanish | 70,000 | | Finnish | 16,000 |
+| Japanese | 47,000 | | | |
+
+The line is at 10,000. Below it follow Catalan (7,800), Czech (7,000), Hungarian (4,600) and Arabic (2,600). `mp` has 10,700, but is no language code we know. Romanian is mostly one import by about 20 people.
+
+For the eleven languages beside German and English:
+
+- **Species**: the title of the Wikipedia article, then the label, common names and aliases of Wikidata. Scientific names are filtered out.
+- **Genera**: named by hand in `curated/names/<lang>.json`, for the same reason as in German: Wikidata has plurals and families there.
+- **Corrections**: the same file replaces the names of a species where the references had a wrong or unusual one. The decisions were made by Claude, language by language, with the names mappers write as a cross-check. **No native speaker has read them yet**, corrections are welcome.
+
+Of the names mappers write in each language (weighted by use), the list knows:
+
+| Language | Genera named | Species named | Names in OSM covered |
+|---|---|---|---|
+| Italian | 145 | 280 | 95 % |
+| French | 156 | 402 | 85 % |
+| Polish | 183 | 428 | 89 % |
+| Spanish | 187 | 452 | 90 % |
+| Japanese | 181 | 401 | 95 % |
+| Romanian | 105 | 181 | 88 % |
+| Portuguese | 158 | 337 | 87 % |
+| Russian | 208 | 477 | 84 % |
+| Dutch | 149 | 351 | 84 % |
+| Norwegian | 141 | 345 | 93 % |
+| Finnish | 207 | 384 | 87 % |
+
+What is missing are mostly names of cultivars, several names in one value, and words that mean several species.
+
 ## Which scientific name
 
 The name GBIF accepts. The name in use stays when fewer than 20 % of the mappers write the accepted one, or when it has a German name of its own: `Sorbus domestica`, `Sorbus torminalis`, `Quercus frainetto`, `Prunus dulcis`. The other name is a synonym: found, never written.
@@ -36,7 +76,7 @@ The name GBIF accepts. The name in use stays when fewer than 20 % of the mappers
 ## Limits
 
 - **Germany is covered deeper than the rest.** A tree that is common in one country but has fewer than 100 uses worldwide is missing. For another country, count its use (`bun run data-usage`) and check the names.
-- **Names in German and English only.** Everyone else finds a tree by its scientific name.
+- **Names in 13 languages, of uneven depth.** Everyone else finds a tree by its scientific name. A name that is missing is left empty, the scientific one is shown.
 - **Street tree cultivars come from Germany**, fruit cultivars from Wikidata with a leaning to German ones. Any other can be typed.
 - **The worldwide counts are of June 2026**, a saved taginfo snapshot (`bun run data-usage-world`).
 - **Street tree cultivars have no second reference.** They were checked by hand, not against a register.

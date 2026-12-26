@@ -1,4 +1,7 @@
-export type Lang = 'de' | 'en'
+import type { Lang } from './languages.ts'
+
+/** What people call it per language, the usual name first. Empty or missing: the references have none */
+export type Names = Partial<Record<Lang, readonly string[]>>
 
 export type Taxon = {
   /** As it is written into the tag: `Prunus avium`, `Tilia × europaea`, `Malus` */
@@ -9,9 +12,8 @@ export type Taxon = {
   wikidata?: string
   /** A fruit or nut tree of the curated list */
   fruit?: true
-  /** What people call it, the usual name first; empty when the references have none */
-  de: string[]
-  en: string[]
+  /** German and English from the start, the other languages after `loadNames` */
+  names: Names
   /** Other scientific names of it: understood, never written */
   synonyms?: string[]
 }
@@ -25,14 +27,7 @@ export type Cultivar = {
 }
 
 /** An everyday name that is no botanical rank: a cherry is several species of Prunus */
-export type Group = {
-  id: string
-  genus: string
-  de: string
-  en: string
-  deAlso?: string[]
-  enAlso?: string[]
-}
+export type Group = { id: string; genus: string; names: Names }
 
 export type Data = { dataUntil: string; taxa: Taxon[]; groups: Group[] }
 export type Tags = Readonly<Record<string, string | undefined>>

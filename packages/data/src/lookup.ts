@@ -1,6 +1,7 @@
 import cultivarJson from './generated/cultivars.json' with { type: 'json' }
 import taxaJson from './generated/taxa.json' with { type: 'json' }
-import type { Cultivar, Data, Group, Taxon } from './types.ts'
+import { BASE_LANGS, LANGS, type Lang, type MoreLang } from './languages.ts'
+import type { Cultivar, Data, Group, Names, Taxon } from './types.ts'
 
 const data = taxaJson as Data
 export const TAXA: readonly Taxon[] = data.taxa
@@ -8,14 +9,56 @@ export const GROUPS: readonly Group[] = data.groups
 export const CULTIVARS = cultivarJson as readonly Cultivar[]
 export const DATA_UNTIL = data.dataUntil
 
-/** For comparing: no case, accents, hyphens or hybrid signs; `ß` as `ss` */
+type NamesFile = { default: Record<string, string[]> }
+/** Each a file of its own, so that an app loads only the languages it shows. Modules, not JSON:
+ * Vite's dev server answers a dynamic JSON import with JavaScript, which browsers refuse */
+const FILES: Record<MoreLang, () => Promise<NamesFile>> = {
+  it: () => import('./generated/names/it.ts'),
+  fr: () => import('./generated/names/fr.ts'),
+  pl: () => import('./generated/names/pl.ts'),
+  es: () => import('./generated/names/es.ts'),
+  ja: () => import('./generated/names/ja.ts'),
+  ro: () => import('./generated/names/ro.ts'),
+  pt: () => import('./generated/names/pt.ts'),
+  ru: () => import('./generated/names/ru.ts'),
+  nl: () => import('./generated/names/nl.ts'),
+  no: () => import('./generated/names/no.ts'),
+  fi: () => import('./generated/names/fi.ts'),
+}
+const loaded = new Set<Lang>(BASE_LANGS)
+/** The languages whose names are there: German and English, and what `loadNames` brought */
+export const loadedLangs = (): Lang[] => LANGS.filter((lang) => loaded.has(lang))
+
+/** Adds the everyday names of a language. Search and tags know them from then on; asking twice costs nothing */
+export async function loadNames(lang: Lang) {
+  if (loaded.has(lang)) return
+  const { default: names } = await FILES[lang as MoreLang]()
+  for (const taxon of TAXA)
+    (taxon.names as Record<string, string[]>)[lang] = names[taxon.latin] ?? []
+  loaded.add(lang)
+}
+
+/** The everyday name in a language: the first of `langs` that has one, else the scientific name */
+export const nameOf = (taxon: Taxon, ...langs: Lang[]) =>
+  firstName(taxon.names, langs) ?? taxon.latin
+export const groupName = (group: Group, ...langs: Lang[]) =>
+  firstName(group.names, [...langs, 'en']) ?? group.genus
+const firstName = (names: Names, langs: Lang[]) =>
+  langs.map((lang) => names[lang]?.[0]).find(Boolean)
+
+/** Letters that are not a letter and an accent for Unicode */
+const LETTERS: Record<string, string> = { ß: 'ss', ł: 'l', ø: 'o', æ: 'ae', œ: 'oe', đ: 'd' }
+/** For comparing: no case, accents, hyphens or hybrid signs; hiragana as katakana */
 export const fold = (text: string) =>
   text
     .toLowerCase()
-    .replaceAll('ß', 'ss')
+    .replace(/[ßłøæœđ]/g, (letter) => LETTERS[letter]!)
     .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .normalize('NFC')
+    .replace(/[\u3041-\u3096]/g, (kana) => String.fromCodePoint(kana.codePointAt(0)! + 0x60))
     .replace(/×| x /g, ' ')
-    .replace(/[^a-z0-9 -]/g, '')
+    .replace(/[^\p{L}\p{N}ー -]/gu, '')
     .replace(/[ -]+/g, ' ')
     .trim()
 const tight = (text: string) => fold(text).replaceAll(' ', '')

@@ -22,9 +22,9 @@ What the community discussed, what mappers do, and what this package writes. Rea
 3. **The cultivar goes into `taxon:cultivar`**, without quotes and without `cv.`. One that is noted beside a genus stays when the species is added, unless the list knows it from another species only.
 4. **Hybrids get `×`**: `Tilia × europaea`. The letter `x` is understood when reading. This is the botanical spelling, but not the majority: see the numbers below.
 5. **`taxon` is never added.** When a tree has it, it is kept in step with the choice.
-6. **Keys that repeat the name are never added, but never left wrong**: `species:de`, `species:wikidata` and the like are corrected or removed when the species changes. For *Prunus* and *Sorbus* `genus:de` is removed, as they have no one everyday name.
+6. **Keys that repeat the name are never added, but never left wrong**: `species:de`, `species:wikidata` and the like are corrected or removed when the species changes. For *Prunus* and *Sorbus* `genus:de` (and every other language) is removed, as they have no one everyday name.
 7. **Accepted names are written, synonyms are understood.** The exceptions are in [data.md](data.md#which-scientific-name).
-8. **"Kirsche" is no botanical rank.** Cherries are several species of *Prunus*, which also holds plums and almonds. `genus=Prunus` alone would lose what the mapper knew, so the word goes into `genus:de` (`genus:en=Cherry` in English). Mappers do this already: of the trees with `genus=Prunus`, 441 have `genus:de=Kirschbaum` and 322 `genus:de=Kirsche`. It is our weakest rule, because the word is not a name of the genus. The alternative is to drop it.
+8. **"Kirsche" is no botanical rank.** Cherries are several species of *Prunus*, which also holds plums and almonds. `genus=Prunus` alone would lose what the mapper knew, so the word goes into `genus:de` (`genus:en=Cherry`, `genus:fr=Cerisier`: the language the mapper typed). Mappers do this already: of the trees with `genus=Prunus`, 441 have `genus:de=Kirschbaum` and 322 `genus:de=Kirsche`. It is our weakest rule, because the word is not a name of the genus. The alternative is to drop it.
 
 ## The discussion
 

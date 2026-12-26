@@ -1,17 +1,21 @@
-/** Finds a tree by what a person calls it: everyday name, scientific name, synonym or cultivar, in German and English at once. */
+import { BASE_LANGS, type Lang } from './languages.ts'
+/** Finds a tree by what a person calls it: everyday name, scientific name, synonym or cultivar, in several languages at once. */
 import {
   bySpecies,
   CULTIVARS,
   findTaxon,
   fold,
   genusOf,
+  groupName,
   GROUPS,
+  loadedLangs,
+  nameOf,
   TAXA,
   taxonByName,
   UNSPECIFIC,
 } from './lookup.ts'
 import type { Choice } from './tagging.ts'
-import type { Cultivar, Group, Lang, Taxon } from './types.ts'
+import type { Cultivar, Names, Taxon } from './types.ts'
 
 export type Hit = {
   choice: Choice
@@ -19,19 +23,11 @@ export type Hit = {
   name: string
   /** Another name of it that the text matched, when it is not the shown one */
   matched?: string
+  /** The language of the name that matched, when it is an everyday name; for `editsFor`, which writes a group in it */
+  lang?: Lang
 }
 
-const names = (taxon: Taxon, lang: Lang) =>
-  lang === 'de' ? [...taxon.de, ...taxon.en] : [...taxon.en, ...taxon.de]
-export const nameOf = (taxon: Taxon, lang: Lang) => taxon[lang][0] ?? taxon.latin
-const groupNames = (group: Group, lang: Lang) => {
-  const [de, en] = [
-    [group.de, ...(group.deAlso ?? [])],
-    [group.en, ...(group.enAlso ?? [])],
-  ]
-  return lang === 'de' ? [...de, ...en] : [...en, ...de]
-}
-
+const CJK = /[\u30a0-\u30ff\u4e00-\u9fff]/
 /** 0: no match; the higher the better. `text` and `query` are folded */
 function match(text: string, query: string): number {
   if (text === query) return 5
@@ -45,56 +41,67 @@ function match(text: string, query: string): number {
       .some((word) => word.startsWith(query) || (asked.length >= 4 && word.endsWith(query)))
   )
     return 3
-  // "kirsche" in "Süßkirsche"; short pieces would be in everything
-  if (asked.length >= 4 && loose.includes(asked)) return 2
+  // "kirsche" in "Süßkirsche"; short pieces would be in everything, but a Japanese sign is a word
+  if ((asked.length >= 4 || CJK.test(asked)) && loose.includes(asked)) return 2
   const words = query.split(' ')
   return words.length > 1 && words.every((word) => text.includes(word)) ? 1 : 0
 }
 
+type Text = { shown: string; folded: string; lang?: Lang }
 type Entry = {
   choice: Choice
   name: string
-  texts: { shown: string; folded: string }[]
+  texts: Text[]
   uses: number
   bonus: number
 }
-const entry = (choice: Choice, shown: string[], uses: number, bonus = 0): Entry => ({
-  choice,
-  name: shown[0]!,
-  texts: shown.map((text) => ({ shown: text, folded: fold(text) })),
-  uses,
-  bonus,
+const textOf = (shown: string, lang?: Lang): Text => ({ shown, folded: fold(shown), ...(lang && { lang }) }) // prettier-ignore
+const everyday = (names: Names, langs: readonly Lang[]) =>
+  langs.flatMap((lang) => (names[lang] ?? []).map((name) => textOf(name, lang)))
+const cultivarEntry = (cultivar: Cultivar): Entry => ({
+  choice: { kind: 'cultivar', cultivar },
+  name: cultivar.name,
+  texts: [cultivar.name, ...(cultivar.also ?? [])].map((name) => textOf(name)),
+  uses: cultivar.uses,
+  bonus: -0.9,
 })
 
-const cache = new Map<Lang, Entry[]>()
-function entries(lang: Lang) {
-  let list = cache.get(lang)
+const cache = new Map<string, Entry[]>()
+function entries(langs: readonly Lang[]) {
+  // a language that is loaded later makes a new list
+  const there = loadedLangs()
+  const key = langs.map((lang) => `${lang}${there.includes(lang)}`).join()
+  let list = cache.get(key)
   if (list) return list
+  const [lang] = langs as [Lang]
   list = [
-    ...GROUPS.map((group) => entry({ kind: 'group', group }, groupNames(group, lang), 0, 1)),
-    ...TAXA.map((taxon) =>
-      entry(
-        { kind: 'taxon', taxon },
-        [nameOf(taxon, lang), ...names(taxon, lang), taxon.latin, ...(taxon.synonyms ?? [])],
-        taxon.uses,
-        taxon.rank === 'genus' ? 0.6 : taxon.fruit ? 0.5 : 0,
-      ),
-    ),
+    ...GROUPS.map((group): Entry => {
+      const name = groupName(group, lang)
+      return { choice: { kind: 'group', group }, name, texts: everyday(group.names, langs), uses: 0, bonus: 1.5 } // prettier-ignore
+    }),
+    ...TAXA.map((taxon): Entry => {
+      const name = nameOf(taxon, lang)
+      const latin = [taxon.latin, ...(taxon.synonyms ?? [])].map((text) => textOf(text))
+      return {
+        choice: { kind: 'taxon', taxon },
+        name,
+        // the shown name counts most: it is the first, also where it is the scientific one
+        texts: [...(name === taxon.latin ? [textOf(name)] : []), ...everyday(taxon.names, langs), ...latin], // prettier-ignore
+        uses: taxon.uses,
+        bonus: taxon.rank === 'genus' ? 0.6 : taxon.fruit ? 0.5 : 0,
+      }
+    }),
     ...CULTIVARS.map(cultivarEntry),
   ]
-  cache.set(lang, list)
+  cache.set(key, list)
   return list
 }
-const cultivarEntry = (cultivar: Cultivar) =>
-  entry(
-    { kind: 'cultivar', cultivar },
-    [cultivar.name, ...(cultivar.also ?? [])],
-    cultivar.uses,
-    -0.9,
-  )
 
 export type SearchOptions = {
+  /** Names are shown in it, and found first */
   lang: Lang
+  /** Names of these are found as well. Default: German and English. Languages that are not loaded are left out */
+  also?: readonly Lang[]
   limit?: number
   /** Only what is below this genus or species: its species, or its cultivars */
   within?: Taxon
@@ -117,13 +124,14 @@ export function searchTrees(typed: string, options: SearchOptions): Hit[] {
 }
 
 /** "Tilia cordata Greenspire", "Winterlinde Greenspire" */
-function withCultivar(query: string, { limit = 12 }: SearchOptions): Hit[] {
+function withCultivar(query: string, { limit = 12, ...options }: SearchOptions): Hit[] {
+  const langs = langsOf(options)
   const words = query.split(' ')
   if (words.length < 2) return []
   return CULTIVARS.filter((cultivar) => {
     const species = taxonByName(cultivar.species)
     if (!species) return false
-    const trees = [species.latin, ...(species.synonyms ?? []), ...species.de, ...species.en].map(fold) // prettier-ignore
+    const trees = [species.latin, ...(species.synonyms ?? []), ...langs.flatMap((lang) => species.names[lang] ?? [])].map(fold) // prettier-ignore
     return [cultivar.name, ...(cultivar.also ?? [])].map(fold).some((name) =>
       words.some((_, at) => {
         if (at === 0) return false
@@ -137,11 +145,17 @@ function withCultivar(query: string, { limit = 12 }: SearchOptions): Hit[] {
     .map((cultivar) => ({ choice: { kind: 'cultivar', cultivar }, name: cultivarEntry(cultivar).name })) // prettier-ignore
 }
 
-function search(query: string, { lang, limit = 12, within }: SearchOptions): Hit[] {
+const langsOf = ({ lang, also = BASE_LANGS }: SearchOptions): Lang[] => {
+  const there = new Set(loadedLangs())
+  return [...new Set([lang, ...also])].filter((item) => item === lang || there.has(item))
+}
+
+function search(query: string, options: SearchOptions): Hit[] {
+  const { lang, limit = 12, within } = options
   const pool =
     within?.rank === 'species'
       ? bySpecies(within.latin).map(cultivarEntry)
-      : entries(lang).filter(({ choice }) => !within || inGenus(choice, within.latin))
+      : entries(langsOf(options)).filter(({ choice }) => !within || inGenus(choice, within.latin))
   if (!query) {
     if (within)
       return pool
@@ -153,12 +167,12 @@ function search(query: string, { lang, limit = 12, within }: SearchOptions): Hit
   return pool
     .flatMap((item) => {
       let score = 0
-      let matched: string | undefined
+      let matched: Text | undefined
       // the first names count more: "Kirsche" is another name of the sweet cherry, but the name of the group
-      item.texts.forEach(({ shown, folded }, index) => {
-        const value = match(folded, query)
+      item.texts.forEach((text, index) => {
+        const value = match(text.folded, query)
         const weighed = value && value - (index === 0 || item.choice.kind === 'group' ? 0 : 0.3)
-        if (weighed > score) [score, matched] = [weighed, shown]
+        if (weighed > score) [score, matched] = [weighed, text]
       })
       if (!score) return []
       return [
@@ -167,7 +181,7 @@ function search(query: string, { lang, limit = 12, within }: SearchOptions): Hit
           matched,
           score:
             score +
-            (matched === item.name || score > 4 ? item.bonus : Math.min(0, item.bonus)) +
+            (matched?.shown === item.name || score > 4 ? item.bonus : Math.min(0, item.bonus)) +
             Math.log10(item.uses + 1) / 6,
         },
       ]
@@ -177,7 +191,8 @@ function search(query: string, { lang, limit = 12, within }: SearchOptions): Hit
     .map(({ item, matched }) => ({
       choice: item.choice,
       name: item.name,
-      ...(matched !== item.name && { matched }),
+      ...(matched && matched.shown !== item.name && { matched: matched.shown }),
+      ...(matched?.lang && { lang: matched.lang }),
     }))
 }
 
@@ -205,7 +220,7 @@ const FIRST = [
 function suggested(lang: Lang, limit: number): Hit[] {
   return FIRST.slice(0, limit).flatMap((id): Hit[] => {
     const group = GROUPS.find((item) => item.id === id)
-    if (group) return [{ choice: { kind: 'group', group }, name: group[lang] }]
+    if (group) return [{ choice: { kind: 'group', group }, name: groupName(group, lang) }]
     const taxon = findTaxon(id)
     return taxon ? [{ choice: { kind: 'taxon', taxon }, name: nameOf(taxon, lang) }] : []
   })

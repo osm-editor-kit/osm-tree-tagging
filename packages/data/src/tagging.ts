@@ -1,3 +1,4 @@
+import { type Lang, LANGS } from './languages.ts'
 /**
  * What the tags of a tree say, and which edits a choice makes. The rules and their reasons: docs/tagging.md.
  *   genus=Prunus, species=Prunus avium, taxon:cultivar=Burlat
@@ -8,13 +9,14 @@ import {
   findTaxon,
   genusOf,
   groupById,
+  groupName,
   GROUPS,
   sameText,
   taxonById,
   taxonByName,
   UNSPECIFIC,
 } from './lookup.ts'
-import type { Cultivar, Group, Lang, TagEdit, Tags, Taxon } from './types.ts'
+import type { Cultivar, Group, TagEdit, Tags, Taxon } from './types.ts'
 
 export type Choice =
   | { kind: 'taxon'; taxon: Taxon }
@@ -66,19 +68,19 @@ export function readTags(tags: Tags): Reading {
 }
 
 function groupOf(tags: Tags, genus: string) {
-  const said = [tags['genus:de'], tags['genus:en'], tags['species:de'], tags['species:en']].filter(
-    (name) => name !== undefined,
+  const said = Object.entries(tags).flatMap(([key, name]) =>
+    /^(genus|species):[a-z]{2}$/.test(key) && name !== undefined ? [name] : [],
   )
   return GROUPS.find(
     (group) =>
       group.genus === genus &&
-      [group.de, group.en, ...(group.deAlso ?? []), ...(group.enAlso ?? [])].some((name) =>
-        said.some((other) => sameText(name, other)),
+      Object.values(group.names).some((names) =>
+        names.some((name) => said.some((other) => sameText(name, other))),
       ),
   )
 }
 
-const groupWords = GROUPS.flatMap(({ de, en, deAlso = [], enAlso = [] }) => [de, en, ...deAlso, ...enAlso]) // prettier-ignore
+const groupWords = GROUPS.flatMap(({ names }) => Object.values(names).flat())
 /** "Kirsche" is the name of a group, not of its genus: wrong beside a plum */
 const isGroupWord = (value: string | undefined) =>
   value !== undefined && groupWords.some((name) => sameText(name, value))
@@ -109,9 +111,11 @@ const stays = (before: Reading, chosen: Taxon) =>
  * The edits for a choice (undefined: remove the tree's kind). Every key the choice makes wrong goes or is corrected in the same
  * step; a key that only says the same in another way (`species:de`, `species:wikidata`) is corrected, never added.
  */
-export function editsFor(tags: Tags, choice: Choice | undefined, lang: Lang): TagEdit[] {
+export const editsFor = (tags: Tags, choice: Choice | undefined, lang: Lang): TagEdit[] =>
+  changes(tags, readTags(tags), choice, lang)
+
+function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: Lang): TagEdit[] {
   const next: Record<string, string | undefined> = {}
-  const before = readTags(tags)
   for (const key of [
     'genus',
     'species',
@@ -162,8 +166,11 @@ export function editsFor(tags: Tags, choice: Choice | undefined, lang: Lang): Ta
       if (taxon === was) next[key] = tags[key]
       else if (key === `${rank}:wikidata`) next[key] = taxon.wikidata
       else if (NO_COMMON_NAME.has(taxon.latin)) next[key] = undefined
-      else if (key === `${rank}:de`) next[key] = taxon.de[0]
-      else if (key === `${rank}:en`) next[key] = taxon.en[0]
+      else {
+        // another language, or one that is not loaded: the old name is wrong and we have no better one, so it goes
+        const known = LANGS.find((code) => key === `${rank}:${code}`)
+        next[key] = known && taxon.names[known]?.[0]
+      }
     }
   }
   // `taxon:de` and the like: right as long as neither the species nor the cultivar changed
@@ -172,9 +179,11 @@ export function editsFor(tags: Tags, choice: Choice | undefined, lang: Lang): Ta
   if (choice?.kind === 'group') {
     for (const key of Object.keys(tags))
       if (key.startsWith('genus:') && key !== 'genus:wikidata') next[key] = undefined
-    next[`genus:${lang}`] = choice.group[lang]
+    // a language without a word for it writes the English one, under its key
+    const written = choice.group.names[lang]?.length ? lang : 'en'
+    next[`genus:${written}`] = groupName(choice.group, written)
   } else if (before.group || before.taxon !== (species ?? genus)) {
-    for (const key of ['genus:de', 'genus:en'])
+    for (const key of Object.keys(tags).filter((name) => name.startsWith('genus:')))
       if (isGroupWord(tags[key]) && next[key] === tags[key]) next[key] = undefined
   }
   return Object.entries(next)
@@ -182,7 +191,7 @@ export function editsFor(tags: Tags, choice: Choice | undefined, lang: Lang): Ta
     .map(([key, value]) => ({ key, value }))
 }
 
-/** The edit for a typed cultivar the data does not know: written without quotes */
+/** The edits for a typed cultivar, also one the data does not know: written without quotes. An empty name removes it */
 export function cultivarEdit(tags: Tags, typed: string): TagEdit[] {
   const reading = readTags(tags)
   const name = typed
@@ -190,8 +199,10 @@ export function cultivarEdit(tags: Tags, typed: string): TagEdit[] {
     .trim()
   const species = reading.taxon?.rank === 'species' ? reading.taxon : undefined
   if (species)
-    return editsFor(
+    return changes(
       tags,
+      // no name: as if none had been there, or the species would keep it
+      name ? reading : { ...reading, cultivar: undefined },
       name
         ? { kind: 'cultivar', cultivar: { species: species.latin, name, uses: 0 } }
         : { kind: 'taxon', taxon: species },

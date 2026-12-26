@@ -1,0 +1,8096 @@
+{
+ "Abies": {
+  "label": "Abies",
+  "wiki": "Abies",
+  "also": [
+   "abetal",
+   "abeto",
+   "abetos"
+  ]
+ },
+ "Abies alba": {
+  "label": "Abies alba",
+  "wiki": "Abies alba",
+  "also": [
+   "Abeto blanco",
+   "Abeto branco",
+   "Abeto comun",
+   "Abeto pectinado",
+   "Abies alba var pardei",
+   "Abies alba var podolica",
+   "Abies chlorocarpa",
+   "Abies pardei",
+   "Abies taxifolia",
+   "Pinabete comun",
+   "Pinabete común",
+   "Pino abeto",
+   "Pinus abies var leioclada",
+   "Pinus abies var. leioclada",
+   "Pinus abies var. pectinata",
+   "Pinus baldensis",
+   "Pinus lucida"
+  ]
+ },
+ "Abies balsamea": {
+  "label": "Abies balsamea",
+  "wiki": "Abies balsamea"
+ },
+ "Abies cephalonica": {
+  "label": "Abies cephalonica",
+  "wiki": "Abies cephalonica",
+  "also": [
+   "Abeto de Cefalonia",
+   "Abeto griego",
+   "Abies alba subsp. cephalonica",
+   "Abies apollinis",
+   "Abies kukunaria"
+  ]
+ },
+ "Abies concolor": {
+  "label": "Abies concolor",
+  "wiki": "Abies concolor",
+  "also": [
+   "abeto de Low",
+   "abeto del Colorado",
+   "pino real blanco"
+  ]
+ },
+ "Abies grandis": {
+  "label": "Abies grandis",
+  "wiki": "Abies grandis",
+  "also": [
+   "Abeto de Vancouver",
+   "Abeto de Vancuver",
+   "Abeto grande"
+  ]
+ },
+ "Abies koreana": {
+  "label": "Abies koreana",
+  "wiki": "Abies koreana"
+ },
+ "Abies nordmanniana": {
+  "label": "Abies nordmanniana",
+  "wiki": "Abies nordmanniana",
+  "also": [
+   "Abeto de Bornmüller",
+   "Abeto de Nordmann",
+   "Abeto del Caucaso",
+   "Abeto del Cáucaso",
+   "Abies bommuelleriana",
+   "Abies equi trojani",
+   "Abies equi-trojani"
+  ]
+ },
+ "Abies pinsapo": {
+  "label": "Abies pinsapo",
+  "wiki": "Abies pinsapo",
+  "also": [
+   "Abeto de España",
+   "Abeto español",
+   "Pinsapar",
+   "Pinsapo"
+  ]
+ },
+ "Abies procera": {
+  "label": "Abies procera",
+  "wiki": "Abies procera",
+  "also": [
+   "Abeto azul de Oregon",
+   "Abeto azul de Oregón",
+   "Abeto noble",
+   "Abeto procer",
+   "Abeto prócer",
+   "Abies nobilis"
+  ]
+ },
+ "Abies veitchii": {
+  "label": "Abies veitchii",
+  "wiki": "Abies veitchii",
+  "also": [
+   "Abeto de Veitch"
+  ]
+ },
+ "Acacia": {
+  "label": "Acacia",
+  "wiki": "Acacia"
+ },
+ "Acacia baileyana": {
+  "label": "Acacia baileyana",
+  "wiki": "Acacia baileyana",
+  "also": [
+   "Racosperma baileyanum"
+  ]
+ },
+ "Acacia dealbata": {
+  "label": "Acacia dealbata",
+  "wiki": "Acacia dealbata",
+  "also": [
+   "Acacia australiana",
+   "Acacia de hoja azul",
+   "Acacia dekindtiana",
+   "Acacia eburnea sensu auct",
+   "Acacia eburnea sensu auct.",
+   "Acacia francesa",
+   "Acacia horrida sensu auct",
+   "Acacia horrida sensu auct.",
+   "Acacia karoo",
+   "Acacia mimosa",
+   "Acacia minutifolia",
+   "Acacia pseudowightii",
+   "Acacia roxburghii",
+   "Alcacia",
+   "Alcarcia",
+   "Mimosa eburnea"
+  ]
+ },
+ "Acacia floribunda": {
+  "label": "Acacia floribunda",
+  "wiki": "Acacia floribunda",
+  "also": [
+   "Acacia angustifolia",
+   "Acacia intermedia",
+   "Acacia longifolia var floribunda",
+   "Acacia longifolia var. floribunda",
+   "Acacia retinodes var floribunda",
+   "Acacia retinodes var. floribunda",
+   "Acacia retinoides",
+   "Mimosa floribunda",
+   "Phyllodoce floribunda",
+   "Racosperma floribundum"
+  ]
+ },
+ "Acacia implexa": {
+  "label": "Acacia implexa",
+  "wiki": "Acacia implexa"
+ },
+ "Acacia iteaphylla": {
+  "label": "Acacia iteaphylla"
+ },
+ "Acacia mearnsii": {
+  "label": "Acacia mearnsii",
+  "wiki": "Acacia mearnsii"
+ },
+ "Acacia melanoxylon": {
+  "label": "Acacia melanoxylon",
+  "wiki": "Acacia melanoxylon"
+ },
+ "Acacia peuce": {
+  "label": "Acacia peuce"
+ },
+ "Acacia pycnantha": {
+  "label": "Acacia pycnantha",
+  "wiki": "Acacia pycnantha"
+ },
+ "Acer": {
+  "wiki": "Acer (planta)",
+  "also": [
+   "Arce"
+  ]
+ },
+ "Acer × freemanii": {
+  "label": "Acer ×freemanii",
+  "also": [
+   "Acer freemanii-x [A. rubrum ×A. saccharinum]"
+  ]
+ },
+ "Acer × neglectum": {
+  "label": "Acer neglectum"
+ },
+ "Acer buergerianum": {
+  "wiki": "Acer buergerianum",
+  "also": [
+   "Acer buergerianum var. horizontale",
+   "Acer buergerianum var. jiujiangense",
+   "Acer buergerianum var. kaiscianense",
+   "Acer buergerianum var. yentangense",
+   "Acer lingii",
+   "Acer subtrilobum",
+   "Acer trifidum",
+   "Acer trifidum f. buergerianum",
+   "Acer trifidum f. elobatum",
+   "Acer trifidum var. kaiscianensis",
+   "Acer trinerve",
+   "Arce tridente"
+  ]
+ },
+ "Acer campestre": {
+  "wiki": "Acer campestre",
+  "also": [
+   "Arce común",
+   "Arce moscon",
+   "Arcero",
+   "Escarro",
+   "Malbillo",
+   "Moscon comun",
+   "Moscon común",
+   "Quejigo arce"
+  ]
+ },
+ "Acer cappadocicum": {
+  "wiki": "Acer cappadocicum"
+ },
+ "Acer circinatum": {
+  "label": "Acer circinatum",
+  "wiki": "Acer circinatum"
+ },
+ "Acer cissifolium": {
+  "label": "Acer cissifolium",
+  "wiki": "Acer cissifolium",
+  "also": [
+   "Crula cissifolia",
+   "Negundo cissifolium"
+  ]
+ },
+ "Acer davidii": {
+  "label": "Acer davidii",
+  "wiki": "Acer davidii"
+ },
+ "Acer ginnala": {
+  "label": "Acer ginnala",
+  "wiki": "Acer tataricum subsp. ginnala"
+ },
+ "Acer griseum": {
+  "wiki": "Acer griseum"
+ },
+ "Acer japonicum": {
+  "wiki": "Acer japonicum",
+  "common": [
+   "Arce afelpado Japonés"
+  ],
+  "also": [
+   "Arce afelpado Japonés",
+   "Arce luna llena"
+  ]
+ },
+ "Acer monspessulanum": {
+  "wiki": "Acer monspessulanum",
+  "common": [
+   "Mundillo, acirón"
+  ],
+  "also": [
+   "Acere duro",
+   "Almez borde",
+   "Arce de Montpeller",
+   "Sacere",
+   "Sácere",
+   "Ácere duro"
+  ]
+ },
+ "Acer negundo": {
+  "label": "Arce negundo",
+  "wiki": "Acer negundo",
+  "common": [
+   "Arce negundo"
+  ],
+  "also": [
+   "Acer californicum",
+   "Acer californicum var texacum",
+   "Acer californicum var. texacum",
+   "Acer interius",
+   "Negundo californicum",
+   "Negundo fraxinifolium",
+   "Negundo mexicanum",
+   "acezintle",
+   "arce con hojas de fresno",
+   "arce de Manitoba",
+   "arce de hojas de fresno",
+   "arce negundo",
+   "negundo",
+   "rulac negundo",
+   "rulac texana"
+  ]
+ },
+ "Acer opalus": {
+  "wiki": "Acer opalus",
+  "also": [
+   "Acer hispanicum",
+   "Acer hispanicum f. montsiccianum",
+   "Acer italum subsp. variabile",
+   "Acer italum var. opulifolium",
+   "Acer leptopterum",
+   "Acer opalus f. microphyllum",
+   "Acer opalus subsp variabile",
+   "Acer opalus subsp. italum",
+   "Acer opalus var. brachypterum",
+   "Acer opalus var. montsiccianum",
+   "Acer opulifolium",
+   "Acer pseudoplatanus var. opulifolium",
+   "Acer sabaudum",
+   "Arce morisco",
+   "Asar",
+   "Oro",
+   "Oró",
+   "Ásar"
+  ]
+ },
+ "Acer palmatum": {
+  "wiki": "Acer palmatum"
+ },
+ "Acer platanoides": {
+  "wiki": "Acer platanoides",
+  "also": [
+   "Arce aplatanado",
+   "Arce de Noruega",
+   "Arce noruego",
+   "Arce platano",
+   "Arce platanoide",
+   "Arce plátano",
+   "Arce real",
+   "Auderon",
+   "Coladena",
+   "Euacer platanoides",
+   "Moscon real",
+   "Moscón real",
+   "Plantanero de Espana",
+   "Plantanero de España"
+  ]
+ },
+ "Acer pseudoplatanus": {
+  "wiki": "Acer pseudoplatanus",
+  "common": [
+   "Arce blanco"
+  ],
+  "also": [
+   "Arce blanco",
+   "Arce platano falso",
+   "Arce plátano falso",
+   "Arce sicomoro",
+   "Arce-sicomoro",
+   "Falso sicomoro",
+   "Falso sicómoro",
+   "Falso-platano",
+   "Pladano",
+   "Plagano",
+   "Planago",
+   "Platano silvestre",
+   "Plátano silvestre",
+   "Pradano"
+  ]
+ },
+ "Acer rubrum": {
+  "wiki": "Acer rubrum",
+  "also": [
+   "Acer collinsonia",
+   "Acer eriocarpum",
+   "Acer glaucum",
+   "Acer palliderubrum",
+   "Acer palmifolium",
+   "Arce rojo",
+   "Arce rojo americano"
+  ]
+ },
+ "Acer saccharinum": {
+  "label": "Acer saccharinum",
+  "wiki": "Acer saccharinum",
+  "also": [
+   "Arce blanco americano",
+   "Arce de Florida",
+   "Arce de hoja plateada",
+   "Arce del agua",
+   "Arce del azucar",
+   "Arce del rio",
+   "Arce del río",
+   "Arce plateado",
+   "Arce sacarino",
+   "Arce suave"
+  ]
+ },
+ "Acer saccharum": {
+  "label": "Acer saccharum",
+  "wiki": "Acer saccharum",
+  "also": [
+   "Arce azucarero",
+   "Arce de azucar"
+  ]
+ },
+ "Acer tataricum": {
+  "label": "Acer tataricum",
+  "wiki": "Acer tataricum",
+  "also": [
+   "Acer tataricum f. acutipterum",
+   "Acer tataricum f. crispatum",
+   "Acer tataricum f. cruciatum",
+   "Acer tataricum f. incumbens",
+   "Acer tataricum f. latialatum",
+   "Acer tataricum f. nanum",
+   "Acer tataricum f. oblongifolium",
+   "Acer tataricum f. orbiculatum",
+   "Acer tataricum f. platypterum",
+   "Acer tataricum f. rotundifolium",
+   "Acer tataricum f. torminaloides",
+   "Acer tataricum var. crispatum",
+   "Acer tataricum var. incumbens",
+   "Acer tataricum var. slendzinskii",
+   "Arce de Tartaria",
+   "Euacer tataricum"
+  ]
+ },
+ "Acer truncatum": {
+  "label": "Acer truncatum",
+  "wiki": "Acer truncatum"
+ },
+ "Adansonia": {
+  "label": "Adansonia",
+  "wiki": "Adansonia",
+  "common": [
+   "Baobab"
+  ],
+  "also": [
+   "Baobab",
+   "Baubat"
+  ]
+ },
+ "Adansonia digitata": {
+  "label": "Adansonia digitata",
+  "wiki": "Adansonia digitata",
+  "also": [
+   "Adansonia bahobab",
+   "Adansonia integrifolia",
+   "Adansonia scutula",
+   "Adansonia situla",
+   "Adansonia sphaerocarpa",
+   "Adansonia sulcata",
+   "Arbol del pan del mono",
+   "Baobab",
+   "Baobabus digitata",
+   "Ophelus sitularius",
+   "Árbol del pan del mono"
+  ]
+ },
+ "Adansonia grandidieri": {
+  "label": "Adansonia grandidieri",
+  "wiki": "Adansonia grandidieri"
+ },
+ "Adenanthera": {
+  "label": "Adenanthera",
+  "wiki": "Adenanthera"
+ },
+ "Adenanthera pavonina": {
+  "label": "Adenanthera pavonina",
+  "wiki": "Adenanthera pavonina",
+  "also": [
+   "Adenanthera gersenii",
+   "Adenanthera polita",
+   "Corallaria parvifolia"
+  ]
+ },
+ "Adonidia": {
+  "label": "Adonidia",
+  "wiki": "Adonidia"
+ },
+ "Adonidia merrillii": {
+  "label": "Adonidia",
+  "wiki": "Adonidia merrillii"
+ },
+ "Aesculus": {
+  "label": "Aesculus",
+  "wiki": "Aesculus"
+ },
+ "Aesculus × carnea": {
+  "wiki": "Aesculus × carnea",
+  "also": [
+   "Castano flor roja",
+   "Castaño de Indias rojo",
+   "Castaño de Indias rojo híbrido",
+   "Castaño flor roja"
+  ]
+ },
+ "Aesculus flava": {
+  "wiki": "Aesculus flava",
+  "also": [
+   "Falso castaño amarillo"
+  ]
+ },
+ "Aesculus glabra": {
+  "wiki": "Aesculus glabra",
+  "also": [
+   "Falso castaño de Ohio"
+  ]
+ },
+ "Aesculus hippocastanum": {
+  "wiki": "Aesculus hippocastanum",
+  "also": [
+   "Castano de Indias",
+   "Castaña borde",
+   "Castaña de Indias",
+   "Castaña loca",
+   "Castaña pilonga",
+   "Castañas pilongas",
+   "Castañera borde",
+   "Castaño borde",
+   "Castaño caballar",
+   "Castaño caballuno",
+   "Castaño de Indias",
+   "Castaño de Indias común",
+   "Castaño de caballo",
+   "Castaño de sombra",
+   "Castaño falso",
+   "Castaño loco"
+  ]
+ },
+ "Aesculus indica": {
+  "label": "Aesculus indica",
+  "wiki": "Aesculus indica"
+ },
+ "Aesculus pavia": {
+  "wiki": "Aesculus pavia",
+  "also": [
+   "Pavia mutabilis"
+  ]
+ },
+ "Agonis": {
+  "label": "Agonis",
+  "wiki": "Agonis"
+ },
+ "Agonis flexuosa": {
+  "label": "Agonis flexuosa",
+  "wiki": "Agonis flexuosa",
+  "also": [
+   "Billottia flexuosa",
+   "Billottia flexuosa var. angustifolia",
+   "Billottia flexuosa var. latifolia",
+   "Leptospermum flexuosum",
+   "Leptospermum glomeratum",
+   "Leptospermum resiniferum",
+   "Metrosideros flexuosa"
+  ]
+ },
+ "Ailanthus": {
+  "label": "Ailanthus",
+  "wiki": "Ailanthus"
+ },
+ "Ailanthus altissima": {
+  "label": "Ailanthus altissima",
+  "wiki": "Ailanthus altissima",
+  "common": [
+   "Ailanto"
+  ],
+  "also": [
+   "A. altissima",
+   "Ailanthus cacodendron var. sutchuenensis",
+   "Ailanthus glandulosa",
+   "Ailanthus glandulosa f. erythocarpa",
+   "Ailanthus glandulosa var. sutchuenensis",
+   "Ailanthus glandulosa var. tanakae",
+   "Ailanthus guangxiensis",
+   "Ailanthus japonica",
+   "Ailanthus sinensis",
+   "Ailanthus vilmoriniana var. henanensis",
+   "Ailanto",
+   "Ailanto glanduloso",
+   "Arbol de la China",
+   "Arbol del Japon",
+   "Arbol del Japón",
+   "Falso Zumaque",
+   "Noguera loca",
+   "Toxicodendron altissimum",
+   "Árbol de la China"
+  ]
+ },
+ "Albizia": {
+  "label": "Albizia",
+  "wiki": "Albizia"
+ },
+ "Albizia julibrissin": {
+  "label": "Albizia julibrissin",
+  "wiki": "Albizia julibrissin",
+  "also": [
+   "Acacia de constantinopla",
+   "Acacia julibrissin",
+   "Acacia nemu",
+   "Albizia nemu",
+   "Albizzia julibrissin",
+   "Arbol de la seda",
+   "Feuilleea julibrissin",
+   "Mimosa julibrissin",
+   "Mimosa speciosa",
+   "Sericandra julibrissin",
+   "Árbol de la seda"
+  ]
+ },
+ "Albizia lebbeck": {
+  "label": "Albizia lebbeck",
+  "wiki": "Albizia lebbeck",
+  "also": [
+   "Acacia lebbeck",
+   "Acacia macrophylla",
+   "Acacia speciosa",
+   "Albizia latifolia",
+   "Feuilleea lebbeck",
+   "Inga borbonica",
+   "Inga leucoxylon",
+   "Mimosa lebbeck",
+   "Mimosa lebbek",
+   "Mimosa sirissa",
+   "Pithecellobium splitgerberianum"
+  ]
+ },
+ "Allocasuarina": {
+  "label": "Allocasuarina",
+  "wiki": "Allocasuarina"
+ },
+ "Allocasuarina verticillata": {
+  "label": "Allocasuarina verticillata"
+ },
+ "Alnus": {
+  "label": "Alnus",
+  "wiki": "Alnus",
+  "also": [
+   "Alnaster",
+   "Alnobetula",
+   "Clethropsis",
+   "Cremastogyne",
+   "Duschekia",
+   "Semidopsis"
+  ]
+ },
+ "Alnus cordata": {
+  "label": "Alnus cordata",
+  "wiki": "Alnus cordata",
+  "also": [
+   "Aliso",
+   "Aliso de Italia",
+   "Aliso de Napoles",
+   "Aliso de Nápoles",
+   "Aliso de hoja acorazonada",
+   "Aliso italiano",
+   "Aliso napolitano",
+   "Alnus cordata forma parvifolia",
+   "Alnus cordata var. rotundifolia",
+   "Alnus cordifolia",
+   "Alnus cordifolia var rotundifolia",
+   "Alnus cordifolia var. rotundifolia",
+   "Alnus macrocarpa",
+   "Alnus nervosus",
+   "Alnus obcordata",
+   "Alnus rotundifolia",
+   "Betula cordata"
+  ]
+ },
+ "Alnus glutinosa": {
+  "label": "Alnus glutinosa",
+  "wiki": "Alnus glutinosa",
+  "common": [
+   "Aliso común"
+  ],
+  "also": [
+   "Alberniz",
+   "Aleso",
+   "Alisio",
+   "Aliso común",
+   "Alisu",
+   "Alno",
+   "Alyso",
+   "Auno",
+   "Avellano moral",
+   "Bernazo",
+   "Chopo mulato",
+   "Homeiro",
+   "Humeiro",
+   "Humeiru",
+   "Humiro",
+   "Leña floja",
+   "Pantierno"
+  ]
+ },
+ "Alnus incana": {
+  "label": "Alnus incana",
+  "wiki": "Alnus incana",
+  "also": [
+   "Aliso cano",
+   "Aliso dorado",
+   "Aliso gris",
+   "Alnus februaria var incana",
+   "Alnus februaria var. incana",
+   "Betula alnus var incana",
+   "Betula alnus var. incana",
+   "Betula incana"
+  ]
+ },
+ "Alnus japonica": {
+  "label": "Alnus japonica",
+  "wiki": "Alnus japonica",
+  "also": [
+   "Aliso japones",
+   "Aliso japonés"
+  ]
+ },
+ "Amelanchier": {
+  "label": "Amelanchier",
+  "wiki": "Amelanchier"
+ },
+ "Amelanchier × grandiflora": {
+  "label": "Amelanchier × grandiflora"
+ },
+ "Amelanchier × lamarckii": {
+  "label": "Amelanchier lamarckii",
+  "wiki": "Amelanchier lamarckii"
+ },
+ "Amelanchier arborea": {
+  "label": "Amelanchier arborea",
+  "wiki": "Amelanchier arborea",
+  "also": [
+   "Mespilus arborea"
+  ]
+ },
+ "Amelanchier canadensis": {
+  "label": "Amelanchier canadensis",
+  "wiki": "Amelanchier canadensis",
+  "also": [
+   "Amelanchier lucida",
+   "Guillomo canadiense",
+   "Guillomo del Canada",
+   "Guillomo del Canadá",
+   "Mespilus canadensis"
+  ]
+ },
+ "Amelanchier laevis": {
+  "label": "Amelanchier laevis",
+  "wiki": "Amelanchier laevis"
+ },
+ "Amelanchier ovalis": {
+  "label": "Amelanchier ovalis",
+  "wiki": "Amelanchier ovalis",
+  "common": [
+   "Abellomo"
+  ],
+  "also": [
+   "Abellomo",
+   "Amelanchier amelanchier",
+   "Amelanchier rupestris",
+   "Amelanchier vulgaris",
+   "Amelanchier vulgaris var integrifolia",
+   "Amelanchier vulgaris var zapateri",
+   "Arbol de las gayubas",
+   "Cornijuelo",
+   "Corrune crinolera",
+   "Corruné crinolera",
+   "Crataegus rotundifolia",
+   "Criñonera",
+   "Currone",
+   "Curroné",
+   "Durillo blanco",
+   "Escallonera",
+   "Guiñolera",
+   "Mespilus amelanchier"
+  ]
+ },
+ "Angophora": {
+  "label": "Angophora",
+  "wiki": "Angophora"
+ },
+ "Angophora costata": {
+  "label": "Angophora costata",
+  "wiki": "Angophora costata",
+  "also": [
+   "Angophora lanceolata",
+   "Angophora lanceolata var hispida",
+   "Angophora lanceolata var. hispida",
+   "Eucalyptus apocynifolia",
+   "Melaleuca costata",
+   "Metrosideros apocynifolia",
+   "Metrosideros costata",
+   "Metrosideros lanceolata"
+  ]
+ },
+ "Angophora hispida": {
+  "label": "Angophora hispida",
+  "wiki": "Angophora hispida"
+ },
+ "Annona": {
+  "label": "Annona",
+  "wiki": "Annona",
+  "also": [
+   "Guanabanus"
+  ]
+ },
+ "Araucaria": {
+  "label": "Araucaria",
+  "wiki": "Araucaria",
+  "also": [
+   "Araucarias"
+  ]
+ },
+ "Araucaria angustifolia": {
+  "label": "Araucaria angustifolia",
+  "wiki": "Araucaria angustifolia",
+  "common": [
+   "Pino Blanco",
+   "Pino de Missiones"
+  ],
+  "also": [
+   "Araucaria brasiliana",
+   "Araucaria brasiliensis",
+   "Araucaria misionense",
+   "Colymbea angustifolia",
+   "Cury",
+   "Curý",
+   "Pino Blanco",
+   "Pino Parana",
+   "Pino Paraná",
+   "Pino de Missiones",
+   "Pinus dioica"
+  ]
+ },
+ "Araucaria araucana": {
+  "label": "Araucaria araucana",
+  "wiki": "Araucaria araucana",
+  "also": [
+   "Abies araucana",
+   "Abies columbaria",
+   "Araucaria",
+   "Araucaria chilensis",
+   "Araucaria dombeyi",
+   "Araucaria imbricata var. variegata",
+   "Columbea imbricata",
+   "Columbea imbricata var. densa",
+   "Columbea imbricata var. denudata",
+   "Columbea imbricata var. variegata",
+   "Columbea quadrifaria",
+   "Dombeya araucana",
+   "Dombeya chilensis",
+   "Josefa y natalia tortigulis",
+   "Nuez de pehuen",
+   "Pehuen",
+   "Pehuén",
+   "Pino Araucana",
+   "Pino Chileno",
+   "Pinus araucana",
+   "Piñonero",
+   "pino araucaria",
+   "pino de brazos"
+  ]
+ },
+ "Araucaria heterophylla": {
+  "label": "Araucaria heterophylla",
+  "wiki": "Araucaria heterophylla",
+  "also": [
+   "Araucaria excelsa",
+   "Pino de la Isla Norfolk"
+  ]
+ },
+ "Arbutus": {
+  "label": "Arbutus",
+  "wiki": "Arbutus"
+ },
+ "Arbutus unedo": {
+  "label": "Arbutus unedo",
+  "wiki": "Arbutus unedo",
+  "also": [
+   "Alborecera",
+   "Albornio",
+   "Alborozas",
+   "Arbol del azucar",
+   "Arbutus cassinifolia",
+   "Arbutus croomii",
+   "Arbutus intermedia",
+   "Arbutus laurifolia",
+   "Arbutus nothocomaros",
+   "Arbutus salicifolia",
+   "Arbutus unedo f. subcrenata",
+   "Borrubiete",
+   "Borto",
+   "Madrono comun",
+   "Madroño",
+   "Modrono",
+   "Árbol del azucar",
+   "Árbol del azúcar"
+  ]
+ },
+ "Archontophoenix": {
+  "label": "Archontophoenix",
+  "wiki": "Archontophoenix"
+ },
+ "Archontophoenix alexandrae": {
+  "label": "Archontophoenix alexandrae",
+  "wiki": "Archontophoenix alexandrae"
+ },
+ "Areca": {
+  "label": "Areca",
+  "wiki": "Areca",
+  "also": [
+   "Gigliolia",
+   "Mischophloeus",
+   "Palmera areca",
+   "Pichisermollia"
+  ]
+ },
+ "Artocarpus": {
+  "label": "Artocarpus",
+  "wiki": "Artocarpus"
+ },
+ "Artocarpus altilis": {
+  "label": "Artocarpus altilis",
+  "wiki": "Artocarpus altilis",
+  "common": [
+   "fruta de pan",
+   "árbol del pan"
+  ],
+  "also": [
+   "fruta de pan",
+   "árbol del pan"
+  ]
+ },
+ "Artocarpus heterophyllus": {
+  "label": "Artocarpus heterophyllus",
+  "wiki": "Artocarpus heterophyllus",
+  "also": [
+   "Arbol de Jack",
+   "Arbol jack",
+   "Arbol yaka",
+   "Fruta de jack",
+   "Fruta de yaka",
+   "Jackfruit",
+   "Yaca",
+   "nanca",
+   "Árbol de jack",
+   "Árbol jack",
+   "Árbol yaka"
+  ]
+ },
+ "Asimina": {
+  "label": "Asimina",
+  "wiki": "Asimina"
+ },
+ "Asimina triloba": {
+  "label": "Asimina triloba",
+  "wiki": "Asimina triloba",
+  "also": [
+   "Annona pendula",
+   "Annona triloba",
+   "Asimina glabra",
+   "Porcelia triloba",
+   "Uvaria triloba"
+  ]
+ },
+ "Averrhoa": {
+  "label": "Averrhoa",
+  "wiki": "Averrhoa"
+ },
+ "Averrhoa bilimbi": {
+  "label": "Averrhoa bilimbi",
+  "wiki": "Averrhoa bilimbi"
+ },
+ "Azadirachta": {
+  "label": "Azadirachta",
+  "wiki": "Azadirachta"
+ },
+ "Azadirachta indica": {
+  "label": "Azadirachta caquita",
+  "wiki": "Azadirachta indica",
+  "also": [
+   "Antelaea azadirachta",
+   "Arbol nim",
+   "Azadirachta índica",
+   "Lila india",
+   "Neem",
+   "Nim",
+   "Puyari",
+   "Puyāri",
+   "Pūyari",
+   "Pūyāri",
+   "Árbol nim"
+  ]
+ },
+ "Banksia": {
+  "label": "Banksia",
+  "wiki": "Banksia"
+ },
+ "Banksia integrifolia": {
+  "label": "Banksia integrifolia",
+  "wiki": "Banksia integrifolia"
+ },
+ "Banksia marginata": {
+  "label": "Banksia marginata",
+  "wiki": "Banksia marginata"
+ },
+ "Bauhinia": {
+  "label": "Bauhinia",
+  "wiki": "Bauhinia"
+ },
+ "Bauhinia kalbreyeri": {
+  "label": "Bauhinia kalbreyeri"
+ },
+ "Betula": {
+  "wiki": "Betula",
+  "also": [
+   "Abedul",
+   "Abedular",
+   "Apterocaryon",
+   "Betulaster",
+   "Biezo",
+   "Chamaebetula"
+  ]
+ },
+ "Betula ermanii": {
+  "label": "Betula ermanii",
+  "wiki": "Betula ermanii",
+  "also": [
+   "Abedul de Erman"
+  ]
+ },
+ "Betula nigra": {
+  "label": "Betula nigra",
+  "wiki": "Betula nigra",
+  "also": [
+   "Abedul de agua",
+   "Abedul fluvial",
+   "Abedul negro",
+   "Abedul negro americano"
+  ]
+ },
+ "Betula papyrifera": {
+  "label": "Betula papyrifera",
+  "wiki": "Betula papyrifera",
+  "also": [
+   "Abedul de los canoes",
+   "Abedul de los cánoes",
+   "Abedul papirifero",
+   "Abedul papirífero",
+   "American White Birch",
+   "Betula alba subsp papyrifera",
+   "Betula alba subsp. papyrifera",
+   "Betula alba var communis",
+   "Betula alba var papyrifera",
+   "Betula alba var. communis",
+   "Betula alba var. papyrifera",
+   "Betula lenta var papyrifera",
+   "Betula lenta var. papyrifera",
+   "Canoe Birch",
+   "Paper Birch"
+  ]
+ },
+ "Betula pendula": {
+  "wiki": "Betula pendula",
+  "also": [
+   "Abedul",
+   "Abedul comun",
+   "Abedul común",
+   "Abedul pendulo",
+   "Abedul péndulo",
+   "Abedul verrucoso",
+   "Abedul verrugoso",
+   "Alba",
+   "Albaren",
+   "Albá",
+   "Barrazera",
+   "Bidueiro",
+   "Bieso"
+  ]
+ },
+ "Betula platyphylla": {
+  "label": "Betula platyphylla",
+  "wiki": "Betula platyphylla"
+ },
+ "Betula populifolia": {
+  "label": "Betula populifolia",
+  "wiki": "Betula populifolia",
+  "also": [
+   "Betula acuminata",
+   "Betula alba subsp populifolia",
+   "Betula alba var. populifolia",
+   "Betula cuspidata",
+   "Betula lenta var. populifolia",
+   "Betula populifolia forma incisifolia",
+   "abedul gris"
+  ]
+ },
+ "Betula pubescens": {
+  "label": "Betula pubescens",
+  "wiki": "Betula pubescens",
+  "common": [
+   "Abedul pubescente"
+  ],
+  "also": [
+   "Abedul pubescente",
+   "Betula alba",
+   "Betula callosa",
+   "Betula carpatica",
+   "Betula concinna",
+   "Betula coriacea",
+   "Betula czerepanovii",
+   "Betula glutinosa",
+   "Betula odorata",
+   "Betula pubescens ssp suecica",
+   "Betula pubescens ssp. suecica",
+   "Betula tortuosa",
+   "abedul blanco"
+  ]
+ },
+ "Brachychiton": {
+  "label": "Brachychiton",
+  "wiki": "Brachychiton"
+ },
+ "Brachychiton discolor": {
+  "label": "Brachychiton discolor",
+  "wiki": "Brachychiton discolor",
+  "also": [
+   "Brachychiton luridum",
+   "Sterculia discolor"
+  ]
+ },
+ "Brachychiton populneus": {
+  "label": "Brachychiton populneus",
+  "wiki": "Brachychiton populneus",
+  "also": [
+   "Brachychiton populneum",
+   "braquiquito",
+   "kurrajong",
+   "árbol botella"
+  ]
+ },
+ "Brachychiton rupestris": {
+  "label": "Brachychiton rupestris",
+  "wiki": "Brachychiton rupestris",
+  "also": [
+   "Delabechea rupestris"
+  ]
+ },
+ "Broussonetia": {
+  "label": "Broussonetia",
+  "wiki": "Broussonetia"
+ },
+ "Broussonetia papyrifera": {
+  "label": "Broussonetia papyrifera",
+  "wiki": "Broussonetia papyrifera"
+ },
+ "Butia": {
+  "label": "Butia",
+  "wiki": "Butia"
+ },
+ "Butia capitata": {
+  "label": "Butia capitata",
+  "wiki": "Butia capitata",
+  "also": [
+   "Butia bonettii",
+   "Butia bonnetii",
+   "Butia nehrlingiana",
+   "Butia pulposa",
+   "Calappa capitata",
+   "Calappa leiospatha",
+   "Cocos capitata",
+   "Cocos elegantissima",
+   "Cocos leiospatha",
+   "Cocos leiospatha var. angustifolia",
+   "Cocos lilaceiflora",
+   "Cocos nehrlingiana",
+   "Cocos odorata",
+   "Cocos pulposa",
+   "Palmera de la jalea",
+   "Syagrus capitata"
+  ]
+ },
+ "Buxus": {
+  "label": "Buxus",
+  "wiki": "Buxus",
+  "common": [
+   "Bojes"
+  ],
+  "also": [
+   "Bojes"
+  ]
+ },
+ "Buxus sempervirens": {
+  "label": "Buxus sempervirens",
+  "wiki": "Buxus sempervirens",
+  "also": [
+   "Alarquez",
+   "Alazquez",
+   "Boj comun",
+   "Boj común",
+   "Box comun",
+   "Box común",
+   "Box dorado",
+   "Box grande",
+   "Box menor de parterre",
+   "Box pintado",
+   "Boxe",
+   "Buixo",
+   "Bujarro",
+   "Buxaquera",
+   "Buxo",
+   "Buxo arboreo",
+   "Buxo arbóreo",
+   "Buxo ordinario",
+   "Buxus arborescens",
+   "Buxus myrtifolia",
+   "Buxus suffruticosa",
+   "Buxus wallichiana"
+  ]
+ },
+ "Caesalpinia": {
+  "label": "Caesalpinia",
+  "wiki": "Caesalpinia"
+ },
+ "Caesalpinia ferrea": {
+  "label": "Caesalpinia ferrea"
+ },
+ "Caesalpinia peltophoroides": {
+  "label": "Caesalpinia peltophoroides"
+ },
+ "Caesalpinia pluviosa": {
+  "label": "Caesalpinia pluviosa",
+  "wiki": "Caesalpinia pluviosa",
+  "also": [
+   "Caesalpinia paraensis",
+   "Caesalpinia peltophoroides"
+  ]
+ },
+ "Calliandra": {
+  "label": "Calliandra",
+  "wiki": "Calliandra",
+  "also": [
+   "Anneslia",
+   "Codonandra",
+   "Plumerillo"
+  ]
+ },
+ "Calliandra brevipes": {
+  "label": "Calliandra brevipes",
+  "wiki": "Calliandra brevipes",
+  "also": [
+   "Acacia selloi",
+   "Anneslia brevipes",
+   "Calliandra selloi",
+   "Calliandra yucunensis",
+   "Feuillea brevipes",
+   "Feuilleea brevipes",
+   "Manduruva",
+   "Manduruvá",
+   "Plumerillo rosado"
+  ]
+ },
+ "Callistemon": {
+  "label": "Callistemon",
+  "wiki": "Callistemon",
+  "also": [
+   "Calistemum",
+   "Limpiatubos"
+  ]
+ },
+ "Callistemon citrinus": {
+  "label": "Callistemon citrinus",
+  "wiki": "Callistemon citrinus",
+  "also": [
+   "Callistemon laevis",
+   "Melaleuca citrina",
+   "Metrosideros citrina"
+  ]
+ },
+ "Callistemon salignus": {
+  "label": "Callistemon salignus"
+ },
+ "Callistemon viminalis": {
+  "label": "Callistemon viminalis",
+  "wiki": "Callistemon viminalis",
+  "also": [
+   "Melaleuca viminalis",
+   "Melaleuca viminalis var minor",
+   "Melaleuca viminalis var. minor",
+   "Metrosideros viminalis"
+  ]
+ },
+ "Callitris": {
+  "label": "Callitris",
+  "wiki": "Callitris"
+ },
+ "Callitris preissii": {
+  "label": "Callitris preissii",
+  "wiki": "Callitris preissii"
+ },
+ "Calocedrus": {
+  "label": "Calocedrus",
+  "wiki": "Calocedrus"
+ },
+ "Calocedrus decurrens": {
+  "label": "Calocedrus decurrens",
+  "wiki": "Calocedrus decurrens",
+  "also": [
+   "Cedro Incienso"
+  ]
+ },
+ "Camellia": {
+  "label": "Camellia",
+  "wiki": "Camellia",
+  "also": [
+   "Camelia"
+  ]
+ },
+ "Camellia japonica": {
+  "label": "Camellia japonica",
+  "wiki": "Camellia japonica"
+ },
+ "Camellia sasanqua": {
+  "label": "Camellia sasanqua",
+  "wiki": "Camellia sasanqua",
+  "also": [
+   "Camellia miyagii",
+   "Camellia tegmentosa",
+   "Sasanqua malliflora",
+   "Sasanqua oleifera",
+   "Sasanqua vulgaris",
+   "Thea sasanqua"
+  ]
+ },
+ "Camellia sinensis": {
+  "label": "Camellia sinensis",
+  "wiki": "Camellia sinensis",
+  "common": [
+   "Planta de té"
+  ],
+  "also": [
+   "Camelia sinensis",
+   "Camellia thea",
+   "Thea sinensis",
+   "cha",
+   "planta de cha",
+   "planta de té",
+   "té"
+  ]
+ },
+ "Cananga": {
+  "label": "Cananga",
+  "wiki": "Cananga",
+  "also": [
+   "Canangium",
+   "Fitzgeraldia"
+  ]
+ },
+ "Cananga odorata": {
+  "label": "Cananga odorata",
+  "wiki": "Cananga odorata",
+  "also": [
+   "Canangium odoratum",
+   "Unona odorata",
+   "Uvaria odorata",
+   "Ylang Ylang",
+   "Ylang-Ylang"
+  ]
+ },
+ "Carica": {
+  "label": "Carica",
+  "wiki": "Carica"
+ },
+ "Carica papaya": {
+  "label": "Carica papaya",
+  "wiki": "Carica papaya",
+  "also": [
+   "Carica bourgeaei",
+   "Carica citriformis",
+   "Carica cubensis",
+   "Carica hermaphrodita",
+   "Carica jamaicensis",
+   "Carica jimenezii",
+   "Carica mamaya",
+   "Carica papaia",
+   "Carica papaya f mamaya",
+   "Carica papaya f portoricensis",
+   "Carica papaya f. mamaya",
+   "Carica papaya f. portoricensis",
+   "Carica papaya var bady",
+   "Carica papaya var jimenezii",
+   "Carica papaya var. bady",
+   "Carica papaya var. jimenezii",
+   "Carica peltata",
+   "Carica pinnatifida",
+   "Carica portorricensis",
+   "Carica posopora",
+   "Carica rochefortii",
+   "Carica sativa",
+   "Cárica papaia",
+   "Papaya bourgeaei",
+   "Papaya carica",
+   "Papaya cimarrona",
+   "Papaya citriformis",
+   "Papaya communis",
+   "Papaya cubensis",
+   "Papaya cucumerina",
+   "Papaya edulis",
+   "Papaya edulis var macrocarpa",
+   "Papaya edulis var pyriformis",
+   "Papaya edulis var. macrocarpa",
+   "Papaya edulis var. pyriformis",
+   "Papaya hermaphrodita",
+   "Papaya papaya",
+   "Papaya peltata",
+   "Papaya rochefortii",
+   "Papaya vulgaris",
+   "Vasconcellea peltata",
+   "ababaya",
+   "arbol de melon",
+   "arbol de melón",
+   "fruta bomba",
+   "lechoza",
+   "mamao",
+   "mamão",
+   "melon de arbol",
+   "melon de árbol",
+   "melon zapote",
+   "melón de arbol",
+   "melón de árbol",
+   "melón zapote",
+   "olocoton",
+   "olocotón",
+   "papaya",
+   "papayo",
+   "árbol de melon",
+   "árbol de melón"
+  ]
+ },
+ "Carpinus": {
+  "label": "Carpinus",
+  "wiki": "Carpinus",
+  "common": [
+   "Carpe"
+  ],
+  "also": [
+   "Carpe",
+   "Distegocarpus"
+  ]
+ },
+ "Carpinus betulus": {
+  "wiki": "Carpinus betulus",
+  "common": [
+   "Carpe blanco"
+  ],
+  "also": [
+   "Carpe blanco",
+   "Haya de espalleres"
+  ]
+ },
+ "Carpinus caroliniana": {
+  "label": "Carpinus caroliniana",
+  "wiki": "Carpinus caroliniana",
+  "common": [
+   "Alisillo",
+   "capillero",
+   "caxin",
+   "c’ut bah té",
+   "dsuram cura",
+   "lechillo",
+   "mora blanca",
+   "mora de la sierra",
+   "moralillo",
+   "oreja de ratón",
+   "palo barranco",
+   "palo blanco",
+   "palo borracho",
+   "palo de barranca",
+   "palo liso",
+   "pepinque",
+   "pipinque",
+   "tzaráracua-ucua,",
+   "tzutcamay"
+  ],
+  "also": [
+   "Alisillo",
+   "Carpe americano",
+   "capillero",
+   "caxin",
+   "c’ut bah té",
+   "dsuram cura",
+   "lechillo",
+   "mora blanca",
+   "mora de la sierra",
+   "moralillo",
+   "oreja de ratón",
+   "palo barranco",
+   "palo blanco",
+   "palo borracho",
+   "palo de barranca",
+   "palo liso",
+   "pepinque",
+   "pipinque",
+   "tzaráracua-ucua,",
+   "tzutcamay"
+  ]
+ },
+ "Carya": {
+  "label": "Carya",
+  "wiki": "Carya"
+ },
+ "Carya cordiformis": {
+  "label": "Carya cordiformis"
+ },
+ "Carya illinoinensis": {
+  "label": "Carya illinoinensis",
+  "wiki": "Carya illinoinensis",
+  "also": [
+   "Carya diguetii",
+   "Carya tetraptera",
+   "Hicoria pecan",
+   "Hicorius oliviformis",
+   "Juglans illinoinensis",
+   "Nogal americano",
+   "Nogal pacanero",
+   "Nuez Pecanera",
+   "Nuez americana",
+   "Nuez de Illinois",
+   "Nuez de pacana",
+   "Nuez pecan",
+   "Nuez pecana",
+   "Pecadero",
+   "Pecan",
+   "Pecana",
+   "Pecán"
+  ]
+ },
+ "Carya ovata": {
+  "label": "Carya ovata",
+  "wiki": "Carya ovata",
+  "also": [
+   "Hicoria ovada",
+   "Jicoria ovada"
+  ]
+ },
+ "Cassia": {
+  "label": "Cassia",
+  "wiki": "Cassia"
+ },
+ "Cassia fistula": {
+  "label": "Cassia fistula",
+  "wiki": "Cassia fistula",
+  "also": [
+   "Bactyrilobium fistula",
+   "Cassia bonplandiana",
+   "Cassia fistuloides",
+   "Cassia purgante",
+   "Cassia rhombifolia",
+   "Cathartocarpus excelsus",
+   "Cathartocarpus fistula",
+   "Cathartocarpus fistuloides",
+   "Cathartocarpus rhombifolius",
+   "Caña fistula",
+   "Caña fístula",
+   "Ratchaphruek"
+  ]
+ },
+ "Cassia javanica": {
+  "label": "Cassia javanica",
+  "wiki": "Cassia javanica"
+ },
+ "Castanea": {
+  "wiki": "Castanea",
+  "also": [
+   "Castaño",
+   "Madera de castano",
+   "Madera de castaño"
+  ]
+ },
+ "Castanea dentata": {
+  "label": "Castanea dentata",
+  "wiki": "Castanea dentata"
+ },
+ "Castanea sativa": {
+  "label": "Castanea sativa",
+  "wiki": "Castanea sativa",
+  "also": [
+   "Castanea vulgaris",
+   "Castano bravo",
+   "Castano silvestre",
+   "Castaño salvaje",
+   "Morso",
+   "Regoldana",
+   "Regoldonas",
+   "castañal",
+   "castañal bravo",
+   "castañar",
+   "castañeiro",
+   "castaño",
+   "castaño bravo",
+   "castaño común",
+   "castaño europeo",
+   "castaño macho",
+   "castaño molar",
+   "castaño real",
+   "castaño regoldano",
+   "castaño regoldo",
+   "castaño regueldo",
+   "castaño salvaje",
+   "castaño silvestre",
+   "castañu",
+   "concho",
+   "molso",
+   "morso"
+  ]
+ },
+ "Casuarina": {
+  "label": "Casuarina",
+  "wiki": "Casuarina"
+ },
+ "Casuarina cunninghamiana": {
+  "label": "Casuarina cunninghamiana",
+  "wiki": "Casuarina cunninghamiana"
+ },
+ "Casuarina equisetifolia": {
+  "label": "Casuarina equisetifolia",
+  "wiki": "Casuarina equisetifolia",
+  "also": [
+   "Arbol de la tristeza",
+   "Casuarina cola de caballo",
+   "Pino australiano",
+   "Pino de Paris",
+   "Pino de París",
+   "Árbol de la tristeza"
+  ]
+ },
+ "Casuarina glauca": {
+  "label": "Casuarina glauca",
+  "wiki": "Casuarina glauca"
+ },
+ "Catalpa": {
+  "label": "Catalpa",
+  "wiki": "Catalpa"
+ },
+ "Catalpa bignonioides": {
+  "label": "Catalpa común",
+  "wiki": "Catalpa bignonioides",
+  "also": [
+   "Catalpa común",
+   "Catalpa surena",
+   "Catalpa sureña",
+   "Catalpium amena"
+  ]
+ },
+ "Catalpa bungei": {
+  "label": "Catalpa bungei"
+ },
+ "Catalpa speciosa": {
+  "label": "Catalpa speciosa",
+  "wiki": "Catalpa speciosa",
+  "also": [
+   "Catalpa nortena",
+   "Catalpa norteña",
+   "Catalpa occidental"
+  ]
+ },
+ "Cecropia": {
+  "label": "Cecropia",
+  "wiki": "Cecropia",
+  "also": [
+   "Cecropiaceae"
+  ]
+ },
+ "Cecropia peltata": {
+  "label": "Cecropia peltata",
+  "wiki": "Cecropia peltata",
+  "also": [
+   "Ambaiba peltata",
+   "Ambaiba surinamensis",
+   "Cecropia amphichlora",
+   "Cecropia arachnoidea",
+   "Cecropia asperrima",
+   "Cecropia dielsiana",
+   "Cecropia digitata var grisea",
+   "Cecropia digitata var. grisea",
+   "Cecropia goodspeedii",
+   "Cecropia hondurensis",
+   "Cecropia humboldtiana",
+   "Cecropia propinqua",
+   "Cecropia scabrifolia",
+   "Cecropia schiedeana",
+   "Cecropia surinamensis",
+   "Yarumo"
+  ]
+ },
+ "Cedrela": {
+  "label": "Cedrela",
+  "wiki": "Cedrela"
+ },
+ "Cedrus": {
+  "label": "Cedrus",
+  "wiki": "Cedrus",
+  "common": [
+   "Cedro"
+  ],
+  "also": [
+   "Cedro",
+   "Cedros"
+  ]
+ },
+ "Cedrus atlantica": {
+  "wiki": "Cedrus atlantica",
+  "also": [
+   "Cedro atlantico",
+   "Cedro atlántico",
+   "Cedro azul del Atlas",
+   "Cedro del Atlas"
+  ]
+ },
+ "Cedrus deodara": {
+  "label": "Cedrus deodara",
+  "wiki": "Cedrus deodara",
+  "also": [
+   "Cedro de la India",
+   "Cedro del Himalaya",
+   "Cedro deodar"
+  ]
+ },
+ "Cedrus libani": {
+  "label": "Cedrus libani",
+  "wiki": "Cedrus libani",
+  "also": [
+   "Cedro de Salomon",
+   "Cedro de Salomón",
+   "Cedro del Libano",
+   "Cedro del Líbano",
+   "Cedrus libanotica",
+   "Larix cedrus",
+   "Peuce cedrus",
+   "Pinus cedrus"
+  ]
+ },
+ "Ceiba": {
+  "label": "Ceiba",
+  "wiki": "Ceiba",
+  "also": [
+   "Campylanthera",
+   "Eriodendron",
+   "Erione"
+  ]
+ },
+ "Ceiba pentandra": {
+  "label": "Ceiba pentandra",
+  "wiki": "Ceiba pentandra",
+  "also": [
+   "Bombax guineense",
+   "Bombax mompoxense",
+   "Bombax occidentale",
+   "Ceiba anfractuosa",
+   "Ceiba caribaea",
+   "Ceiba guineensis",
+   "Ceiba guineensis var. ampla",
+   "Ceiba thonnerii",
+   "Eriodendron anfractuosum var caribaeum",
+   "Eriodendron anfractuosum var indicum",
+   "Eriodendron anfractuosum var. africanum",
+   "Eriodendron caribaeum",
+   "Eriodendron guineense",
+   "Eriodendron pentandrum",
+   "Gossampinus rumphii",
+   "Xylon pentandrum"
+  ]
+ },
+ "Ceiba speciosa": {
+  "label": "Chorisia",
+  "wiki": "Ceiba speciosa",
+  "common": [
+   "Palo borracho"
+  ],
+  "also": [
+   "Bitaca",
+   "Ceiba speciosa",
+   "Corisia",
+   "Jamabu",
+   "Jamabú",
+   "Mapajo",
+   "Mapoco",
+   "Palo barrigon",
+   "Palo barrigón",
+   "Palo borracho",
+   "Palos borrachos",
+   "Toborochi",
+   "Yuchan",
+   "Yuchán"
+  ]
+ },
+ "Celtis": {
+  "label": "Celtis",
+  "wiki": "Celtis"
+ },
+ "Celtis australis": {
+  "wiki": "Celtis australis",
+  "common": [
+   "almez"
+  ]
+ },
+ "Celtis laevigata": {
+  "label": "Celtis laevigata",
+  "wiki": "Celtis laevigata"
+ },
+ "Celtis occidentalis": {
+  "label": "Celtis occidentalis",
+  "wiki": "Celtis occidentalis",
+  "also": [
+   "Almez americano"
+  ]
+ },
+ "Celtis sinensis": {
+  "label": "Celtis sinensis",
+  "wiki": "Celtis sinensis",
+  "also": [
+   "Celtis bodinieri",
+   "Celtis bungeana var. pubipedicella",
+   "Celtis cercidifolia",
+   "Celtis hunanensis",
+   "Celtis japonica",
+   "Celtis labilis",
+   "Celtis nervosa",
+   "Celtis tetrandra subsp. sinensis"
+  ]
+ },
+ "Cephalotaxus": {
+  "label": "Cephalotaxus",
+  "wiki": "Cephalotaxus"
+ },
+ "Cephalotaxus harringtonia": {
+  "label": "Cephalotaxus harringtonia",
+  "wiki": "Cephalotaxus harringtonia"
+ },
+ "Ceratonia": {
+  "label": "Ceratonia",
+  "wiki": "Ceratonia",
+  "also": [
+   "Acalis"
+  ]
+ },
+ "Ceratonia siliqua": {
+  "label": "Ceratonia siliqua",
+  "wiki": "Ceratonia siliqua",
+  "also": [
+   "Algarroba",
+   "Algarroba asilvestrada",
+   "Algarroba blanca",
+   "Algarroba casura",
+   "Algarroba chopa",
+   "Algarroba chopeta",
+   "Algarroba comun",
+   "Algarroba común",
+   "Algarroba costilla de asno",
+   "Algarroba costillar",
+   "Algarroba cultivada",
+   "Algarroba de Almoina",
+   "Algarroba de Ayelo",
+   "Algarroba de vara larga",
+   "Algarroba dulce",
+   "Algarroba ley de Ferrandi",
+   "Algarroba lindar",
+   "Algarroba lisa",
+   "Algarroba melar",
+   "Algarroba menuda",
+   "Algarroba mollar",
+   "Algarroba monollera",
+   "Algarroba negra",
+   "Algarroba negral",
+   "Algarroba roja",
+   "Algarroba silvestre",
+   "Algarroba vaina de puñal",
+   "Algarrobal",
+   "Algarrobera",
+   "Algarroberal",
+   "Algarrobero",
+   "Algarrobo de puercos",
+   "Algarrobo judio",
+   "Algarrobo judío",
+   "Algarrobos judios",
+   "Algarrobos judíos",
+   "Algarrofal",
+   "Algarrofin",
+   "Algarrofín",
+   "Cacha de Algarroba",
+   "De ramillete",
+   "Garroba",
+   "Garrofa",
+   "Garrofera",
+   "Garrofero",
+   "Garrofin",
+   "Garrofo",
+   "Garrofín",
+   "Garrover",
+   "Garrubia",
+   "Mascara de Algarroba",
+   "Pan de San Juan",
+   "Pan de San Juan Bautista"
+  ]
+ },
+ "Cercidiphyllum": {
+  "label": "Cercidiphyllum",
+  "wiki": "Cercidiphyllum"
+ },
+ "Cercidiphyllum japonicum": {
+  "wiki": "Cercidiphyllum japonicum"
+ },
+ "Cercis": {
+  "label": "Cercis",
+  "wiki": "Cercis"
+ },
+ "Cercis canadensis": {
+  "wiki": "Cercis canadensis"
+ },
+ "Cercis siliquastrum": {
+  "label": "Cercis siliquastrum",
+  "wiki": "Cercis siliquastrum",
+  "also": [
+   "Algarrobo loco",
+   "Ciclamor",
+   "Árbol de Judas",
+   "Árbol del amor"
+  ]
+ },
+ "Chamaecyparis": {
+  "label": "Chamaecyparis",
+  "wiki": "Chamaecyparis"
+ },
+ "Chamaecyparis lawsoniana": {
+  "label": "Chamaecyparis lawsoniana",
+  "wiki": "Chamaecyparis lawsoniana",
+  "also": [
+   "Cameciparis de Lawson",
+   "Camecíparis de Lawson",
+   "Cedro de Oregon",
+   "Cedro de Oregón",
+   "Cedro de Puerto Oxford",
+   "Falso ciprés de Lawson"
+  ]
+ },
+ "Chamaecyparis nootkatensis": {
+  "label": "Chamaecyparis nootkatensis"
+ },
+ "Chamaecyparis obtusa": {
+  "label": "Chamaecyparis obtusa",
+  "wiki": "Chamaecyparis obtusa",
+  "also": [
+   "cipres japones",
+   "ciprés japonés",
+   "falso cipres hinoki",
+   "falso ciprés hinoki"
+  ]
+ },
+ "Chamaecyparis pisifera": {
+  "label": "Chamaecyparis pisifera",
+  "wiki": "Chamaecyparis pisifera",
+  "also": [
+   "Cameciparis Sawara",
+   "Camecíparis Sawara",
+   "Cipres de Hondo",
+   "Cipres de guisantes",
+   "Cipres pisifero",
+   "Ciprés de Hondo",
+   "Ciprés de guisantes",
+   "Ciprés pisífero",
+   "Falso cipres Sawara",
+   "Falso ciprés sawara"
+  ]
+ },
+ "Chamaerops": {
+  "label": "Chamaerops"
+ },
+ "Chamaerops humilis": {
+  "label": "Chamaerops humilis",
+  "wiki": "Chamaerops humilis",
+  "also": [
+   "Cohollo",
+   "Datil de raposa",
+   "Datil zorrero",
+   "Datiles de perro",
+   "Dátil de raposa",
+   "Dátil zorrero",
+   "Guaspalma",
+   "Margallo",
+   "Margallon",
+   "Margalló",
+   "Margallón",
+   "Palma chiquita",
+   "Palma de escobas",
+   "Palma de palmitos",
+   "Palma hembra",
+   "Palmizon",
+   "Palmizón",
+   "Phoenix humilis"
+  ]
+ },
+ "Chionanthus": {
+  "label": "Chionanthus",
+  "wiki": "Chionanthus",
+  "also": [
+   "Bonamica",
+   "Campanolea",
+   "Ceranthus",
+   "Cylindria",
+   "Dekindtia",
+   "Freyeria",
+   "Linocera",
+   "Linociera",
+   "Majepea",
+   "Mayepea",
+   "Minutia",
+   "Pogenda",
+   "Sarlina",
+   "Tessarandra",
+   "Thouinia",
+   "Thuinia"
+  ]
+ },
+ "Chionanthus retusus": {
+  "label": "Chionanthus retusus",
+  "wiki": "Chionanthus retusus",
+  "also": [
+   "Chinese Fringetree",
+   "Chionanthus chinensis",
+   "Chionanthus coreanus",
+   "Chionanthus duclouxii",
+   "Chionanthus serrulatus"
+  ]
+ },
+ "Chrysophyllum": {
+  "label": "Chrysophyllum",
+  "wiki": "Chrysophyllum"
+ },
+ "Chrysophyllum viridifolium": {
+  "label": "Chrysophyllum viridifolium"
+ },
+ "Cinnamomum": {
+  "label": "Cinnamomum",
+  "wiki": "Cinnamomum"
+ },
+ "Cinnamomum camphora": {
+  "label": "Cinnamomum camphora",
+  "wiki": "Cinnamomum camphora",
+  "also": [
+   "Alcanforero",
+   "Arbol del alcanfor",
+   "Camphora camphora",
+   "Laurus camphora",
+   "Árbol del alcanfor"
+  ]
+ },
+ "Citrus": {
+  "label": "Citrus",
+  "wiki": "Citrus",
+  "also": [
+   "Citrico",
+   "Citricola",
+   "Citricos",
+   "Citrícola",
+   "Cítrico",
+   "Cítricos"
+  ]
+ },
+ "Citrus × aurantium": {
+  "label": "Citrus × aurantium",
+  "wiki": "Citrus × aurantium",
+  "also": [
+   "Citrus aurantium",
+   "Citrus aurantium var amara",
+   "Citrus aurantium var. amara",
+   "Citrus x aurantium",
+   "Naranja agria",
+   "Naranja amarga",
+   "Naranja cachorrena",
+   "Naranja cachorreña",
+   "Naranjo amargo"
+  ]
+ },
+ "Citrus × limon": {
+  "label": "limonero",
+  "wiki": "Citrus × limon",
+  "common": [
+   "limón"
+  ],
+  "also": [
+   "Citrus limon",
+   "Citrus × limon"
+  ]
+ },
+ "Citrus × sinensis": {
+  "label": "naranjo",
+  "wiki": "Citrus × sinensis",
+  "also": [
+   "Citrus sinensis",
+   "citrus sinensis",
+   "naranjo dulce"
+  ]
+ },
+ "Cladrastis": {
+  "label": "Cladrastis",
+  "wiki": "Cladrastis"
+ },
+ "Cladrastis kentukea": {
+  "label": "Cladrastis kentukea",
+  "wiki": "Cladrastis kentukea",
+  "also": [
+   "Cladrastis lutea"
+  ]
+ },
+ "Coccoloba": {
+  "label": "Coccoloba",
+  "wiki": "Coccoloba",
+  "also": [
+   "Campderia"
+  ]
+ },
+ "Coccoloba uvifera": {
+  "label": "Coccoloba uvifera",
+  "wiki": "Coccoloba uvifera",
+  "also": [
+   "Cocoloba",
+   "Uva caleta",
+   "uva de playa"
+  ]
+ },
+ "Cocos": {
+  "label": "Cocos"
+ },
+ "Cocos nucifera": {
+  "label": "Cocos nucifera",
+  "wiki": "Cocos nucifera",
+  "common": [
+   "Cocotero"
+  ],
+  "also": [
+   "cocotero"
+  ]
+ },
+ "Coffea": {
+  "label": "Coffea",
+  "wiki": "Coffea",
+  "common": [
+   "Cafeto"
+  ],
+  "also": [
+   "cafeto"
+  ]
+ },
+ "Coprosma": {
+  "label": "Coprosma",
+  "wiki": "Coprosma",
+  "also": [
+   "Caprosma",
+   "Cunina",
+   "Erythrodanum",
+   "Euathronia",
+   "Eurynome",
+   "Gomozia",
+   "Marquisia",
+   "Pelaphia",
+   "Peratanthe"
+  ]
+ },
+ "Coprosma repens": {
+  "label": "Coprosma repens",
+  "wiki": "Coprosma repens",
+  "also": [
+   "Coprosma baueriana",
+   "Coprosma retusa",
+   "Coprosma stockii"
+  ]
+ },
+ "Cordia": {
+  "label": "Cordia",
+  "wiki": "Cordia",
+  "also": [
+   "Gunda",
+   "Sebesten"
+  ]
+ },
+ "Cordia sebestena": {
+  "label": "Cordia sebestena",
+  "wiki": "Cordia sebestena"
+ },
+ "Cordyline": {
+  "label": "Cordyline",
+  "wiki": "Cordyline",
+  "also": [
+   "Calodracon",
+   "Carlwoodia",
+   "Charlwoodia",
+   "Dracaenopsis",
+   "Euphyleia",
+   "Ezehlsia",
+   "Taetsia"
+  ]
+ },
+ "Cordyline australis": {
+  "label": "Cordyline australis",
+  "wiki": "Cordyline australis",
+  "also": [
+   "Charlwoodia australis",
+   "Cordiline",
+   "Cordyline calocoma",
+   "Cordyline forsteri",
+   "Cordyline lentiginosa",
+   "Cordyline sturmii",
+   "Cordyline superbiens",
+   "Cordyline veitchii",
+   "Dracaena australis",
+   "Dracaenopsis australis",
+   "Dracaenopsis calocoma",
+   "Terminalis australis"
+  ]
+ },
+ "Cornus": {
+  "label": "Cornus",
+  "wiki": "Cornus",
+  "common": [
+   "Corno"
+  ],
+  "also": [
+   "Afrocrania",
+   "Arctocrania",
+   "Benthamidia",
+   "Bothrocaryum",
+   "Chamaepericlimenum",
+   "Corno",
+   "Cynoxylon",
+   "Dendrobenthamia",
+   "Discocrania",
+   "Dogwoods",
+   "Eukrania",
+   "Macrocarpium",
+   "Ossea",
+   "Sanguiñuelo",
+   "Swida",
+   "Thelycrania",
+   "Yinquania"
+  ]
+ },
+ "Cornus florida": {
+  "label": "Cornus florida",
+  "wiki": "Cornus florida",
+  "also": [
+   "Cornejo florido",
+   "Sanguiñuelo florido"
+  ]
+ },
+ "Cornus kousa": {
+  "label": "Cornus kousa",
+  "wiki": "Cornus kousa"
+ },
+ "Cornus mas": {
+  "label": "Cornus mas",
+  "wiki": "Cornus mas",
+  "common": [
+   "cornejo macho",
+   "corno europeo"
+  ],
+  "also": [
+   "Cornejo macho",
+   "Corno Europeo",
+   "Cornus erythrocarpa",
+   "Cornus flava",
+   "Cornus homerica",
+   "Cornus mascula",
+   "Cornus nudiflora",
+   "Cornus praecox",
+   "Cornus vernalis",
+   "Eukrania mascula",
+   "Macrocarpium mas"
+  ]
+ },
+ "Cornus sanguinea": {
+  "label": "Cornus sanguinea",
+  "wiki": "Cornus sanguinea",
+  "also": [
+   "Arbol frio",
+   "Arbol frío",
+   "Carrampuya",
+   "Cornapuya",
+   "Cornejo comun",
+   "Cornejo común",
+   "Cornejo encarnado",
+   "Corno hembra",
+   "Cuernampua",
+   "Sanguin",
+   "Sanguinera",
+   "Sanguinero",
+   "Sanguinillo",
+   "Sanguiñera",
+   "Sanguniño",
+   "Sanguín",
+   "Sanllic",
+   "Zangueno",
+   "Zangueño"
+  ]
+ },
+ "Corylus": {
+  "label": "Corylus",
+  "wiki": "Corylus",
+  "also": [
+   "avellanos"
+  ]
+ },
+ "Corylus avellana": {
+  "label": "avellano común",
+  "wiki": "Corylus avellana",
+  "common": [
+   "Avellano"
+  ],
+  "also": [
+   "C. avellana",
+   "Corylus avellana",
+   "ablano",
+   "ablanu",
+   "alvellano",
+   "auran",
+   "aurán",
+   "avellanera",
+   "avellano",
+   "avellano comun",
+   "gambote",
+   "matu"
+  ]
+ },
+ "Corylus colurna": {
+  "label": "Corylus colurna",
+  "wiki": "Corylus colurna",
+  "also": [
+   "Avellano arboreo",
+   "Avellano arbóreo",
+   "Avellano mediterraneo",
+   "Avellano mediterráneo",
+   "Avellano turco"
+  ]
+ },
+ "Corylus maxima": {
+  "label": "Avellano de Lambert",
+  "wiki": "Corylus maxima",
+  "also": [
+   "Corylus maxima"
+  ]
+ },
+ "Corymbia": {
+  "label": "Corymbia",
+  "wiki": "Corymbia"
+ },
+ "Corymbia citriodora": {
+  "label": "Corymbia citriodora",
+  "wiki": "Corymbia citriodora",
+  "also": [
+   "Eucalipto con olor a limon",
+   "Eucalipto con olor a limón",
+   "Eucaliptus maculata var citriodora",
+   "Eucaliptus maculata var. citriodora",
+   "Eucaliptus melissiodora",
+   "Eucalyptus citriodora",
+   "Eucalyptus maculata var citriodora",
+   "Eucalyptus maculata var. citriodora",
+   "Eucalyptus melissiodora"
+  ]
+ },
+ "Corymbia eximia": {
+  "label": "Corymbia eximia",
+  "wiki": "Corymbia eximia"
+ },
+ "Corymbia ficifolia": {
+  "label": "Corymbia ficifolia",
+  "wiki": "Corymbia ficifolia"
+ },
+ "Corymbia maculata": {
+  "label": "Corymbia maculata",
+  "wiki": "Corymbia maculata",
+  "also": [
+   "Eucalyptus maculata"
+  ]
+ },
+ "Cotinus": {
+  "label": "Cotinus",
+  "wiki": "Cotinus"
+ },
+ "Cotinus coggygria": {
+  "label": "Cotinus coggygria",
+  "wiki": "Cotinus coggygria",
+  "also": [
+   "Rhus laevis"
+  ]
+ },
+ "Cotoneaster": {
+  "label": "Cotoneaster",
+  "wiki": "Cotoneaster"
+ },
+ "Crataegus": {
+  "label": "Crataegus",
+  "wiki": "Crataegus",
+  "common": [
+   "Espino"
+  ],
+  "also": [
+   "Espino"
+  ]
+ },
+ "Crataegus × media": {
+  "label": "Crataegus × media"
+ },
+ "Crataegus crus-galli": {
+  "label": "Crataegus crus-galli",
+  "wiki": "Crataegus crus-galli"
+ },
+ "Crataegus douglasii": {
+  "label": "Crataegus douglasii"
+ },
+ "Crataegus laevigata": {
+  "label": "Crataegus laevigata",
+  "wiki": "Crataegus laevigata",
+  "common": [
+   "Espino navarro"
+  ],
+  "also": [
+   "Espino navarro",
+   "Majuelo de dos huesos"
+  ]
+ },
+ "Crataegus monogyna": {
+  "label": "Crataegus monogyna",
+  "wiki": "Crataegus monogyna",
+  "also": [
+   "Arto",
+   "Crataegus laciniata var lasiocarpa",
+   "Crataegus laciniata var. lasiocarpa",
+   "Crataegus oxyacantha var. incisa",
+   "Crataegus oxyacantha var. monostyla",
+   "Crataegus oxyacantha var. pubescens",
+   "Crataegus oxyacantha var. stenoloba",
+   "Espino albar",
+   "Espino blanco",
+   "Espino de amayuelo",
+   "Ilurri",
+   "Majoletas",
+   "Majuelo",
+   "Matapiojo",
+   "Mespilus maura var. maroccana",
+   "Mespilus monogyna raza intermedia",
+   "Mespilus monogyna var. azarella",
+   "Mespilus monogyna var. brevispina",
+   "Oxyacantha apiifolia",
+   "Tamanuela"
+  ]
+ },
+ "Crataegus pedicellata": {
+  "label": "Crataegus pedicellata",
+  "wiki": "Crataegus pedicellata"
+ },
+ "Crataegus persimilis": {
+  "label": "Crataegus persimilis",
+  "wiki": "Crataegus persimilis"
+ },
+ "Cryptomeria": {
+  "label": "Cryptomeria",
+  "also": [
+   "Sugi"
+  ]
+ },
+ "Cryptomeria japonica": {
+  "label": "Cryptomeria japonica",
+  "wiki": "Cryptomeria japonica",
+  "also": [
+   "Criptomeria japonesa",
+   "Cupressus japonica",
+   "sugi"
+  ]
+ },
+ "Cunninghamia": {
+  "label": "Cunninghamia",
+  "wiki": "Cunninghamia"
+ },
+ "Cupressus": {
+  "label": "Cupressus",
+  "wiki": "Cupressus",
+  "common": [
+   "Ciprés"
+  ],
+  "also": [
+   "Ciprés"
+  ]
+ },
+ "Cupressus arizonica": {
+  "label": "Cupressus arizonica",
+  "wiki": "Cupressus arizonica",
+  "also": [
+   "Arizonica",
+   "Arizónica",
+   "Callitropsis arizonica",
+   "Cipres de Arizona",
+   "Cipres glabro de Arizona",
+   "Ciprés de Arizona",
+   "Ciprés glabro de Arizona"
+  ]
+ },
+ "Cupressus lusitanica": {
+  "label": "Cupressus lusitanica",
+  "wiki": "Cupressus lusitanica",
+  "common": [
+   "Ciprés mexicano"
+  ],
+  "also": [
+   "Cedro",
+   "Cedro Blanco",
+   "Cedro Blanco del Deserto",
+   "Ciprés"
+  ]
+ },
+ "Cupressus macrocarpa": {
+  "label": "Cupressus macrocarpa",
+  "wiki": "Cupressus macrocarpa",
+  "also": [
+   "Cipres de California",
+   "Cipres de Monterey",
+   "Cipres de Monterrey",
+   "Ciprés Monterrey",
+   "Ciprés de California",
+   "Ciprés de Monterey",
+   "Ciprés de Monterrey",
+   "Cupressus hartwegii",
+   "Cupressus lambertiana",
+   "Cupressus macrocarpa var lambertiana",
+   "Cupressus macrocarpa var. lambertiana"
+  ]
+ },
+ "Cupressus sempervirens": {
+  "label": "Cupressus sempervirens",
+  "wiki": "Cupressus sempervirens",
+  "also": [
+   "Cipres comun",
+   "Cipres del Mediterraneo",
+   "Cipres del Mediterráneo",
+   "Cipres mediterraneo",
+   "Ciprés común",
+   "Ciprés del Mediterraneo",
+   "Ciprés del Mediterráneo",
+   "Ciprés mediterráneo"
+  ]
+ },
+ "Cycas": {
+  "label": "Cycas",
+  "also": [
+   "Cicadaceas",
+   "Cicadáceas"
+  ]
+ },
+ "Cycas revoluta": {
+  "label": "Cycas revoluta",
+  "wiki": "Cycas revoluta",
+  "also": [
+   "Cica",
+   "Cicas Revoluta",
+   "Palma de Iglesia"
+  ]
+ },
+ "Cydonia": {
+  "label": "Cydonia"
+ },
+ "Cydonia oblonga": {
+  "label": "Cydonia",
+  "wiki": "Cydonia oblonga",
+  "also": [
+   "Azamboero de Granada",
+   "Bembrillas",
+   "Bembrillero",
+   "Bembrillo",
+   "Codonato",
+   "Codonera",
+   "Codoñato",
+   "Codoñera",
+   "Coduner",
+   "Coduñer",
+   "Cydonia communis",
+   "Cydonia cydonia",
+   "Cydonia europaea",
+   "Cydonia maliformis",
+   "Cydonia oblonga",
+   "Cydonia sumboshia",
+   "Cydonia vulgaris",
+   "Cydonia vulgaris var oblonga",
+   "Cydonia vulgaris var. oblonga",
+   "Marmello",
+   "Membrillal",
+   "Membrillero",
+   "Membrillero comun",
+   "Membrillero común",
+   "Membrillo",
+   "Membrillo de Portugal",
+   "Membrillo dulce",
+   "Membrillo macho",
+   "Membrillo real",
+   "Pyrus Cydonia cydonia",
+   "Pyrus cydonia",
+   "Pyrus-Cydonia cydonia",
+   "Sorbus cydonia",
+   "Zamboa de Granada",
+   "Zambua"
+  ]
+ },
+ "Davidia": {
+  "label": "Davidia"
+ },
+ "Davidia involucrata": {
+  "label": "Davidia",
+  "wiki": "Davidia involucrata",
+  "also": [
+   "Davidia involucrata",
+   "Davidia involucrata subsp vilmoriniana",
+   "Davidia involucrata subsp. vilmoriniana",
+   "Davidia involucrata var vilmoriniana",
+   "Davidia involucrata var. vilmoriniana",
+   "Davidia laeta",
+   "Davidia tibetana",
+   "Davidia vilmoriniana"
+  ]
+ },
+ "Delonix": {
+  "label": "Delonix",
+  "wiki": "Delonix"
+ },
+ "Delonix regia": {
+  "label": "Delonix regia",
+  "wiki": "Delonix regia",
+  "also": [
+   "Acacia roja",
+   "Chivato",
+   "Flamboyan",
+   "Flamboyant",
+   "Flamboyán",
+   "Framboyan",
+   "Framboyán",
+   "Poinciana regia",
+   "Ponciana real"
+  ]
+ },
+ "Diospyros": {
+  "label": "Diospyros",
+  "wiki": "Diospyros",
+  "also": [
+   "Maba",
+   "Mabola",
+   "Noltia",
+   "Rhaphidanthe",
+   "Ropourea",
+   "Royena"
+  ]
+ },
+ "Diospyros kaki": {
+  "label": "Diospyros kaki",
+  "wiki": "Diospyros kaki",
+  "common": [
+   "Kaki"
+  ],
+  "also": [
+   "Caqui",
+   "Diospyros chinensis",
+   "Guayacana",
+   "Kaki",
+   "Locua",
+   "Locuá",
+   "Persimon japones",
+   "Persimon japonés",
+   "Persimonio",
+   "Persimón japones",
+   "Persimón japonés",
+   "Placa minero"
+  ]
+ },
+ "Diospyros lotus": {
+  "label": "Diospyros lotus",
+  "wiki": "Diospyros lotus"
+ },
+ "Diospyros virginiana": {
+  "label": "Diospyros virginiana",
+  "wiki": "Diospyros virginiana"
+ },
+ "Dipterocarpus": {
+  "label": "Dipterocarpus",
+  "wiki": "Dipterocarpus"
+ },
+ "Dipterocarpus alatus": {
+  "label": "Dipterocarpus alatus"
+ },
+ "Dracaena": {
+  "label": "Dracaena",
+  "wiki": "Dracaena",
+  "also": [
+   "Dracena",
+   "Drakaina",
+   "Nemampsis",
+   "Pleomele",
+   "Stoerkia",
+   "Terminalis"
+  ]
+ },
+ "Dracaena draco": {
+  "label": "Dracaena drago",
+  "wiki": "Dracaena draco",
+  "common": [
+   "Drago",
+   "Drago De Canarias",
+   "Sangre De Drago"
+  ],
+  "also": [
+   "Arbol Gerion",
+   "Arbol de la sangre de drago",
+   "Arbol del drago",
+   "Asparagus draco",
+   "Draco dragonalis",
+   "Drago",
+   "Drago canario",
+   "Drago de Africa",
+   "Drago de Canarias",
+   "Drago de África",
+   "Dragonal",
+   "Dragonero",
+   "Palma draco",
+   "Sangre De Drago",
+   "Stoerkia draco",
+   "Yucca draco",
+   "Árbol Gerion",
+   "Árbol Gerión",
+   "Árbol de la sangre de drago",
+   "Árbol del drago"
+  ]
+ },
+ "Drimys": {
+  "label": "Drimys",
+  "wiki": "Drimys"
+ },
+ "Drimys winteri": {
+  "label": "Drimys winteri",
+  "wiki": "Drimys winteri",
+  "also": [
+   "Canelo",
+   "Canelo de Magallanes"
+  ]
+ },
+ "Durio": {
+  "label": "Durio",
+  "wiki": "Durio"
+ },
+ "Durio zibethinus": {
+  "label": "Durio zibethinus",
+  "wiki": "Durio zibethinus",
+  "also": [
+   "Durian",
+   "Durion",
+   "Durián",
+   "Durión"
+  ]
+ },
+ "Dypsis": {
+  "label": "Dypsis",
+  "wiki": "Dypsis",
+  "also": [
+   "Adelodypsis",
+   "Antongilia",
+   "Chrysalidocarpus",
+   "Drypsis",
+   "Dypsidium",
+   "Haplodypsis",
+   "Haplophloga",
+   "Macrophloga",
+   "Neodypsis",
+   "Neophloga",
+   "Phloga",
+   "Phlogella",
+   "Trichodypsis",
+   "Vonitra"
+  ]
+ },
+ "Dypsis lutescens": {
+  "label": "Dypsis lutescens",
+  "wiki": "Dypsis lutescens",
+  "common": [
+   "Palmera amarilla"
+  ],
+  "also": [
+   "Areca flavescens",
+   "Chrysalidocarpus baronii var. littoralis",
+   "Chrysalidocarpus glaucescens",
+   "Chrysalidocarpus lutescens",
+   "Palmera amarilla"
+  ]
+ },
+ "Elaeagnus": {
+  "label": "Elaeagnus",
+  "wiki": "Elaeagnus"
+ },
+ "Elaeagnus angustifolia": {
+  "label": "Elaeagnus angustifolia",
+  "wiki": "Elaeagnus angustifolia",
+  "also": [
+   "Elaeagnus argentea",
+   "Elaeagnus erivanensis",
+   "Elaeagnus incana",
+   "Elaeagnus inermis",
+   "Elaeagnus longipes var. hortensis",
+   "Elaeagnus moorcroftii",
+   "Elaeagnus orientalis",
+   "Elaeagnus oxycarpa",
+   "Elaeagnus oxycarpa var. microcarpa",
+   "Elaeagnus songarica var. kozlovskajae",
+   "Elaeagnus songorica",
+   "Elaeagnus spinosa",
+   "Elaeagnus tifliensis",
+   "Elaeagnus tomentosa",
+   "Árbol del paraíso"
+  ]
+ },
+ "Elaeis": {
+  "label": "Elaeis",
+  "wiki": "Elaeis"
+ },
+ "Elaeis guineensis": {
+  "label": "Elaeis guineensis",
+  "wiki": "Elaeis guineensis"
+ },
+ "Elaeocarpus": {
+  "label": "Elaeocarpus",
+  "wiki": "Elaeocarpus",
+  "also": [
+   "Acronodia",
+   "Dicera",
+   "Ganitrus",
+   "Monocera"
+  ]
+ },
+ "Elaeocarpus sylvestris": {
+  "label": "Elaeocarpus sylvestris"
+ },
+ "Embothrium": {
+  "label": "Embothrium",
+  "wiki": "Embothrium"
+ },
+ "Embothrium coccineum": {
+  "label": "Embothrium coccineum",
+  "wiki": "Embothrium coccineum",
+  "also": [
+   "Embothrium coccineum fo. lanceolatum",
+   "Embothrium coccineum var. cavanillesii",
+   "Embothrium coccineum var. lanceolatum",
+   "Embothrium coccineum var. oblanceolatum",
+   "Embothrium coccineum var. obovatum",
+   "Embothrium gilliesii",
+   "Embothrium lanceolatum",
+   "Embothrium valdivianum",
+   "Notro"
+  ]
+ },
+ "Eriobotrya": {
+  "label": "Eriobotrya",
+  "wiki": "Eriobotrya"
+ },
+ "Eriobotrya japonica": {
+  "label": "Eriobotrya japonica",
+  "wiki": "Eriobotrya japonica",
+  "also": [
+   "Crataegus bibas",
+   "Mespilus japonica",
+   "Photinia japonica",
+   "loquat",
+   "nisperero japones",
+   "nisperero japonés",
+   "nispero del Japon",
+   "nispero del Japón",
+   "nispero japones",
+   "níspero del Japon",
+   "níspero japonés"
+  ]
+ },
+ "Erythrina": {
+  "label": "Erythrina",
+  "wiki": "Erythrina",
+  "also": [
+   "Chirocalyx",
+   "Corallodendron",
+   "Duchassaingia",
+   "Erythina",
+   "Hypaphorus",
+   "Micropteryx",
+   "Tetradapa"
+  ]
+ },
+ "Erythrina crista-galli": {
+  "label": "Erythrina crista-galli",
+  "wiki": "Erythrina crista-galli",
+  "common": [
+   "Árbol del coral"
+  ],
+  "also": [
+   "Bucare",
+   "Bucaré",
+   "Ceibo",
+   "Erithrina cristagalli",
+   "Erythrina crista galli",
+   "Erythrina crista galli var hasskarlii",
+   "Erythrina crista galli var. hasskarlii",
+   "Erythrina crista-galli var. hasskarlii",
+   "Erythrina crista–galli var. hasskarlii",
+   "Erythrina pulcherrima",
+   "Micropteryx crista galli",
+   "Micropteryx crista-galli",
+   "Micropteryx fasciculata",
+   "Micropteryx laurifolia",
+   "Seibo",
+   "Seíbo"
+  ]
+ },
+ "Eucalyptus": {
+  "label": "Eucalipto",
+  "wiki": "Eucalyptus",
+  "also": [
+   "Aromadendrum",
+   "Ecualipto",
+   "Eucaliptos",
+   "Eucaliptus",
+   "Eucalypton",
+   "Eudesmia",
+   "Symphyomyrtus"
+  ]
+ },
+ "Eucalyptus astringens": {
+  "label": "Eucalyptus astringens"
+ },
+ "Eucalyptus botryoides": {
+  "label": "Eucalyptus botryoides",
+  "wiki": "Eucalyptus botryoides",
+  "also": [
+   "Bangalay",
+   "Eucalyptus botryoides var. platycarpa",
+   "Eucalyptus platypodos",
+   "Eucalyptus saligna subsp. botryoides",
+   "Eucalyptus saligna var. botryoides"
+  ]
+ },
+ "Eucalyptus camaldulensis": {
+  "label": "Eucalyptus camaldulensis",
+  "wiki": "Eucalyptus camaldulensis",
+  "also": [
+   "Eucalipto colorado",
+   "Eucalyptus acuminata",
+   "Eucalyptus longirostris",
+   "Eucalyptus longirostris f. brevirostris",
+   "Eucalyptus mcintyrensis",
+   "Eucalyptus rostrata var. acuminata",
+   "Eucalyptus rostrata var. borealis",
+   "Eucalyptus rostrata var. brevirostris",
+   "Eucalyptus tereticornis var. rostrata"
+  ]
+ },
+ "Eucalyptus cladocalyx": {
+  "label": "Eucalyptus cladocalyx",
+  "wiki": "Eucalyptus cladocalyx",
+  "also": [
+   "Eucalyptus corynocalyx",
+   "Eucalyptus langii"
+  ]
+ },
+ "Eucalyptus globulus": {
+  "label": "Eucalyptus globulus",
+  "wiki": "Eucalyptus globulus",
+  "also": [
+   "E globulus",
+   "E. globulus",
+   "Eucalipto blanco",
+   "Eucalipto criollo",
+   "Eucalyptus bicostata",
+   "Eucalyptus gigantea",
+   "Eucalyptus glauca",
+   "Eucalyptus maidenii subsp globulus",
+   "Eucalyptus maidenii subsp. globulus",
+   "Eucalyptus perfoliata",
+   "Eucalyptus pseudoglobulus",
+   "Eucalyptus pulverulenta",
+   "Eucalyptus saint johnii",
+   "Eucalyptus saint-johnii"
+  ]
+ },
+ "Eucalyptus gomphocephala": {
+  "label": "Eucalyptus gomphocephala",
+  "wiki": "Eucalyptus gomphocephala"
+ },
+ "Eucalyptus gunnii": {
+  "label": "Eucalyptus gunnii",
+  "wiki": "Eucalyptus gunnii",
+  "also": [
+   "Eucalipto de Gunn",
+   "Eucalyptus divaricata",
+   "Eucalyptus whittingehameii"
+  ]
+ },
+ "Eucalyptus leucoxylon": {
+  "label": "Eucalyptus leucoxylon",
+  "wiki": "Eucalyptus leucoxylon",
+  "also": [
+   "Yellow Gum"
+  ]
+ },
+ "Eucalyptus macrandra": {
+  "label": "Eucalyptus macrandra",
+  "wiki": "Eucalyptus macrandra"
+ },
+ "Eucalyptus mannifera": {
+  "label": "Eucalyptus mannifera",
+  "wiki": "Eucalyptus mannifera",
+  "also": [
+   "Eucalyptus gullickii",
+   "Eucalyptus gunnii var. maculosa",
+   "Eucalyptus lactea",
+   "Eucalyptus maculosa",
+   "Eucalyptus praecox"
+  ]
+ },
+ "Eucalyptus melliodora": {
+  "label": "Eucalyptus melliodora",
+  "wiki": "Eucalyptus melliodora"
+ },
+ "Eucalyptus microcarpa": {
+  "label": "Eucalyptus microcarpa",
+  "wiki": "Eucalyptus microcarpa",
+  "also": [
+   "Eucalyptus hemiphloia var. microcarpa",
+   "Eucalyptus woollsiana"
+  ]
+ },
+ "Eucalyptus occidentalis": {
+  "label": "Eucalyptus occidentalis"
+ },
+ "Eucalyptus polyanthemos": {
+  "label": "Eucalyptus polyanthemos",
+  "wiki": "Eucalyptus polyanthemos"
+ },
+ "Eucalyptus scoparia": {
+  "label": "Eucalyptus scoparia",
+  "wiki": "Eucalyptus scoparia"
+ },
+ "Eucalyptus sideroxylon": {
+  "label": "Eucalyptus sideroxylon",
+  "wiki": "Eucalyptus sideroxylon",
+  "also": [
+   "Eucalyptus leucoxylon var. minor",
+   "Eucalyptus sideroxylon var. minor",
+   "Eucalyptus sideroxylon var. rosea",
+   "Mugga"
+  ]
+ },
+ "Eucalyptus spathulata": {
+  "label": "Eucalyptus spathulata"
+ },
+ "Eucalyptus viminalis": {
+  "label": "Eucalyptus viminalis",
+  "wiki": "Eucalyptus viminalis"
+ },
+ "Eucommia": {
+  "label": "Eucommia"
+ },
+ "Eucommia ulmoides": {
+  "label": "Eucommiaceae",
+  "also": [
+   "Arbol de la gutapercha",
+   "Eucommia ulmoides",
+   "Árbol de la gutapercha"
+  ]
+ },
+ "Euonymus": {
+  "label": "Euonymus",
+  "wiki": "Euonymus",
+  "common": [
+   "Husos"
+  ],
+  "also": [
+   "Husos"
+  ]
+ },
+ "Euonymus alatus": {
+  "label": "Euonymus alatus",
+  "wiki": "Euonymus alatus",
+  "also": [
+   "Arbusto ardiente",
+   "Celastrus alatus",
+   "Celastrus striatus",
+   "Euonymus alatus var ellipticus",
+   "Euonymus alatus var microphyllus",
+   "Euonymus alatus var pilosus",
+   "Euonymus alatus var pubescens",
+   "Euonymus alatus var. ellipticus",
+   "Euonymus alatus var. microphyllus",
+   "Euonymus alatus var. pilosus",
+   "Euonymus alatus var. pubescens",
+   "Euonymus ellipticus",
+   "Euonymus striatus",
+   "Euonymus verrucosus var tchefouensis",
+   "Euonymus verrucosus var. tchefouensis",
+   "Huso con alas"
+  ]
+ },
+ "Euonymus europaeus": {
+  "label": "Euonymus europaeus",
+  "wiki": "Euonymus europaeus",
+  "also": [
+   "Arbol madari catuba",
+   "Boj montes",
+   "Boj montés",
+   "Bonete del cura",
+   "Bonete turco",
+   "Bonetero",
+   "Bonetillo",
+   "Ervonimo",
+   "Euonymus bulgaricus",
+   "Euonymus multiflorus",
+   "Euonymus vulgaris",
+   "Evonimo",
+   "Evónimo",
+   "Falso boj",
+   "Monetillo",
+   "Palo de cuatro carreras",
+   "Volivo",
+   "Vólivo"
+  ]
+ },
+ "Fagus": {
+  "label": "Fagus",
+  "wiki": "Fagus",
+  "also": [
+   "Phegos"
+  ]
+ },
+ "Fagus grandifolia": {
+  "label": "Fagus grandifolia",
+  "wiki": "Fagus grandifolia",
+  "also": [
+   "Fagus alba",
+   "Fagus americana",
+   "Fagus americana f. caroliniana",
+   "Fagus americana latifolia",
+   "Fagus atropunicea",
+   "Fagus heterophylla",
+   "Fagus latifolia",
+   "Fagus nigra",
+   "Fagus purpurea",
+   "Fagus rotundifolia",
+   "Fagus sylvatica var. americana",
+   "Fagus sylvatica var. atropunicea",
+   "Fagus sylvatica var. ferruginea",
+   "Fagus sylvestris",
+   "Fagus virginiana",
+   "Haya americana"
+  ]
+ },
+ "Fagus sylvatica": {
+  "wiki": "Fagus sylvatica",
+  "also": [
+   "Ayolin",
+   "Ayolín",
+   "Caxiga",
+   "Fava",
+   "Hagüey",
+   "Haya comun",
+   "Haya común",
+   "Haya de hoja purpurea",
+   "Hayuca",
+   "Jayuco",
+   "Urnija",
+   "Zaya"
+  ]
+ },
+ "Ficus": {
+  "label": "Ficus",
+  "wiki": "Ficus"
+ },
+ "Ficus benghalensis": {
+  "label": "Ficus benghalensis",
+  "wiki": "Ficus benghalensis",
+  "also": [
+   "Arbol baniano",
+   "Banianos",
+   "Higuera bengali",
+   "Higuera bengalí",
+   "Higuera de Bengala",
+   "Higuera de la India",
+   "Urostigma",
+   "Árbol baniano"
+  ]
+ },
+ "Ficus benjamina": {
+  "label": "Ficus benjamina",
+  "wiki": "Ficus benjamina",
+  "also": [
+   "Benjamina",
+   "Ficus benjamini",
+   "Matapalo"
+  ]
+ },
+ "Ficus carica": {
+  "label": "Ficus carica",
+  "wiki": "Ficus carica",
+  "also": [
+   "Ashuatta",
+   "Higuera"
+  ]
+ },
+ "Ficus elastica": {
+  "label": "Ficus elastica",
+  "wiki": "Ficus elastica",
+  "also": [
+   "Arbol de la goma",
+   "Arbol del caucho",
+   "Ficus de hoja grande",
+   "Ficus decora",
+   "Gomero",
+   "Higuera cauchera",
+   "Higuera del caucho",
+   "Árbol de la goma",
+   "Árbol del caucho"
+  ]
+ },
+ "Ficus macrophylla": {
+  "label": "Ficus macrophylla",
+  "wiki": "Ficus macrophylla"
+ },
+ "Ficus microcarpa": {
+  "label": "Ficus microcarpa",
+  "wiki": "Ficus microcarpa",
+  "also": [
+   "Arbol yucateco",
+   "Baniano Chino",
+   "Baniano Malayo",
+   "Baniano de China",
+   "Baniano de Malasia",
+   "Higuera Cortina",
+   "Laurel de India",
+   "Laurel de Indias",
+   "Laurel de la India",
+   "Laurel indico",
+   "Laurel indio",
+   "Laurel índico",
+   "Pivijay",
+   "Yucateco",
+   "Árbol yucateco"
+  ]
+ },
+ "Ficus religiosa": {
+  "label": "Ficus religiosa",
+  "wiki": "Ficus religiosa",
+  "also": [
+   "Acyutavāsa",
+   "Arbol Plaska",
+   "Ashwattha",
+   "Audumbara",
+   "Aúdumbara",
+   "Aśvattha",
+   "Higuera de agua",
+   "Higuera sagrada",
+   "Pipala",
+   "Pippala",
+   "Árbol Plaska",
+   "Áshwattha"
+  ]
+ },
+ "Filicium": {
+  "label": "Filicium",
+  "wiki": "Filicium"
+ },
+ "Filicium decipiens": {
+  "label": "Filicium decipiens"
+ },
+ "Firmiana": {
+  "label": "Firmiana",
+  "wiki": "Firmiana"
+ },
+ "Firmiana simplex": {
+  "label": "Firmiana simplex",
+  "wiki": "Firmiana simplex"
+ },
+ "Fraxinus": {
+  "label": "Fraxinus",
+  "wiki": "Fraxinus",
+  "common": [
+   "Fresno"
+  ],
+  "also": [
+   "Apilia",
+   "Aplilia",
+   "Calycomelia",
+   "Fraxinoides",
+   "Fresno",
+   "Fresnos",
+   "Leptalix",
+   "Mannaphorus",
+   "Meliopsis",
+   "Ornanthes",
+   "Ornus",
+   "Petlomelia",
+   "Samarpsea",
+   "Samarpses"
+  ]
+ },
+ "Fraxinus americana": {
+  "label": "Fraxinus americana",
+  "wiki": "Fraxinus americana",
+  "also": [
+   "Calycomelia acuminata",
+   "Calycomelia epiptera",
+   "Calycomelia pistaciifolia",
+   "Calycomelia viridis",
+   "Fraxinus acuminata",
+   "Fraxinus albicans",
+   "Fraxinus biltmoreana",
+   "Fraxinus canadensis",
+   "Fraxinus curtissii",
+   "Fraxinus epiptera",
+   "Fraxinus macrophylla",
+   "Fraxinus nigra var. juglandifolia",
+   "Fraxinus novae-angliae",
+   "Fresno blanco",
+   "Fresno blanco americano",
+   "Leptalix grandifolia"
+  ]
+ },
+ "Fraxinus angustifolia": {
+  "label": "Fraxinus angustifolia",
+  "wiki": "Fraxinus angustifolia",
+  "also": [
+   "Fresno de hoja estrecha",
+   "Fresno sureño"
+  ]
+ },
+ "Fraxinus chinensis": {
+  "label": "Fraxinus chinensis",
+  "wiki": "Fraxinus chinensis"
+ },
+ "Fraxinus excelsior": {
+  "label": "Fraxinus excelsior",
+  "wiki": "Fraxinus excelsior",
+  "common": [
+   "Fresno"
+  ],
+  "also": [
+   "Fragino",
+   "Fraxinus coriariifolia",
+   "Freju",
+   "Frejú",
+   "Fresno",
+   "Fresno comun",
+   "Fresno comun verdadero",
+   "Fresno común verdadero",
+   "Fresno de Vizcaya",
+   "Fresno de hoja ancha",
+   "Fresno elevado",
+   "Fresno europeo",
+   "Fresno grande",
+   "Fresno norteno",
+   "Fresno norteño",
+   "Frexno",
+   "Frexo",
+   "Frágino"
+  ]
+ },
+ "Fraxinus nigra": {
+  "label": "Fraxinus nigra",
+  "wiki": "Fraxinus nigra",
+  "also": [
+   "Fresno negro"
+  ]
+ },
+ "Fraxinus ornus": {
+  "wiki": "Fraxinus ornus",
+  "also": [
+   "Fresno de flor",
+   "Fresno del mana",
+   "Fresno del maná",
+   "Fresno florido"
+  ]
+ },
+ "Fraxinus pennsylvanica": {
+  "wiki": "Fraxinus pennsylvanica",
+  "also": [
+   "Fresno rojo americano",
+   "Fresno verde"
+  ]
+ },
+ "Fraxinus uhdei": {
+  "label": "Fraxinus uhdei",
+  "wiki": "Fraxinus uhdei"
+ },
+ "Fraxinus velutina": {
+  "label": "Fraxinus velutina",
+  "wiki": "Fraxinus velutina"
+ },
+ "Gevuina": {
+  "label": "Gevuina"
+ },
+ "Gevuina avellana": {
+  "label": "Gevuina",
+  "wiki": "Gevuina avellana",
+  "also": [
+   "Avellana",
+   "Avellana chilena",
+   "Avellano chileno",
+   "Gevuin",
+   "Gevuina avellana",
+   "Quadria avellana",
+   "Quadria heterophylla"
+  ]
+ },
+ "Ginkgo": {
+  "label": "Ginkgo",
+  "wiki": "Ginkgo"
+ },
+ "Ginkgo biloba": {
+  "label": "Ginkgo biloba",
+  "wiki": "Ginkgo biloba",
+  "common": [
+   "Ginkgo biloba"
+  ],
+  "also": [
+   "Arbol de los cuarenta escudos",
+   "Gingko",
+   "Gingko biloba",
+   "Ginko",
+   "Ginko biloba",
+   "Xinkgo",
+   "albaricoque de plata",
+   "albaricoque plateado",
+   "gingko",
+   "ginkgo",
+   "nogal de Japón",
+   "nogal del Japón",
+   "planta de ginkgo",
+   "Árbol de los cuarenta escudos",
+   "árbol de doncella",
+   "árbol de ginkgo",
+   "árbol de los cuarenta escudos"
+  ]
+ },
+ "Gleditsia": {
+  "label": "Gleditsia",
+  "wiki": "Gleditsia"
+ },
+ "Gleditsia triacanthos": {
+  "label": "Gleditsia triacanthos",
+  "wiki": "Gleditsia triacanthos",
+  "common": [
+   "Acacia de tres espinas"
+  ],
+  "also": [
+   "Acacia de tres espinas",
+   "Acacia inermis",
+   "Acacia laevis",
+   "Acacia triacanthos",
+   "Caesalpiniodes triacanthum",
+   "Gleditsia bujotii var pendula",
+   "Gleditsia dioicuas",
+   "Gleditsia elegans",
+   "Gleditsia flava",
+   "Gleditsia horrida",
+   "Gleditsia inermis var elegantissima",
+   "Gleditsia inermis var. elegantissima",
+   "Gleditsia latisilique",
+   "Gleditsia micracantha",
+   "Gleditsia sinensis var nana",
+   "Gleditsia spinosa",
+   "Gleditsia triacanthus"
+  ]
+ },
+ "Grevillea": {
+  "label": "Grevillea",
+  "wiki": "Grevillea",
+  "also": [
+   "Grevilea"
+  ]
+ },
+ "Grevillea robusta": {
+  "label": "Grevillea robusta",
+  "wiki": "Grevillea robusta",
+  "also": [
+   "Gravillea",
+   "Grevillea robusta var. compacta",
+   "Grevillea robusta var. forsteri",
+   "Grevillea umbratica",
+   "Grevillea venusta",
+   "Stylurus robustus"
+  ]
+ },
+ "Gymnocladus": {
+  "label": "Gymnocladus",
+  "wiki": "Gymnocladus"
+ },
+ "Gymnocladus dioicus": {
+  "label": "Gymnocladus dioicus",
+  "wiki": "Gymnocladus dioicus"
+ },
+ "Hakea": {
+  "label": "Hakea",
+  "wiki": "Hakea"
+ },
+ "Hakea laurina": {
+  "label": "Hakea laurina",
+  "wiki": "Hakea laurina",
+  "also": [
+   "Hakea eucalyptoides"
+  ]
+ },
+ "Hamamelis": {
+  "label": "Hamamelis",
+  "wiki": "Hamamelis"
+ },
+ "Hamamelis × intermedia": {
+  "label": "Hamamelis × intermedia",
+  "also": [
+   "Hamamelis intermedia",
+   "Hamamelis x intermedia"
+  ]
+ },
+ "Hamamelis virginiana": {
+  "label": "Hamamelis virginiana",
+  "wiki": "Hamamelis virginiana",
+  "also": [
+   "Avellano de bruja",
+   "Hamamelis macrophylla"
+  ]
+ },
+ "Handroanthus": {
+  "label": "Handroanthus",
+  "wiki": "Handroanthus"
+ },
+ "Handroanthus chrysanthus": {
+  "label": "Handroanthus chrysanthus",
+  "wiki": "Handroanthus chrysanthus"
+ },
+ "Handroanthus heptaphyllus": {
+  "label": "Handroanthus heptaphyllus",
+  "wiki": "Handroanthus heptaphyllus",
+  "also": [
+   "Tabebuia heptaphylla"
+  ]
+ },
+ "Handroanthus serratifolius": {
+  "label": "Tabebuia serratifolia",
+  "wiki": "Handroanthus serratifolius",
+  "also": [
+   "Handroanthus serratifolius"
+  ]
+ },
+ "Hevea": {
+  "label": "Hevea",
+  "wiki": "Hevea"
+ },
+ "Hevea brasiliensis": {
+  "label": "Hevea brasiliensis",
+  "wiki": "Hevea brasiliensis",
+  "also": [
+   "Caoutchoua",
+   "Hevea brasilensis",
+   "Siphopnicna",
+   "seringueira",
+   "seringueiro",
+   "siringa",
+   "árbol del caucho"
+  ]
+ },
+ "Hibiscus": {
+  "label": "Hibiscus",
+  "wiki": "Hibiscus",
+  "also": [
+   "Bombix",
+   "Bombycodendron",
+   "Brockmania",
+   "Hibisco",
+   "Ketmia",
+   "Pariti",
+   "Trionum",
+   "rosa china",
+   "sinesia"
+  ]
+ },
+ "Hibiscus × rosa-sinensis": {
+  "label": "Hibiscus rosa-sinensis",
+  "wiki": "Hibiscus rosa-sinensis",
+  "also": [
+   "Hibiscus archboldianus",
+   "Hibiscus arnottii",
+   "Hibiscus bodinieri",
+   "Hibiscus boryanus",
+   "Hibiscus festalis",
+   "Hibiscus fragilis",
+   "Hibiscus fulgens",
+   "Hibiscus geminiflorus",
+   "Hibiscus hirtus",
+   "Hibiscus javanicus",
+   "Hibiscus myriaster",
+   "Hibiscus papilionaceus",
+   "Hibiscus rosa sinensis",
+   "Hibiscus rosacinensis",
+   "Hibiscus squamosus",
+   "La rosita",
+   "Rosa china"
+  ]
+ },
+ "Hibiscus syriacus": {
+  "label": "Hibiscus syriacus",
+  "wiki": "Hibiscus syriacus",
+  "also": [
+   "Hibiscus acerifolius",
+   "Hibiscus floridus",
+   "Hibiscus rhombifolius",
+   "Ketmia arborea",
+   "Ketmia syriaca",
+   "Ketmia syrorum",
+   "Rosa de Siria"
+  ]
+ },
+ "Hippophae": {
+  "label": "Hippophae",
+  "wiki": "Hippophae"
+ },
+ "Hippophae rhamnoides": {
+  "label": "Hippophae rhamnoides",
+  "wiki": "Hippophae rhamnoides"
+ },
+ "Ilex": {
+  "label": "Ilex",
+  "wiki": "Ilex",
+  "common": [
+   "Acebo"
+  ],
+  "also": [
+   "acebo"
+  ]
+ },
+ "Ilex aquifolium": {
+  "label": "Ilex aquifolium",
+  "wiki": "Ilex aquifolium",
+  "also": [
+   "Acebeo",
+   "Acebo cerezo",
+   "Acebo mallorquin",
+   "Acebo mallorquín",
+   "Alcebo",
+   "Alebro",
+   "Cebor",
+   "Crevol",
+   "Crévol",
+   "Espinu",
+   "Grabole",
+   "Grabolé",
+   "Grevole",
+   "Ilex aquifolium var balearica",
+   "Ilex aquifolium var heterophyllum",
+   "Ilex aquifolium var senencens",
+   "Ilex aquifolium var. algarviensis",
+   "Ilex aquifolium var. senencens",
+   "Ilex perado subsp iberica"
+  ]
+ },
+ "Ilex paraguariensis": {
+  "label": "Ilex paraguayensis",
+  "wiki": "Ilex paraguariensis",
+  "common": [
+   "Yerba",
+   "Yerba Mate"
+  ],
+  "also": [
+   "Kaa",
+   "Kaá",
+   "Yerba",
+   "Yerba de los jesuitas",
+   "Yerba del Paraguay",
+   "Yerba mate",
+   "Ílex paraguayensis"
+  ]
+ },
+ "Ilex rotunda": {
+  "label": "Ilex rotunda",
+  "wiki": "Ilex rotunda"
+ },
+ "Jacaranda": {
+  "label": "Jacaranda",
+  "wiki": "Jacaranda",
+  "also": [
+   "Chingali",
+   "Chíngali",
+   "Gualanday",
+   "Palo buba",
+   "Palo de buba",
+   "Tarco"
+  ]
+ },
+ "Jacaranda mimosifolia": {
+  "label": "Jacaranda mimosifolia",
+  "wiki": "Jacaranda mimosifolia",
+  "common": [
+   "Jacaranda",
+   "Tarco"
+  ],
+  "also": [
+   "Jacaranda",
+   "Jacaranda acuatifolia",
+   "Jacaranda chelonia",
+   "Jacaranda en Paraguay",
+   "Jacaranda filicifolia",
+   "Jacaranda heterophylla",
+   "Jacaranda ovalifolia",
+   "Jacarandá",
+   "Jacarandá acuatifolia",
+   "Jacarandá en Paraguay",
+   "Jacarandá heterophylla",
+   "Jacarandá ovalifolia",
+   "Tarco"
+  ]
+ },
+ "Jubaea": {
+  "label": "Jubaea chilensis"
+ },
+ "Jubaea chilensis": {
+  "label": "Jubaea chilensis",
+  "wiki": "Jubaea chilensis",
+  "common": [
+   "Palma Chilena",
+   "Palma de Coguitos",
+   "Palma de Miel",
+   "Palmera Chilena"
+  ],
+  "also": [
+   "Palma Chilena",
+   "Palma de Coguitos",
+   "Palma de Miel",
+   "Palmera Chilena"
+  ]
+ },
+ "Juglans": {
+  "wiki": "Juglans",
+  "also": [
+   "nogal",
+   "noguera",
+   "nogués"
+  ]
+ },
+ "Juglans cinerea": {
+  "label": "Juglans cinerea",
+  "wiki": "Juglans cinerea"
+ },
+ "Juglans nigra": {
+  "wiki": "Juglans nigra",
+  "also": [
+   "Nogal negro",
+   "Nogal negro americano"
+  ]
+ },
+ "Juglans regia": {
+  "label": "juglans regia",
+  "wiki": "Juglans regia",
+  "also": [
+   "Juglans fallax",
+   "nogal",
+   "nogal común",
+   "nogal de Castilla",
+   "nogal del Viejo Mundo",
+   "nogal español",
+   "nogal europeo",
+   "nogal persa",
+   "nogueira",
+   "noguer",
+   "nou"
+  ]
+ },
+ "Juniperus": {
+  "label": "Juniperus",
+  "wiki": "Juniperus",
+  "also": [
+   "Enebro",
+   "Junipero",
+   "Juniperos",
+   "Junípero",
+   "Juníperos",
+   "Sabinas"
+  ]
+ },
+ "Juniperus chinensis": {
+  "label": "Juniperus chinensis",
+  "wiki": "Juniperus chinensis",
+  "also": [
+   "Enebro de China",
+   "Enebro de la China"
+  ]
+ },
+ "Juniperus communis": {
+  "label": "enebro común",
+  "wiki": "Juniperus communis",
+  "also": [
+   "Enebro",
+   "Juniperus communis",
+   "enebral",
+   "enebro comun",
+   "enebro enano",
+   "enebro rastrero",
+   "ginebro",
+   "nebro"
+  ]
+ },
+ "Juniperus phoenicea": {
+  "label": "Juniperus phoenicea",
+  "wiki": "Juniperus phoenicea"
+ },
+ "Juniperus scopulorum": {
+  "wiki": "Juniperus scopulorum",
+  "also": [
+   "Cedro Rojo"
+  ]
+ },
+ "Juniperus thurifera": {
+  "label": "Juniperus thurifera",
+  "wiki": "Juniperus thurifera",
+  "common": [
+   "Cedro de España",
+   "Enebro",
+   "Sabina Blanca",
+   "Sabina albar",
+   "Trabina"
+  ],
+  "also": [
+   "Cedro de España",
+   "Enebro",
+   "Sabina Blanca",
+   "Sabina albar",
+   "Tarabina",
+   "Trabina",
+   "enebro español"
+  ]
+ },
+ "Juniperus virginiana": {
+  "label": "Juniperus virginiana",
+  "wiki": "Juniperus virginiana",
+  "also": [
+   "Enebro de Virginia",
+   "Sabina virginiana"
+  ]
+ },
+ "Karpatiosorbus devoniensis": {
+  "label": "Karpatiosorbus devoniensis"
+ },
+ "Koelreuteria": {
+  "label": "Koelreuteria",
+  "wiki": "Koelreuteria"
+ },
+ "Koelreuteria paniculata": {
+  "wiki": "Koelreuteria paniculata"
+ },
+ "Labramia": {
+  "label": "Labramia",
+  "wiki": "Labramia"
+ },
+ "Labramia bojeri": {
+  "label": "Labramia bojeri"
+ },
+ "Laburnum": {
+  "label": "Laburnum",
+  "wiki": "Laburnum",
+  "also": [
+   "Alpine Laburnum"
+  ]
+ },
+ "Laburnum anagyroides": {
+  "label": "Laburnum anagyroides",
+  "wiki": "Laburnum anagyroides",
+  "common": [
+   "Falso-ébano",
+   "borne",
+   "citiso",
+   "codeso de los Alpes",
+   "ebano de Europa",
+   "falso ebano",
+   "falso ébano",
+   "falso-ebano",
+   "laburno",
+   "luvia de oro",
+   "ébano de Europa"
+  ],
+  "also": [
+   "Citiso",
+   "Cytisus alschingeri",
+   "Cytisus laburnum",
+   "Cytisus laburnum subsp. linnaeanus",
+   "Cytisus penduliniformis",
+   "Ebano de Europa",
+   "Falso ebano",
+   "Falso ébano",
+   "Falso-ebano",
+   "Falso-ébano",
+   "Genista laburnum",
+   "Laburno",
+   "Laburnum vulgare",
+   "borne",
+   "codeso de los Alpes",
+   "luvia de oro",
+   "Ébano de Europa"
+  ]
+ },
+ "Lagerstroemia": {
+  "label": "Lagerstroemia",
+  "wiki": "Lagerstroemia"
+ },
+ "Lagerstroemia indica": {
+  "wiki": "Lagerstroemia indica",
+  "also": [
+   "Arbol de Jupiter",
+   "Crepe myrtle",
+   "Crespon",
+   "Crespón",
+   "Espumilla",
+   "Lagerstroemia indica var. alba",
+   "Murtughas indica",
+   "Árbol de Júpiter"
+  ]
+ },
+ "Lagerstroemia speciosa": {
+  "label": "Lagerstroemia speciosa",
+  "wiki": "Lagerstroemia speciosa"
+ },
+ "Lagunaria": {
+  "label": "Lagunaria"
+ },
+ "Lagunaria patersonia": {
+  "label": "Lagunaria",
+  "wiki": "Lagunaria patersonia",
+  "also": [
+   "Lagunaria patersonia",
+   "Lagunaria patersonii"
+  ]
+ },
+ "Larix": {
+  "label": "Larix",
+  "wiki": "Larix",
+  "also": [
+   "Alerce",
+   "Alerce hibrido de Dunkeld",
+   "Alerce híbrido de Dunkeld"
+  ]
+ },
+ "Larix decidua": {
+  "wiki": "Larix decidua",
+  "also": [
+   "Alerce comun",
+   "Alerce común",
+   "Alerce de Europa",
+   "Alerce de los Alpes",
+   "Alerce deciduo",
+   "Alerce europeo",
+   "Larice",
+   "Lárice"
+  ]
+ },
+ "Larix kaempferi": {
+  "label": "Larix kaempferi",
+  "wiki": "Larix kaempferi",
+  "also": [
+   "Alerce del Japon",
+   "Alerce del Japón",
+   "Alerce japones",
+   "Alerce japonés",
+   "Larix leptolepis"
+  ]
+ },
+ "Larix laricina": {
+  "label": "Larix laricina",
+  "wiki": "Larix laricina"
+ },
+ "Larix sibirica": {
+  "label": "Larix sibirica",
+  "wiki": "Larix sibirica",
+  "also": [
+   "Alerce de Siberia",
+   "Alerce siberiano"
+  ]
+ },
+ "Laurus": {
+  "label": "Laurus",
+  "wiki": "Laurus"
+ },
+ "Laurus nobilis": {
+  "label": "Laurus nobilis",
+  "wiki": "Laurus nobilis",
+  "also": [
+   "Arbol de Apolo",
+   "Choriu",
+   "Lauredo",
+   "Laurel",
+   "Laurel comun",
+   "Laurel común",
+   "Laurel de Apolo",
+   "Laurel de cocina",
+   "Laurel del Mediterraneo",
+   "Laurel del Mediterráneo",
+   "Laurel europeo",
+   "Laurel hembra",
+   "Laurel macho",
+   "Laurel noble",
+   "Laurelal",
+   "Laurus undulata",
+   "Laurus vulgaris",
+   "Llaurer",
+   "Llorea",
+   "Llorel",
+   "Lloreo",
+   "Lloreolo",
+   "Loreda",
+   "Lorel",
+   "Los Laureles",
+   "Árbol de Apolo"
+  ]
+ },
+ "Leptospermum": {
+  "label": "Leptospermum",
+  "wiki": "Leptospermum",
+  "also": [
+   "Agonomyrtus",
+   "Fabricia",
+   "Glaphyria",
+   "Leptospermopsis",
+   "Leptospermosis",
+   "Macklottia"
+  ]
+ },
+ "Leptospermum laevigatum": {
+  "label": "Leptospermum laevigatum",
+  "wiki": "Leptospermum laevigatum"
+ },
+ "Leucaena": {
+  "label": "Leucaena",
+  "wiki": "Leucaena"
+ },
+ "Leucaena leucocephala": {
+  "label": "Leucaena leucocephala",
+  "wiki": "Leucaena leucocephala",
+  "also": [
+   "Acacia glauca",
+   "Acacia leucocephala",
+   "Leucaena glabra",
+   "Leucaena glauca",
+   "Leucaena leucocephala (Lam.) de Wit",
+   "Liliaque",
+   "Mimosa glauca",
+   "Mimosa leucocephala",
+   "Mimosa leucocephala Lam.",
+   "acacia pálida",
+   "aroma mansa",
+   "aromo blanco",
+   "guaje",
+   "huaje",
+   "huaxyacac",
+   "leucaena de cabezuelas blanca",
+   "peladera"
+  ]
+ },
+ "Libocedrus": {
+  "label": "Libocedrus",
+  "wiki": "Libocedrus"
+ },
+ "Licania": {
+  "label": "Licania",
+  "wiki": "Licania",
+  "also": [
+   "Angelesia",
+   "Dahuronia",
+   "Diemenia",
+   "Geobalanus",
+   "Hedycrea",
+   "Moquilea",
+   "Trichocarya"
+  ]
+ },
+ "Licania tomentosa": {
+  "label": "Licania tomentosa",
+  "wiki": "Licania tomentosa",
+  "also": [
+   "Moquilea tomentosa",
+   "Oiti",
+   "Oití",
+   "Pleragina odorata"
+  ]
+ },
+ "Ligustrum": {
+  "label": "Ligustrum",
+  "wiki": "Ligustrum",
+  "also": [
+   "Aligustre",
+   "Esquirolia",
+   "Faulia",
+   "Ligustridium",
+   "Ligustro",
+   "Parasyringa",
+   "Phlyarodoxa",
+   "Visiania"
+  ]
+ },
+ "Ligustrum japonicum": {
+  "label": "Ligustrum japonicum",
+  "wiki": "Ligustrum japonicum"
+ },
+ "Ligustrum lucidum": {
+  "label": "Ligustrum lucidum",
+  "wiki": "Ligustrum lucidum"
+ },
+ "Ligustrum vulgare": {
+  "label": "Ligustrum vulgare",
+  "wiki": "Ligustrum vulgare"
+ },
+ "Liquidambar": {
+  "label": "Liquidambar",
+  "wiki": "Liquidambar"
+ },
+ "Liquidambar formosana": {
+  "label": "Liquidambar formosana"
+ },
+ "Liquidambar styraciflua": {
+  "label": "Liquidambar styraciflua",
+  "wiki": "Liquidambar styraciflua",
+  "common": [
+   "Árbol del Ámbar"
+  ],
+  "also": [
+   "Árbol del Ámbar"
+  ]
+ },
+ "Liriodendron": {
+  "label": "Liriodendron",
+  "wiki": "Liriodendron",
+  "also": [
+   "Tulipero",
+   "Tulípero"
+  ]
+ },
+ "Liriodendron tulipifera": {
+  "wiki": "Liriodendron tulipifera",
+  "also": [
+   "Arbol de las tulipas",
+   "Liriodendron fastigiatum",
+   "Liriodendron heterophyllum",
+   "Liriodendron integrifolium",
+   "Liriodendron obtusilobum",
+   "Liriodendron procerum",
+   "Liriodendron truncatifolium",
+   "Tulipanero",
+   "Tulipero de Virginia",
+   "Tulipia",
+   "Tulipifera liriodendrum",
+   "Tulipifero americano",
+   "Tulipifero de Virginia",
+   "Tulipífero americano",
+   "Tulipífero de Virginia",
+   "Tulípero de Virginia",
+   "Árbol de las tulipas"
+  ]
+ },
+ "Litchi": {
+  "label": "Litchi",
+  "wiki": "Litchi"
+ },
+ "Livistona": {
+  "label": "Livistona",
+  "wiki": "Livistona",
+  "also": [
+   "Saribus",
+   "Wissmannia"
+  ]
+ },
+ "Livistona chinensis": {
+  "label": "Livistona chinensis",
+  "wiki": "Livistona chinensis"
+ },
+ "Lophostemon": {
+  "label": "Lophostemon",
+  "wiki": "Lophostemon"
+ },
+ "Lophostemon confertus": {
+  "label": "Lophostemon confertus",
+  "wiki": "Lophostemon confertus",
+  "also": [
+   "Boj cepillo",
+   "Brush Box",
+   "Lophostemon arborescens",
+   "Melaleuca conferta",
+   "Tristania conferta",
+   "Tristania conferta var fibrosa",
+   "Tristania conferta var microcarpa",
+   "Tristania conferta var typica",
+   "Tristania conferta var. fibrosa",
+   "Tristania conferta var. microcarpa",
+   "Tristania conferta var. typica",
+   "Tristania depressa",
+   "Tristania griffithii",
+   "Tristania macrophylla",
+   "Tristania subverticillata"
+  ]
+ },
+ "Luma": {
+  "label": "Luma",
+  "wiki": "Luma",
+  "also": [
+   "Myrceugenella"
+  ]
+ },
+ "Luma apiculata": {
+  "label": "Luma apiculata",
+  "wiki": "Luma apiculata",
+  "common": [
+   "arrayán"
+  ],
+  "also": [
+   "Arrayan (America del Sur)",
+   "Arrayan (América del Sur)",
+   "Arrayan (sudamericano)",
+   "Arrayan chileno",
+   "Arrayan rojo",
+   "Arrayán (America del Sur)",
+   "Arrayán (América del Sur)",
+   "Arrayán (sudamericano)",
+   "Arrayán chileno",
+   "Arrayán rojo",
+   "Myrceugenella apiculata",
+   "Myrceugenia apiculata",
+   "Myrtus luma",
+   "Quetri"
+  ]
+ },
+ "Lysiloma": {
+  "label": "Lysiloma",
+  "wiki": "Lysiloma"
+ },
+ "Lysiloma latisiliquum": {
+  "label": "Lysiloma latisiliquum",
+  "wiki": "Lysiloma latisiliquum"
+ },
+ "Maackia": {
+  "label": "Maackia",
+  "wiki": "Maackia"
+ },
+ "Maackia amurensis": {
+  "label": "Maackia amurensis",
+  "wiki": "Maackia amurensis"
+ },
+ "Macadamia": {
+  "label": "Macadamia",
+  "wiki": "Macadamia",
+  "also": [
+   "Queensland nut"
+  ]
+ },
+ "Maclura": {
+  "label": "Maclura",
+  "wiki": "Maclura",
+  "also": [
+   "Cardiogyne",
+   "Fusticus",
+   "Ioxylon",
+   "Plecospermum",
+   "Vanieria"
+  ]
+ },
+ "Maclura pomifera": {
+  "label": "Maclura pomifera",
+  "wiki": "Maclura pomifera"
+ },
+ "Magnolia": {
+  "label": "Magnolia",
+  "wiki": "Magnolia",
+  "also": [
+   "Champaca",
+   "Gwillimia",
+   "Lirianthe",
+   "Magnolias",
+   "Magnolio",
+   "Manglietiastrum",
+   "Micheliopsis",
+   "Parakmeria",
+   "Paramanglietia",
+   "Sampacca",
+   "Sphenocarpus",
+   "Svenhedinia",
+   "Tsoongiodendron",
+   "Tulipastrum",
+   "Woonyoungia",
+   "Yulania"
+  ]
+ },
+ "Magnolia acuminata": {
+  "label": "Magnolia acuminata",
+  "wiki": "Magnolia acuminata",
+  "also": [
+   "Kobus acuminata",
+   "Magnolia acuminada",
+   "Magnolia candollei",
+   "Magnolia cordata",
+   "Magnolia decandollei",
+   "Magnolia pensylvanica",
+   "Magnolia rustica",
+   "Magnolia umbrella var. acuminata",
+   "Magnolia virginiana var. acuminata",
+   "Tulipastrum acuminatum",
+   "Tulipastrum americanum",
+   "Tulipastrum americanum var. subcordatum",
+   "Tulipastrum cordatum",
+   "Yulania acuminata"
+  ]
+ },
+ "Magnolia denudata": {
+  "label": "Magnolia denudata",
+  "wiki": "Magnolia denudata"
+ },
+ "Magnolia grandiflora": {
+  "label": "Magnolia grandiflora",
+  "wiki": "Magnolia grandiflora"
+ },
+ "Magnolia kobus": {
+  "label": "Magnolia kobus",
+  "wiki": "Magnolia kobus",
+  "also": [
+   "Buergeria obovata",
+   "Magnolia borealis",
+   "Magnolia del Norte del Japon",
+   "Magnolia del Norte del Japón",
+   "Magnolia kobushii",
+   "Magnolia praecocossima",
+   "Magnolia pseudokobus",
+   "Magnolia thurberi",
+   "Michelia gracilis",
+   "Talauma obovata",
+   "Yulania kobus"
+  ]
+ },
+ "Magnolia liliiflora": {
+  "label": "Magnolia liliiflora",
+  "wiki": "Magnolia liliiflora"
+ },
+ "Magnolia stellata": {
+  "label": "Magnolia stellata",
+  "wiki": "Magnolia stellata",
+  "also": [
+   "Buergeria stellata",
+   "Magnolia estrellada",
+   "Magnolia kobus f. stellata",
+   "Magnolia kobus var. stellata",
+   "Talauma stellata",
+   "Yulania stellata"
+  ]
+ },
+ "Magnolia tripetala": {
+  "label": "Magnolia tripetala",
+  "wiki": "Magnolia tripetala",
+  "also": [
+   "Magnolia frondosa",
+   "Magnolia michauxii",
+   "Magnolia umbelada",
+   "Magnolia umbellata",
+   "Magnolia umbrella",
+   "Magnolia umbrella var. tripetala",
+   "Magnolia virginiana var. tripetala"
+  ]
+ },
+ "Magnolia virginiana": {
+  "label": "Magnolia virginiana",
+  "wiki": "Magnolia virginiana"
+ },
+ "Malus": {
+  "label": "Malus",
+  "wiki": "Malus",
+  "also": [
+   "Docyniopsis"
+  ]
+ },
+ "Malus × adstringens": {
+  "label": "Malus adstringens"
+ },
+ "Malus × floribunda": {
+  "wiki": "Malus floribunda",
+  "also": [
+   "Manzano silvestre japones",
+   "Manzano silvestre japonés"
+  ]
+ },
+ "Malus × purpurea": {
+  "label": "Malus ×purpurea"
+ },
+ "Malus × zumi": {
+  "label": "Malus x zumi",
+  "wiki": "Malus x zumi",
+  "also": [
+   "Malus zumi"
+  ]
+ },
+ "Malus baccata": {
+  "label": "Malus baccata",
+  "wiki": "Malus baccata",
+  "also": [
+   "Malus baccata f. gracilis",
+   "Malus baccata var. sibirica",
+   "Malus pallasiana",
+   "Malus sibirica",
+   "Manzano silvestre de Siberia",
+   "Pyrus baccata"
+  ]
+ },
+ "Malus domestica": {
+  "label": "Malus domestica",
+  "wiki": "Malus domestica",
+  "also": [
+   "manzano"
+  ]
+ },
+ "Malus niedzwetzkyana": {
+  "wiki": "Malus niedzwetskyana"
+ },
+ "Malus sargentii": {
+  "label": "Malus sargentii",
+  "wiki": "Malus sargentii",
+  "also": [
+   "Malus toringo var. sargentii"
+  ]
+ },
+ "Malus sieversii": {
+  "label": "Malus sieversii",
+  "wiki": "Malus sieversii",
+  "also": [
+   "M sieversii",
+   "M. sieversii",
+   "Malus anisophylla",
+   "Malus hissarica",
+   "Malus jarmolenkoi",
+   "Malus juzepczukii",
+   "Malus kirghisorum",
+   "Malus kudrjaschevii",
+   "Malus linczevskii",
+   "Malus persicifolia",
+   "Malus pumila var. persicifolia",
+   "Malus schischkinii",
+   "Malus sieversii subsp. hissarica",
+   "Malus sieversii subsp. kirghisorum",
+   "Malus sieversii subsp. turkmenorum",
+   "Malus sylvestris subsp. sieversii",
+   "Malus tianschanica",
+   "Malus turkmenorum",
+   "Pyrus sieversii"
+  ]
+ },
+ "Malus spectabilis": {
+  "label": "Malus spectabilis",
+  "wiki": "Malus spectabilis",
+  "also": [
+   "Malus domestica var. spectabilis",
+   "Malus microcarpa var. spectabilis",
+   "Manzano silvestre de la China",
+   "Pyrus spectabilis"
+  ]
+ },
+ "Malus sylvestris": {
+  "label": "Malus sylvestris",
+  "wiki": "Malus sylvestris",
+  "also": [
+   "Chimino",
+   "Currubita",
+   "Gurrufito",
+   "Malus praecox",
+   "Malus sylvestris subsp. praecox",
+   "Manzaneira",
+   "Manzano acerbo",
+   "Manzano montes",
+   "Manzano montés",
+   "Manzano silvestre",
+   "Manzano silvestre europeo",
+   "Manzanoñeras"
+  ]
+ },
+ "Malus toringo": {
+  "label": "Malus toringo"
+ },
+ "Malus trilobata": {
+  "label": "Malus trilobata"
+ },
+ "Malus tschonoskii": {
+  "label": "Malus tschonoskii"
+ },
+ "Mangifera": {
+  "label": "Mangifera",
+  "wiki": "Mangifera",
+  "also": [
+   "Manguifera",
+   "Manguífera"
+  ]
+ },
+ "Mangifera indica": {
+  "label": "mango",
+  "wiki": "Mangifera indica",
+  "also": [
+   "M. indica",
+   "Mangifera indica",
+   "Manguifera indica",
+   "Manguífera índica"
+  ]
+ },
+ "Maytenus": {
+  "label": "Maytenus",
+  "wiki": "Maytenus",
+  "also": [
+   "Boaria",
+   "Gymnosporia",
+   "Tricerma"
+  ]
+ },
+ "Maytenus boaria": {
+  "label": "Maytenus boaria",
+  "wiki": "Maytenus boaria",
+  "common": [
+   "Maitén"
+  ],
+  "also": [
+   "Boaria chilensis",
+   "Boaria molinae",
+   "Celastrus maytenus",
+   "Celastrus uncinatus",
+   "Maiten",
+   "Maitén",
+   "Maytenus boaria var angustifolia",
+   "Maytenus boaria var. angustifolia",
+   "Maytenus dulensis var angustifolia",
+   "Maytenus dulensis var. angustifolia",
+   "Maytenus nemulatus",
+   "Orcomolle",
+   "Senecia maytenus"
+  ]
+ },
+ "Melaleuca": {
+  "label": "Melaleuca",
+  "wiki": "Melaleuca"
+ },
+ "Melaleuca armillaris": {
+  "label": "Melaleuca armillaris",
+  "wiki": "Melaleuca armillaris"
+ },
+ "Melaleuca ericifolia": {
+  "label": "Melaleuca ericifolia"
+ },
+ "Melaleuca lanceolata": {
+  "label": "Melaleuca lanceolata",
+  "wiki": "Melaleuca lanceolata",
+  "also": [
+   "Melaleuca curvifolia",
+   "Melaleuca leiostachya var preissian",
+   "Melaleuca leiostachya var. preissian",
+   "Melaleuca parviflora var leiostachya",
+   "Melaleuca parviflora var pubescens",
+   "Melaleuca parviflora var. leiostachya",
+   "Melaleuca parviflora var. pubescens",
+   "Melaleuca preissiana var leiostachya",
+   "Melaleuca preissiana var. leiostachya",
+   "Melaleuca pubescens",
+   "Melaleuca seorsiflora",
+   "Myrtoleucodendron seorsiflorum"
+  ]
+ },
+ "Melaleuca linariifolia": {
+  "label": "Melaleuca linariifolia",
+  "wiki": "Melaleuca linariifolia",
+  "also": [
+   "Melaleuca hyssopifolia",
+   "Melaleuca stricta",
+   "Metrosideros hyssopifolia",
+   "Myrtoleucodendron linariifolium",
+   "Ozandra hyssopifolia"
+  ]
+ },
+ "Melaleuca nesophila": {
+  "label": "Melaleuca nesophila"
+ },
+ "Melaleuca styphelioides": {
+  "label": "Melaleuca styphelioides"
+ },
+ "Melia": {
+  "label": "Melia",
+  "wiki": "Melia (planta)"
+ },
+ "Melia azedarach": {
+  "label": "Melia azedarach",
+  "wiki": "Melia azedarach",
+  "common": [
+   "piocha"
+  ],
+  "also": [
+   "Melia australis",
+   "Melia azederach",
+   "Melia japonica",
+   "Melia sempervirens",
+   "azedaraque",
+   "flor del paraiso",
+   "flor del paraíso",
+   "lila de las Indias",
+   "lila de las antillas",
+   "paraiso sombrilla",
+   "paraisos",
+   "paraíso sombrilla",
+   "paraísos",
+   "piocha"
+  ]
+ },
+ "Mespilus": {
+  "label": "Mespilus",
+  "wiki": "Mespilus"
+ },
+ "Mespilus germanica": {
+  "label": "Mespilus germanica",
+  "wiki": "Mespilus germanica",
+  "common": [
+   "Níspero"
+  ],
+  "also": [
+   "Crataegus mespilus",
+   "Mespilus calicina",
+   "Mespilus domestica",
+   "Mespilus germanica var sylvestris",
+   "Mespilus germanica var. apirena",
+   "Mespilus germanica var. diffusa",
+   "Mespilus germanica var. sylvestris",
+   "Mespilus vulgaris",
+   "Mispero",
+   "Mispola",
+   "Mispolera",
+   "Míspero",
+   "Míspola",
+   "Niespera",
+   "Nisperero",
+   "Nisperero europeo",
+   "Niéspera",
+   "Níspero",
+   "Pyrus germanica"
+  ]
+ },
+ "Mesua": {
+  "label": "Mesua",
+  "wiki": "Mesua",
+  "also": [
+   "Vidalia"
+  ]
+ },
+ "Mesua ferrea": {
+  "label": "Mesua ferrea"
+ },
+ "Metasequoia": {
+  "wiki": "Metasequoia"
+ },
+ "Metasequoia glyptostroboides": {
+  "label": "Metasequoia",
+  "wiki": "Metasequoia glyptostroboides",
+  "common": [
+   "Metasecuoya"
+  ],
+  "also": [
+   "Metasecoya",
+   "Metasecuoya",
+   "Metasequoia glyptostroboides"
+  ]
+ },
+ "Metrosideros": {
+  "label": "Metrosideros",
+  "wiki": "Metrosideros",
+  "also": [
+   "Agalmanthus",
+   "Ballardia",
+   "Carpolepis",
+   "Mearnsia",
+   "Microsideros"
+  ]
+ },
+ "Metrosideros excelsa": {
+  "label": "Metrosideros excelsa",
+  "wiki": "Metrosideros excelsa",
+  "also": [
+   "Metrosideros tomentosa",
+   "Nania tomentosa",
+   "Pohutukawa"
+  ]
+ },
+ "Monoon": {
+  "label": "Monoon"
+ },
+ "Monoon longifolium": {
+  "label": "Monoon longifolium",
+  "wiki": "Polyalthia longifolia"
+ },
+ "Moringa": {
+  "label": "Moringa",
+  "wiki": "Moringa"
+ },
+ "Moringa oleifera": {
+  "label": "Moringa oleifera",
+  "wiki": "Moringa oleifera"
+ },
+ "Morus": {
+  "label": "Morus",
+  "wiki": "Morus (planta)"
+ },
+ "Morus alba": {
+  "label": "Morus alba",
+  "wiki": "Morus alba",
+  "also": [
+   "Morera blanca",
+   "Morus atropurpurea",
+   "Morus byzantina",
+   "Morus constantinopolitana",
+   "Morus heterophylla",
+   "Morus italica",
+   "Morus multicaulis",
+   "Morus tatarica",
+   "Morus tokwa",
+   "Morus tortuosa",
+   "mora",
+   "moral blanco",
+   "morera",
+   "morera blanca",
+   "morera blanco"
+  ]
+ },
+ "Morus bombycis": {
+  "label": "Morus bombycis"
+ },
+ "Morus kagayamae": {
+  "label": "Morus kagayamae",
+  "also": [
+   "Morera japonesa"
+  ]
+ },
+ "Morus nigra": {
+  "label": "Morus nigra",
+  "wiki": "Morus nigra",
+  "also": [
+   "Mora negra",
+   "Moral",
+   "Moral comun",
+   "Moral común",
+   "Moral negro",
+   "Morera negra"
+  ]
+ },
+ "Musa": {
+  "label": "Musa",
+  "wiki": "Musa (planta)"
+ },
+ "Myoporum": {
+  "label": "Myoporum",
+  "wiki": "Myoporum"
+ },
+ "Myoporum insulare": {
+  "label": "Myoporum insulare"
+ },
+ "Myrica": {
+  "label": "Myrica",
+  "wiki": "Myrica"
+ },
+ "Myrica rubra": {
+  "label": "Myrica rubra",
+  "wiki": "Myrica rubra",
+  "also": [
+   "Arrayan chino",
+   "Arrayán chino",
+   "Yangmei"
+  ]
+ },
+ "Nerium": {
+  "label": "Nerium"
+ },
+ "Nerium oleander": {
+  "label": "Nerium oleander",
+  "wiki": "Nerium oleander",
+  "also": [
+   "Aberfa",
+   "Adelfa",
+   "Baladre",
+   "Delfa",
+   "Edelfa",
+   "Laurel-rosa",
+   "Nerion oleandrum",
+   "Nerium carneum",
+   "Nerium flavescens",
+   "Nerium indicum",
+   "Nerium indicum f leucanthum",
+   "Nerium indicum var plenum",
+   "Nerium indicum var. plenum",
+   "Nerium odorum",
+   "Nerium splendens",
+   "Rosa laurel",
+   "Rosalaurel",
+   "Valadre"
+  ]
+ },
+ "Nothofagus": {
+  "label": "Nothofagaceae",
+  "also": [
+   "Coigue de Magallanes",
+   "Coigüe de Magallanes",
+   "Hayas del sur",
+   "Nothofagus",
+   "Notofagacea",
+   "Notofagaceas",
+   "Notofagácea",
+   "Notofagáceas"
+  ]
+ },
+ "Nothofagus dombeyi": {
+  "label": "Nothofagus dombeyi",
+  "wiki": "Nothofagus dombeyi",
+  "common": [
+   "Coigüe",
+   "Coihue"
+  ],
+  "also": [
+   "Cohiue",
+   "Coigue",
+   "Coigüe",
+   "Coihue",
+   "Coihué",
+   "Fagus dombeyi",
+   "Fagus dombeyi var. microphylla",
+   "Magellanic coigüe"
+  ]
+ },
+ "Nothofagus obliqua": {
+  "label": "Nothofagus obliqua",
+  "wiki": "Nothofagus obliqua"
+ },
+ "Nyssa": {
+  "label": "Nyssa",
+  "wiki": "Nyssa"
+ },
+ "Nyssa sylvatica": {
+  "wiki": "Nyssa sylvatica",
+  "also": [
+   "Nyssa biflora",
+   "Nyssa canadensis",
+   "Nyssa caroliniana",
+   "Nyssa ciliata",
+   "Nyssa integrifolia",
+   "Nyssa multiflora",
+   "Nyssa ursina",
+   "Nyssa villosa"
+  ]
+ },
+ "Olea": {
+  "label": "Olea",
+  "wiki": "Olea",
+  "also": [
+   "Enaimon",
+   "Leuranthus",
+   "Pachyderma",
+   "Picricarya",
+   "Steganthus",
+   "Stereoderma",
+   "Tetrapilus"
+  ]
+ },
+ "Olea europaea": {
+  "label": "Olivo",
+  "wiki": "Olea europaea",
+  "also": [
+   "Jocote de mico",
+   "Olea europea",
+   "acebuche",
+   "aceituno",
+   "empeltre",
+   "olivera",
+   "olivo"
+  ]
+ },
+ "Osmanthus": {
+  "label": "Osmanthus",
+  "wiki": "Osmanthus",
+  "also": [
+   "Amarolea",
+   "Cartrema",
+   "Osmarea",
+   "Pausia",
+   "Siphonosmanthus"
+  ]
+ },
+ "Osmanthus fragrans": {
+  "label": "tea olive",
+  "wiki": "Osmanthus fragrans"
+ },
+ "Ostrya": {
+  "label": "Ostrya",
+  "wiki": "Ostrya"
+ },
+ "Ostrya carpinifolia": {
+  "label": "Ostrya carpinifolia",
+  "wiki": "Ostrya carpinifolia",
+  "also": [
+   "Carpe negro",
+   "Falso carpe",
+   "Ostria"
+  ]
+ },
+ "Ostrya virginiana": {
+  "label": "Ostrya virginiana",
+  "wiki": "Ostrya virginiana",
+  "common": [
+   "guapaque",
+   "guichin",
+   "mora",
+   "mora roja",
+   "palo blanco moro",
+   "pepinque",
+   "petatillo",
+   "pipinque",
+   "tzutujté"
+  ],
+  "also": [
+   "guapaque",
+   "guichin",
+   "mora",
+   "mora roja",
+   "palo blanco moro",
+   "pepinque",
+   "petatillo",
+   "pipinque",
+   "tzutujté"
+  ]
+ },
+ "Pachira": {
+  "label": "Pachira",
+  "wiki": "Pachira"
+ },
+ "Pachira aquatica": {
+  "label": "Pachira aquatica",
+  "wiki": "Pachira aquatica",
+  "also": [
+   "Castaño de Guinea"
+  ]
+ },
+ "Parkinsonia": {
+  "label": "Parkinsonia",
+  "wiki": "Parkinsonia"
+ },
+ "Parkinsonia florida": {
+  "label": "Parkinsonia florida",
+  "wiki": "Parkinsonia florida"
+ },
+ "Parrotia": {
+  "label": "Parrotia"
+ },
+ "Parrotia persica": {
+  "label": "Parrotia",
+  "wiki": "Parrotia persica",
+  "also": [
+   "Arbol del hierro",
+   "Árbol del hierro"
+  ]
+ },
+ "Paulownia": {
+  "label": "Paulownia"
+ },
+ "Paulownia tomentosa": {
+  "label": "Paulownia tomentosa",
+  "wiki": "Paulownia tomentosa",
+  "also": [
+   "Paulonia imperial",
+   "Paulownia imperial"
+  ]
+ },
+ "Peltophorum": {
+  "label": "Peltophorum",
+  "wiki": "Peltophorum"
+ },
+ "Peltophorum pterocarpum": {
+  "label": "Peltophorum pterocarpum",
+  "wiki": "Peltophorum pterocarpum",
+  "also": [
+   "Arbol llama amarilla",
+   "Baryxylum inerme",
+   "Caesalpinia arborea",
+   "Caesalpinia ferruginea",
+   "Caesalpinia gleniei",
+   "Caesalpinia inerme",
+   "Caesalpinia inermis",
+   "Flamboyan amarillo",
+   "Flamboyan dorado",
+   "Flamboyán amarillo",
+   "Flamboyán dorado",
+   "Inga pterocarpa",
+   "Inga pterocarpum",
+   "Peltophorum ferrugineum",
+   "Peltophorum inerme",
+   "Peltophorum roxburghii",
+   "Poinciana amarilla",
+   "Poinciana roxburghii",
+   "Árbol llama amarilla"
+  ]
+ },
+ "Persea": {
+  "label": "Persea",
+  "wiki": "Persea",
+  "also": [
+   "Machilus"
+  ]
+ },
+ "Persea americana": {
+  "label": "Palta / chija",
+  "wiki": "Persea americana",
+  "also": [
+   "Laurus persea",
+   "Persea americana var drymifolia",
+   "Persea americana var nubigena",
+   "Persea americana var. drymifolia",
+   "Persea americana var. nubigena",
+   "Persea drymifolia",
+   "Persea gratissima",
+   "Persea nubigena",
+   "Persea persea",
+   "aguacate",
+   "avocado",
+   "en la zona norte de córdoba argentina se le denomina chija a la palta, en especifico a la semilla"
+  ]
+ },
+ "Phellodendron": {
+  "label": "Phellodendron",
+  "wiki": "Phellodendron"
+ },
+ "Phellodendron amurense": {
+  "label": "Phellodendron amurense",
+  "wiki": "Phellodendron amurense",
+  "also": [
+   "Phellodendron amurense var sachalinense",
+   "Phellodendron amurense var. sachalinense",
+   "Phellodendron japonicum",
+   "Phellodendron lavalleei",
+   "Phellodendron sachalinense",
+   "Phellodendron wilsonii"
+  ]
+ },
+ "Phellodendron japonicum": {
+  "label": "Phellodendron japonicum"
+ },
+ "Phillyrea": {
+  "label": "Phillyrea",
+  "wiki": "Phillyrea",
+  "also": [
+   "Phillyraea",
+   "Philyrea",
+   "Phyllirea"
+  ]
+ },
+ "Phoenix": {
+  "label": "Phoenix",
+  "wiki": "Phoenix (planta)"
+ },
+ "Phoenix canariensis": {
+  "label": "Phoenix canariensis",
+  "wiki": "Phoenix canariensis",
+  "also": [
+   "Palma fenix",
+   "Palma fénix",
+   "Palmera canaria"
+  ]
+ },
+ "Phoenix dactylifera": {
+  "label": "Phoenix dactylifera",
+  "wiki": "Phoenix dactylifera",
+  "also": [
+   "Datile",
+   "Datilera",
+   "Dátile",
+   "Palma datilera",
+   "Palmas datileras",
+   "Phoenix dactilifera"
+  ]
+ },
+ "Phoenix roebelenii": {
+  "label": "Phoenix roebelenii",
+  "wiki": "Phoenix roebelenii",
+  "also": [
+   "Phoenix roebelinii"
+  ]
+ },
+ "Phoenix sylvestris": {
+  "label": "Phoenix sylvestris",
+  "wiki": "Phoenix sylvestris"
+ },
+ "Photinia": {
+  "label": "Photinia",
+  "wiki": "Photinia"
+ },
+ "Photinia serratifolia": {
+  "label": "Photinia serratifolia",
+  "wiki": "Photinia serratifolia",
+  "also": [
+   "Crataegus serratifolia",
+   "Photinia ardisiifolia",
+   "Photinia daphniphylloides",
+   "Photinia glabra var. chinensis",
+   "Photinia lasiopetala",
+   "Photinia pustulata",
+   "Photinia serratifolia,",
+   "Photinia serrulata",
+   "Photinia serrulata f. ardisiifolia",
+   "Photinia serrulata f. daphniphylloides",
+   "Photinia serrulata f. lasiopetala",
+   "Photinia serrulata var. ardisiifolia",
+   "Photinia serrulata var. daphniphylloides",
+   "Photinia serrulata var. lasiopetala"
+  ]
+ },
+ "Phytolacca": {
+  "label": "Phytolacca",
+  "wiki": "Phytolacca",
+  "also": [
+   "Phytolaca",
+   "Pircunia",
+   "Sarcoca"
+  ]
+ },
+ "Phytolacca dioica": {
+  "label": "Phytolacca dioica",
+  "wiki": "Phytolacca dioica"
+ },
+ "Picea": {
+  "label": "Picea",
+  "wiki": "Picea",
+  "also": [
+   "Pícea"
+  ]
+ },
+ "Picea abies": {
+  "label": "Picea abies",
+  "wiki": "Picea abies",
+  "also": [
+   "Abeto rojo",
+   "Abies picea",
+   "Falso abeto",
+   "Picea abies var europaea",
+   "Picea común",
+   "Picea de Noruega"
+  ]
+ },
+ "Picea glauca": {
+  "label": "Picea glauca",
+  "wiki": "Picea glauca",
+  "also": [
+   "Abies canadensis",
+   "Picea alba",
+   "Picea alba var albertiana",
+   "Picea alba var. albertiana",
+   "Picea albertiana",
+   "Picea blanca",
+   "Picea canadensis",
+   "Picea canadensis var glauca",
+   "Picea canadensis var. glauca",
+   "Pinus alba",
+   "Pinus glauca",
+   "Pícea blanca"
+  ]
+ },
+ "Picea mariana": {
+  "label": "Picea mariana",
+  "wiki": "Picea mariana",
+  "also": [
+   "Abeto negro",
+   "Picea negra",
+   "Pícea negra"
+  ]
+ },
+ "Picea obovata": {
+  "label": "Picea obovata",
+  "wiki": "Picea obovata",
+  "also": [
+   "Picea siberiana",
+   "Pícea siberiana"
+  ]
+ },
+ "Picea omorika": {
+  "wiki": "Picea omorika",
+  "also": [
+   "Picea de Serbia",
+   "Picea omorica",
+   "Pícea de Serbia"
+  ]
+ },
+ "Picea orientalis": {
+  "label": "Picea orientalis",
+  "wiki": "Picea orientalis",
+  "also": [
+   "Picea de Asia Menor",
+   "Picea del Caucaso",
+   "Picea oriental",
+   "Pícea de Asia Menor",
+   "Pícea del Cáucaso",
+   "Pícea oriental"
+  ]
+ },
+ "Picea pungens": {
+  "wiki": "Picea pungens",
+  "also": [
+   "Picea azul",
+   "Picea azul del Colorado",
+   "Picea de Colorado",
+   "Picea pungens glauca",
+   "Piceas azules",
+   "Pícea azul",
+   "Pícea azul del Colorado",
+   "Pícea de Colorado",
+   "Píceas azules"
+  ]
+ },
+ "Picea sitchensis": {
+  "label": "Picea sitchensis",
+  "wiki": "Picea sitchensis",
+  "also": [
+   "Picea de Sitka",
+   "Pícea de Sitka"
+  ]
+ },
+ "Pinus": {
+  "label": "pino",
+  "wiki": "Pinus",
+  "common": [
+   "Pino"
+  ]
+ },
+ "Pinus banksiana": {
+  "label": "Pinus banksiana",
+  "wiki": "Pinus banksiana",
+  "also": [
+   "Pino de Banks"
+  ]
+ },
+ "Pinus canariensis": {
+  "label": "Pinus canariensis",
+  "wiki": "Pinus canariensis",
+  "also": [
+   "Pino canario",
+   "Pino de canarias",
+   "Pinus taeda canariensis",
+   "Pinus tæda canariensis"
+  ]
+ },
+ "Pinus cembra": {
+  "label": "Pinus cembra",
+  "wiki": "Pinus cembra",
+  "also": [
+   "Cembro",
+   "Pino cembra",
+   "Pino cembro"
+  ]
+ },
+ "Pinus contorta": {
+  "label": "Pinus contorta",
+  "wiki": "Pinus contorta",
+  "also": [
+   "pino contorto",
+   "pino contorto costero",
+   "pino contorto de hoja ancha",
+   "pino de Murray"
+  ]
+ },
+ "Pinus echinata": {
+  "label": "Pinus echinata",
+  "wiki": "Pinus echinata"
+ },
+ "Pinus halepensis": {
+  "label": "Pinus halepensis",
+  "wiki": "Pinus halepensis",
+  "also": [
+   "Pincarrasco",
+   "Pino Carrasco",
+   "Pino blanco",
+   "Pino de Alepo",
+   "Pino de Jerusalen",
+   "Pino de Jerusalén",
+   "Pinos carrascos",
+   "Pinus abasica",
+   "Pinus alepensis",
+   "Pinus carica",
+   "Pinus ceciliae",
+   "Pinus halepensis var abasica",
+   "Pinus halepensis var carica",
+   "Pinus halepensis var genuensis",
+   "Pinus halepensis var minor",
+   "Pinus halepensis var. carica",
+   "Pinus loiseleuriana",
+   "Pinus pityusa"
+  ]
+ },
+ "Pinus mugo": {
+  "label": "Pinus mugo",
+  "wiki": "Pinus mugo",
+  "also": [
+   "Pinus montana",
+   "pino de montaña",
+   "pino negro"
+  ]
+ },
+ "Pinus nigra": {
+  "label": "Pinus nigra",
+  "wiki": "Pinus nigra",
+  "common": [
+   "Pino Nigro",
+   "Pino Salgareño"
+  ],
+  "also": [
+   "Pino Nigro",
+   "pino laricio",
+   "pino negral",
+   "pino negral de Corcega",
+   "pino negral de Crimea",
+   "pino negral de Córcega",
+   "pino salgareno",
+   "pino salgareño"
+  ]
+ },
+ "Pinus palustris": {
+  "label": "Pinus palustris",
+  "wiki": "Pinus palustris",
+  "also": [
+   "Pino de hoja larga"
+  ]
+ },
+ "Pinus peuce": {
+  "label": "Pinus peuce",
+  "wiki": "Pinus peuce",
+  "also": [
+   "Pino de Macedonia",
+   "Pino macedonio"
+  ]
+ },
+ "Pinus pinaster": {
+  "label": "Pinus pinaster",
+  "wiki": "Pinus pinaster",
+  "also": [
+   "Pino Gallego",
+   "Pino Maritimo",
+   "Pino Marítimo",
+   "Pino pinaster",
+   "Pino pináster",
+   "Pino resinero",
+   "Pino rodeno",
+   "Pino rubial"
+  ]
+ },
+ "Pinus pinea": {
+  "label": "Pinus pinea",
+  "wiki": "Pinus pinea",
+  "also": [
+   "Pino albar",
+   "Pino doncel",
+   "Pino manso",
+   "Pino pinea",
+   "Pino piñonero"
+  ]
+ },
+ "Pinus ponderosa": {
+  "label": "Pinus ponderosa",
+  "wiki": "Pinus ponderosa",
+  "also": [
+   "Pino ponderosa",
+   "Pino ponderoso",
+   "Pino real americano"
+  ]
+ },
+ "Pinus radiata": {
+  "label": "Pinus radiata",
+  "wiki": "Pinus radiata",
+  "also": [
+   "Pino Monterrey",
+   "Pino de Monterrey",
+   "Pino insigne",
+   "Pino insignis",
+   "Pino radiata",
+   "Pinus insignis"
+  ]
+ },
+ "Pinus resinosa": {
+  "label": "Pinus resinosa",
+  "wiki": "Pinus resinosa",
+  "also": [
+   "Pino rojo americano"
+  ]
+ },
+ "Pinus rigida": {
+  "label": "Pinus rigida",
+  "wiki": "Pinus rigida",
+  "also": [
+   "Pino bronco"
+  ]
+ },
+ "Pinus strobus": {
+  "label": "Pinus strobus",
+  "wiki": "Pinus strobus",
+  "also": [
+   "Pino blanco americano",
+   "Pino canadiense",
+   "Pino de Weymouth",
+   "Pino estrobo",
+   "Pinus strobes"
+  ]
+ },
+ "Pinus sylvestris": {
+  "label": "Pinus sylvestris",
+  "wiki": "Pinus sylvestris",
+  "also": [
+   "Pino bermejo",
+   "Pino de Escocia",
+   "Pino de Valsain",
+   "Pino de Valsaín",
+   "Pino del Norte",
+   "Pino rojo",
+   "Pino royo",
+   "Pino serrano",
+   "Pino silvestre"
+  ]
+ },
+ "Pinus taeda": {
+  "label": "Pinus taeda",
+  "wiki": "Pinus taeda"
+ },
+ "Pinus thunbergii": {
+  "label": "Pinus thunbergii",
+  "wiki": "Pinus thunbergii",
+  "also": [
+   "Pino japones de Thunberg",
+   "Pino japonés de Thunberg"
+  ]
+ },
+ "Pinus wallichiana": {
+  "label": "Pinus wallichiana",
+  "wiki": "Pinus wallichiana",
+  "also": [
+   "Pino azul",
+   "Pino azul del Himalaya",
+   "Pino de Bhutan",
+   "Pino de Bhután",
+   "Pinus excelsa"
+  ]
+ },
+ "Pistacia": {
+  "label": "Pistacia",
+  "wiki": "Pistacia"
+ },
+ "Pistacia chinensis": {
+  "label": "Pistacia chinensis",
+  "wiki": "Pistacia chinensis",
+  "also": [
+   "Pistacia formosana",
+   "Pistacia philippinensis",
+   "Rhus argyi",
+   "Rhus gummifera"
+  ]
+ },
+ "Pithecellobium": {
+  "label": "Pithecellobium",
+  "wiki": "Pithecellobium"
+ },
+ "Pithecellobium dulce": {
+  "label": "Pithecellobium dulce",
+  "wiki": "Pithecellobium dulce"
+ },
+ "Pittosporum": {
+  "label": "Pittosporum",
+  "wiki": "Pittosporum"
+ },
+ "Pittosporum tenuifolium": {
+  "label": "Pittosporum tenuifolium",
+  "wiki": "Pittosporum tenuifolium",
+  "also": [
+   "Pitosporo de hojas tenues"
+  ]
+ },
+ "Pittosporum undulatum": {
+  "label": "Pittosporum undulatum",
+  "wiki": "Pittosporum undulatum"
+ },
+ "Platanus": {
+  "label": "Platanus",
+  "wiki": "Platanus"
+ },
+ "Platanus × hispanica": {
+  "label": "Platanus × hispanica",
+  "wiki": "Platanus × hispanica",
+  "also": [
+   "Platanus acerifolia",
+   "Plátano de Londres",
+   "Plátano de sombra",
+   "Plátano híbrido común",
+   "Plátano híbrido español"
+  ]
+ },
+ "Platanus occidentalis": {
+  "label": "Platanus occidentalis",
+  "wiki": "Platanus occidentalis",
+  "also": [
+   "Platano americano",
+   "Platano de Virginia",
+   "Platano occidental",
+   "Plátano americano",
+   "Plátano de Virginia",
+   "Plátano occidental"
+  ]
+ },
+ "Platanus orientalis": {
+  "wiki": "Platanus orientalis",
+  "also": [
+   "Platano oriental",
+   "Platanos orientales",
+   "Plátano oriental",
+   "Plátanos orientales"
+  ]
+ },
+ "Platanus racemosa": {
+  "label": "Platanus racemosa",
+  "wiki": "Platanus racemosa"
+ },
+ "Platycladus": {
+  "label": "Platycladus",
+  "wiki": "Platycladus"
+ },
+ "Platycladus orientalis": {
+  "label": "Platycladus orientalis",
+  "wiki": "Platycladus orientalis",
+  "also": [
+   "Biota orientalis",
+   "Platycladus chengii",
+   "Platycladus stricta",
+   "Thuja acuta",
+   "Thuja chengii",
+   "Thuja decora",
+   "Thuja orientalis",
+   "Thuja orientalis var argyi",
+   "Thuja orientalis var. argyi",
+   "Tuya oriental"
+  ]
+ },
+ "Plumeria": {
+  "label": "Plumeria",
+  "wiki": "Plumeria",
+  "also": [
+   "Atapaima"
+  ]
+ },
+ "Plumeria obtusa": {
+  "label": "Plumeria obtusa",
+  "wiki": "Plumeria obtusa"
+ },
+ "Podocarpus": {
+  "label": "Podocarpus",
+  "wiki": "Podocarpus",
+  "common": [
+   "Mañío"
+  ],
+  "also": [
+   "Manio",
+   "Manío",
+   "Mañio",
+   "Mañío",
+   "Podocarpo"
+  ]
+ },
+ "Podocarpus macrophyllus": {
+  "label": "Podocarpus macrophyllus",
+  "wiki": "Podocarpus macrophyllus"
+ },
+ "Podocarpus salignus": {
+  "label": "Podocarpus salignus",
+  "wiki": "Podocarpus salignus",
+  "common": [
+   "Manique",
+   "Mañio",
+   "Mañio Hembra",
+   "Mañio Macho",
+   "Mañio de Hojas Punzantes",
+   "Mañío de Hojas Largas",
+   "Pino Amarillo"
+  ],
+  "also": [
+   "Manique",
+   "Mañio",
+   "Mañio Hembra",
+   "Mañio Macho",
+   "Mañio de Hojas Punzantes",
+   "Mañío de Hojas Largas",
+   "Pino Amarillo"
+  ]
+ },
+ "Populus": {
+  "wiki": "Populus",
+  "also": [
+   "Alamo",
+   "Chopos",
+   "choped",
+   "Álamo"
+  ]
+ },
+ "Populus × berolinensis": {
+  "label": "Populus ×berolinensis",
+  "also": [
+   "Populus berolinensis"
+  ]
+ },
+ "Populus × canadensis": {
+  "wiki": "Populus x canadensis",
+  "also": [
+   "Alamos negros del Canada",
+   "Populus deltoides x nigra",
+   "Populus euramericana",
+   "Álamos negros del Canadá"
+  ]
+ },
+ "Populus × canescens": {
+  "label": "Populus × canescens",
+  "wiki": "Populus × canescens",
+  "also": [
+   "Alamo cano",
+   "Alamo cribero",
+   "Alamo gris de Picardia",
+   "Chopo bastardo",
+   "Chopo cano",
+   "Populus canescens",
+   "Populus x canescens",
+   "Álamo cano",
+   "Álamo cribero",
+   "Álamo gris de Picardía"
+  ]
+ },
+ "Populus alba": {
+  "wiki": "Populus alba",
+  "common": [
+   "Álamo blanco"
+  ],
+  "also": [
+   "No es el alamo común",
+   "Populus alba var pyramidalis",
+   "Populus alba var subintegerrima",
+   "Populus alba var. denudata",
+   "Populus alba var. hickeliana",
+   "Populus denudata",
+   "Populus globosa",
+   "Populus hopeiensis",
+   "Populus megaleuce",
+   "Populus nivea",
+   "blancon",
+   "chopo blanco",
+   "Álamo blanco",
+   "álamo alvar",
+   "álamo plateado",
+   "árbol blanco"
+  ]
+ },
+ "Populus balsamifera": {
+  "label": "Populus balsamifera"
+ },
+ "Populus deltoides": {
+  "wiki": "Populus deltoides",
+  "also": [
+   "Alamo negro de Norteamerica",
+   "Álamo negro de Norteamérica"
+  ]
+ },
+ "Populus grandidentata": {
+  "label": "Populus grandidentata",
+  "wiki": "Populus grandidentata"
+ },
+ "Populus nigra": {
+  "wiki": "Populus nigra",
+  "common": [
+   "Álamo negro"
+  ],
+  "also": [
+   "Alamo de Italia",
+   "Alamo lombardo",
+   "Alamo negrillo",
+   "Alamo negro",
+   "Chopo comun",
+   "Chopo de Lombardia",
+   "Chopo de Lombardía",
+   "Chopo mosquitero",
+   "Chopo piramidal",
+   "Choupo",
+   "Populus betulifolia",
+   "Populus nigra var elegans",
+   "Populus nigra var italica",
+   "Populus nigra var thevestina",
+   "Populus nigra var. pyramidalis",
+   "Populus pannonica",
+   "Álamo de Italia",
+   "Álamo lombardo",
+   "Álamo negro"
+  ]
+ },
+ "Populus simonii": {
+  "wiki": "Populus simonii",
+  "also": [
+   "chopo chino",
+   "chopo de hoja de peral",
+   "chopo peral",
+   "álamo chino",
+   "álamo de hoja de peral",
+   "álamo peral"
+  ]
+ },
+ "Populus tremula": {
+  "label": "Populus tremula",
+  "wiki": "Populus tremula",
+  "also": [
+   "Alamo bastardo",
+   "Alamo libico",
+   "Alamo líbico",
+   "Chopo canariense",
+   "Chopo falso",
+   "Chopo temblon",
+   "Chopo temblón",
+   "Populus tremula var villosa",
+   "Populus villosa",
+   "Tremol",
+   "Tremoleta",
+   "Tremolin",
+   "Tremolina",
+   "Tremolín",
+   "Álamo bastardo",
+   "Álamo libico",
+   "Álamo líbico",
+   "Álamo temblón"
+  ]
+ },
+ "Populus tremuloides": {
+  "label": "Populus tremuloides",
+  "wiki": "Populus tremuloides",
+  "also": [
+   "Populus aurea",
+   "Populus cercidiphylla",
+   "Populus polygonifolia",
+   "Populus tremula ssp tremuloides",
+   "Populus tremula ssp. tremuloides",
+   "Populus vancouveriana"
+  ]
+ },
+ "Populus trichocarpa": {
+  "label": "Populus trichocarpa"
+ },
+ "Prosopis": {
+  "label": "Prosopis",
+  "wiki": "Prosopis"
+ },
+ "Prosopis chilensis": {
+  "label": "Prosopis chilensis",
+  "wiki": "Prosopis chilensis"
+ },
+ "Prunus": {
+  "label": "Prunus",
+  "wiki": "Prunus",
+  "also": [
+   "Amygdalopersica",
+   "Amygdalophora",
+   "Amygdalopsis",
+   "Cerapadus",
+   "Ceraseidos",
+   "Emplectocladus",
+   "Lauro Cerasus",
+   "Lauro-Cerasus",
+   "Laurocerasus"
+  ]
+ },
+ "Prunus × hillieri": {
+  "label": "Prunus × hillieri"
+ },
+ "Prunus × schmittii": {
+  "label": "Prunus × schmittii"
+ },
+ "Prunus × subhirtella": {
+  "label": "Prunus subhirtella",
+  "wiki": "Prunus subhirtella"
+ },
+ "Prunus × yedoensis": {
+  "label": "Prunus × yedoensis",
+  "wiki": "Prunus × yedoensis",
+  "also": [
+   "Prunus speciosa × Prunus itosakura"
+  ]
+ },
+ "Prunus armeniaca": {
+  "label": "Prunus armeniaca",
+  "wiki": "Prunus armeniaca",
+  "also": [
+   "Abercoque",
+   "Abercoquero",
+   "Abricoquero",
+   "Abridor",
+   "Albarcoque",
+   "Albarcoquero",
+   "Albaricoque",
+   "Albaricoque albar",
+   "Albaricoque castellano",
+   "Albaricoque de Nancy",
+   "Albaricoque de Toledo",
+   "Albaricoque de Toro",
+   "Albaricoque de cuesco dulce",
+   "Albaricoque de hortelano",
+   "Albaricoque de hueso dulce",
+   "Albaricoque del Patriarca",
+   "Albaricoque liso",
+   "Albaricoque ojo blanco",
+   "Albaricoque real",
+   "Albaricoque sevillano",
+   "Albaricoque temprano",
+   "Albaricoquero",
+   "Albarillo",
+   "Albarillo blanquillo",
+   "Albarillo damasco",
+   "Albarillo hereje",
+   "Alberchigal",
+   "Alberchiguero",
+   "Albercho",
+   "Albercoque",
+   "Albercoquero",
+   "Albercoqué",
+   "Alberge",
+   "Albergero",
+   "Albericoquero",
+   "Alberillo",
+   "Alberje",
+   "Alberjera",
+   "Alberjero",
+   "Albérchigo",
+   "Alvarillos",
+   "Amasco",
+   "Armeniaca armeniaca",
+   "Armeniaca bericoccia",
+   "Armeniaca epirotica",
+   "Armeniaca macrocarpa",
+   "Armeniaca vulgaris",
+   "Bobos",
+   "Cascabeliquero",
+   "Coque",
+   "Damasco",
+   "Damascos",
+   "Damasquillo",
+   "Mayero",
+   "Moniquis",
+   "Paviar",
+   "Pavio",
+   "Pavío",
+   "Pescal",
+   "Piescal",
+   "Piesco",
+   "Piescu",
+   "Prunus amarella",
+   "Prunus armeniaca subsp vulgaris",
+   "Prunus armeniaca subsp. vulgaris",
+   "Prunus tiliifolia"
+  ]
+ },
+ "Prunus avium": {
+  "label": "Prunus avium",
+  "wiki": "Prunus avium",
+  "also": [
+   "Cerasus dulcis",
+   "Cerasus duracina",
+   "Ceresera",
+   "Cerexo",
+   "Cereza blanca",
+   "Cereza gallega",
+   "Cerezas adonas",
+   "Cerezas corazon de cabrito",
+   "Cerezas corazón de cabrito",
+   "Creisal",
+   "Druparia avium",
+   "Guereciga",
+   "Guindo morrino",
+   "Prunus cerasus ι avium",
+   "Seresero",
+   "Zrisal"
+  ]
+ },
+ "Prunus cerasifera": {
+  "label": "Prunus cerasifera",
+  "wiki": "Prunus cerasifera",
+  "also": [
+   "Cerasus myrobalanos",
+   "Padus racemosa",
+   "Padus racemosa subsp racemosa",
+   "Prunus cerasifera subsp. myrobalana",
+   "Prunus cerasifera subsp. sogdiana",
+   "Prunus divaricata",
+   "Prunus domestica var myrobalana",
+   "Prunus domestica var. myrobalana",
+   "Prunus mirabilis",
+   "Prunus orientalis",
+   "Prunus sogdiana",
+   "ciruelo de jardin",
+   "ciruelo de jardín",
+   "ciruelo mirobalano",
+   "ciruelo mirobolano",
+   "myrobalan"
+  ]
+ },
+ "Prunus cerasus": {
+  "label": "Prunus cerasus",
+  "wiki": "Prunus cerasus",
+  "also": [
+   "Cerasus austera",
+   "Cerasus avium subsp acida",
+   "Cerasus avium subsp. acida",
+   "Cerasus fruticosa",
+   "Cerasus vulgaris",
+   "Cerasus vulgaris subsp acida",
+   "Cerasus vulgaris subsp. acida",
+   "Cerasus vulgaris var caproniana",
+   "Cereza acida",
+   "Cereza de Morello",
+   "Cerezo de los pajaros",
+   "Cerezo de los pájaros",
+   "Guindero",
+   "Guindo comunero",
+   "Prunus caproniana",
+   "Prunus cerasus subsp. acida",
+   "Prunus cerasus var acida"
+  ]
+ },
+ "Prunus domestica": {
+  "label": "Prunus domestica",
+  "wiki": "Prunus domestica",
+  "also": [
+   "ciruelo"
+  ]
+ },
+ "Prunus dulcis": {
+  "label": "almendro",
+  "common": [
+   "Almendrero"
+  ],
+  "also": [
+   "P. dulcis",
+   "Prunus dulcis"
+  ]
+ },
+ "Prunus fruticosa": {
+  "label": "Prunus fruticosa",
+  "wiki": "Prunus fruticosa"
+ },
+ "Prunus insititia": {
+  "label": "Prunus domestica subsp. insititia",
+  "wiki": "Prunus domestica subsp. insititia"
+ },
+ "Prunus itosakura": {
+  "label": "Prunus itosakura"
+ },
+ "Prunus japonica": {
+  "label": "Prunus japonica"
+ },
+ "Prunus laurocerasus": {
+  "label": "Prunus laurocerasus",
+  "wiki": "Prunus laurocerasus",
+  "also": [
+   "Cerasus laurocerasus",
+   "Laurel cerezo",
+   "Laurel liso",
+   "Laurel romano",
+   "Laurel-cerezo",
+   "Laurela",
+   "Lauro ceraso",
+   "Lauro cerezo",
+   "Lauro-ceraso",
+   "Lauro-cerezo",
+   "Lauroceraso",
+   "Laurocerasus officinalis",
+   "Padus laurocerasus",
+   "Prunus grandifolia"
+  ]
+ },
+ "Prunus lusitanica": {
+  "label": "Prunus lusitanica",
+  "wiki": "Prunus lusitanica",
+  "also": [
+   "Azarera",
+   "Azarero",
+   "Cerasus lusitanica",
+   "Cornicalera",
+   "Laurel de Portugal",
+   "Lauro de Portugal",
+   "Lauroceraso de Portugal",
+   "Laurocerasus lusitanica",
+   "Laurocerasus lusitanica subsp hixa",
+   "Laurocerasus lusitanica subsp. hixa",
+   "Loro",
+   "Padus lusitanica",
+   "Palo de loro",
+   "Palo del loro",
+   "Prunus hixa",
+   "Prunus sempervirens"
+  ]
+ },
+ "Prunus maackii": {
+  "label": "Prunus maackii",
+  "wiki": "Prunus maackii",
+  "also": [
+   "Cerasus maackii",
+   "Cerezo de Manchuria",
+   "Laurocerasus maackii",
+   "Padus maackii"
+  ]
+ },
+ "Prunus mahaleb": {
+  "label": "Prunus mahaleb",
+  "wiki": "Prunus mahaleb",
+  "also": [
+   "Abanera",
+   "Arbol de Santa Lucia",
+   "Arto cutio",
+   "Cerasus mahaleb",
+   "Cerezo de Mahoma",
+   "Cerezo de puerto",
+   "Cerezo de santa Lucia",
+   "Cerezo de santa Lucía",
+   "Druparia mahaleb",
+   "Guinda silvestre",
+   "Mahaleb",
+   "Maleino",
+   "Ollaran",
+   "Ollarán",
+   "Padellus mahaleb",
+   "Prunus odorata",
+   "Pudriera",
+   "Árbol de Santa Lucía"
+  ]
+ },
+ "Prunus mume": {
+  "label": "Prunus mume",
+  "wiki": "Prunus mume",
+  "also": [
+   "Armeniaca mume",
+   "Prunopsis mume",
+   "Ume"
+  ]
+ },
+ "Prunus padus": {
+  "label": "Prunus padus",
+  "wiki": "Prunus padus",
+  "also": [
+   "Cerezo aliso",
+   "Cerezo de racimo",
+   "Cerezo de racimos",
+   "Cerezo pado",
+   "Druparia padus",
+   "Padus avium",
+   "Padus vulgaris",
+   "Prunus fauriei"
+  ]
+ },
+ "Prunus pensylvanica": {
+  "label": "Prunus pensylvanica",
+  "wiki": "Prunus pensylvanica"
+ },
+ "Prunus persica": {
+  "label": "Prunus persica",
+  "wiki": "Prunus persica",
+  "common": [
+   "Duraznero",
+   "durazno",
+   "malacatonero"
+  ],
+  "also": [
+   "duraznero",
+   "durazno",
+   "malacatonero",
+   "melocotonero"
+  ]
+ },
+ "Prunus sargentii": {
+  "wiki": "Prunus sargentii"
+ },
+ "Prunus serotina": {
+  "label": "Prunus serotina",
+  "wiki": "Prunus serotina",
+  "also": [
+   "Capulí",
+   "Cerasus capollin",
+   "Cerasus longifolius",
+   "Cerezo negro americano",
+   "Ciruelo virginiano",
+   "Guinda",
+   "Prunnus serotina",
+   "Prunus capollin var. prophyllosa",
+   "Prunus salicifolia"
+  ]
+ },
+ "Prunus serrulata": {
+  "wiki": "Prunus serrulata",
+  "also": [
+   "Cerezo japonés"
+  ]
+ },
+ "Prunus spinosa": {
+  "label": "Prunus spinosa",
+  "wiki": "Prunus spinosa",
+  "common": [
+   "Endrino"
+  ],
+  "also": [
+   "Arañonero",
+   "Druparia spinosa",
+   "Endrino",
+   "Prunus domestica var spinosa",
+   "Prunus domestica var. spinosa",
+   "Prunus spinosa var typica",
+   "Prunus spinosa var. typica"
+  ]
+ },
+ "Prunus virginiana": {
+  "label": "Prunus virginiana",
+  "wiki": "Prunus virginiana",
+  "also": [
+   "Capulin",
+   "Cerezo de Virginia",
+   "Prunus virginianus"
+  ]
+ },
+ "Pseudotsuga": {
+  "label": "Pseudotsuga",
+  "wiki": "Pseudotsuga"
+ },
+ "Pseudotsuga menziesii": {
+  "label": "Pseudotsuga menziesii",
+  "wiki": "Pseudotsuga menziesii",
+  "also": [
+   "Abeto Douglas",
+   "Abeto de Douglas",
+   "Abies menziesii",
+   "Douglas de Oregon",
+   "Douglas de Oregón",
+   "Falsa tsuga verde de Las Rocosas",
+   "Pino de Oregon",
+   "Pino de Oregón",
+   "Pino oregon",
+   "Pino oregón",
+   "Pinus douglasii",
+   "Pinus taxifolia",
+   "Pseudotsuga mucronata",
+   "Pseudotsuga taxifolia"
+  ]
+ },
+ "Psidium": {
+  "label": "Psidium",
+  "wiki": "Psidium",
+  "also": [
+   "Calyptropsidium",
+   "Corynemyrtus",
+   "Cuiavus",
+   "Guajava",
+   "Guayaba",
+   "Mitropsidium"
+  ]
+ },
+ "Psidium guajava": {
+  "label": "Psidium guajava",
+  "wiki": "Psidium guajava",
+  "also": [
+   "Myrtus guajava var pyrifera",
+   "Psidium cujavillus",
+   "Psidium cujavus",
+   "Psidium guajava var guajava",
+   "Psidium guajava var. guajava",
+   "Psidium guava",
+   "Psidium guayava",
+   "Psidium igatemyense",
+   "Psidium intermedium",
+   "Psidium pomiferum",
+   "Psidium prostratum",
+   "Psidium pumilum",
+   "Psidium pyriferum var glabrum",
+   "Psidium sapidissimum",
+   "Psidium vulgare",
+   "Syzygium ellipticum",
+   "guayabo"
+  ]
+ },
+ "Pterocarya": {
+  "label": "Pterocarya",
+  "wiki": "Pterocarya"
+ },
+ "Pterocarya fraxinifolia": {
+  "label": "Pterocarya fraxinifolia",
+  "wiki": "Pterocarya fraxinifolia",
+  "common": [
+   "Pterocaria del Cáucaso"
+  ],
+  "also": [
+   "Pterocaria del Cáucaso"
+  ]
+ },
+ "Pterocarya stenoptera": {
+  "label": "Pterocarya stenoptera",
+  "wiki": "Pterocarya stenoptera",
+  "also": [
+   "Pterocaria china"
+  ]
+ },
+ "Punica": {
+  "label": "Punica",
+  "wiki": "Punica"
+ },
+ "Punica granatum": {
+  "label": "Punica granatum",
+  "wiki": "Punica granatum",
+  "common": [
+   "Granado"
+  ],
+  "also": [
+   "granado"
+  ]
+ },
+ "Pyrus": {
+  "label": "Pyrus",
+  "wiki": "Pyrus"
+ },
+ "Pyrus calleryana": {
+  "label": "Pyrus calleryana",
+  "wiki": "Pyrus calleryana",
+  "also": [
+   "Peral de Callery",
+   "Pyrus calleryana f. tomentella",
+   "Pyrus kawakamii",
+   "Pyrus koehnei"
+  ]
+ },
+ "Pyrus caucasica": {
+  "label": "Pyrus caucasica"
+ },
+ "Pyrus communis": {
+  "label": "Pyrus communis",
+  "wiki": "Pyrus communis",
+  "common": [
+   "Peral europeo"
+  ],
+  "also": [
+   "Crataegus excelsa",
+   "Pera Europea",
+   "Peral",
+   "Peral comun",
+   "Peral europeo",
+   "Pyrus achras",
+   "Pyrus amphigenea",
+   "Pyrus balansae",
+   "Pyrus caucasica",
+   "Pyrus cultrensis",
+   "Pyrus pyraster f. achras",
+   "Pyrus pyraster var. achras",
+   "Pyrus pyraster var. tomentosa",
+   "Pyrus sativa",
+   "Pyrus sylvester",
+   "Pyrus sylvestris",
+   "Sorbus pyrus"
+  ]
+ },
+ "Pyrus pyraster": {
+  "label": "Pyrus pyraster",
+  "wiki": "Pyrus pyraster",
+  "common": [
+   "Peral silvestre"
+  ],
+  "also": [
+   "Peral silvestre"
+  ]
+ },
+ "Pyrus pyrifolia": {
+  "label": "Pyrus pyrifolia",
+  "wiki": "Pyrus pyrifolia",
+  "also": [
+   "Ficus pyrifolia",
+   "Pera asiatica",
+   "Pera asiática",
+   "Pera coreana",
+   "Pera de arena",
+   "Pera japonesa",
+   "Pera manzana",
+   "Pera nashi",
+   "Pera oriental",
+   "Pyrus serotina"
+  ]
+ },
+ "Pyrus regelii": {
+  "label": "Pyrus regelii"
+ },
+ "Pyrus salicifolia": {
+  "label": "Pyrus salicifolia",
+  "wiki": "Pyrus salicifolia"
+ },
+ "Quercus": {
+  "label": "Roble",
+  "wiki": "Roble",
+  "common": [
+   "Roble"
+  ]
+ },
+ "Quercus × hispanica": {
+  "label": "Quercus hispanica"
+ },
+ "Quercus × schochiana": {
+  "label": "Quercus schochiana"
+ },
+ "Quercus acutissima": {
+  "label": "Quercus acutissima",
+  "wiki": "Quercus acutissima"
+ },
+ "Quercus agrifolia": {
+  "label": "Quercus agrifolia",
+  "wiki": "Quercus agrifolia"
+ },
+ "Quercus alba": {
+  "wiki": "Quercus alba"
+ },
+ "Quercus bicolor": {
+  "label": "Quercus bicolor",
+  "wiki": "Quercus bicolor"
+ },
+ "Quercus castaneifolia": {
+  "label": "Quercus castaneifolia",
+  "wiki": "Quercus castaneifolia",
+  "also": [
+   "Quercus aegilops var castaneifolia",
+   "Quercus aegilops var. castaneifolia",
+   "Quercus aitchisoniana",
+   "Quercus sintenisiana",
+   "Roble persa"
+  ]
+ },
+ "Quercus cerris": {
+  "wiki": "Quercus cerris",
+  "also": [
+   "Roble de Turquia",
+   "Roble de Turquía"
+  ]
+ },
+ "Quercus coccinea": {
+  "label": "Quercus coccinea",
+  "wiki": "Quercus coccinea",
+  "also": [
+   "Roble escarlata"
+  ]
+ },
+ "Quercus faginea": {
+  "label": "Quercus faginea",
+  "wiki": "Quercus faginea",
+  "also": [
+   "Cajigu",
+   "Cascabillo",
+   "Enciniego",
+   "Gallara",
+   "Gaña",
+   "Gállara",
+   "Macharu",
+   "Matoju",
+   "Quejiga",
+   "Quejio",
+   "Quercus alpestris",
+   "Quercus lusitanica",
+   "Quercus lusitanica f. salicifolia",
+   "Quercus lusitanica ssp. faginea",
+   "Quercus lusitanica var. alpestris",
+   "Roble encimego"
+  ]
+ },
+ "Quercus frainetto": {
+  "wiki": "Quercus frainetto",
+  "also": [
+   "Roble de Hungria"
+  ]
+ },
+ "Quercus fusiformis": {
+  "label": "Quercus fusiformis",
+  "wiki": "Quercus fusiformis"
+ },
+ "Quercus ilex": {
+  "wiki": "Quercus ilex",
+  "also": [
+   "Alsina",
+   "Carrasca",
+   "Chaparra",
+   "Chaparro",
+   "Charrasco",
+   "Encina",
+   "Encina con hojas de acebo",
+   "Encinares",
+   "Marrasca",
+   "Mataparda"
+  ]
+ },
+ "Quercus imbricaria": {
+  "label": "Quercus imbricaria",
+  "wiki": "Quercus imbricaria"
+ },
+ "Quercus macranthera": {
+  "label": "Quercus macranthera",
+  "wiki": "Quercus macranthera",
+  "also": [
+   "Roble de Persia",
+   "Roble del Caucaso",
+   "Roble del Cáucaso"
+  ]
+ },
+ "Quercus macrocarpa": {
+  "label": "Quercus macrocarpa",
+  "wiki": "Quercus macrocarpa",
+  "also": [
+   "Cerris macrocarpa",
+   "Roble bur"
+  ]
+ },
+ "Quercus muehlenbergii": {
+  "label": "Quercus muehlenbergii",
+  "wiki": "Quercus muehlenbergii"
+ },
+ "Quercus myrsinifolia": {
+  "label": "Quercus myrsinifolia",
+  "wiki": "Quercus myrsinifolia",
+  "also": [
+   "Cyclobalanopsis myrsinifolia",
+   "Cyclobalanopsis myrsinifolia var sacifolia",
+   "Cyclobalanopsis myrsinifolia var. sacifolia",
+   "Quercus myrsinaefolia",
+   "Quercus myrsinifolia var sacifolia",
+   "Quercus myrsinifolia var. sacifolia"
+  ]
+ },
+ "Quercus palustris": {
+  "wiki": "Quercus palustris",
+  "also": [
+   "Roble de los pantanos",
+   "Roble palustre americano"
+  ]
+ },
+ "Quercus petraea": {
+  "wiki": "Quercus petraea",
+  "also": [
+   "Marfueyo",
+   "Roble",
+   "Roble albar",
+   "Roble comun",
+   "Roble de fruto sentado y axilar",
+   "Roble montano",
+   "Vecena",
+   "Veceña"
+  ]
+ },
+ "Quercus phellos": {
+  "wiki": "Quercus phellos"
+ },
+ "Quercus pubescens": {
+  "wiki": "Quercus humilis",
+  "also": [
+   "Quejiguera",
+   "Roble enano",
+   "Roble pubescente",
+   "Robledilla"
+  ]
+ },
+ "Quercus robur": {
+  "wiki": "Quercus robur",
+  "also": [
+   "cajiga",
+   "roble carballo",
+   "roble común",
+   "roble fresnal"
+  ]
+ },
+ "Quercus rotundifolia": {
+  "wiki": "Quercus rotundifolia"
+ },
+ "Quercus rubra": {
+  "wiki": "Quercus rubra",
+  "also": [
+   "Erythrobalanus rubra",
+   "Roble americano",
+   "Roble rojo americano"
+  ]
+ },
+ "Quercus suber": {
+  "label": "Quercus suber",
+  "wiki": "Quercus suber",
+  "common": [
+   "Alcornoque"
+  ],
+  "also": [
+   "Alcornoque",
+   "Alcornoque extremeño",
+   "Alcornoque morisco",
+   "Alcornoques",
+   "Alsina surera",
+   "Arbol del corcho",
+   "Bellotas primerizas",
+   "Bellotas segunderas",
+   "Corcha casquiza",
+   "Corcheo",
+   "Corchero",
+   "Quercus cintrana",
+   "Quercus corticosa",
+   "Quercus mitis",
+   "Quercus occidentalis",
+   "Quercus occidentalis f heterocarpa",
+   "Roble sobrero",
+   "Árbol del corcho"
+  ]
+ },
+ "Quercus virginiana": {
+  "label": "Quercus virginiana",
+  "wiki": "Quercus virginiana",
+  "also": [
+   "Dryopsila virens",
+   "Encina del Sur",
+   "Quercus hemisphaerica",
+   "Quercus phellos var obtusifolia",
+   "Quercus phellos var sempervirens",
+   "Quercus phellos var. obtusifolia",
+   "Quercus phellos var. sempervirens",
+   "Quercus virens",
+   "Quercus virginiana var eximea",
+   "Quercus virginiana var sagraeana",
+   "Quercus virginiana var typica",
+   "Quercus virginiana var virescens",
+   "Quercus virginiana var. eximea",
+   "Quercus virginiana var. sagraeana",
+   "Quercus virginiana var. typica",
+   "Quercus virginiana var. virescens"
+  ]
+ },
+ "Quillaja": {
+  "label": "Quillajaceae"
+ },
+ "Quillaja saponaria": {
+  "label": "Quillaja saponaria",
+  "wiki": "Quillaja saponaria",
+  "also": [
+   "Quillaja molinae",
+   "Quillaja poeppigii",
+   "Quillaja smegmadermos",
+   "Quillay"
+  ]
+ },
+ "Rhamnus": {
+  "label": "Rhamnus",
+  "wiki": "Rhamnus"
+ },
+ "Rhamnus alaternus": {
+  "label": "Rhamnus alaternus",
+  "wiki": "Rhamnus alaternus",
+  "also": [
+   "Aladierno",
+   "Alaternus angustifolia",
+   "Alaternus balearica",
+   "Alaternus glabra",
+   "Alaternus variegata",
+   "Cascaborra",
+   "Chaparro bruco",
+   "Ladierna portuguesa",
+   "Palo de Bañon",
+   "Palo mesto",
+   "Palomesto",
+   "Prezuera",
+   "Rhamnus alaternus var. hispanica",
+   "Rhamnus alaternus var. vulgaris",
+   "Rhamnus myrtifolia",
+   "Tinitas"
+  ]
+ },
+ "Rhamnus cathartica": {
+  "label": "Rhamnus catharticus",
+  "wiki": "Rhamnus catharticus",
+  "common": [
+   "Espino cerval"
+  ],
+  "also": [
+   "Aladierna purgante",
+   "Cerval",
+   "Cervispina",
+   "Cervispina cathartica",
+   "Cervispino",
+   "Espina cervina",
+   "Espina de ciervo",
+   "Espino cerval",
+   "Espino hediondo",
+   "Ramno catartico",
+   "Ramno catártico",
+   "Rhamnus cathartica",
+   "Rhamnus hydriensis"
+  ]
+ },
+ "Rhododendron": {
+  "label": "Rhododendron",
+  "wiki": "Rhododendron",
+  "also": [
+   "Rododendro"
+  ]
+ },
+ "Rhododendron catawbiense": {
+  "label": "Rhododendron catawbiense"
+ },
+ "Rhus": {
+  "label": "Rhus",
+  "wiki": "Rhus",
+  "also": [
+   "Sumac",
+   "Zumaque"
+  ]
+ },
+ "Rhus typhina": {
+  "label": "Rhus typhina",
+  "wiki": "Rhus typhina",
+  "also": [
+   "zumaque de Virginia"
+  ]
+ },
+ "Ribes": {
+  "wiki": "Ribes",
+  "also": [
+   "Grosellero"
+  ]
+ },
+ "Ribes rubrum": {
+  "label": "Ribes rubrum",
+  "wiki": "Ribes rubrum",
+  "also": [
+   "Grosella",
+   "Grosella roja"
+  ]
+ },
+ "Robinia": {
+  "label": "Robinia",
+  "wiki": "Robinia"
+ },
+ "Robinia pseudoacacia": {
+  "wiki": "Robinia pseudoacacia",
+  "common": [
+   "acacia bastarda",
+   "acacia blanca",
+   "acacia blanquera",
+   "acacia de bola",
+   "acacia de dos púas",
+   "acacia de flor",
+   "acacia espinosa",
+   "acacia falsa",
+   "alcacia",
+   "alcacias",
+   "alcasia",
+   "alcazia",
+   "algarrobo",
+   "arcacia",
+   "arcazia",
+   "escasia",
+   "falsa acacia",
+   "llorones",
+   "mamachocho",
+   "pampanitos",
+   "pan y quesico",
+   "pan y quesillo",
+   "pan y quesillos",
+   "pan y quesito",
+   "pan y queso",
+   "siete sayos",
+   "sopitas"
+  ],
+  "also": [
+   "Acacia blanca",
+   "Acacia de flor blanca",
+   "Acacia falsa",
+   "Falsa acacia",
+   "Robinia negra",
+   "acacia bastarda",
+   "acacia blanquera",
+   "acacia de bola",
+   "acacia de dos púas",
+   "acacia de flor",
+   "acacia espinosa",
+   "alcacia",
+   "alcacias",
+   "alcasia",
+   "alcazia",
+   "algarrobo",
+   "arcacia",
+   "arcazia",
+   "escasia",
+   "llorones",
+   "mamachocho",
+   "pampanitos",
+   "pan y quesico",
+   "pan y quesillo",
+   "pan y quesillos",
+   "pan y quesito",
+   "pan y queso",
+   "siete sayos",
+   "sopitas"
+  ]
+ },
+ "Roystonea": {
+  "label": "Roystonea",
+  "wiki": "Roystonea",
+  "also": [
+   "Roystoneae",
+   "Roystoneinae"
+  ]
+ },
+ "Roystonea borinquena": {
+  "label": "Roystonea borinquena",
+  "wiki": "Roystonea borinquena"
+ },
+ "Roystonea oleracea": {
+  "label": "Roystonea oleracea",
+  "wiki": "Roystonea oleracea",
+  "also": [
+   "Arbol emblematico del estado Yaracuy",
+   "Arbol emblemático del estado Yaracuy",
+   "Areca oleracea",
+   "Chaguaramo",
+   "Mapora",
+   "Palmera Imperial",
+   "Roystonea caribaea",
+   "Roystonea venezuelana",
+   "Árbol emblematico del estado Yaracuy",
+   "Árbol emblemático del estado Yaracuy"
+  ]
+ },
+ "Roystonea regia": {
+  "label": "Roystonea regia",
+  "wiki": "Roystonea regia",
+  "also": [
+   "Cuban royal palm",
+   "Euterpe ventricosa",
+   "Oreodoxa regia",
+   "Palma elata",
+   "Palma real",
+   "Roystonea elata",
+   "Roystonea floridana",
+   "Roystonea jenmannii",
+   "Roystonea ventricosa"
+  ]
+ },
+ "Sabal": {
+  "label": "Sabal",
+  "wiki": "Sabal",
+  "also": [
+   "Inodes"
+  ]
+ },
+ "Sabal palmetto": {
+  "label": "Sabal palmetto",
+  "wiki": "Sabal palmetto",
+  "also": [
+   "Cabbage Palmetto",
+   "Chamaerops palmetto",
+   "Corypha palmetto",
+   "Inodes blackburniana",
+   "Inodes palmetto",
+   "Inodes schwarzii",
+   "Palma cana",
+   "Sabal Palm",
+   "Sabal bahamensis",
+   "Sabal blackburnia",
+   "Sabal blackburniana",
+   "Sabal jamesiana",
+   "Sabal parviflora",
+   "Sabal schwarzii",
+   "Sabal umbraculifera",
+   "Sabal viatoris"
+  ]
+ },
+ "Salix": {
+  "label": "Salix",
+  "wiki": "Salix",
+  "also": [
+   "Anemocoria",
+   "Sauce",
+   "Sauces"
+  ]
+ },
+ "Salix × rubens": {
+  "label": "Salix rubens"
+ },
+ "Salix alba": {
+  "label": "Salix alba",
+  "wiki": "Salix alba",
+  "common": [
+   "Sauce blanco"
+  ],
+  "also": [
+   "Salix fausta",
+   "Salix leucophora",
+   "Salix sepicola",
+   "Salix vitellina",
+   "Sauce blanco",
+   "arcazon",
+   "arcazón",
+   "azaoz",
+   "balaquera",
+   "blina",
+   "salguero blanco",
+   "salzo",
+   "sandisa",
+   "sarache",
+   "sauce blanco salado",
+   "sauce real",
+   "sauce relucinete",
+   "sauce triste"
+  ]
+ },
+ "Salix babylonica": {
+  "label": "Salix babylonica",
+  "wiki": "Salix babylonica",
+  "common": [
+   "Sauce llorón"
+  ],
+  "also": [
+   "Salix babilonica",
+   "Salix blanda",
+   "Salix elegantissima",
+   "Salix matsudana",
+   "Salix pendulina",
+   "Salix pendulina var blanda",
+   "Salix pendulina var elegantissima",
+   "Salix pendulina var. blanda",
+   "Salix pendulina var. elegantissima",
+   "Salix x blanda",
+   "Sauce crespo",
+   "Sauce llorón"
+  ]
+ },
+ "Salix caprea": {
+  "label": "Salix caprea",
+  "wiki": "Salix caprea",
+  "also": [
+   "Salce cabruno",
+   "Salce pomal",
+   "Saliquera",
+   "Salix bakko",
+   "Salix coaetanea",
+   "Salix hultenii",
+   "Sargatillo,",
+   "Sauce cabruno",
+   "Sauce de cabras",
+   "Sauce menor",
+   "Zargatillo cabruno"
+  ]
+ },
+ "Salix cinerea": {
+  "label": "Salix cinerea",
+  "wiki": "Salix cinerea",
+  "also": [
+   "Salix deserticola"
+  ]
+ },
+ "Salix fragilis": {
+  "label": "Salix fragilis",
+  "wiki": "Salix fragilis",
+  "also": [
+   "Bardaguera glauca",
+   "Bardaguera negra",
+   "Brimbera",
+   "Brimbre",
+   "Mimbral",
+   "Mimbrera fragil",
+   "Mimbrera frágil",
+   "Salix fragilior",
+   "Salix sanguinea",
+   "Salix x pendula",
+   "Sauce fragil",
+   "Sauce frágil",
+   "Sauz quebradizo",
+   "Vrimbal",
+   "Vrimbe",
+   "Vrimbre",
+   "Zargatillo mimbrero"
+  ]
+ },
+ "Salix matsudana": {
+  "label": "Salix matsudana"
+ },
+ "Salix nigra": {
+  "label": "Salix nigra",
+  "wiki": "Salix nigra"
+ },
+ "Salix viminalis": {
+  "wiki": "Salix viminalis",
+  "common": [
+   "Mimbre"
+  ],
+  "also": [
+   "Mimbra",
+   "Mimbre",
+   "Mimbre blanca",
+   "Mimbre dorao",
+   "Mimbrera macho",
+   "Mimbron",
+   "Mimbrón",
+   "Salix pseudolinearis",
+   "Salix rossica",
+   "Salix rufescens",
+   "Salix semiviminalis",
+   "Salix serotina",
+   "Salix strobilacea",
+   "Salix veriviminalis",
+   "Salix viminalis subsp. veriviminalis",
+   "Salix viminalis var. semiviminalis",
+   "Sauce mimbre",
+   "Sauce mimbro",
+   "Sauce mimbró"
+  ]
+ },
+ "Samanea": {
+  "label": "Samanea",
+  "wiki": "Samanea"
+ },
+ "Samanea saman": {
+  "label": "Samanea saman",
+  "wiki": "Samanea saman"
+ },
+ "Sambucus": {
+  "label": "Sambucus",
+  "wiki": "Sambucus",
+  "common": [
+   "Saúco"
+  ],
+  "also": [
+   "Canilero",
+   "Cañilero",
+   "Flor de saúco",
+   "Sauco",
+   "Saúco"
+  ]
+ },
+ "Sambucus nigra": {
+  "label": "Sambucus nigra",
+  "wiki": "Sambucus nigra",
+  "also": [
+   "Binteiro",
+   "Canillero",
+   "Caninero",
+   "Canolero",
+   "Cauco negro",
+   "Cañolero",
+   "Caúco negro",
+   "Cohetera",
+   "Sabuca",
+   "Sabucal",
+   "Sabuco de Judas",
+   "Sabuco real",
+   "Sabugo",
+   "Sabugueiro",
+   "Sabugueiru",
+   "Sabuguero",
+   "Sabujo",
+   "Sabuqueiro",
+   "Sabuquera",
+   "Sabuquero",
+   "Sacapute",
+   "Sahuco",
+   "Sahúco",
+   "Sambucus peruviana",
+   "Sambucus peruvianus",
+   "Samugo",
+   "Samuquero",
+   "Sangu",
+   "Sangú",
+   "Saucal",
+   "Sauco blanco",
+   "Sauco comun",
+   "Sauco común",
+   "Sauco mayor",
+   "Sauco negro",
+   "Sauco peruano",
+   "Saugo",
+   "Saugu",
+   "Sauquero",
+   "Sayugo",
+   "Saúcal",
+   "Saúco común",
+   "Saúco mayor",
+   "Saúco negro",
+   "Saúgo",
+   "Saúgu",
+   "Siauco",
+   "Siaugo",
+   "Siaúco"
+  ]
+ },
+ "Santalum": {
+  "label": "Santalum",
+  "wiki": "Santalum"
+ },
+ "Schinus": {
+  "label": "Schinus",
+  "wiki": "Schinus"
+ },
+ "Schinus areira": {
+  "label": "Schinus areira",
+  "wiki": "Schinus areira",
+  "also": [
+   "Schinus molle var areira",
+   "Schinus molle var. areira"
+  ]
+ },
+ "Schinus molle": {
+  "label": "Schinus molle",
+  "wiki": "Schinus molle",
+  "common": [
+   "Molle",
+   "Pimentero"
+  ],
+  "also": [
+   "Arbol de la pimienta",
+   "Arbol de la pimienta falsa del Peru",
+   "Arbol de pimienta",
+   "Arbol de pimiento",
+   "Arbol del Peru",
+   "Falso pimentero",
+   "Falso pimiento",
+   "Lentisco del Peru",
+   "Lentisco del Perú",
+   "Pimentero de America",
+   "Pimentero de Americo",
+   "Pimentero de América",
+   "Pimentero de Américo",
+   "Pimiento falso",
+   "Piru",
+   "Pirul",
+   "Pirú",
+   "Árbol de pimienta"
+  ]
+ },
+ "Schinus terebinthifolia": {
+  "label": "Schinus terebinthifolia",
+  "wiki": "Schinus terebinthifolia",
+  "also": [
+   "Aroeira",
+   "Turbinto"
+  ]
+ },
+ "Senna": {
+  "wiki": "Senna (planta)",
+  "also": [
+   "Sen"
+  ]
+ },
+ "Senna siamea": {
+  "label": "Senna siamea",
+  "wiki": "Senna siamea"
+ },
+ "Sequoia": {
+  "label": "Sequoia"
+ },
+ "Sequoia sempervirens": {
+  "label": "Sequoia sempervirens",
+  "wiki": "Sequoia sempervirens",
+  "also": [
+   "Costa Redwood",
+   "Secoya de California",
+   "Secoya roja",
+   "Secuoya",
+   "Secuoya roja",
+   "Secuoyas",
+   "Sequoya"
+  ]
+ },
+ "Sequoiadendron": {
+  "label": "Sequoiadendron"
+ },
+ "Sequoiadendron giganteum": {
+  "label": "Sequoiadendron giganteum",
+  "wiki": "Sequoiadendron giganteum",
+  "also": [
+   "Wellingtonia gigantea",
+   "secoya de sierra",
+   "secoya gigante",
+   "secuoya gigante",
+   "sequoia gigante",
+   "velintonia"
+  ]
+ },
+ "Sophora": {
+  "label": "Sophora",
+  "wiki": "Sophora"
+ },
+ "Sophora cassioides": {
+  "label": "Sophora cassioides",
+  "wiki": "Sophora cassioides"
+ },
+ "Sorbus": {
+  "label": "Sorbus",
+  "wiki": "Sorbus",
+  "also": [
+   "Serbal",
+   "Serbal del cazador"
+  ]
+ },
+ "Sorbus × thuringiaca": {
+  "label": "Sorbus ×thuringiaca",
+  "also": [
+   "Sorbus thuringiaca"
+  ]
+ },
+ "Sorbus alnifolia": {
+  "label": "Sorbus alnifolia"
+ },
+ "Sorbus americana": {
+  "label": "Sorbus americana"
+ },
+ "Sorbus aria": {
+  "label": "Sorbus aria",
+  "wiki": "Sorbus aria",
+  "common": [
+   "Mostajo"
+  ],
+  "also": [
+   "Aria vulgaris",
+   "Avedillo",
+   "Cimaja",
+   "Cimaya",
+   "Crataegus corymbosa",
+   "Crataegus pallida",
+   "Crataegus umbellata",
+   "Gustay",
+   "Manzurbio",
+   "Mochera",
+   "Moixsero",
+   "Mostajo",
+   "Pespejon",
+   "Pespejón",
+   "Pyrus meridionalis",
+   "Serbal morisco",
+   "Sorbus chlorocarpa",
+   "Sorbus graeca"
+  ]
+ },
+ "Sorbus aucuparia": {
+  "label": "Sorbus aucuparia",
+  "wiki": "Sorbus aucuparia",
+  "also": [
+   "Argomeno",
+   "Azarollo",
+   "Buxarolera",
+   "Buzadero",
+   "Capurrio",
+   "Caputrio",
+   "Cerolera de puerto",
+   "Mespilus aucuparia",
+   "Pyrus aucuparia",
+   "Pyrus aucuparia var typica",
+   "Pyrus aucuparia var. typica",
+   "Serbal de cazadores",
+   "Serbal de los cazadores",
+   "Serbellon",
+   "Serbellón",
+   "Sorbellano",
+   "Sorbus aucuparia var. typica",
+   "Sorbus caucasigena",
+   "Zerollera borde"
+  ]
+ },
+ "Sorbus austriaca": {
+  "label": "Sorbus austriaca"
+ },
+ "Sorbus commixta": {
+  "label": "Sorbus commixta",
+  "wiki": "Sorbus commixta"
+ },
+ "Sorbus decora": {
+  "label": "Sorbus decora",
+  "wiki": "Sorbus decora"
+ },
+ "Sorbus discolor": {
+  "label": "Sorbus discolor"
+ },
+ "Sorbus domestica": {
+  "label": "Sorbus domestica",
+  "wiki": "Sorbus domestica",
+  "also": [
+   "Cormus domestica",
+   "Pyrus domestica",
+   "Serba",
+   "Serbal comun",
+   "Serbal común"
+  ]
+ },
+ "Sorbus hybrida": {
+  "label": "Sorbus hybrida"
+ },
+ "Sorbus intermedia": {
+  "label": "Sorbus intermedia",
+  "also": [
+   "Crataegus aria var. scandica",
+   "Pyrus intermedia",
+   "Serbal de Suecia",
+   "Sorbus scandica"
+  ]
+ },
+ "Sorbus latifolia": {
+  "label": "Sorbus latifolia"
+ },
+ "Sorbus torminalis": {
+  "label": "Sorbus torminalis",
+  "wiki": "Sorbus torminalis",
+  "common": [
+   "Sorbo silvestre"
+  ],
+  "also": [
+   "Mostajo de perucos",
+   "Sorbo silvestre"
+  ]
+ },
+ "Spathodea": {
+  "label": "Spathodea",
+  "common": [
+   "Tulipán Africano"
+  ]
+ },
+ "Spathodea campanulata": {
+  "label": "Spathodea",
+  "wiki": "Spathodea campanulata",
+  "also": [
+   "Arbol de la fontana",
+   "Bignonia tulipifera",
+   "Llama Nandi",
+   "Llama del bosque",
+   "Llama del-bosque",
+   "Llama-del-bosque",
+   "Meaito",
+   "Spathodea campanulata",
+   "Spathodea danckelmaniana",
+   "Spathodea nilotica",
+   "Spathodea tulipifera",
+   "Tulipan africano",
+   "Tulipanero africano",
+   "Tulipán africano",
+   "Árbol de la fontana"
+  ]
+ },
+ "Spondias": {
+  "label": "Spondias",
+  "wiki": "Spondias",
+  "also": [
+   "Allospondias",
+   "Skoliostigma"
+  ]
+ },
+ "Spondias dulcis": {
+  "label": "Spondias dulcis",
+  "wiki": "Spondias dulcis"
+ },
+ "Staphylea": {
+  "label": "Staphylea",
+  "wiki": "Staphylea",
+  "also": [
+   "Triceros"
+  ]
+ },
+ "Staphylea pinnata": {
+  "label": "Staphylea pinnata"
+ },
+ "Styphnolobium": {
+  "label": "Styphnolobium",
+  "wiki": "Styphnolobium",
+  "common": [
+   "sófora"
+  ],
+  "also": [
+   "sófora"
+  ]
+ },
+ "Styphnolobium japonicum": {
+  "label": "Sophora japonica",
+  "wiki": "Styphnolobium japonicum"
+ },
+ "Syagrus": {
+  "label": "Syagrus",
+  "wiki": "Syagrus",
+  "also": [
+   "Arecastrum",
+   "Arikury",
+   "Arikuryroba",
+   "Barbosa",
+   "Chrysallidosperma",
+   "Langsdorffia",
+   "Platenia",
+   "Rhyticocos"
+  ]
+ },
+ "Syagrus romanzoffiana": {
+  "label": "Syagrus romanzoffiana",
+  "wiki": "Syagrus romanzoffiana"
+ },
+ "Syagrus sancona": {
+  "label": "Syagrus sancona",
+  "wiki": "Syagrus sancona"
+ },
+ "Syringa": {
+  "wiki": "Syringa"
+ },
+ "Syringa reticulata": {
+  "label": "Syringa reticulata",
+  "wiki": "Syringa reticulata",
+  "also": [
+   "Ligustrina amurensis",
+   "Ligustrina amurensis var. japonica",
+   "Ligustrina amurensis var. mandshurica",
+   "Ligustrina amurensis var. pekinensis",
+   "Ligustrina japonica",
+   "Ligustrina pekinensis var. pendula",
+   "Ligustrina reticulata",
+   "Ligustrina reticulata f. bracteata",
+   "Ligustrina reticulata var. longifolia",
+   "Ligustrum pekinense",
+   "Syringa amurensis",
+   "Syringa amurensis f. bracteata",
+   "Syringa amurensis var. mandshurica",
+   "Syringa amurensis var. pekinensis",
+   "Syringa japonica",
+   "Syringa ligustrina"
+  ]
+ },
+ "Syringa vulgaris": {
+  "label": "lila común",
+  "wiki": "Syringa vulgaris",
+  "also": [
+   "Syringa vulgaris"
+  ]
+ },
+ "Syzygium": {
+  "label": "Syzygium",
+  "wiki": "Syzygium",
+  "common": [
+   "cerezo"
+  ],
+  "also": [
+   "Acmenosperma",
+   "Caryophyllus",
+   "Cupheanthus",
+   "Gaslondia",
+   "Jambolifera",
+   "Jambosa",
+   "Macromyrtus",
+   "Malidra",
+   "Microjambosa",
+   "Pareugenia",
+   "Pseudoeugenia",
+   "Strongylocalyx",
+   "Syllisium",
+   "Syllysium",
+   "Tetraeugenia",
+   "Xenodendron",
+   "cerezo"
+  ]
+ },
+ "Syzygium cumini": {
+  "label": "Syzygium cumini",
+  "wiki": "Syzygium cumini",
+  "also": [
+   "Arbol yambul",
+   "Calyptranthes capitellata",
+   "Calyptranthes cumini",
+   "Calyptranthes cuminodora",
+   "Calyptranthes jambolifera",
+   "Caryophyllus corticosus",
+   "Eugenia cumini",
+   "Eugenia jambolifera",
+   "Eugenia obtusifolia",
+   "Jambolifera coromandelica",
+   "Jambolifera pedunculata",
+   "Myrtus corticosa",
+   "Myrtus obovata",
+   "Syzygium caryophyllifolium",
+   "Syzygium jambolanum",
+   "Yambolan",
+   "Árbol yambul"
+  ]
+ },
+ "Tabebuia": {
+  "label": "Tabebuia",
+  "wiki": "Tabebuia",
+  "also": [
+   "Arbol de Ipe",
+   "Arbol de Ipé",
+   "Canaguate",
+   "Cañaguate",
+   "Chicala",
+   "Chicalá",
+   "Lapacho",
+   "Macuil",
+   "Macuile",
+   "Ocobo",
+   "Tahuari",
+   "Árbol de Ipe",
+   "Árbol de Ipé"
+  ]
+ },
+ "Tabebuia impetiginosa": {
+  "label": "Tabebuia impetiginosa",
+  "common": [
+   "Lapacho Negro"
+  ],
+  "also": [
+   "Lapacho Negro"
+  ]
+ },
+ "Tabebuia rosea": {
+  "label": "Tabebuia rosea",
+  "wiki": "Tabebuia rosea",
+  "also": [
+   "Apamate",
+   "Guayacan rosado",
+   "Guayacán rosado",
+   "Maquilishuat",
+   "Roble de Sabana",
+   "Roble morado",
+   "Rosa morada",
+   "Rosea Tecoma",
+   "Tabebuia pentaphylla"
+  ]
+ },
+ "Tamarindus": {
+  "label": "Tamarindus"
+ },
+ "Tamarindus indica": {
+  "label": "Tamarindus indica",
+  "wiki": "Tamarindus indica",
+  "also": [
+   "Tamarindo",
+   "Tamarindus erythraea",
+   "Tamarindus somalensis"
+  ]
+ },
+ "Tamarix": {
+  "label": "Tamarix",
+  "wiki": "Tamarix",
+  "common": [
+   "Taray"
+  ],
+  "also": [
+   "taray"
+  ]
+ },
+ "Tamarix gallica": {
+  "label": "Tamarix gallica",
+  "wiki": "Tamarix gallica",
+  "also": [
+   "Tamariscus gallicus",
+   "Tamariscus narbonensis",
+   "Tamariscus pentander"
+  ]
+ },
+ "Tamarix tetrandra": {
+  "label": "Tamarix tetrandra"
+ },
+ "Taxodium": {
+  "label": "Taxodium",
+  "wiki": "Taxodium"
+ },
+ "Taxodium distichum": {
+  "label": "Taxodium distichum",
+  "wiki": "Taxodium distichum",
+  "also": [
+   "Cipres Calvo",
+   "Cipres de los pantanos",
+   "Ciprés calvo",
+   "Ciprés de los pantanos",
+   "Falso cipres calvo",
+   "Falso cipres de los pantanos",
+   "Falso ciprés calvo",
+   "Falso ciprés de los pantanos",
+   "Taxodio de pantano"
+  ]
+ },
+ "Taxus": {
+  "label": "Taxus",
+  "wiki": "Taxus",
+  "also": [
+   "Tejo"
+  ]
+ },
+ "Taxus baccata": {
+  "label": "Taxus baccata",
+  "wiki": "Taxus baccata",
+  "also": [
+   "tejo comun",
+   "tejo común",
+   "tejo europeo",
+   "tejo negro"
+  ]
+ },
+ "Taxus cuspidata": {
+  "label": "Taxus cuspidata",
+  "wiki": "Taxus cuspidata"
+ },
+ "Tecoma": {
+  "label": "Tecoma",
+  "wiki": "Tecoma"
+ },
+ "Tecoma stans": {
+  "label": "Tecoma stans",
+  "wiki": "Tecoma stans"
+ },
+ "Tectona": {
+  "label": "Tectona",
+  "wiki": "Tectona"
+ },
+ "Tectona grandis": {
+  "label": "Tectona grandis",
+  "wiki": "Tectona grandis",
+  "common": [
+   "teca"
+  ],
+  "also": [
+   "teca"
+  ]
+ },
+ "Terminalia": {
+  "label": "Terminalia",
+  "wiki": "Terminalia",
+  "also": [
+   "Catappa",
+   "Chicharronia",
+   "Chuncoa",
+   "Fatrea",
+   "Gimbernatea",
+   "Myrobalanifera",
+   "Myrobalanus",
+   "Pentaptera",
+   "Ramatuela",
+   "Ramatuella",
+   "Resinaria",
+   "Tanibouca",
+   "Vicentia"
+  ]
+ },
+ "Terminalia catappa": {
+  "label": "Terminalia catappa",
+  "wiki": "Terminalia catappa",
+  "also": [
+   "Almendro de Cayena",
+   "Almendro de las Antillas",
+   "Almendro de los tropicos",
+   "Almendro de los trópicos",
+   "Almendro de playa",
+   "Almendro malabar",
+   "Arbol paraguas",
+   "Falso kamani"
+  ]
+ },
+ "Tetradium": {
+  "label": "Tetradium",
+  "wiki": "Tetradium"
+ },
+ "Tetradium daniellii": {
+  "label": "Tetradium daniellii",
+  "wiki": "Tetradium daniellii"
+ },
+ "Theobroma": {
+  "label": "Theobroma",
+  "wiki": "Theobroma"
+ },
+ "Theobroma cacao": {
+  "label": "Theobroma cacao",
+  "wiki": "Theobroma cacao",
+  "also": [
+   "La comida de los dioses",
+   "Theobroma caribaea",
+   "Theobroma leiocarpum",
+   "Theobroma pentagonum",
+   "Theobroma saltzmanniana",
+   "Theobroma sapidum",
+   "Theobroma sativa",
+   "Theobroma sativum",
+   "arbol de cacao",
+   "especie de cacao",
+   "fuente de cacao"
+  ]
+ },
+ "Thevetia": {
+  "label": "Thevetia",
+  "wiki": "Thevetia"
+ },
+ "Thevetia peruviana": {
+  "label": "Thevetia peruviana",
+  "wiki": "Thevetia peruviana"
+ },
+ "Thuja": {
+  "label": "Thuja",
+  "wiki": "Thuja",
+  "also": [
+   "Arbor vitae"
+  ]
+ },
+ "Thuja occidentalis": {
+  "label": "Thuja occidentalis",
+  "wiki": "Thuja occidentalis",
+  "also": [
+   "Tuja",
+   "Tuya del Canada",
+   "Tuya del Canadá",
+   "Tuya occidental"
+  ]
+ },
+ "Thuja plicata": {
+  "wiki": "Thuja plicata",
+  "also": [
+   "Arbol de la vida gigante",
+   "Cedro rojo del Pacifico",
+   "Cedro rojo del Pacífico",
+   "Tuya",
+   "Tuya gigante",
+   "Árbol de la vida gigante"
+  ]
+ },
+ "Thuja standishii": {
+  "label": "Thuja standishii",
+  "wiki": "Thuja standishii"
+ },
+ "Thujopsis": {
+  "label": "Thujopsis",
+  "wiki": "Thujopsis"
+ },
+ "Thujopsis dolabrata": {
+  "label": "Thujopsis dolabrata",
+  "also": [
+   "Hiba"
+  ]
+ },
+ "Tilia": {
+  "wiki": "Tilia",
+  "also": [
+   "Flor de tilo",
+   "Tilo"
+  ]
+ },
+ "Tilia × euchlora": {
+  "common": [
+   "Tilo"
+  ],
+  "also": [
+   "Tilo"
+  ]
+ },
+ "Tilia × europaea": {
+  "wiki": "Tilia × europaea",
+  "also": [
+   "Tilo Europeo",
+   "Tilo hibrido de Holanda",
+   "Tilo híbrido de Holanda"
+  ]
+ },
+ "Tilia × flavescens": {
+  "label": "Tilia ×flavescens"
+ },
+ "Tilia americana": {
+  "wiki": "Tilia americana",
+  "also": [
+   "Tilo americano"
+  ]
+ },
+ "Tilia cordata": {
+  "wiki": "Tilia cordata",
+  "also": [
+   "Tilo norteño"
+  ]
+ },
+ "Tilia henryana": {
+  "label": "Tilia henryana",
+  "wiki": "Tilia henryana",
+  "common": [
+   "Tila de Henry"
+  ],
+  "also": [
+   "Tila de Henry"
+  ]
+ },
+ "Tilia mongolica": {
+  "wiki": "Tilia mongolica"
+ },
+ "Tilia platyphyllos": {
+  "wiki": "Tilia platyphyllos",
+  "also": [
+   "aveneiro blanco",
+   "tilo comun",
+   "tilo de hoja ancha",
+   "tilo de hoja grande"
+  ]
+ },
+ "Tilia tomentosa": {
+  "label": "Tilia tomentosa",
+  "wiki": "Tilia tomentosa",
+  "also": [
+   "Tilia alba",
+   "Tilia argentea",
+   "Tilo hungaro",
+   "Tilo húngaro",
+   "Tilo plateado"
+  ]
+ },
+ "Tipuana": {
+  "label": "Tipuana",
+  "wiki": "Tipuana"
+ },
+ "Tipuana tipu": {
+  "label": "Tipuana tipu",
+  "wiki": "Tipuana tipu",
+  "also": [
+   "Machaerium fertile",
+   "Machaerium tipu",
+   "Palo rosa",
+   "Tipa",
+   "Tipa blanca",
+   "Tipuana speciosa",
+   "Tipuana tipa"
+  ]
+ },
+ "Toona": {
+  "label": "Toona",
+  "wiki": "Toona"
+ },
+ "Toona sinensis": {
+  "label": "Toona sinensis",
+  "wiki": "Toona sinensis"
+ },
+ "Torreya": {
+  "label": "Torreya",
+  "wiki": "Torreya"
+ },
+ "Trachycarpus": {
+  "label": "Trachycarpus",
+  "wiki": "Trachycarpus"
+ },
+ "Trachycarpus fortunei": {
+  "label": "Trachycarpus fortunei",
+  "wiki": "Trachycarpus fortunei",
+  "also": [
+   "Chamaerops fortunei",
+   "Palmera china de abanico",
+   "Palmera de molino de viento",
+   "Palmera excelsa",
+   "Palmito elevado",
+   "Trachycarpus caespitosus",
+   "Trachycarpus wagnerianus"
+  ]
+ },
+ "Triadica": {
+  "label": "Triadica",
+  "wiki": "Triadica"
+ },
+ "Triadica sebifera": {
+  "label": "Triadica sebifera",
+  "wiki": "Triadica sebifera",
+  "also": [
+   "Carumbium sebiferum",
+   "Sapium chihsinianum",
+   "Sapium pleiocarpum",
+   "Sapium sebiferum",
+   "Sapium sebiferum var cordatum",
+   "Sapium sebiferum var dabeshanense",
+   "Sapium sebiferum var multiracemosum",
+   "Sapium sebiferum var pendulum",
+   "Sapium sebiferum var. cordatum",
+   "Sapium sebiferum var. dabeshanense",
+   "Sapium sebiferum var. multiracemosum",
+   "Seborium chinense",
+   "Seborium sebiferum",
+   "Stillingfleetia sebifera",
+   "Stillingia sebifera",
+   "Triadica chinensis"
+  ]
+ },
+ "Tristaniopsis": {
+  "label": "Tristaniopsis",
+  "wiki": "Tristaniopsis"
+ },
+ "Tristaniopsis laurina": {
+  "label": "Tristaniopsis laurina",
+  "wiki": "Tristaniopsis laurina",
+  "also": [
+   "Gomero de agua",
+   "Melaleuca laurina",
+   "Tristania bakeriana",
+   "Tristania laurina",
+   "Water Gum"
+  ]
+ },
+ "Tsuga": {
+  "label": "Tsuga",
+  "wiki": "Tsuga"
+ },
+ "Tsuga canadensis": {
+  "label": "Tsuga canadensis",
+  "wiki": "Tsuga canadensis",
+  "also": [
+   "Tsuga de Canada",
+   "Tsuga de Canadá",
+   "Tsuga del Canada",
+   "Tsuga del Canadá",
+   "Tsuga oriental"
+  ]
+ },
+ "Tsuga heterophylla": {
+  "label": "Tsuga heterophylla",
+  "wiki": "Tsuga heterophylla",
+  "also": [
+   "Tsuga de Alberta",
+   "Tsuga del Pacifico",
+   "Tsuga del Pacífico",
+   "Tsuga heterofila",
+   "Tsuga heterófila"
+  ]
+ },
+ "Uapaca": {
+  "label": "Uapaca",
+  "wiki": "Uapaca",
+  "also": [
+   "Canariastrum"
+  ]
+ },
+ "Uapaca bojeri": {
+  "label": "Uapaca bojeri",
+  "wiki": "Uapaca bojeri"
+ },
+ "Ulmus": {
+  "label": "Ulmus",
+  "wiki": "Ulmus",
+  "common": [
+   "Olmo"
+  ],
+  "also": [
+   "Olmo",
+   "الدردار"
+  ]
+ },
+ "Ulmus americana": {
+  "label": "olmo americano",
+  "wiki": "Ulmus americana",
+  "also": [
+   "Olmo americano",
+   "Olmo blanco"
+  ]
+ },
+ "Ulmus crassifolia": {
+  "label": "Ulmus crassifolia",
+  "wiki": "Ulmus crassifolia"
+ },
+ "Ulmus davidiana": {
+  "label": "Ulmus davidiana"
+ },
+ "Ulmus glabra": {
+  "label": "Ulmus glabra",
+  "wiki": "Ulmus glabra",
+  "also": [
+   "Olmo de montana",
+   "Olmo de montaña",
+   "Olmo de monte",
+   "Olmo montano",
+   "Ulmus montana",
+   "Ulmus scabra",
+   "olmo escocés"
+  ]
+ },
+ "Ulmus laevis": {
+  "label": "Ulmus laevis",
+  "wiki": "Ulmus laevis",
+  "also": [
+   "Olmo blanco europeo",
+   "Olmo pedunculado",
+   "Olmo temblon",
+   "Olmo temblón"
+  ]
+ },
+ "Ulmus minor": {
+  "label": "Ulmus minor",
+  "wiki": "Ulmus minor",
+  "common": [
+   "Olmo común"
+  ],
+  "also": [
+   "Olmo campestre",
+   "Olmo comun",
+   "Olmo comun nominal",
+   "Olmo común",
+   "Olmo común nominal",
+   "Olmo de Cornualles",
+   "Olmo de Lock"
+  ]
+ },
+ "Ulmus parvifolia": {
+  "label": "Ulmus parvifolia",
+  "wiki": "Ulmus parvifolia",
+  "common": [
+   "Olmo chino"
+  ],
+  "also": [
+   "Olmo chino"
+  ]
+ },
+ "Ulmus procera": {
+  "label": "Ulmus procera"
+ },
+ "Ulmus pumila": {
+  "label": "Ulmus pumila",
+  "wiki": "Ulmus pumila",
+  "common": [
+   "Olmo de Siberia"
+  ],
+  "also": [
+   "Olmo de Siberia"
+  ]
+ },
+ "Vachellia": {
+  "label": "Vachellia",
+  "wiki": "Vachellia"
+ },
+ "Vachellia nilotica": {
+  "label": "Vachellia nilotica",
+  "wiki": "Acacia nilotica"
+ },
+ "Vachellia tortilis": {
+  "label": "Vachellia tortilis"
+ },
+ "Viburnum": {
+  "label": "Viburnum",
+  "wiki": "Viburnum",
+  "also": [
+   "Viburno"
+  ]
+ },
+ "Viburnum tinus": {
+  "label": "Viburnum tinus",
+  "wiki": "Viburnum tinus",
+  "also": [
+   "Barbadija",
+   "Barbaija",
+   "Barbalija",
+   "Barbarija",
+   "Barbarijo",
+   "Barbaíja",
+   "Guiyombo",
+   "Laurel follado",
+   "Lila del campo",
+   "Tinus lauriformis",
+   "Viburnum hyemale",
+   "Viburnum lauriforme",
+   "Viburnum rigidum",
+   "Viburnum tinus subsp. rigidum",
+   "Viburnum tinus subsp. tinus",
+   "Viburnum tinus var hirtum",
+   "Viburnum tinus var. hirtum"
+  ]
+ },
+ "Washingtonia": {
+  "label": "Washingtonia",
+  "wiki": "Washingtonia",
+  "also": [
+   "Neowashingtonia"
+  ]
+ },
+ "Washingtonia filifera": {
+  "label": "Washingtonia filifera",
+  "wiki": "Washingtonia filifera",
+  "also": [
+   "Brahea filamentosa",
+   "Brahea filifera",
+   "Livistona filamentosa",
+   "Neowashingtonia filamentosa",
+   "Neowashingtonia filifera",
+   "Pritchardia filamentosa",
+   "Pritchardia filifera",
+   "Washingtonia de California",
+   "Washingtonia filamentosa",
+   "Washingtonia filifera var microsperma",
+   "Washingtonia filifera var typica",
+   "Washingtonia filifera var. microsperma",
+   "Washingtonia filifera var. typica"
+  ]
+ },
+ "Washingtonia robusta": {
+  "label": "Washingtonia robusta",
+  "wiki": "Washingtonia robusta",
+  "also": [
+   "Brahea robusta",
+   "Neowashingtonia robusta",
+   "Neowashingtonia sonorae",
+   "Palmera de abanico mejicana",
+   "Pritchardia robusta",
+   "Washingtonia filifera var gracilis",
+   "Washingtonia filifera var robusta",
+   "Washingtonia filifera var sonorae",
+   "Washingtonia filifera var. gracilis",
+   "Washingtonia filifera var. robusta",
+   "Washingtonia filifera var. sonorae",
+   "Washingtonia gracilis",
+   "Washingtonia robusta var gracilis",
+   "Washingtonia robusta var. gracilis",
+   "Washingtonia sonorae"
+  ]
+ },
+ "Wisteria": {
+  "label": "Wisteria",
+  "wiki": "Wisteria"
+ },
+ "Wisteria floribunda": {
+  "label": "Wisteria floribunda",
+  "wiki": "Wisteria floribunda",
+  "common": [
+   "Wisteria floribunda"
+  ],
+  "also": [
+   "Dolichos japonicus",
+   "Glicina",
+   "Glycine floribunda",
+   "Kraunhia floribunda",
+   "Millettia floribunda",
+   "Rehsonia floribunda",
+   "Wisteria multijuga"
+  ]
+ },
+ "Wodyetia": {
+  "label": "Wodyetia",
+  "wiki": "Wodyetia"
+ },
+ "Wodyetia bifurcata": {
+  "label": "Wodyetia bifurcata"
+ },
+ "Xanthorrhoea": {
+  "label": "Xanthorrhoea",
+  "wiki": "Xanthorrhoeoideae"
+ },
+ "Yucca": {
+  "label": "Yucca",
+  "wiki": "Yucca"
+ },
+ "Zelkova": {
+  "label": "Zelkova",
+  "wiki": "Zelkova"
+ },
+ "Zelkova carpinifolia": {
+  "label": "Zelkova carpinifolia",
+  "wiki": "Zelkova carpinifolia",
+  "also": [
+   "Azad",
+   "Olmo del Caucaso",
+   "Olmo del Cáucaso",
+   "Olmo del Siberia",
+   "Rhamnus carpinifolia",
+   "Rhamnus ulmoides",
+   "Zelkova acuminata",
+   "Zelkova crenata",
+   "Zelkova del Caucaso",
+   "Zelkova del Cáucaso",
+   "Zelkova ulmoides"
+  ]
+ },
+ "Zelkova serrata": {
+  "label": "Zelkova serrata",
+  "wiki": "Zelkova serrata",
+  "also": [
+   "Keyaki",
+   "Zelkova del Japon",
+   "Zelkova del Japón"
+  ]
+ },
+ "Ziziphus": {
+  "label": "Ziziphus",
+  "wiki": "Ziziphus",
+  "also": [
+   "Jojoba india",
+   "Zizyphus"
+  ]
+ },
+ "Ziziphus mauritiana": {
+  "label": "Ziziphus mauritiana",
+  "wiki": "Ziziphus mauritiana",
+  "common": [
+   "Ponsigué"
+  ],
+  "also": [
+   "Ciruela india",
+   "Jojoba india",
+   "Ponsigue",
+   "Ponsigué",
+   "Zizyphus mauritiana"
+  ]
+ }
+}

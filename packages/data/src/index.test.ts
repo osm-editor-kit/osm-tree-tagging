@@ -7,6 +7,11 @@ import {
   GROUPS,
   type Hit,
   type Lang,
+  LANGS,
+  loadedLangs,
+  loadNames,
+  MORE_LANGS,
+  nameOf,
   readTags,
   searchTrees,
   type Tags,
@@ -52,7 +57,8 @@ describe('the data', () => {
   test('the curated fruit trees have a name in both languages', () => {
     const fruit = TAXA.filter((t) => t.fruit)
     expect(fruit.length).toBe(30)
-    for (const taxon of fruit) expect([taxon.de[0], taxon.en[0]]).not.toContain(undefined)
+    for (const taxon of fruit)
+      expect([taxon.names.de?.[0], taxon.names.en?.[0]]).not.toContain(undefined)
   })
 })
 
@@ -355,4 +361,65 @@ describe('found by the review of December 2026', () => {
     expect(found('Blutahorn').every((hit) => hit.startsWith('Acer platanoides'))).toBe(true)
     expect(found('Obstbaum')).toEqual([])
   })
+})
+
+describe('other languages', () => {
+  test('are not there before they are asked for', () => {
+    expect(loadedLangs()).toEqual(['de', 'en'])
+    expect(searchTrees('дуб', { lang: 'ru' })).toEqual([])
+    // the old name is wrong then, and there is no better one
+    expect(
+      editsFor({ species: 'Prunus avium', 'species:it': 'Ciliegio' }, { kind: 'taxon', taxon: taxonByName('Malus domestica')! }, 'de'), // prettier-ignore
+    ).toContainEqual({ key: 'species:it', value: undefined })
+  })
+  test('every language knows the genera and species of its files, and nothing in Latin', async () => {
+    await Promise.all(MORE_LANGS.map(loadNames))
+    expect(loadedLangs()).toEqual([...LANGS])
+    for (const lang of MORE_LANGS) {
+      expect(TAXA.filter((taxon) => taxon.names[lang]?.length).length).toBeGreaterThan(200)
+      for (const taxon of TAXA)
+        for (const name of taxon.names[lang] ?? []) expect(name.trim()).toBe(name)
+    }
+  })
+  test.each([
+    ['fr', 'Cerisier', 'group:cherry'],
+    ['fr', 'Érable', 'Acer'],
+    ['fr', 'erable champetre', 'Acer campestre'],
+    ['it', 'Quercia', 'Quercus'],
+    ['es', 'Cerezo', 'group:cherry'],
+    ['pt', 'Oliveira', 'Olea'],
+    ['pl', 'Dąb', 'Quercus'],
+    ['pl', 'lipa drobnolistna', 'Tilia cordata'],
+    ['ru', 'дуб', 'Quercus'],
+    ['ru', 'Берёза', 'Betula'],
+    ['ru', 'береза', 'Betula'],
+    ['ja', '桜', 'group:flowering-cherry'],
+    ['ja', 'さくら', 'group:flowering-cherry'],
+    ['ja', 'ソメイヨシノ', 'Prunus × yedoensis'],
+    ['nl', 'Zomereik', 'Quercus robur'],
+    ['no', 'Bjørk', 'Betula'],
+    ['fi', 'Metsävaahtera', 'Acer platanoides'],
+    ['ro', 'Stejar', 'Quercus'],
+  ] as [Lang, string, string][])('%s: %s → %s', (lang, text, first) => {
+    expect(found(text, lang)[0]).toBe(first)
+  })
+  test('a group is written in the language it was found in', () => {
+    const [hit] = searchTrees('Cerisier', { lang: 'en', also: LANGS })
+    expect([hit!.name, hit!.lang]).toEqual(['Cherry', 'fr'])
+    expect(editsFor({}, hit!.choice, hit!.lang!)).toContainEqual({ key: 'genus:fr', value: 'Cerisier' }) // prettier-ignore
+  })
+  test('a name in the tags is put right in every language that is there', () => {
+    const maple = { genus: 'Acer', species: 'Acer campestre', 'species:fr': 'Érable champêtre' }
+    const oak = taxonByName('Quercus robur')!
+    expect(editsFor(maple, { kind: 'taxon', taxon: oak }, 'fr')).toContainEqual({ key: 'species:fr', value: nameOf(oak, 'fr') }) // prettier-ignore
+  })
+})
+
+test('an empty cultivar takes the old one out of every tag', () => {
+  const tags = { genus: 'Quercus', species: "Quercus rubra 'Aurea'", taxon: "Quercus rubra 'Aurea'", 'taxon:cultivar': 'Aurea' } // prettier-ignore
+  expect(cultivarEdit(tags, '')).toEqual([
+    { key: 'species', value: 'Quercus rubra' },
+    { key: 'taxon', value: 'Quercus rubra' },
+    { key: 'taxon:cultivar', value: undefined },
+  ])
 })

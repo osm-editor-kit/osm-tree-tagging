@@ -1,14 +1,19 @@
+export { BASE_LANGS, type Lang, LANGS, MORE_LANGS } from './languages.ts'
 export {
   bySpecies,
   CULTIVARS,
   DATA_UNTIL,
   genusOf,
+  groupName,
   GROUPS,
+  loadedLangs,
+  loadNames,
+  nameOf,
   sameText,
   TAXA,
   taxonByName,
 } from './lookup.ts'
-export { type Hit, nameOf, searchTrees, type SearchOptions } from './search.ts'
+export { type Hit, searchTrees, type SearchOptions } from './search.ts'
 export {
   type Choice,
   cultivarEdit,
@@ -18,4 +23,4 @@ export {
   readTags,
   splitName,
 } from './tagging.ts'
-export type { Cultivar, Group, Lang, TagEdit, Tags, Taxon } from './types.ts'
+export type { Cultivar, Group, Names, TagEdit, Tags, Taxon } from './types.ts'

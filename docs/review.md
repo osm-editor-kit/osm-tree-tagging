@@ -12,9 +12,201 @@ Written by `scripts/4-build.ts`; numbers in brackets are uses in OSM: worldwide 
   "speciesWithTwoReferences": 589,
   "coveredSpeciesTagsGermany": 0.9975,
   "coveredSpeciesTagsWorld": 0.9771,
-  "coveredCultivarTagsGermany": 0.9572
+  "coveredCultivarTagsGermany": 0.9572,
+  "languages": {
+    "it": {
+      "genera": 145,
+      "species": 280,
+      "coveredNamesInOsm": 0.952
+    },
+    "fr": {
+      "genera": 156,
+      "species": 402,
+      "coveredNamesInOsm": 0.847
+    },
+    "pl": {
+      "genera": 183,
+      "species": 428,
+      "coveredNamesInOsm": 0.892
+    },
+    "es": {
+      "genera": 187,
+      "species": 452,
+      "coveredNamesInOsm": 0.903
+    },
+    "ja": {
+      "genera": 181,
+      "species": 401,
+      "coveredNamesInOsm": 0.946
+    },
+    "ro": {
+      "genera": 105,
+      "species": 181,
+      "coveredNamesInOsm": 0.881
+    },
+    "pt": {
+      "genera": 158,
+      "species": 337,
+      "coveredNamesInOsm": 0.872
+    },
+    "ru": {
+      "genera": 208,
+      "species": 477,
+      "coveredNamesInOsm": 0.838
+    },
+    "nl": {
+      "genera": 149,
+      "species": 351,
+      "coveredNamesInOsm": 0.844
+    },
+    "no": {
+      "genera": 141,
+      "species": 345,
+      "coveredNamesInOsm": 0.929
+    },
+    "fi": {
+      "genera": 207,
+      "species": 384,
+      "coveredNamesInOsm": 0.873
+    }
+  }
 }
 ```
+
+## Names mappers write in the other languages that we do not know, the most used (132)
+
+- it: Querce (333)
+- it: Tiglio ibrido (283)
+- it: Aceri (281)
+- it: Ginko (218)
+- it: Cedri (182)
+- it: Tigli (141)
+- it: Pini (87)
+- it: Frassini (78)
+- it: Betulle (72)
+- it: Cipressi (61)
+- it: Olmi (56)
+- it: Gelsi (50)
+- fr: gommier (2202)
+- fr: Arbre Sandaré (1428)
+- fr: Pommier à fleurs (219)
+- fr: Pommier à fruits (102)
+- fr: Saule Têtard (100)
+- fr: Marronier (151)
+- fr: Prunier à fleurs (85)
+- fr: Poirier à fruits (79)
+- fr: Platanes (50)
+- fr: Fruitiers (42)
+- fr: Prunus n. sp. (39)
+- fr: Parrotie de Perse - Arbre de fer (38)
+- pl: Cyprysik Lawsona "Columnaaris" (10)
+- pl: ??? (10)
+- pl: Żywotnik Zachodni Żółta Faborek) Wstążka (9)
+- pl: Parrotiopsis (7)
+- pl: Klon polny "Elsrijk" (1270)
+- pl: Grab pospolity "Fastigiata" (487)
+- pl: Wiśnia piłkowana "Kanzan" (483)
+- pl: brak danych (443)
+- pl: Lipa drobnolistna "greenspire" (296)
+- pl: Grusza drobnoowocowa "Chanticleer" (279)
+- pl: Lipa drobnolistna "Rancho" (249)
+- pl: Żywotnik zachodni "Smaragd" (244)
+- es: Citrus (5)
+- es: Palmera (3064)
+- es: Lódão-bastardo (596)
+- es: Palmera abanico (418)
+- es: Acacia amarilla (397)
+- es: Falsa acacia de Japón (160)
+- es: Acer (154)
+- es: Grevilea;Roble sedoso (110)
+- es: Tipa;Tipa blanca (106)
+- es: Palmera de Abanico (88)
+- es: Benjamina;Higuera de Java;Árbol benjamín;Matapalo (82)
+- es: Ulmo (79)
+- ja: アジサイ属 (170)
+- ja: エゴノキ属 (60)
+- ja: フウ科 (13)
+- ja: ショウブ属 (11)
+- ja: ツクバネウツギ属 (9)
+- ja: ハギ属 (9)
+- ja: ヒガンバナ属 (8)
+- ja: バラ属 (8)
+- ja: ユリ属 (8)
+- ja: アイリス属 (6)
+- ja: ナンテン属 (5)
+- ja: ムクノキ属 (5)
+- ro: Corcodus rosu (937)
+- ro: Tei pucios;Tei de deal (560)
+- ro: Piersic decorativ (533)
+- ro: MAR DECORATIV (410)
+- ro: Duglas verde;Brad duglas (400)
+- ro: Plop euroamerican;Plop canadian (357)
+- ro: Soc comun;Soc negru (310)
+- ro: Cenuser;Fals otetar (261)
+- ro: Salcioară;Salcie mirositoare (222)
+- ro: Pin neted (205)
+- ro: Chiparos de Califrornia (144)
+- ro: SALCIE JAPONEZA (114)
+- pt: Ciprestes (11)
+- pt: Algodoeiro-da-praia (64)
+- pt: Ipê-branco (52)
+- pt: Palmeira (51)
+- pt: Canafístula (38)
+- pt: Craibeira (37)
+- pt: Jacarandá-de-minas (35)
+- pt: Cuitezeira (33)
+- pt: Primavera (27)
+- pt: Tamboril (21)
+- pt: Sombreiro (19)
+- pt: Cajueiro (19)
+- ru: Тополь пирамидальный (336)
+- ru: Спирея (665)
+- ru: Пальма (187)
+- ru: Форзиция (14)
+- ru: Пузыреплодник (97)
+- ru: Чубушник (35)
+- ru: Барбарис (34)
+- ru: Дейция (20)
+- ru: Гортензия (17)
+- ru: Рябинник (16)
+- ru: Снежноягодник (10)
+- ru: Спирея японская (26)
+- nl: rozen (244)
+- nl: Magnolia / Beverboom (65)
+- nl: Oosterse_plataan (34)
+- nl: Rozen (12)
+- nl: Buik (6)
+- nl: Hollandse/zwartelinde (344)
+- nl: Amerkaanse eik (281)
+- nl: Bruine beuk (196)
+- nl: Gewone beuk, Groene beuk (177)
+- nl: knotwilg (140)
+- nl: Italiaanse populier (117)
+- nl: Rododendron, Rhododendron (117)
+- no: Svenskeasal (156)
+- no: Søyleeik (95)
+- no: Hagtorn sp. (55)
+- no: Eple sp. (53)
+- no: Kystdoglas (50)
+- no: Kulelønn (49)
+- no: Søyleosp (42)
+- no: Eple 'Åkerö' (39)
+- no: Kulekirsebær (37)
+- no: Søyleagnbøk (37)
+- no: Rogneasal (35)
+- no: Andre arter (35)
+- fi: Pylväshaapa (530)
+- fi: Terijoensalava (170)
+- fi: Pirkkalankoivu (140)
+- fi: Pylväspihlaja (121)
+- fi: Sulkatervaleppä (103)
+- fi: Kartiotammi (101)
+- fi: Koristeomenapuu (98)
+- fi: Aitaorapihlaja (53)
+- fi: Isoriippasalava (46)
+- fi: Pilaritervaleppä (44)
+- fi: Tuurenpihlaja (39)
+- fi: Marja-aronia (27)
 
 ## Names in use that the references do not know (87)
 

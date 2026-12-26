@@ -312,18 +312,18 @@
     {
       "id": "cherry",
       "genus": "Prunus",
-      "de": "Kirsche",
-      "en": "Cherry",
-      "deAlso": ["Kirschbaum"],
-      "enAlso": ["Cherry tree"]
+      "names": {
+        "de": ["Kirsche", "Kirschbaum"],
+        "en": ["Cherry", "Cherry tree"]
+      }
     },
     {
       "id": "flowering-cherry",
       "genus": "Prunus",
-      "de": "Zierkirsche",
-      "en": "Flowering cherry",
-      "deAlso": ["Zier-Kirsche"],
-      "enAlso": ["Ornamental cherry"]
+      "names": {
+        "de": ["Zierkirsche", "Zier-Kirsche"],
+        "en": ["Flowering cherry", "Ornamental cherry"]
+      }
     }
   ],
   "keep": ["Eriobotrya"]

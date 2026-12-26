@@ -1,0 +1,3811 @@
+{
+ "Abies": {
+  "label": "モミ属",
+  "wiki": "モミ属"
+ },
+ "Abies alba": {
+  "label": "ヨーロッパモミ",
+  "wiki": "ヨーロッパモミ"
+ },
+ "Abies balsamea": {
+  "label": "バルサムモミ"
+ },
+ "Abies cephalonica": {
+  "label": "ギリシャモミ"
+ },
+ "Abies concolor": {
+  "label": "コロラドモミ"
+ },
+ "Abies grandis": {
+  "label": "グランディスモミ",
+  "also": [
+   "アメリカオオモミ"
+  ]
+ },
+ "Abies koreana": {
+  "label": "チョウセンシラベ",
+  "also": [
+   "クサンナム",
+   "朝鮮白檜",
+   "済州白檜"
+  ]
+ },
+ "Abies nordmanniana": {
+  "label": "コーカサスモミ"
+ },
+ "Abies pinsapo": {
+  "label": "スペインモミ"
+ },
+ "Abies procera": {
+  "label": "ノーブルモミ"
+ },
+ "Abies veitchii": {
+  "label": "シラビソ",
+  "wiki": "シラビソ",
+  "common": [
+   "シラビソ"
+  ],
+  "also": [
+   "アオシラベ",
+   "シコクシラベ",
+   "シラベ"
+  ]
+ },
+ "Acacia": {
+  "label": "アカシア",
+  "wiki": "アカシア",
+  "also": [
+   "Acacia",
+   "アカシア属",
+   "アカシヤ",
+   "アケイシャ",
+   "ワトル"
+  ]
+ },
+ "Acacia baileyana": {
+  "label": "ギンヨウアカシア",
+  "wiki": "ギンヨウアカシア"
+ },
+ "Acacia dealbata": {
+  "label": "フサアカシア",
+  "wiki": "フサアカシア"
+ },
+ "Acacia mearnsii": {
+  "label": "ブラックワトル",
+  "wiki": "ブラックワトル"
+ },
+ "Acacia pycnantha": {
+  "label": "ゴールデン・ワトル"
+ },
+ "Acer": {
+  "label": "カエデ属",
+  "wiki": "カエデ",
+  "also": [
+   "かえで",
+   "イースタン・カーリー・メイプル",
+   "カエデ",
+   "ハード・ロック・メイプル",
+   "メイプル材",
+   "槭",
+   "槭樹"
+  ]
+ },
+ "Acer buergerianum": {
+  "label": "トウカエデ",
+  "wiki": "トウカエデ",
+  "also": [
+   "唐楓"
+  ]
+ },
+ "Acer campestre": {
+  "label": "コブカエデ"
+ },
+ "Acer circinatum": {
+  "label": "ツタカエデ"
+ },
+ "Acer cissifolium": {
+  "label": "ミツデカエデ",
+  "wiki": "ミツデカエデ",
+  "also": [
+   "三手楓"
+  ]
+ },
+ "Acer japonicum": {
+  "label": "ハウチワカエデ",
+  "wiki": "ハウチワカエデ",
+  "common": [
+   "ハウチワカエデ"
+  ],
+  "also": [
+   "メイゲツカエデ"
+  ]
+ },
+ "Acer monspessulanum": {
+  "label": "フランスモミジ"
+ },
+ "Acer negundo": {
+  "label": "トネリコバノカエデ",
+  "wiki": "トネリコバノカエデ",
+  "common": [
+   "トネリコバノカエデ"
+  ],
+  "also": [
+   "ネグンドカエデ"
+  ]
+ },
+ "Acer palmatum": {
+  "label": "イロハモミジ",
+  "wiki": "イロハモミジ",
+  "also": [
+   "イロハカエデ",
+   "タカオカエデ",
+   "伊呂波楓",
+   "伊呂波紅葉",
+   "高雄楓"
+  ]
+ },
+ "Acer platanoides": {
+  "label": "ノルウェーカエデ",
+  "wiki": "ノルウェーカエデ"
+ },
+ "Acer pseudoplatanus": {
+  "label": "セイヨウカジカエデ",
+  "wiki": "セイヨウカジカエデ",
+  "common": [
+   "セイヨウカジカエデ"
+  ],
+  "also": [
+   "シカモアカエデ"
+  ]
+ },
+ "Acer rubrum": {
+  "label": "レッドメイプル",
+  "also": [
+   "アメリカハナノキ"
+  ]
+ },
+ "Acer saccharinum": {
+  "label": "シルバーメイプル",
+  "also": [
+   "ギンカエデ",
+   "ギンヨウカエデ"
+  ]
+ },
+ "Acer saccharum": {
+  "label": "サトウカエデ",
+  "wiki": "サトウカエデ",
+  "also": [
+   "シュガーメイプル",
+   "シュガーメープル",
+   "シュガー・メイプル",
+   "シュガー・メープル",
+   "砂糖楓"
+  ]
+ },
+ "Adansonia": {
+  "label": "バオバブ",
+  "wiki": "バオバブ",
+  "also": [
+   "バオバブノキ",
+   "バオバブ属"
+  ]
+ },
+ "Adansonia digitata": {
+  "label": "アフリカバオバブ",
+  "wiki": "アフリカバオバブ"
+ },
+ "Adansonia grandidieri": {
+  "label": "アダンソニア・グランディディエリ"
+ },
+ "Adenanthera": {
+  "label": "ナンバンアカアズキ属",
+  "wiki": "ナンバンアカアズキ属"
+ },
+ "Adenanthera pavonina": {
+  "label": "海紅豆",
+  "wiki": "ナンバンアカアズキ"
+ },
+ "Aesculus": {
+  "label": "トチノキ属",
+  "wiki": "トチノキ連",
+  "also": [
+   "とち",
+   "トチ",
+   "栃",
+   "栃の実"
+  ]
+ },
+ "Aesculus × carnea": {
+  "label": "ベニバナトチノキ",
+  "wiki": "ベニバナトチノキ"
+ },
+ "Aesculus glabra": {
+  "label": "オハイオトチノキ",
+  "also": [
+   "アメリカトチノキ"
+  ]
+ },
+ "Aesculus hippocastanum": {
+  "label": "セイヨウトチノキ",
+  "wiki": "セイヨウトチノキ",
+  "also": [
+   "チェストナットバッド",
+   "ホワイトチェストナット",
+   "マロニエ"
+  ]
+ },
+ "Agonis": {
+  "label": "アゴニス属"
+ },
+ "Ailanthus": {
+  "label": "ニワウルシ属"
+ },
+ "Ailanthus altissima": {
+  "label": "ニワウルシ",
+  "wiki": "ニワウルシ",
+  "common": [
+   "ニワウルシ"
+  ],
+  "also": [
+   "シンジュ"
+  ]
+ },
+ "Albizia": {
+  "label": "アルビジア",
+  "also": [
+   "ネムノキ属"
+  ]
+ },
+ "Albizia julibrissin": {
+  "label": "ネムノキ",
+  "wiki": "ネムノキ",
+  "also": [
+   "ねぶ",
+   "ねむのき",
+   "ネム",
+   "合歓",
+   "合歓木"
+  ]
+ },
+ "Albizia lebbeck": {
+  "label": "ビルマネム",
+  "wiki": "ビルマネム"
+ },
+ "Alnus": {
+  "label": "ハンノキ属",
+  "wiki": "ハンノキ属"
+ },
+ "Alnus glutinosa": {
+  "label": "ヨーロッパハンノキ",
+  "also": [
+   "セイヨウヤマハンノキ"
+  ]
+ },
+ "Alnus incana": {
+  "label": "セイヨウハンノキ"
+ },
+ "Alnus japonica": {
+  "label": "ハンノキ",
+  "wiki": "ハンノキ",
+  "common": [
+   "ハンノキ"
+  ],
+  "also": [
+   "アルダー",
+   "ハリノキ",
+   "榛の木",
+   "赤楊"
+  ]
+ },
+ "Amelanchier": {
+  "label": "ザイフリボク属",
+  "wiki": "ザイフリボク属",
+  "also": [
+   "ジューンベリー"
+  ]
+ },
+ "Amelanchier canadensis": {
+  "label": "ジューンベリー",
+  "wiki": "ジューンベリー",
+  "also": [
+   "アメリカザイフリボク"
+  ]
+ },
+ "Angophora": {
+  "label": "アンゴフォラ属"
+ },
+ "Annona": {
+  "label": "バンレイシ属",
+  "wiki": "バンレイシ属"
+ },
+ "Araucaria": {
+  "label": "ナンヨウスギ属",
+  "wiki": "ナンヨウスギ属",
+  "common": [
+   "ナンヨウスギ属"
+  ],
+  "also": [
+   "アロウカリア"
+  ]
+ },
+ "Araucaria angustifolia": {
+  "label": "パラナマツ"
+ },
+ "Araucaria araucana": {
+  "label": "チリマツ"
+ },
+ "Araucaria heterophylla": {
+  "label": "ノーフォークマツ",
+  "wiki": "ノーフォークマツ",
+  "also": [
+   "コバノナンヨウスギ",
+   "シマナンヨウスギ"
+  ]
+ },
+ "Arbutus": {
+  "label": "イチゴノキ属",
+  "wiki": "イチゴノキ属"
+ },
+ "Arbutus unedo": {
+  "label": "イチゴノキ",
+  "wiki": "イチゴノキ"
+ },
+ "Archontophoenix alexandrae": {
+  "label": "ユスラヤシ",
+  "wiki": "ユスラヤシ"
+ },
+ "Artocarpus": {
+  "label": "パンノキ属"
+ },
+ "Artocarpus altilis": {
+  "label": "パンノキ",
+  "wiki": "パンノキ",
+  "common": [
+   "パンノキ"
+  ]
+ },
+ "Artocarpus heterophyllus": {
+  "label": "パラミツ",
+  "wiki": "パラミツ",
+  "also": [
+   "ジャックフルーツ",
+   "ハラミツ"
+  ]
+ },
+ "Asimina": {
+  "label": "ポーポー",
+  "wiki": "ポポー属"
+ },
+ "Asimina triloba": {
+  "label": "ポーポー",
+  "wiki": "ポポー"
+ },
+ "Averrhoa": {
+  "label": "ゴレンシ属",
+  "wiki": "ゴレンシ属",
+  "also": [
+   "五斂子属"
+  ]
+ },
+ "Averrhoa bilimbi": {
+  "label": "ナガバノゴレンシ",
+  "wiki": "ビリンビ",
+  "also": [
+   "ビリンビ"
+  ]
+ },
+ "Azadirachta indica": {
+  "label": "インドセンダン",
+  "wiki": "インドセンダン",
+  "also": [
+   "ニーム"
+  ]
+ },
+ "Banksia": {
+  "label": "バンクシア",
+  "wiki": "バンクシア",
+  "also": [
+   "バンクシア属"
+  ]
+ },
+ "Bauhinia": {
+  "label": "ハカマカズラ属",
+  "also": [
+   "バウヒニア"
+  ]
+ },
+ "Betula": {
+  "label": "カバノキ属",
+  "wiki": "カバノキ属",
+  "also": [
+   "カバノキ",
+   "バーチ",
+   "ベツラ",
+   "ベツラ属",
+   "樺",
+   "樺桜"
+  ]
+ },
+ "Betula ermanii": {
+  "label": "ダケカンバ",
+  "wiki": "ダケカンバ",
+  "also": [
+   "アカカンバ",
+   "アツカワダケカンバ",
+   "アツハダカンバ",
+   "エゾノダケカンバ",
+   "オオダケカンバ",
+   "キレハダケカンバ",
+   "コバノダケカンバ",
+   "サイトウカンバ",
+   "ソウシカンバ",
+   "ダケカバ",
+   "チャボダケカンバ",
+   "ナンタイカンバ",
+   "マルミノダケカンバ",
+   "岳樺"
+  ]
+ },
+ "Betula papyrifera": {
+  "label": "アメリカシラカンバ"
+ },
+ "Betula pendula": {
+  "label": "オウシュウシラカバ",
+  "also": [
+   "オウシュウシラカンバ"
+  ]
+ },
+ "Betula platyphylla": {
+  "label": "シラカンバ",
+  "wiki": "シラカンバ",
+  "common": [
+   "シラカンバ"
+  ],
+  "also": [
+   "シラカバ",
+   "白樺"
+  ]
+ },
+ "Betula populifolia": {
+  "label": "ハイイロカンバ"
+ },
+ "Betula pubescens": {
+  "label": "ヨーロッパダケカンバ",
+  "wiki": "ヨーロッパダケカンバ",
+  "common": [
+   "ヨーロッパダケカンバ"
+  ]
+ },
+ "Brachychiton rupestris": {
+  "label": "カエデゴウシュウアオギリ",
+  "wiki": "カエデゴウシュウアオギリ"
+ },
+ "Broussonetia": {
+  "label": "コウゾ属",
+  "wiki": "コウゾ属"
+ },
+ "Broussonetia papyrifera": {
+  "label": "カジノキ",
+  "wiki": "カジノキ"
+ },
+ "Butia": {
+  "label": "ヤタイヤシ属"
+ },
+ "Butia capitata": {
+  "label": "ブラジルヤシ"
+ },
+ "Buxus": {
+  "label": "ツゲ属",
+  "wiki": "ツゲ属",
+  "also": [
+   "小葉黄楊",
+   "黄楊"
+  ]
+ },
+ "Buxus sempervirens": {
+  "label": "セイヨウツゲ",
+  "wiki": "セイヨウツゲ"
+ },
+ "Caesalpinia": {
+  "label": "オウコチョウ属",
+  "also": [
+   "黄胡蝶属"
+  ]
+ },
+ "Calliandra": {
+  "label": "ベニゴウカン属",
+  "wiki": "ベニゴウカン属"
+ },
+ "Callistemon": {
+  "label": "ブラシノキ属",
+  "also": [
+   "カリステモン",
+   "キンポウジュ",
+   "ハナマキ",
+   "金宝樹"
+  ]
+ },
+ "Callitris": {
+  "label": "カリトリス属"
+ },
+ "Calocedrus decurrens": {
+  "label": "オニヒバ"
+ },
+ "Camellia": {
+  "label": "ツバキ属",
+  "wiki": "ツバキ属",
+  "also": [
+   "つばき",
+   "カメリア",
+   "カメリア属",
+   "冬椿",
+   "椿",
+   "海柘榴",
+   "花椿",
+   "薮椿",
+   "藪椿"
+  ]
+ },
+ "Camellia japonica": {
+  "label": "ヤブツバキ",
+  "wiki": "ツバキ",
+  "common": [
+   "ヤブツバキ"
+  ],
+  "also": [
+   "Camellia japonica",
+   "ツバキ",
+   "椿",
+   "海柘榴",
+   "藪椿"
+  ]
+ },
+ "Camellia sasanqua": {
+  "label": "サザンカ",
+  "wiki": "サザンカ",
+  "also": [
+   "さざんか",
+   "カンツバキ",
+   "山茶花"
+  ]
+ },
+ "Camellia sinensis": {
+  "label": "チャノキ",
+  "wiki": "チャノキ",
+  "common": [
+   "チャノキ（茶の木）"
+  ],
+  "also": [
+   "Camellia sinensis",
+   "チャ",
+   "茶の木",
+   "茶樹"
+  ]
+ },
+ "Cananga": {
+  "label": "カナンガ"
+ },
+ "Cananga odorata": {
+  "label": "イランイラン",
+  "wiki": "イランイランノキ",
+  "also": [
+   "カナンガ・オドラータ"
+  ]
+ },
+ "Carica": {
+  "label": "パパイア属"
+ },
+ "Carica papaya": {
+  "label": "パパイア",
+  "wiki": "パパイア",
+  "also": [
+   "パパイヤ",
+   "パパヤ",
+   "ポー・ポー",
+   "蕃瓜樹"
+  ]
+ },
+ "Carpinus": {
+  "label": "シデ",
+  "wiki": "シデ",
+  "common": [
+   "シデ"
+  ],
+  "also": [
+   "クマシデ属",
+   "ホーンビーム",
+   "四手",
+   "椣"
+  ]
+ },
+ "Carpinus betulus": {
+  "label": "セイヨウシデ"
+ },
+ "Carya": {
+  "label": "ペカン属",
+  "wiki": "ペカン属"
+ },
+ "Carya illinoinensis": {
+  "label": "ペカン",
+  "wiki": "ペカン",
+  "also": [
+   "Carya illinoinensis",
+   "ピーカン"
+  ]
+ },
+ "Cassia fistula": {
+  "label": "ナンバンサイカチ",
+  "wiki": "ナンバンサイカチ"
+ },
+ "Castanea": {
+  "label": "クリ属",
+  "wiki": "クリ属",
+  "common": [
+   "クリ属"
+  ]
+ },
+ "Castanea dentata": {
+  "label": "アメリカグリ",
+  "wiki": "アメリカグリ"
+ },
+ "Castanea sativa": {
+  "label": "ヨーロッパグリ",
+  "wiki": "ヨーロッパグリ",
+  "also": [
+   "スイートチェストナット",
+   "セイヨウグリ"
+  ]
+ },
+ "Casuarina": {
+  "label": "モクマオウ属"
+ },
+ "Casuarina cunninghamiana": {
+  "label": "カンニンガムモクマオウ",
+  "wiki": "カンニンガムモクマオウ"
+ },
+ "Casuarina equisetifolia": {
+  "label": "トクサバモクマオウ",
+  "wiki": "トクサバモクマオウ"
+ },
+ "Catalpa": {
+  "label": "カタルパ",
+  "wiki": "梓",
+  "also": [
+   "梓"
+  ]
+ },
+ "Catalpa bignonioides": {
+  "label": "アメリカ木大角豆"
+ },
+ "Catalpa bungei": {
+  "label": "トウキササゲ",
+  "wiki": "トウキササゲ"
+ },
+ "Cecropia": {
+  "label": "セクロピア",
+  "wiki": "セクロピア"
+ },
+ "Cecropia peltata": {
+  "label": "ヤツデグワ",
+  "wiki": "ヤツデグワ"
+ },
+ "Cedrela": {
+  "label": "ケドレラ属",
+  "also": [
+   "チャンチン属"
+  ]
+ },
+ "Cedrus": {
+  "label": "ヒマラヤスギ属",
+  "wiki": "ヒマラヤスギ属",
+  "also": [
+   "香柏"
+  ]
+ },
+ "Cedrus atlantica": {
+  "label": "アトラスシーダー",
+  "also": [
+   "アトラス・シダー",
+   "アトラス杉"
+  ]
+ },
+ "Cedrus deodara": {
+  "label": "ヒマラヤスギ",
+  "wiki": "ヒマラヤスギ",
+  "also": [
+   "ヒマラヤシーダー",
+   "ヒマラヤ杉"
+  ]
+ },
+ "Cedrus libani": {
+  "label": "レバノンスギ",
+  "wiki": "レバノンスギ",
+  "also": [
+   "レバノンシーダー",
+   "レバノン杉"
+  ]
+ },
+ "Ceiba": {
+  "label": "セイバ属",
+  "wiki": "セイバ属"
+ },
+ "Ceiba pentandra": {
+  "label": "カポック",
+  "wiki": "カポック",
+  "also": [
+   "パンヤノキ"
+  ]
+ },
+ "Ceiba speciosa": {
+  "label": "トックリキワタ",
+  "wiki": "トックリキワタ",
+  "also": [
+   "Ceiba speciosa",
+   "トックリノキ",
+   "トボロチ",
+   "パイネリア",
+   "パロボラッチョ",
+   "ボトルの木",
+   "南米ざくら",
+   "酔っぱらいの樹"
+  ]
+ },
+ "Celtis australis": {
+  "label": "ケルティス・アウストラリス",
+  "also": [
+   "ヨーロッパエノキ"
+  ]
+ },
+ "Celtis sinensis": {
+  "label": "エノキ",
+  "wiki": "エノキ",
+  "also": [
+   "えのき",
+   "榎"
+  ]
+ },
+ "Cephalotaxus harringtonia": {
+  "label": "イヌガヤ",
+  "wiki": "イヌガヤ"
+ },
+ "Ceratonia": {
+  "label": "イナゴマメ属",
+  "wiki": "イナゴマメ",
+  "also": [
+   "蝗豆属"
+  ]
+ },
+ "Ceratonia siliqua": {
+  "label": "キャロブ",
+  "wiki": "キャロブ",
+  "also": [
+   "カロブ"
+  ]
+ },
+ "Cercidiphyllum": {
+  "label": "カツラ科",
+  "also": [
+   "カツラ属"
+  ]
+ },
+ "Cercidiphyllum japonicum": {
+  "label": "カツラ",
+  "wiki": "カツラ (植物)"
+ },
+ "Cercis siliquastrum": {
+  "label": "セイヨウハナズオウ",
+  "wiki": "セイヨウハナズオウ"
+ },
+ "Chamaecyparis": {
+  "label": "ヒノキ属"
+ },
+ "Chamaecyparis lawsoniana": {
+  "label": "ローソンヒノキ",
+  "wiki": "ローソンヒノキ"
+ },
+ "Chamaecyparis obtusa": {
+  "label": "ヒノキ",
+  "wiki": "ヒノキ",
+  "also": [
+   "ひのき",
+   "扁柏",
+   "桧",
+   "檜",
+   "檜木"
+  ]
+ },
+ "Chamaecyparis pisifera": {
+  "label": "サワラ",
+  "wiki": "サワラ (植物)",
+  "also": [
+   "ヒムロ杉",
+   "椹",
+   "檜榁"
+  ]
+ },
+ "Chamaerops humilis": {
+  "label": "チャボトウジュロ"
+ },
+ "Chionanthus retusus": {
+  "label": "ヒトツバタゴ",
+  "wiki": "ヒトツバタゴ"
+ },
+ "Chrysophyllum": {
+  "label": "クリソフィルム属",
+  "also": [
+   "オーガストノキ属"
+  ]
+ },
+ "Cinnamomum": {
+  "label": "ニッケイ属",
+  "wiki": "ニッケイ属",
+  "also": [
+   "桂枝",
+   "桂皮"
+  ]
+ },
+ "Cinnamomum camphora": {
+  "label": "クスノキ",
+  "wiki": "クスノキ",
+  "common": [
+   "クスノキ（樟、楠）"
+  ],
+  "also": [
+   "くすのき",
+   "クス",
+   "ナンジャモンジャ",
+   "楠",
+   "樟"
+  ]
+ },
+ "Citrus": {
+  "label": "ミカン属",
+  "wiki": "ミカン属"
+ },
+ "Citrus × aurantium": {
+  "label": "ダイダイ",
+  "also": [
+   "だいだい",
+   "ビターオレンジ",
+   "回青橙",
+   "橙柑",
+   "橙皮"
+  ]
+ },
+ "Citrus × limon": {
+  "label": "レモン",
+  "wiki": "レモン",
+  "also": [
+   "れもん",
+   "レモンの木",
+   "檸檬"
+  ]
+ },
+ "Citrus × sinensis": {
+  "label": "オレンジ",
+  "wiki": "オレンジ"
+ },
+ "Cladrastis kentukea": {
+  "label": "ケンタッキー・イエローウッド",
+  "also": [
+   "アメリカユクノキ"
+  ]
+ },
+ "Coccoloba": {
+  "label": "コッコロバ"
+ },
+ "Coccoloba uvifera": {
+  "label": "ハマベブドウ",
+  "wiki": "ハマベブドウ"
+ },
+ "Cocos": {
+  "common": [
+   "ヤシ属"
+  ]
+ },
+ "Cocos nucifera": {
+  "label": "ココヤシ",
+  "wiki": "ココヤシ",
+  "common": [
+   "ココナッツ"
+  ],
+  "also": [
+   "ココ椰子",
+   "古々椰子"
+  ]
+ },
+ "Coffea": {
+  "label": "コーヒーノキ属",
+  "wiki": "コーヒーノキ",
+  "common": [
+   "コーヒーノキ"
+  ],
+  "also": [
+   "コーヒーの木",
+   "コーヒーノキ"
+  ]
+ },
+ "Coprosma": {
+  "label": "コプロスマ属",
+  "wiki": "コプロスマ属",
+  "also": [
+   "Coprosma",
+   "コプロスマ",
+   "ヘクソボチョウジ属"
+  ]
+ },
+ "Cordia": {
+  "label": "カキバチシャノキ属",
+  "wiki": "カキバチシャノキ属",
+  "also": [
+   "イヌジシャ属"
+  ]
+ },
+ "Cordia sebestena": {
+  "label": "アカバナチシャノキ",
+  "wiki": "アカバナチシャノキ",
+  "also": [
+   "アメリカチシャノキ"
+  ]
+ },
+ "Cordyline": {
+  "label": "コルディリネ属",
+  "wiki": "コルディリネ属",
+  "also": [
+   "アオドラセナ",
+   "コルディリネ・ストリクター",
+   "コルディリネ属",
+   "コルディリーネ",
+   "センネンボク属",
+   "ヒロドラ",
+   "ヒロバドラセナ"
+  ]
+ },
+ "Cordyline australis": {
+  "label": "ニオイシュロラン",
+  "wiki": "ニオイシュロラン"
+ },
+ "Cornus": {
+  "label": "ミズキ属",
+  "wiki": "ミズキ属",
+  "common": [
+   "ミズキ属"
+  ],
+  "also": [
+   "ゴゼンタチバナ属",
+   "サンシュユ属",
+   "ヤマボウシ属"
+  ]
+ },
+ "Cornus florida": {
+  "label": "ハナミズキ",
+  "wiki": "ハナミズキ",
+  "also": [
+   "アメリカヤマボウシ",
+   "ハナミズキ (樹木)",
+   "花水木"
+  ]
+ },
+ "Cornus kousa": {
+  "label": "ヤマボウシ",
+  "wiki": "ヤマボウシ",
+  "also": [
+   "やまぼうし",
+   "山帽子",
+   "山法師"
+  ]
+ },
+ "Cornus mas": {
+  "label": "セイヨウサンシュユ",
+  "wiki": "セイヨウサンシュユ",
+  "common": [
+   "セイヨウサンシュユ"
+  ]
+ },
+ "Corylus": {
+  "label": "ハシバミ属",
+  "wiki": "ハシバミ属",
+  "common": [
+   "ハシバミ属"
+  ]
+ },
+ "Corylus avellana": {
+  "label": "セイヨウハシバミ",
+  "wiki": "セイヨウハシバミ",
+  "common": [
+   "セイヨウハシバミ"
+  ]
+ },
+ "Corymbia": {
+  "label": "コリンビア属"
+ },
+ "Corymbia citriodora": {
+  "label": "レモンユーカリ",
+  "also": [
+   "レモン・ユーカリ"
+  ]
+ },
+ "Corymbia maculata": {
+  "label": "スポッテッドガム",
+  "also": [
+   "Corymbia maculata"
+  ]
+ },
+ "Cotinus": {
+  "label": "ハグマノキ属",
+  "wiki": "ケムリノキ属"
+ },
+ "Cotinus coggygria": {
+  "label": "ハグマノキ",
+  "wiki": "ハグマノキ",
+  "also": [
+   "スモークツリー"
+  ]
+ },
+ "Cotoneaster": {
+  "label": "コトネアスター",
+  "wiki": "コトネアスター"
+ },
+ "Crataegus": {
+  "label": "サンザシ属",
+  "wiki": "サンザシ属",
+  "common": [
+   "サンザシ"
+  ]
+ },
+ "Crataegus laevigata": {
+  "common": [
+   "セイヨウサンザシ"
+  ]
+ },
+ "Crataegus monogyna": {
+  "label": "セイヨウサンザシ",
+  "also": [
+   "ヒトシベサンザシ"
+  ]
+ },
+ "Cryptomeria": {
+  "label": "スギ属",
+  "common": [
+   "スギ属"
+  ]
+ },
+ "Cryptomeria japonica": {
+  "label": "スギ",
+  "wiki": "スギ",
+  "also": [
+   "サンブスギ",
+   "タテヤマスギ",
+   "杉",
+   "椙",
+   "神宮スギ",
+   "秋田杉"
+  ]
+ },
+ "Cunninghamia": {
+  "label": "コウヨウザン属"
+ },
+ "Cupressus": {
+  "label": "イトスギ属",
+  "wiki": "イトスギ",
+  "common": [
+   "イトスギ属"
+  ],
+  "also": [
+   "イトスギ",
+   "セイヨウヒノキ",
+   "糸杉",
+   "西洋檜"
+  ]
+ },
+ "Cupressus arizonica": {
+  "label": "アリゾナイトスギ",
+  "wiki": "アリゾナイトスギ"
+ },
+ "Cupressus lusitanica": {
+  "label": "メキシコイトスギ"
+ },
+ "Cupressus macrocarpa": {
+  "label": "モントレーサイプレス"
+ },
+ "Cupressus sempervirens": {
+  "label": "ホソイトスギ"
+ },
+ "Cycas": {
+  "label": "ソテツ属"
+ },
+ "Cycas revoluta": {
+  "label": "ソテツ",
+  "wiki": "ソテツ",
+  "also": [
+   "蘇鉄"
+  ]
+ },
+ "Cydonia oblonga": {
+  "label": "マルメロ",
+  "wiki": "マルメロ",
+  "also": [
+   "マルメロ属"
+  ]
+ },
+ "Davidia involucrata": {
+  "label": "ハンカチノキ",
+  "wiki": "ハンカチノキ",
+  "also": [
+   "ダビディア",
+   "ダビディア属",
+   "ダビディア科",
+   "ダヴィディア",
+   "ハンカキノキ",
+   "ハンカチの木",
+   "ハンカチノキ属",
+   "ハンカチノキ科"
+  ]
+ },
+ "Delonix": {
+  "label": "ホウオウボク属",
+  "also": [
+   "鳳凰木属"
+  ]
+ },
+ "Delonix regia": {
+  "label": "ホウオウボク",
+  "wiki": "ホウオウボク",
+  "also": [
+   "鳳凰木"
+  ]
+ },
+ "Diospyros": {
+  "label": "カキノキ属",
+  "wiki": "カキノキ属"
+ },
+ "Diospyros kaki": {
+  "label": "カキノキ",
+  "wiki": "カキノキ",
+  "common": [
+   "カキノキ"
+  ],
+  "also": [
+   "シャロン・フルーツ",
+   "木守柿",
+   "柿",
+   "柿の木",
+   "柿木",
+   "黒柿"
+  ]
+ },
+ "Diospyros lotus": {
+  "label": "マメガキ",
+  "wiki": "マメガキ"
+ },
+ "Diospyros virginiana": {
+  "label": "アメリカガキ",
+  "wiki": "アメリカガキ"
+ },
+ "Dipterocarpus": {
+  "label": "フタバガキ属"
+ },
+ "Dracaena": {
+  "label": "ドラセナ属",
+  "wiki": "ドラセナ属",
+  "common": [
+   "ドラセナ属"
+  ],
+  "also": [
+   "Dracaena",
+   "ドラゴンツリー",
+   "ドラセナ",
+   "リュウケツジュ属"
+  ]
+ },
+ "Dracaena draco": {
+  "label": "リュウケツジュ",
+  "wiki": "リュウケツジュ",
+  "also": [
+   "竜血樹",
+   "麒麟血",
+   "龍血樹"
+  ]
+ },
+ "Durio": {
+  "label": "ドリアン属"
+ },
+ "Durio zibethinus": {
+  "label": "ドリアン",
+  "wiki": "ドリアン"
+ },
+ "Dypsis lutescens": {
+  "label": "アレカヤシ",
+  "wiki": "アレカヤシ",
+  "also": [
+   "コガネタケヤシ",
+   "ヤマドリヤシ"
+  ]
+ },
+ "Elaeagnus": {
+  "label": "グミ",
+  "wiki": "グミ (植物)",
+  "common": [
+   "グミ"
+  ],
+  "also": [
+   "ぐみ",
+   "グミ属",
+   "ビービー",
+   "胡頽子",
+   "茱",
+   "茱萸"
+  ]
+ },
+ "Elaeagnus angustifolia": {
+  "label": "ヤナギバグミ",
+  "wiki": "ヤナギバグミ"
+ },
+ "Elaeis": {
+  "label": "アブラヤシ",
+  "wiki": "アブラヤシ"
+ },
+ "Elaeis guineensis": {
+  "label": "アブラヤシ",
+  "wiki": "ギニアアブラヤシ",
+  "also": [
+   "アブラヤシ属",
+   "ギニアアブラヤシ",
+   "パームヤシ",
+   "油ヤシ"
+  ]
+ },
+ "Elaeocarpus": {
+  "label": "ホルトノキ属",
+  "common": [
+   "ホルトノキ属"
+  ]
+ },
+ "Elaeocarpus sylvestris": {
+  "label": "ホルトノキ",
+  "wiki": "ホルトノキ",
+  "also": [
+   "ホルトの木",
+   "モガシ"
+  ]
+ },
+ "Eriobotrya japonica": {
+  "label": "ビワ",
+  "wiki": "ビワ",
+  "also": [
+   "ビワヨウ",
+   "枇杷",
+   "枇杷葉"
+  ]
+ },
+ "Erythrina": {
+  "label": "デイゴ属"
+ },
+ "Erythrina crista-galli": {
+  "label": "アメリカデイゴ",
+  "wiki": "アメリカデイゴ",
+  "also": [
+   "アメリカディゴ",
+   "アメリカデイコ",
+   "カイコウズ",
+   "セイボ",
+   "海紅豆"
+  ]
+ },
+ "Eucalyptus": {
+  "label": "ユーカリ",
+  "wiki": "ユーカリ",
+  "also": [
+   "ユーカリ属"
+  ]
+ },
+ "Eucalyptus camaldulensis": {
+  "label": "セキザイユーカリ",
+  "wiki": "セキザイユーカリ",
+  "also": [
+   "Eucalyptus camaldulensis",
+   "カマダルユーカリ",
+   "ユーカリプタス・カマルドゥレンシス",
+   "ユーカリ・カマルドレンシス",
+   "リバーレッドガム",
+   "リバー・レッドガム",
+   "ロストラタユーカリ"
+  ]
+ },
+ "Eucalyptus globulus": {
+  "label": "ユーカリノキ",
+  "also": [
+   "サウザンブルーガム",
+   "ユーカリプタス・グロブルス",
+   "ユーカリ・グロビュラス"
+  ]
+ },
+ "Eucalyptus viminalis": {
+  "label": "リボンガム",
+  "also": [
+   "Eucalyptus viminalis",
+   "ビミナリスユーカリ"
+  ]
+ },
+ "Eucommia": {
+  "label": "トチュウ属",
+  "wiki": "トチュウ属"
+ },
+ "Eucommia ulmoides": {
+  "label": "トチュウ",
+  "wiki": "トチュウ",
+  "also": [
+   "杜仲"
+  ]
+ },
+ "Euonymus": {
+  "label": "ニシキギ属",
+  "wiki": "ニシキギ属",
+  "common": [
+   "ニシキギ属"
+  ],
+  "also": [
+   "錦木属"
+  ]
+ },
+ "Euonymus alatus": {
+  "label": "ニシキギ",
+  "wiki": "ニシキギ",
+  "common": [
+   "ニシキギ"
+  ],
+  "also": [
+   "コマユミ"
+  ]
+ },
+ "Fagus": {
+  "label": "ブナ属",
+  "wiki": "ブナ属"
+ },
+ "Fagus grandifolia": {
+  "label": "アメリカブナ",
+  "wiki": "アメリカブナ"
+ },
+ "Fagus sylvatica": {
+  "label": "ヨーロッパブナ",
+  "wiki": "ヨーロッパブナ (植物)",
+  "also": [
+   "ヨーロッパブナ (植物)"
+  ]
+ },
+ "Ficus": {
+  "label": "イチジク属",
+  "wiki": "イチジク属",
+  "also": [
+   "フィカス属"
+  ]
+ },
+ "Ficus benghalensis": {
+  "label": "ベンガルボダイジュ",
+  "wiki": "ベンガルボダイジュ",
+  "also": [
+   "バンヤンジュ"
+  ]
+ },
+ "Ficus benjamina": {
+  "label": "ベンジャミン",
+  "wiki": "ベンジャミン (植物)",
+  "also": [
+   "シダレガジュマル",
+   "ベンジャミンゴム",
+   "ベンジャミンゴムノキ"
+  ]
+ },
+ "Ficus carica": {
+  "label": "イチジク",
+  "wiki": "イチジク",
+  "also": [
+   "いちじく",
+   "ムカカ",
+   "ムカカヨウ",
+   "映日果",
+   "無花果",
+   "無花果葉"
+  ]
+ },
+ "Ficus elastica": {
+  "label": "インドゴムノキ",
+  "wiki": "インドゴムノキ"
+ },
+ "Ficus microcarpa": {
+  "label": "ガジュマル",
+  "wiki": "ガジュマル",
+  "also": [
+   "Ficus microcarpa",
+   "カジュマル",
+   "ガジュマルの木",
+   "ガジュマロ",
+   "榕樹"
+  ]
+ },
+ "Ficus religiosa": {
+  "label": "インドボダイジュ",
+  "wiki": "インドボダイジュ",
+  "also": [
+   "インドボタイジュ"
+  ]
+ },
+ "Firmiana simplex": {
+  "label": "アオギリ",
+  "wiki": "アオギリ",
+  "also": [
+   "青桐"
+  ]
+ },
+ "Fraxinus": {
+  "label": "トネリコ属",
+  "wiki": "トネリコ属",
+  "also": [
+   "アッシュツリー",
+   "アッシュ・ツリー"
+  ]
+ },
+ "Fraxinus americana": {
+  "label": "ホワイト・アッシュ",
+  "wiki": "ホワイト・アッシュ",
+  "also": [
+   "アメリカタモ",
+   "アメリカトネリコ",
+   "スワンプ・アッシュ"
+  ]
+ },
+ "Fraxinus angustifolia": {
+  "label": "ホソバトネリコ"
+ },
+ "Fraxinus chinensis": {
+  "label": "コウリョウトネリコ",
+  "wiki": "シナトネリコ"
+ },
+ "Fraxinus excelsior": {
+  "label": "セイヨウトネリコ",
+  "wiki": "セイヨウトネリコ"
+ },
+ "Fraxinus nigra": {
+  "label": "ニグラトネリコ"
+ },
+ "Fraxinus ornus": {
+  "label": "マンナ樹"
+ },
+ "Fraxinus pennsylvanica": {
+  "label": "ビロードトネリコ",
+  "also": [
+   "グリーンアッシュ",
+   "グリーン・アッシュ"
+  ]
+ },
+ "Fraxinus velutina": {
+  "label": "絨毛白蝋"
+ },
+ "Ginkgo": {
+  "label": "イチョウ属",
+  "common": [
+   "イチョウ"
+  ]
+ },
+ "Ginkgo biloba": {
+  "label": "イチョウ",
+  "wiki": "イチョウ",
+  "common": [
+   "イチョウ"
+  ],
+  "also": [
+   "いちょう",
+   "オハツキイチョウ",
+   "キレハイチョウ",
+   "ギンキョウ",
+   "シダレイチョウ",
+   "フイリイチョウ",
+   "公孫樹",
+   "銀杏",
+   "鴨脚樹"
+  ]
+ },
+ "Gleditsia": {
+  "label": "サイカチ属",
+  "also": [
+   "皁莢属",
+   "皂莢属"
+  ]
+ },
+ "Gleditsia triacanthos": {
+  "label": "アメリカサイカチ"
+ },
+ "Grevillea": {
+  "label": "グレビレア属"
+ },
+ "Grevillea robusta": {
+  "label": "シルキーオーク",
+  "wiki": "ハゴロモノキ",
+  "also": [
+   "シルバーオーク"
+  ]
+ },
+ "Gymnocladus dioicus": {
+  "label": "ケンタッキーノコーヒーノキ",
+  "also": [
+   "ギムノクラドス",
+   "ケンタッキーコーヒーツリー"
+  ]
+ },
+ "Hakea": {
+  "label": "ハケア",
+  "also": [
+   "ハケア属"
+  ]
+ },
+ "Hamamelis": {
+  "label": "ハマメリス",
+  "common": [
+   "マンサク属"
+  ]
+ },
+ "Hevea": {
+  "label": "パラゴムノキ属"
+ },
+ "Hevea brasiliensis": {
+  "label": "パラゴムノキ",
+  "wiki": "パラゴムノキ",
+  "common": [
+   "パラゴムノキ"
+  ]
+ },
+ "Hibiscus": {
+  "label": "フヨウ属",
+  "wiki": "フヨウ属"
+ },
+ "Hibiscus × rosa-sinensis": {
+  "label": "ブッソウゲ",
+  "wiki": "ブッソウゲ",
+  "also": [
+   "Hibiscus rosa-sinensis",
+   "ハイビスカス",
+   "仏桑花"
+  ]
+ },
+ "Hibiscus syriacus": {
+  "label": "ムクゲ",
+  "wiki": "ムクゲ",
+  "common": [
+   "ムクゲ (木槿)"
+  ],
+  "also": [
+   "むくげ",
+   "モクキンカ",
+   "モクキンピ",
+   "木槿",
+   "木槿皮",
+   "木槿花",
+   "槿"
+  ]
+ },
+ "Hippophae": {
+  "label": "シーバックソーン",
+  "wiki": "サジー",
+  "also": [
+   "サジー"
+  ]
+ },
+ "Hippophae rhamnoides": {
+  "label": "サジー",
+  "also": [
+   "シーバックソーン",
+   "シーバックソーン油",
+   "シーベリー",
+   "チャチャルガン",
+   "チャツァルガン",
+   "ヒッポファエ",
+   "ヒッポファエ属",
+   "沙棘"
+  ]
+ },
+ "Ilex": {
+  "label": "モチノキ属",
+  "common": [
+   "モチノキ属"
+  ],
+  "also": [
+   "ホリー"
+  ]
+ },
+ "Ilex aquifolium": {
+  "label": "セイヨウヒイラギ",
+  "wiki": "セイヨウヒイラギ",
+  "also": [
+   "セイヨウヒイラギモチ",
+   "ホリー",
+   "西洋ヒイラギ",
+   "西洋柊"
+  ]
+ },
+ "Ilex paraguariensis": {
+  "label": "イェルバ・マテ",
+  "wiki": "イェルバ・マテ",
+  "also": [
+   "マテチャノキ"
+  ]
+ },
+ "Ilex rotunda": {
+  "label": "クロガネモチ",
+  "wiki": "クロガネモチ",
+  "also": [
+   "黒鉄黐"
+  ]
+ },
+ "Jacaranda": {
+  "label": "ジャカランダ属",
+  "wiki": "キリモドキ属",
+  "also": [
+   "キリモドキ属",
+   "ジャカランダ",
+   "タルコ"
+  ]
+ },
+ "Jacaranda mimosifolia": {
+  "label": "キリモドキ",
+  "also": [
+   "Jacaranda mimosifolia",
+   "シウンボク",
+   "ジャカランダ"
+  ]
+ },
+ "Jubaea chilensis": {
+  "label": "チリサケヤシ",
+  "wiki": "チリヤシ"
+ },
+ "Juglans": {
+  "label": "クルミ",
+  "wiki": "クルミ"
+ },
+ "Juglans cinerea": {
+  "label": "バターナット",
+  "also": [
+   "オトコグルミ",
+   "バタークルミ"
+  ]
+ },
+ "Juglans nigra": {
+  "label": "ユグランス・ニグラ",
+  "also": [
+   "クログルミ",
+   "黒くるみ"
+  ]
+ },
+ "Juglans regia": {
+  "label": "シナノグルミ",
+  "wiki": "シナノグルミ",
+  "also": [
+   "カシグルミ",
+   "ペルシャグルミ"
+  ]
+ },
+ "Juniperus": {
+  "label": "ビャクシン属",
+  "wiki": "ビャクシン属",
+  "also": [
+   "ネズミサシ属"
+  ]
+ },
+ "Juniperus chinensis": {
+  "label": "イブキ",
+  "wiki": "イブキ",
+  "common": [
+   "イブキ"
+  ],
+  "also": [
+   "イブキビャクシン",
+   "キンイブキ",
+   "シンパク",
+   "タマイブキ",
+   "ビャクシン",
+   "ミヤマビャクシン",
+   "柏槇"
+  ]
+ },
+ "Juniperus communis": {
+  "label": "セイヨウネズ",
+  "wiki": "セイヨウネズ",
+  "also": [
+   "ジュニパー"
+  ]
+ },
+ "Juniperus phoenicea": {
+  "label": "カナリアビャクシン"
+ },
+ "Juniperus scopulorum": {
+  "label": "コロラドビャクシン",
+  "wiki": "コロラドビャクシン"
+ },
+ "Juniperus thurifera": {
+  "label": "スペインビャクシン"
+ },
+ "Juniperus virginiana": {
+  "label": "エンピツビャクシン",
+  "wiki": "エンピツビャクシン",
+  "common": [
+   "エンピツビャクシン"
+  ]
+ },
+ "Koelreuteria": {
+  "label": "モクゲンジ属",
+  "also": [
+   "木欒子属"
+  ]
+ },
+ "Laburnum": {
+  "label": "キングサリ属",
+  "also": [
+   "金鎖属"
+  ]
+ },
+ "Laburnum anagyroides": {
+  "label": "キングサリ",
+  "wiki": "キングサリ",
+  "also": [
+   "キバナフジ"
+  ]
+ },
+ "Lagerstroemia": {
+  "label": "サルスベリ属",
+  "wiki": "サルスベリ属"
+ },
+ "Lagerstroemia indica": {
+  "label": "サルスベリ",
+  "wiki": "サルスベリ",
+  "also": [
+   "Lagerstroemia indica",
+   "さるすべり",
+   "ヒャクジツコウ",
+   "猿滑",
+   "百日紅"
+  ]
+ },
+ "Lagerstroemia speciosa": {
+  "label": "バナバ",
+  "wiki": "バナバ",
+  "also": [
+   "オオバナサルスベリ",
+   "大花百日紅"
+  ]
+ },
+ "Larix": {
+  "label": "カラマツ属",
+  "wiki": "カラマツ属",
+  "also": [
+   "唐松",
+   "落葉松"
+  ]
+ },
+ "Larix decidua": {
+  "label": "ヨーロッパカラマツ",
+  "wiki": "ヨーロッパカラマツ",
+  "also": [
+   "ラリクス・デキドゥア",
+   "ラーチ"
+  ]
+ },
+ "Larix kaempferi": {
+  "label": "カラマツ",
+  "wiki": "カラマツ",
+  "also": [
+   "アカミカラマツ",
+   "シダレカラマツ",
+   "フジマツ",
+   "ラクヨウショウ",
+   "唐松",
+   "落葉松"
+  ]
+ },
+ "Larix laricina": {
+  "label": "アメリカカラマツ"
+ },
+ "Larix sibirica": {
+  "label": "シベリアカラマツ",
+  "wiki": "シベリアカラマツ",
+  "also": [
+   "西伯利亜落葉松"
+  ]
+ },
+ "Laurus nobilis": {
+  "label": "ゲッケイジュ",
+  "wiki": "ゲッケイジュ",
+  "also": [
+   "ゲッケイジツ",
+   "ゲッケイジュ属",
+   "ゲッケイヨウ",
+   "ローレル",
+   "月桂実",
+   "月桂樹",
+   "月桂葉"
+  ]
+ },
+ "Leptospermum": {
+  "label": "ギョリュウバイ属",
+  "wiki": "ギョリュウバイ属",
+  "also": [
+   "ネズモドキ属",
+   "レプトスペルマム"
+  ]
+ },
+ "Leucaena leucocephala": {
+  "label": "ギンネム",
+  "wiki": "ギンネム"
+ },
+ "Licania": {
+  "label": "リカニア属"
+ },
+ "Ligustrum": {
+  "label": "イボタノキ属",
+  "wiki": "イボタノキ属"
+ },
+ "Ligustrum japonicum": {
+  "label": "ネズミモチ",
+  "wiki": "ネズミモチ",
+  "common": [
+   "ネズミモチ"
+  ],
+  "also": [
+   "タマツバキ",
+   "鼠黐"
+  ]
+ },
+ "Ligustrum lucidum": {
+  "label": "トウネズミモチ",
+  "wiki": "トウネズミモチ"
+ },
+ "Ligustrum vulgare": {
+  "label": "セイヨウイボタ"
+ },
+ "Liquidambar": {
+  "label": "フウ属"
+ },
+ "Liquidambar formosana": {
+  "label": "フウ",
+  "wiki": "フウ",
+  "also": [
+   "イガカエデ",
+   "サンカクバフウ",
+   "タイワンフウ"
+  ]
+ },
+ "Liquidambar styraciflua": {
+  "label": "モミジバフウ",
+  "wiki": "モミジバフウ",
+  "also": [
+   "アメリカフウ",
+   "アメリカンレッドガム"
+  ]
+ },
+ "Liriodendron": {
+  "label": "ユリノキ属",
+  "wiki": "ユリノキ属",
+  "also": [
+   "Liriodendron"
+  ]
+ },
+ "Liriodendron tulipifera": {
+  "label": "ユリノキ",
+  "wiki": "ユリノキ",
+  "also": [
+   "百合木",
+   "百合樹"
+  ]
+ },
+ "Livistona": {
+  "label": "ビロウ",
+  "also": [
+   "アヂマサ",
+   "クバ",
+   "ビロウ属",
+   "ホキ"
+  ]
+ },
+ "Livistona chinensis": {
+  "label": "ビロウ",
+  "wiki": "ビロウ",
+  "also": [
+   "枇榔",
+   "檳榔",
+   "蒲葵"
+  ]
+ },
+ "Luma": {
+  "label": "ルマ"
+ },
+ "Maackia amurensis": {
+  "label": "イヌエンジュ",
+  "wiki": "イヌエンジュ",
+  "common": [
+   "イヌエンジュ"
+  ],
+  "also": [
+   "犬槐"
+  ]
+ },
+ "Maclura": {
+  "label": "ハリグワ属"
+ },
+ "Maclura pomifera": {
+  "label": "アメリカハリグワ",
+  "also": [
+   "オセージ・オレンジ"
+  ]
+ },
+ "Magnolia": {
+  "label": "モクレン属",
+  "wiki": "モクレン属",
+  "common": [
+   "モクレン属"
+  ],
+  "also": [
+   "マグノリア"
+  ]
+ },
+ "Magnolia denudata": {
+  "label": "ハクモクレン",
+  "wiki": "ハクモクレン",
+  "also": [
+   "Magnolia denudata",
+   "白モクレン",
+   "白木蓮"
+  ]
+ },
+ "Magnolia grandiflora": {
+  "label": "タイサンボク",
+  "wiki": "タイサンボク",
+  "common": [
+   "タイサンボク"
+  ],
+  "also": [
+   "タイザンボク",
+   "大山木",
+   "広玉蘭",
+   "泰山木"
+  ]
+ },
+ "Magnolia kobus": {
+  "label": "コブシ",
+  "wiki": "コブシ",
+  "also": [
+   "キタコブシ",
+   "シンイ",
+   "拳",
+   "辛夷"
+  ]
+ },
+ "Magnolia liliiflora": {
+  "label": "モクレン",
+  "wiki": "モクレン",
+  "also": [
+   "シモクレン",
+   "ハネズ",
+   "モクレンゲ",
+   "木蓮",
+   "木蘭",
+   "紫木蓮"
+  ]
+ },
+ "Magnolia stellata": {
+  "label": "シデコブシ",
+  "wiki": "シデコブシ",
+  "also": [
+   "ヒメコブシ"
+  ]
+ },
+ "Magnolia virginiana": {
+  "label": "バージニアモクレン",
+  "also": [
+   "ヒメタイサンボク"
+  ]
+ },
+ "Malus": {
+  "label": "リンゴ属",
+  "wiki": "リンゴ属",
+  "common": [
+   "リンゴ属"
+  ]
+ },
+ "Malus domestica": {
+  "label": "セイヨウリンゴ",
+  "wiki": "セイヨウリンゴ",
+  "common": [
+   "セイヨウリンゴ"
+  ],
+  "also": [
+   "リンゴ",
+   "西洋林檎"
+  ]
+ },
+ "Malus sieversii": {
+  "label": "マルス・シエウェルシイ"
+ },
+ "Malus sylvestris": {
+  "label": "ワイルドクラブアップル",
+  "also": [
+   "クラブアップル"
+  ]
+ },
+ "Malus tschonoskii": {
+  "label": "オオウラジロノキ",
+  "wiki": "オオウラジロノキ",
+  "common": [
+   "オオウラジロノキ"
+  ],
+  "also": [
+   "オオズミ",
+   "ズミノキ",
+   "大裏白の木"
+  ]
+ },
+ "Mangifera": {
+  "label": "マンゴー属"
+ },
+ "Mangifera indica": {
+  "label": "マンゴー",
+  "wiki": "マンギフェラ・インディカ"
+ },
+ "Maytenus": {
+  "label": "ハリツルマサキ属"
+ },
+ "Melaleuca": {
+  "label": "メラルーカ属",
+  "also": [
+   "コバノブラシノキ属",
+   "メラルーカ",
+   "メラレウカ属"
+  ]
+ },
+ "Melaleuca ericifolia": {
+  "label": "ラベンダーティーツリー",
+  "also": [
+   "エリシフォリア"
+  ]
+ },
+ "Melia": {
+  "label": "センダン属"
+ },
+ "Melia azedarach": {
+  "label": "センダン",
+  "wiki": "センダン",
+  "also": [
+   "クレンシ",
+   "クレンピ",
+   "栴檀",
+   "楝",
+   "苦楝子",
+   "苦楝皮"
+  ]
+ },
+ "Mespilus": {
+  "label": "セイヨウカリン属"
+ },
+ "Mespilus germanica": {
+  "label": "セイヨウカリン",
+  "wiki": "セイヨウカリン",
+  "common": [
+   "セイヨウカリン"
+  ],
+  "also": [
+   "西洋カリン",
+   "西洋花梨"
+  ]
+ },
+ "Mesua ferrea": {
+  "label": "セイロンテツボク"
+ },
+ "Metasequoia": {
+  "label": "メタセコイア属",
+  "also": [
+   "アケボノスギ属"
+  ]
+ },
+ "Metasequoia glyptostroboides": {
+  "label": "メタセコイア",
+  "wiki": "メタセコイア",
+  "common": [
+   "メタセコイア"
+  ],
+  "also": [
+   "アケボノスギ",
+   "メタセコイヤ"
+  ]
+ },
+ "Metrosideros": {
+  "label": "メトロシデロス属",
+  "wiki": "ムニンフトモモ属",
+  "also": [
+   "オガサワラフトモモ属"
+  ]
+ },
+ "Metrosideros excelsa": {
+  "label": "メトロシデロス・エクスケルサ",
+  "wiki": "メトロシデロス・エクスケルサ",
+  "also": [
+   "Metrosideros excelsa",
+   "ケムニンフトモモ",
+   "ニュージーランドクリスマスツリー",
+   "ポウフータカーワ",
+   "ポフツカワ",
+   "ポフトゥカワ",
+   "メテロシデーロス・エクセルサ"
+  ]
+ },
+ "Monoon": {
+  "label": "クロボウモドキ属",
+  "wiki": "クロボウモドキ属"
+ },
+ "Monoon longifolium": {
+  "label": "マストツリー",
+  "wiki": "マストツリー"
+ },
+ "Moringa": {
+  "label": "ワサビノキ",
+  "wiki": "ワサビノキ属",
+  "also": [
+   "モリンガ",
+   "ワサビノキ科",
+   "山葵の木"
+  ]
+ },
+ "Moringa oleifera": {
+  "label": "モリンガ　オレィフェラ",
+  "wiki": "ワサビノキ"
+ },
+ "Morus": {
+  "label": "クワ",
+  "wiki": "クワ",
+  "also": [
+   "クワ属",
+   "桑"
+  ]
+ },
+ "Morus alba": {
+  "label": "マグワ",
+  "wiki": "マグワ",
+  "also": [
+   "Morus alba",
+   "kuwa"
+  ]
+ },
+ "Morus nigra": {
+  "label": "クロミグワ"
+ },
+ "Musa": {
+  "label": "バショウ属",
+  "wiki": "バショウ属"
+ },
+ "Myrica": {
+  "label": "Myrica",
+  "also": [
+   "ベイベリー"
+  ]
+ },
+ "Myrica rubra": {
+  "label": "ヤマモモ",
+  "wiki": "ヤマモモ",
+  "common": [
+   "ヤマモモ"
+  ],
+  "also": [
+   "Myrica rubra",
+   "やまもも",
+   "ミリカ",
+   "ヤマモモ属",
+   "ヨウバイヒ",
+   "山桃",
+   "楊梅",
+   "楊梅皮"
+  ]
+ },
+ "Nerium": {
+  "label": "キョウチクトウ属"
+ },
+ "Nerium oleander": {
+  "label": "キョウチクトウ",
+  "wiki": "キョウチクトウ",
+  "common": [
+   "キョウチクトウ"
+  ],
+  "also": [
+   "きょうちくとう",
+   "セイヨウキョウチクトウ",
+   "夾竹桃"
+  ]
+ },
+ "Nothofagus": {
+  "label": "ナンキョクブナ科",
+  "also": [
+   "ナンキョクブナ属"
+  ]
+ },
+ "Nothofagus dombeyi": {
+  "label": "ドンベイミナミブナ"
+ },
+ "Nothofagus obliqua": {
+  "label": "ローブルミナミブナ",
+  "wiki": "ローブルミナミブナ",
+  "also": [
+   "Nothofagus obliqua",
+   "ローブルペリン"
+  ]
+ },
+ "Nyssa sylvatica": {
+  "label": "ヌマミズキ"
+ },
+ "Olea": {
+  "label": "オリーブ属",
+  "wiki": "オリーブ属"
+ },
+ "Olea europaea": {
+  "label": "オリーブ",
+  "wiki": "オリーブ",
+  "also": [
+   "オリーヴ",
+   "オレフ",
+   "オレーフ",
+   "阿列布"
+  ]
+ },
+ "Osmanthus": {
+  "label": "モクセイ属",
+  "wiki": "モクセイ属"
+ },
+ "Osmanthus fragrans": {
+  "label": "モクセイ",
+  "wiki": "モクセイ",
+  "common": [
+   "モクセイ"
+  ],
+  "also": [
+   "きんもくせい",
+   "桂花",
+   "金木犀"
+  ]
+ },
+ "Ostrya": {
+  "label": "アサダ属"
+ },
+ "Pachira": {
+  "label": "パキラ",
+  "wiki": "パキラ属"
+ },
+ "Pachira aquatica": {
+  "label": "カイエンナッツ",
+  "also": [
+   "パキラ"
+  ]
+ },
+ "Parrotia": {
+  "label": "パロッティア"
+ },
+ "Parrotia persica": {
+  "label": "パロッティア・ペルシカ"
+ },
+ "Paulownia tomentosa": {
+  "label": "キリ",
+  "wiki": "キリ",
+  "common": [
+   "キリ"
+  ],
+  "also": [
+   "Paulowniaceae",
+   "キリ科",
+   "桐",
+   "桐花"
+  ]
+ },
+ "Peltophorum": {
+  "label": "コウエンボク属",
+  "also": [
+   "黄炎木属",
+   "黄焔木属"
+  ]
+ },
+ "Persea": {
+  "label": "ペルセア"
+ },
+ "Persea americana": {
+  "label": "アボカド",
+  "wiki": "アボカド",
+  "also": [
+   "アボガト",
+   "アボガド",
+   "アヴォカド",
+   "ワニナシ",
+   "森のバター",
+   "鰐梨"
+  ]
+ },
+ "Phellodendron": {
+  "label": "キハダ属"
+ },
+ "Phellodendron amurense": {
+  "label": "キハダ",
+  "wiki": "キハダ (植物)",
+  "also": [
+   "オウバク",
+   "黄柏"
+  ]
+ },
+ "Phoenix": {
+  "label": "ナツメヤシ属",
+  "wiki": "ナツメヤシ属"
+ },
+ "Phoenix canariensis": {
+  "label": "カナリーヤシ",
+  "wiki": "カナリーヤシ",
+  "also": [
+   "フェニックス"
+  ]
+ },
+ "Phoenix dactylifera": {
+  "label": "ナツメヤシ",
+  "wiki": "ナツメヤシ",
+  "also": [
+   "なつめやし"
+  ]
+ },
+ "Phoenix roebelenii": {
+  "label": "シンノウヤシ",
+  "wiki": "シンノウヤシ",
+  "also": [
+   "ロベヤシ",
+   "親王椰子"
+  ]
+ },
+ "Phoenix sylvestris": {
+  "label": "サトウナツメヤシ"
+ },
+ "Photinia": {
+  "label": "カナメモチ属",
+  "wiki": "カナメモチ属",
+  "common": [
+   "カナメモチ"
+  ],
+  "also": [
+   "フォティニア",
+   "フォティニア属",
+   "フォーティニア",
+   "フォーティニア属"
+  ]
+ },
+ "Photinia serratifolia": {
+  "label": "オオカナメモチ",
+  "wiki": "オオカナメモチ"
+ },
+ "Phytolacca": {
+  "label": "ヤマゴボウ属",
+  "wiki": "ヤマゴボウ属"
+ },
+ "Picea": {
+  "label": "トウヒ属",
+  "wiki": "トウヒ属",
+  "also": [
+   "スプルース"
+  ]
+ },
+ "Picea abies": {
+  "label": "オウシュウトウヒ",
+  "wiki": "オウシュウトウヒ",
+  "also": [
+   "ドイツトウヒ",
+   "ドイツマツ",
+   "ドイツ松",
+   "ヨーロッパトウヒ",
+   "欧州唐檜"
+  ]
+ },
+ "Picea glauca": {
+  "label": "カナダトウヒ"
+ },
+ "Picea mariana": {
+  "label": "クロトウヒ",
+  "also": [
+   "ブラックスプルース",
+   "黒唐檜"
+  ]
+ },
+ "Picea obovata": {
+  "label": "シベリアトウヒ"
+ },
+ "Picea omorika": {
+  "label": "オモリカトウヒ",
+  "wiki": "オモリカトウヒ"
+ },
+ "Picea pungens": {
+  "label": "コロラドトウヒ",
+  "wiki": "コロラドトウヒ"
+ },
+ "Picea sitchensis": {
+  "label": "シトカトウヒ",
+  "also": [
+   "シトカスプルース",
+   "シトカ・スプルース"
+  ]
+ },
+ "Pinus": {
+  "label": "マツ",
+  "wiki": "マツ",
+  "common": [
+   "マツ属"
+  ],
+  "also": [
+   "パイン",
+   "ピヌス",
+   "マツ属",
+   "松"
+  ]
+ },
+ "Pinus banksiana": {
+  "label": "バンクスマツ",
+  "wiki": "バンクスマツ"
+ },
+ "Pinus canariensis": {
+  "label": "カナリアマツ",
+  "also": [
+   "カナリーマツ",
+   "ピナス・カナリアンシス"
+  ]
+ },
+ "Pinus cembra": {
+  "label": "スイス松",
+  "also": [
+   "スイスマツ",
+   "ヨーロッパハイマツ"
+  ]
+ },
+ "Pinus contorta": {
+  "label": "ロッジポールパイン",
+  "wiki": "コントルタマツ",
+  "also": [
+   "コントルタマツ",
+   "ロッジポールマツ",
+   "ロッジポール松の木"
+  ]
+ },
+ "Pinus echinata": {
+  "label": "エキナタマツ",
+  "wiki": "エキナタマツ"
+ },
+ "Pinus halepensis": {
+  "label": "アレッポマツ",
+  "wiki": "アレッポマツ"
+ },
+ "Pinus mugo": {
+  "label": "モンタナマツ",
+  "wiki": "モンタナマツ",
+  "also": [
+   "スイスコウザンマツ",
+   "スイスミヤママツ",
+   "ムゴマツ"
+  ]
+ },
+ "Pinus nigra": {
+  "label": "ヨーロッパクロマツ",
+  "wiki": "ヨーロッパクロマツ",
+  "common": [
+   "ヨーロッパクロマツ"
+  ],
+  "also": [
+   "ヨーローッパクロマツ"
+  ]
+ },
+ "Pinus palustris": {
+  "label": "ダイオウマツ",
+  "wiki": "ダイオウマツ",
+  "common": [
+   "ダイオウマツ"
+  ],
+  "also": [
+   "ダイオウショウ"
+  ]
+ },
+ "Pinus peuce": {
+  "label": "マケドニアマツ"
+ },
+ "Pinus pinaster": {
+  "label": "フランスカイガンショウ",
+  "wiki": "フランスカイガンショウ",
+  "also": [
+   "オニマツ",
+   "カイガンショウ",
+   "カイガンマツ",
+   "フッコクカイガンショウ"
+  ]
+ },
+ "Pinus pinea": {
+  "label": "カサマツ",
+  "wiki": "イタリアカサマツ",
+  "also": [
+   "イタリアカサマツ"
+  ]
+ },
+ "Pinus ponderosa": {
+  "label": "ポンデローサマツ",
+  "also": [
+   "ポンデローサパイン",
+   "ポンデローサ松"
+  ]
+ },
+ "Pinus radiata": {
+  "label": "ラジアータパイン",
+  "wiki": "ラジアータパイン",
+  "also": [
+   "モンテレーマツ",
+   "ラジアータマツ"
+  ]
+ },
+ "Pinus resinosa": {
+  "label": "レジノーサマツ",
+  "wiki": "レジノーサマツ"
+ },
+ "Pinus rigida": {
+  "label": "リギダマツ",
+  "wiki": "リギダマツ"
+ },
+ "Pinus strobus": {
+  "label": "ストローブマツ",
+  "wiki": "ストローブマツ"
+ },
+ "Pinus sylvestris": {
+  "label": "ヨーロッパアカマツ",
+  "wiki": "ヨーロッパアカマツ",
+  "also": [
+   "オウシュウアカマツ",
+   "セイヨウアカマツ",
+   "レッドパイン"
+  ]
+ },
+ "Pinus taeda": {
+  "label": "テーダマツ",
+  "wiki": "テーダマツ"
+ },
+ "Pinus thunbergii": {
+  "label": "クロマツ",
+  "wiki": "クロマツ",
+  "also": [
+   "くろまつ",
+   "オマツ",
+   "タギョウクロマツ",
+   "ミカワクロマツ",
+   "男松",
+   "雄松"
+  ]
+ },
+ "Pinus wallichiana": {
+  "label": "ヒマラヤゴヨウ"
+ },
+ "Pistacia": {
+  "label": "ランシンボク属",
+  "also": [
+   "カイノキ属"
+  ]
+ },
+ "Pistacia chinensis": {
+  "label": "ランシンボク",
+  "wiki": "カイノキ",
+  "also": [
+   "カイジュ",
+   "カイノキ",
+   "クシノキ",
+   "トネリバハゼ",
+   "ナンバンハゼ",
+   "南蛮櫨",
+   "孔子の木",
+   "楷",
+   "楷樹",
+   "爛心木"
+  ]
+ },
+ "Pittosporum": {
+  "label": "トベラ属",
+  "wiki": "トベラ属",
+  "common": [
+   "トベラ属"
+  ],
+  "also": [
+   "ピットスポルム"
+  ]
+ },
+ "Platanus": {
+  "label": "スズカケノキ属",
+  "wiki": "プラタナス",
+  "also": [
+   "プラタナス"
+  ]
+ },
+ "Platanus × hispanica": {
+  "label": "モミジバスズカケノキ",
+  "wiki": "モミジバスズカケノキ",
+  "also": [
+   "カエデバスズカケノキ"
+  ]
+ },
+ "Platanus occidentalis": {
+  "label": "アメリカスズカケノキ",
+  "wiki": "アメリカスズカケノキ",
+  "common": [
+   "アメリカスズカケノキ"
+  ],
+  "also": [
+   "アメリカスズカケ",
+   "セイヨウボタンノキ",
+   "ボタンの木",
+   "ボタンノキ"
+  ]
+ },
+ "Platanus orientalis": {
+  "label": "スズカケノキ",
+  "wiki": "スズカケノキ"
+ },
+ "Platycladus orientalis": {
+  "label": "コノテガシワ",
+  "wiki": "コノテガシワ"
+ },
+ "Plumeria": {
+  "label": "プルメリア",
+  "wiki": "プルメリア"
+ },
+ "Podocarpus": {
+  "label": "マキ属",
+  "also": [
+   "ポドカルプス属"
+  ]
+ },
+ "Podocarpus macrophyllus": {
+  "label": "イヌマキ",
+  "wiki": "イヌマキ",
+  "also": [
+   "クサマキ",
+   "槇",
+   "犬槇",
+   "真木"
+  ]
+ },
+ "Podocarpus salignus": {
+  "label": "チリヤナギバマキ"
+ },
+ "Populus": {
+  "label": "ポプラ",
+  "wiki": "ポプラ",
+  "also": [
+   "ハコヤナギ属",
+   "ポプラ属",
+   "ヤマナラシ属"
+  ]
+ },
+ "Populus × canadensis": {
+  "label": "カロリナポプラ"
+ },
+ "Populus alba": {
+  "label": "ギンドロ",
+  "wiki": "ギンドロ",
+  "common": [
+   "ギンドロ"
+  ],
+  "also": [
+   "ウラジロハコヤナギ",
+   "ハクヨウ"
+  ]
+ },
+ "Populus deltoides": {
+  "label": "ヒロハハコヤナギ",
+  "also": [
+   "コットンウッド"
+  ]
+ },
+ "Populus nigra": {
+  "label": "セイヨウハコヤナギ",
+  "wiki": "セイヨウハコヤナギ",
+  "common": [
+   "セイヨウハコヤナギ"
+  ]
+ },
+ "Populus tremula": {
+  "label": "ヨーロッパヤマナラシ",
+  "also": [
+   "アスペン",
+   "ヨーロピアンアスペン"
+  ]
+ },
+ "Populus tremuloides": {
+  "label": "アメリカヤマナラシ"
+ },
+ "Prosopis": {
+  "label": "プロソピス属"
+ },
+ "Prunus": {
+  "label": "スモモ属",
+  "wiki": "サクラ属",
+  "also": [
+   "サクラ属",
+   "プルヌス属",
+   "広義のサクラ属",
+   "広義サクラ属"
+  ]
+ },
+ "Prunus × subhirtella": {
+  "label": "コヒガン",
+  "wiki": "コヒガン",
+  "common": [
+   "コヒガン"
+  ],
+  "also": [
+   "小彼岸"
+  ]
+ },
+ "Prunus × yedoensis": {
+  "label": "ソメイヨシノ",
+  "wiki": "ソメイヨシノ",
+  "also": [
+   "吉野桜",
+   "染井吉野"
+  ]
+ },
+ "Prunus armeniaca": {
+  "label": "アンズ",
+  "wiki": "アンズ",
+  "also": [
+   "あんず",
+   "カラモモ",
+   "ホンアンズ",
+   "唐桃",
+   "杏",
+   "杏子"
+  ]
+ },
+ "Prunus avium": {
+  "label": "セイヨウミザクラ",
+  "wiki": "セイヨウミザクラ"
+ },
+ "Prunus cerasifera": {
+  "label": "チェリープラム",
+  "also": [
+   "ベニバスモモ",
+   "紅葉スモモ"
+  ]
+ },
+ "Prunus cerasus": {
+  "label": "スミミザクラ",
+  "wiki": "スミミザクラ",
+  "common": [
+   "スミミザクラ"
+  ],
+  "also": [
+   "スミセイヨウミザクラ",
+   "スミノミザクラ"
+  ]
+ },
+ "Prunus domestica": {
+  "label": "セイヨウスモモ",
+  "wiki": "セイヨウスモモ"
+ },
+ "Prunus dulcis": {
+  "label": "アーモンド",
+  "also": [
+   "ハタンキョウ",
+   "ヘントウ",
+   "巴旦杏",
+   "杏仁霜",
+   "苦扁桃"
+  ]
+ },
+ "Prunus insititia": {
+  "label": "ダムソン・プラム"
+ },
+ "Prunus itosakura": {
+  "label": "エドヒガン",
+  "wiki": "エドヒガン"
+ },
+ "Prunus japonica": {
+  "label": "ニワウメ",
+  "wiki": "ニワウメ"
+ },
+ "Prunus laurocerasus": {
+  "label": "セイヨウバクチノキ",
+  "also": [
+   "ベニバスモモ"
+  ]
+ },
+ "Prunus lusitanica": {
+  "label": "ポルトガルゲッケイジュ"
+ },
+ "Prunus maackii": {
+  "label": "ウラボシザクラ"
+ },
+ "Prunus mahaleb": {
+  "label": "プルヌス・マハレブ"
+ },
+ "Prunus mume": {
+  "label": "ウメ",
+  "wiki": "ウメ",
+  "common": [
+   "ウメ（梅）"
+  ],
+  "also": [
+   "ウバイ",
+   "コウバイ",
+   "ハクバイ",
+   "初名草",
+   "匂草",
+   "好文木",
+   "春告草",
+   "梅",
+   "烏梅",
+   "花の兄",
+   "花兄",
+   "風待草",
+   "香散見草",
+   "香栄草"
+  ]
+ },
+ "Prunus padus": {
+  "label": "エゾノウワミズザクラ",
+  "wiki": "エゾノウワミズザクラ"
+ },
+ "Prunus persica": {
+  "label": "モモ",
+  "wiki": "モモ",
+  "common": [
+   "モモ"
+  ]
+ },
+ "Prunus sargentii": {
+  "label": "オオヤマザクラ",
+  "wiki": "オオヤマザクラ",
+  "also": [
+   "エゾヤマザクラ",
+   "ベニヤマザクラ",
+   "大山桜"
+  ]
+ },
+ "Prunus serotina": {
+  "label": "アメリカクロミザクラ"
+ },
+ "Prunus serrulata": {
+  "label": "サトザクラ",
+  "wiki": "サトザクラ",
+  "common": [
+   "桜"
+  ]
+ },
+ "Prunus spinosa": {
+  "label": "スピノサスモモ",
+  "wiki": "スピノサスモモ",
+  "common": [
+   "スピノサスモモ"
+  ],
+  "also": [
+   "スピノーサスモモ"
+  ]
+ },
+ "Pseudotsuga": {
+  "label": "トガサワラ属",
+  "wiki": "トガサワラ属"
+ },
+ "Pseudotsuga menziesii": {
+  "label": "ベイマツ",
+  "wiki": "ベイマツ",
+  "also": [
+   "アメリカトガサワラ",
+   "アメリカマツ",
+   "オレゴンパイン",
+   "オレゴン松",
+   "ダグラスファー",
+   "ダグラスモミ",
+   "ダグラス・ファー",
+   "メリケンマツ",
+   "米松"
+  ]
+ },
+ "Psidium": {
+  "label": "バンジロウ属",
+  "also": [
+   "グァバ",
+   "グアバ"
+  ]
+ },
+ "Psidium guajava": {
+  "label": "グアバ",
+  "wiki": "グアバ",
+  "also": [
+   "グァバ",
+   "グァヴァ",
+   "グアヴァ",
+   "バンジロウ",
+   "バンセキリュウ",
+   "蕃石榴"
+  ]
+ },
+ "Pterocarya": {
+  "label": "サワグルミ",
+  "common": [
+   "サワグルミ"
+  ]
+ },
+ "Pterocarya stenoptera": {
+  "label": "シナサワグルミ",
+  "wiki": "シナサワグルミ",
+  "also": [
+   "カンベイジュ",
+   "カンポウフウ"
+  ]
+ },
+ "Punica": {
+  "label": "ザクロ属",
+  "wiki": "ザクロ属",
+  "also": [
+   "柘榴属",
+   "石榴属",
+   "若榴属"
+  ]
+ },
+ "Punica granatum": {
+  "label": "ザクロ",
+  "wiki": "ザクロ",
+  "common": [
+   "ザクロ"
+  ],
+  "also": [
+   "Punica granatum",
+   "柘榴",
+   "石榴",
+   "若榴"
+  ]
+ },
+ "Pyrus": {
+  "label": "ナシ属",
+  "wiki": "ナシ属"
+ },
+ "Pyrus calleryana": {
+  "label": "マメナシ",
+  "wiki": "マメナシ",
+  "also": [
+   "イヌナシ"
+  ]
+ },
+ "Pyrus communis": {
+  "label": "セイヨウナシ",
+  "wiki": "セイヨウナシ",
+  "common": [
+   "セイヨウナシ"
+  ],
+  "also": [
+   "洋なし",
+   "洋ナシ",
+   "洋梨",
+   "西洋なし",
+   "西洋ナシ",
+   "西洋梨"
+  ]
+ },
+ "Pyrus pyrifolia": {
+  "label": "ヤマナシ",
+  "wiki": "ヤマナシ",
+  "also": [
+   "なし",
+   "ナシ",
+   "梨"
+  ]
+ },
+ "Quercus": {
+  "label": "コナラ属",
+  "wiki": "コナラ属",
+  "common": [
+   "オーク"
+  ],
+  "also": [
+   "オーク"
+  ]
+ },
+ "Quercus acutissima": {
+  "label": "クヌギ",
+  "wiki": "クヌギ",
+  "common": [
+   "クヌギ"
+  ],
+  "also": [
+   "くぬぎ",
+   "つるばみ",
+   "ツルバミ",
+   "ボクソク",
+   "椚",
+   "椚木",
+   "椢",
+   "樸樕"
+  ]
+ },
+ "Quercus alba": {
+  "label": "アルバオーク"
+ },
+ "Quercus cerris": {
+  "label": "ターキー・オーク",
+  "also": [
+   "トルコオーク",
+   "トルコカシ",
+   "トルコナラ"
+  ]
+ },
+ "Quercus faginea": {
+  "label": "ポルトガルカシ"
+ },
+ "Quercus frainetto": {
+  "label": "ハンガリーオーク"
+ },
+ "Quercus ilex": {
+  "label": "セイヨウヒイラギガシ",
+  "wiki": "セイヨウヒイラギガシ",
+  "also": [
+   "コナラ属",
+   "トキワガシ",
+   "ホルムオーク",
+   "ヨーロピアンオーク"
+  ]
+ },
+ "Quercus myrsinifolia": {
+  "label": "シラカシ",
+  "wiki": "シラカシ",
+  "also": [
+   "白樫",
+   "白橿"
+  ]
+ },
+ "Quercus palustris": {
+  "label": "ピンオーク"
+ },
+ "Quercus petraea": {
+  "label": "フユナラ",
+  "wiki": "フユナラ"
+ },
+ "Quercus robur": {
+  "label": "ヨーロッパナラ",
+  "wiki": "ヨーロッパナラ",
+  "also": [
+   "イギリスナラ",
+   "イングリッシュオーク",
+   "オウシュウナラ",
+   "コモンオーク",
+   "欧州楢"
+  ]
+ },
+ "Quercus rotundifolia": {
+  "label": "ロトゥンディフォリアガシ"
+ },
+ "Quercus rubra": {
+  "label": "アカガシワ"
+ },
+ "Quercus suber": {
+  "label": "コルクガシ",
+  "wiki": "コルクガシ"
+ },
+ "Quillaja": {
+  "label": "キラヤ属"
+ },
+ "Quillaja saponaria": {
+  "label": "キラヤ",
+  "also": [
+   "キラジャ",
+   "サボンの木",
+   "シャボンの木",
+   "シャボンノキ",
+   "石鹸木"
+  ]
+ },
+ "Rhamnus": {
+  "label": "クロウメモドキ属",
+  "wiki": "クロウメモドキ属",
+  "common": [
+   "クロウメモドキ属"
+  ]
+ },
+ "Rhododendron": {
+  "label": "ツツジ",
+  "wiki": "ツツジ",
+  "also": [
+   "つつじ",
+   "ツツジ属",
+   "ロードデンドロン",
+   "躑躅",
+   "躑躅属"
+  ]
+ },
+ "Rhus": {
+  "label": "ヌルデ属",
+  "wiki": "スマック (植物)",
+  "common": [
+   "ヌルデ属"
+  ],
+  "also": [
+   "スーマック"
+  ]
+ },
+ "Rhus typhina": {
+  "label": "ルス・ティフィナ"
+ },
+ "Ribes": {
+  "label": "スグリ属",
+  "wiki": "スグリ属"
+ },
+ "Ribes rubrum": {
+  "label": "フサスグリ",
+  "wiki": "フサスグリ",
+  "also": [
+   "アカスグリ",
+   "グロゼイユ",
+   "シロスグリ",
+   "白すぐり",
+   "白スグリ",
+   "赤すぐり",
+   "赤スグリ"
+  ]
+ },
+ "Robinia": {
+  "label": "ハリエンジュ属",
+  "wiki": "ハリエンジュ属"
+ },
+ "Robinia pseudoacacia": {
+  "label": "ニセアカシア",
+  "wiki": "ニセアカシア",
+  "common": [
+   "ニセアカシア",
+   "ハリエンジュ"
+  ],
+  "also": [
+   "ハリエンジュ"
+  ]
+ },
+ "Roystonea oleracea": {
+  "label": "ダイオウヤシ"
+ },
+ "Sabal": {
+  "label": "サバル",
+  "wiki": "サバル",
+  "also": [
+   "クマデヤシ",
+   "クマデヤシ属",
+   "サバルヤシ",
+   "サバルヤシ属",
+   "サバル属",
+   "サバル連",
+   "セイバルヤシ",
+   "パルメット",
+   "パルメットヤシ"
+  ]
+ },
+ "Sabal palmetto": {
+  "label": "キューバサバル",
+  "also": [
+   "パルメットヤシ"
+  ]
+ },
+ "Salix": {
+  "label": "ヤナギ",
+  "wiki": "ヤナギ",
+  "also": [
+   "やなぎ",
+   "ウィロー",
+   "ヤナギ属",
+   "柳",
+   "楊柳",
+   "遊草"
+  ]
+ },
+ "Salix alba": {
+  "label": "セイヨウシロヤナギ"
+ },
+ "Salix babylonica": {
+  "label": "シダレヤナギ",
+  "wiki": "シダレヤナギ",
+  "also": [
+   "イトヤナギ",
+   "オオシダレ",
+   "オオシダレヤナギ",
+   "シダリヤナギ",
+   "セイコヤナギ",
+   "ロッカク",
+   "ロッカクヤナギ"
+  ]
+ },
+ "Salix caprea": {
+  "label": "バッコヤナギ",
+  "wiki": "バッコヤナギ"
+ },
+ "Salix cinerea": {
+  "label": "サリクス・キネレア"
+ },
+ "Salix viminalis": {
+  "label": "サリックス・ヴィミナリス"
+ },
+ "Samanea saman": {
+  "label": "モンキーポッド",
+  "wiki": "モンキーポッド"
+ },
+ "Sambucus": {
+  "label": "ニワトコ属",
+  "wiki": "ニワトコ属",
+  "common": [
+   "ニワトコ属"
+  ]
+ },
+ "Sambucus nigra": {
+  "label": "ニワトコ",
+  "wiki": "セイヨウニワトコ",
+  "also": [
+   "にわとこ",
+   "エルダーフラワー",
+   "エルダーベリー",
+   "セッコツボク",
+   "ニワトコ科",
+   "庭常",
+   "接骨木"
+  ]
+ },
+ "Santalum": {
+  "label": "ビャクダン属"
+ },
+ "Schinus molle": {
+  "label": "コショウボク",
+  "wiki": "コショウボク"
+ },
+ "Schinus terebinthifolia": {
+  "label": "サンショウモドキ",
+  "wiki": "サンショウモドキ"
+ },
+ "Senna": {
+  "label": "センナ属"
+ },
+ "Senna siamea": {
+  "label": "タガヤサン",
+  "wiki": "タガヤサン",
+  "also": [
+   "鉄刀木"
+  ]
+ },
+ "Sequoia": {
+  "label": "Sequoia"
+ },
+ "Sequoia sempervirens": {
+  "label": "セコイア",
+  "wiki": "セコイア",
+  "also": [
+   "イチイモドキ",
+   "セコイアスギ",
+   "セコイアメスギ",
+   "セコイア属",
+   "セコイヤ"
+  ]
+ },
+ "Sequoiadendron giganteum": {
+  "label": "セコイアデンドロン",
+  "wiki": "セコイアデンドロン",
+  "also": [
+   "セコイアデンドロン属"
+  ]
+ },
+ "Sorbus": {
+  "label": "ナナカマド属",
+  "wiki": "ナナカマド属"
+ },
+ "Sorbus alnifolia": {
+  "label": "アズキナシ",
+  "wiki": "アズキナシ"
+ },
+ "Sorbus aria": {
+  "label": "ホワイト・ビーム"
+ },
+ "Sorbus aucuparia": {
+  "label": "セイヨウナナカマド",
+  "wiki": "セイヨウナナカマド"
+ },
+ "Sorbus commixta": {
+  "label": "ナナカマド",
+  "wiki": "ナナカマド",
+  "common": [
+   "ナナカマド"
+  ],
+  "also": [
+   "Sorbus commixta",
+   "ななかまど",
+   "七竈"
+  ]
+ },
+ "Sorbus torminalis": {
+  "label": "カエデバアズキナシ"
+ },
+ "Spathodea campanulata": {
+  "label": "カエンボク",
+  "wiki": "カエンボク"
+ },
+ "Spondias dulcis": {
+  "label": "タヒチモンビン",
+  "wiki": "タヒチモンビン"
+ },
+ "Staphylea": {
+  "label": "ミツバウツギ属",
+  "wiki": "ミツバウツギ属"
+ },
+ "Staphylea pinnata": {
+  "label": "ミツバウツギ",
+  "wiki": "ミツバウツギ"
+ },
+ "Styphnolobium japonicum": {
+  "label": "エンジュ",
+  "wiki": "エンジュ",
+  "also": [
+   "えにす",
+   "ニガキ"
+  ]
+ },
+ "Syringa": {
+  "label": "ライラック",
+  "also": [
+   "ドスナラ",
+   "ハシドイ属"
+  ]
+ },
+ "Syringa reticulata": {
+  "label": "ハシドイ",
+  "wiki": "ハシドイ"
+ },
+ "Syringa vulgaris": {
+  "label": "ライラック",
+  "wiki": "ライラック",
+  "also": [
+   "ムラサキハシドイ",
+   "リラ",
+   "紫丁香花"
+  ]
+ },
+ "Syzygium": {
+  "label": "フトモモ属"
+ },
+ "Syzygium cumini": {
+  "label": "ドゥハット",
+  "also": [
+   "ムラサキフトモモ"
+  ]
+ },
+ "Tabebuia": {
+  "label": "タベブイア属",
+  "wiki": "タベブイア属"
+ },
+ "Tabebuia rosea": {
+  "label": "モモイロノウゼン",
+  "wiki": "キダチベニノウゼン"
+ },
+ "Tamarindus": {
+  "label": "タマリンド属"
+ },
+ "Tamarindus indica": {
+  "label": "タマリンド",
+  "wiki": "タマリンド",
+  "also": [
+   "チョウセンモダマ"
+  ]
+ },
+ "Tamarix": {
+  "label": "ギョリュウ",
+  "also": [
+   "ギョリュウ属",
+   "タマリクス",
+   "タマリスク"
+  ]
+ },
+ "Taxodium": {
+  "common": [
+   "ヌマスギ属"
+  ]
+ },
+ "Taxodium distichum": {
+  "label": "ラクウショウ",
+  "wiki": "ラクウショウ",
+  "also": [
+   "ヌマスギ",
+   "落羽松"
+  ]
+ },
+ "Taxus": {
+  "label": "イチイ属",
+  "wiki": "イチイ属",
+  "also": [
+   "タクサス属",
+   "一位属"
+  ]
+ },
+ "Taxus baccata": {
+  "label": "ヨーロッパイチイ",
+  "wiki": "ヨーロッパイチイ",
+  "also": [
+   "セイヨウイチイ",
+   "セイヨウオンコ",
+   "西洋イチイ",
+   "西洋一位"
+  ]
+ },
+ "Taxus cuspidata": {
+  "label": "イチイ",
+  "wiki": "イチイ",
+  "common": [
+   "イチイ"
+  ],
+  "also": [
+   "アララギ",
+   "イチイの木",
+   "オンコ",
+   "ミネゾ",
+   "一位"
+  ]
+ },
+ "Tecoma": {
+  "label": "テコマ",
+  "wiki": "テコマ属"
+ },
+ "Tecoma stans": {
+  "label": "タチノウゼン",
+  "wiki": "タチノウゼン"
+ },
+ "Tectona": {
+  "label": "チーク"
+ },
+ "Tectona grandis": {
+  "label": "チーク",
+  "wiki": "チーク",
+  "also": [
+   "チーク材"
+  ]
+ },
+ "Terminalia": {
+  "label": "モモタマナ属"
+ },
+ "Terminalia catappa": {
+  "label": "モモタマナ",
+  "wiki": "モモタマナ"
+ },
+ "Tetradium": {
+  "label": "ゴシュユ属",
+  "wiki": "ゴシュユ属",
+  "also": [
+   "呉茱萸属"
+  ]
+ },
+ "Tetradium daniellii": {
+  "label": "イヌゴシュユ"
+ },
+ "Theobroma cacao": {
+  "label": "カカオ",
+  "wiki": "カカオ",
+  "also": [
+   "カカオ豆",
+   "ココアノキ",
+   "加加阿"
+  ]
+ },
+ "Thevetia": {
+  "label": "キバナキョウチクトウ属",
+  "wiki": "キバナキョウチクトウ属"
+ },
+ "Thevetia peruviana": {
+  "label": "キバナキョウチクトウ属"
+ },
+ "Thuja": {
+  "label": "クロベ属",
+  "also": [
+   "ネズコ属"
+  ]
+ },
+ "Thuja occidentalis": {
+  "label": "ニオイヒバ",
+  "wiki": "ニオイヒバ",
+  "also": [
+   "匂檜葉"
+  ]
+ },
+ "Thuja plicata": {
+  "label": "アメリカネズコ",
+  "wiki": "アメリカネズコ",
+  "also": [
+   "ウェスタンレッドシダー",
+   "ウエスタンレッドシダー",
+   "ベイスギ",
+   "米杉"
+  ]
+ },
+ "Thuja standishii": {
+  "label": "クロベ",
+  "wiki": "クロベ",
+  "also": [
+   "ネズコ",
+   "𣜌"
+  ]
+ },
+ "Thujopsis": {
+  "common": [
+   "ヒバ"
+  ]
+ },
+ "Thujopsis dolabrata": {
+  "label": "アスナロ",
+  "wiki": "アスナロ",
+  "also": [
+   "あすなろ",
+   "アスナロ属",
+   "ヒノキアスナロ",
+   "档",
+   "羅漢柏",
+   "翌桧",
+   "翌檜"
+  ]
+ },
+ "Tilia": {
+  "label": "シナノキ属",
+  "wiki": "シナノキ属",
+  "also": [
+   "ライム・ツリー",
+   "ライム・トゥリー",
+   "リンデンの木",
+   "リンデン・ツリー",
+   "リンデン・トゥリー"
+  ]
+ },
+ "Tilia × europaea": {
+  "label": "セイヨウボダイジュ",
+  "wiki": "セイヨウシナノキ",
+  "also": [
+   "セイヨウシナノキ",
+   "ティユール",
+   "リンデンバウム"
+  ]
+ },
+ "Tilia americana": {
+  "label": "ティリア・アメリカーナ"
+ },
+ "Tilia cordata": {
+  "label": "コバノシナノキ",
+  "wiki": "フユボダイジュ",
+  "also": [
+   "フユボダイジュ"
+  ]
+ },
+ "Tilia platyphyllos": {
+  "label": "ナツボダイジュ",
+  "wiki": "ナツボダイジュ"
+ },
+ "Tilia tomentosa": {
+  "label": "ギンヨウボダイジュ",
+  "wiki": "ギンヨウボダイジュ",
+  "also": [
+   "シルバーライム"
+  ]
+ },
+ "Toona": {
+  "label": "チャンチン属",
+  "also": [
+   "香椿属"
+  ]
+ },
+ "Toona sinensis": {
+  "label": "チャンチン",
+  "wiki": "チャンチン"
+ },
+ "Trachycarpus": {
+  "label": "シュロ",
+  "wiki": "シュロ",
+  "also": [
+   "シュロ属",
+   "トウジュロ",
+   "ワジュロ",
+   "棕梠",
+   "棕櫚",
+   "椶櫚"
+  ]
+ },
+ "Trachycarpus fortunei": {
+  "label": "シュロ",
+  "common": [
+   "シュロ"
+  ],
+  "also": [
+   "ワジュロ",
+   "和棕櫚",
+   "棕梠",
+   "棕櫚",
+   "椶櫚"
+  ]
+ },
+ "Triadica": {
+  "label": "ナンキンハゼ属",
+  "wiki": "ナンキンハゼ属"
+ },
+ "Triadica sebifera": {
+  "label": "ナンキンハゼ",
+  "wiki": "ナンキンハゼ",
+  "also": [
+   "カンテラギ",
+   "トウハゼ",
+   "南京櫨",
+   "南京黄櫨",
+   "烏桕",
+   "烏臼",
+   "烏臼木"
+  ]
+ },
+ "Tristaniopsis laurina": {
+  "label": "カヌーカ"
+ },
+ "Tsuga": {
+  "label": "ツガ属",
+  "wiki": "ツガ属"
+ },
+ "Tsuga canadensis": {
+  "label": "カナダツガ",
+  "also": [
+   "ツガオイル"
+  ]
+ },
+ "Tsuga heterophylla": {
+  "label": "アメリカツガ",
+  "wiki": "アメリカツガ",
+  "also": [
+   "ウェスタンヘムロック",
+   "ウエスタンヘムロック"
+  ]
+ },
+ "Uapaca bojeri": {
+  "label": "ウアパカ・ボジェリ",
+  "wiki": "ウアパカ・ボジェリ",
+  "also": [
+   "Uapaca bojeri"
+  ]
+ },
+ "Ulmus": {
+  "label": "ニレ",
+  "wiki": "ニレ",
+  "common": [
+   "ニレ"
+  ],
+  "also": [
+   "にれ",
+   "ニレ属",
+   "楡",
+   "楡の木"
+  ]
+ },
+ "Ulmus americana": {
+  "label": "アメリカニレ"
+ },
+ "Ulmus glabra": {
+  "label": "セイヨウハルニレ"
+ },
+ "Ulmus laevis": {
+  "label": "ヨーロッパの白いニレ"
+ },
+ "Ulmus minor": {
+  "label": "ヨーロッパニレ"
+ },
+ "Ulmus parvifolia": {
+  "label": "アキニレ",
+  "wiki": "アキニレ",
+  "common": [
+   "アキニレ"
+  ],
+  "also": [
+   "イシゲヤキ",
+   "カワラゲヤキ",
+   "ヤマニレ"
+  ]
+ },
+ "Ulmus pumila": {
+  "label": "ノニレ",
+  "also": [
+   "野楡"
+  ]
+ },
+ "Vachellia": {
+  "label": "バケリア属"
+ },
+ "Vachellia nilotica": {
+  "label": "バブール",
+  "also": [
+   "アラビアゴムモドキ"
+  ]
+ },
+ "Viburnum": {
+  "label": "ガマズミ属",
+  "wiki": "ガマズミ属",
+  "common": [
+   "ガマズミ属"
+  ]
+ },
+ "Viburnum tinus": {
+  "label": "トキワガマズミ"
+ },
+ "Washingtonia": {
+  "label": "ワシントンヤシ属",
+  "wiki": "ワシントンヤシ属"
+ },
+ "Washingtonia filifera": {
+  "label": "ワシントンヤシ",
+  "wiki": "ワシントンヤシ",
+  "also": [
+   "カリフォルニア・ファン・パーム"
+  ]
+ },
+ "Washingtonia robusta": {
+  "label": "ワシントンヤシモドキ",
+  "wiki": "ワシントンヤシモドキ",
+  "also": [
+   "オキナヤシモドキ",
+   "オニジュロ",
+   "鬼棕櫚"
+  ]
+ },
+ "Wisteria": {
+  "label": "フジ属",
+  "wiki": "フジ属",
+  "also": [
+   "ウィステリア"
+  ]
+ },
+ "Wisteria floribunda": {
+  "label": "フジ",
+  "wiki": "フジ (植物)",
+  "common": [
+   "ノダフジ（野田藤）",
+   "フジ（藤）"
+  ],
+  "also": [
+   "ノダフジ",
+   "藤",
+   "藤棚"
+  ]
+ },
+ "Wodyetia": {
+  "label": "ウォデュエティア属"
+ },
+ "Xanthorrhoea": {
+  "label": "ススキノキ属",
+  "wiki": "ススキノキ属"
+ },
+ "Yucca": {
+  "label": "ユッカ",
+  "wiki": "ユッカ",
+  "also": [
+   "ユッカ属",
+   "青年の木"
+  ]
+ },
+ "Zelkova": {
+  "label": "ケヤキ属",
+  "wiki": "ケヤキ属",
+  "also": [
+   "欅属"
+  ]
+ },
+ "Zelkova serrata": {
+  "label": "ケヤキ",
+  "wiki": "ケヤキ",
+  "common": [
+   "keyaki"
+  ],
+  "also": [
+   "けやき",
+   "チョウセンケヤキ",
+   "ツキゲヤキ",
+   "ツキノキ",
+   "槻",
+   "槻の木",
+   "槻木",
+   "﨔"
+  ]
+ },
+ "Ziziphus mauritiana": {
+  "label": "インドナツメ",
+  "also": [
+   "インド梅"
+  ]
+ }
+}

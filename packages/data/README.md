@@ -1,10 +1,10 @@
 # @osm-editor-kit/tree-taxonomy-data
 
-Trees for OpenStreetMap editors: people type "Kirsche", "small-leaved lime" or "Boskoop", the tags get `genus`, `species` and `taxon:cultivar`. ESM-only, no dependencies, about 55 kB gzipped. Trees from all over the world, names in German and English.
+Trees for OpenStreetMap editors: people type "Kirsche", "small-leaved lime" or "Boskoop", the tags get `genus`, `species` and `taxon:cultivar`. ESM-only, no dependencies, about 55 kB gzipped. Trees from all over the world, names in 13 languages: German and English from the start, the others loaded on demand (4 to 14 kB each, gzipped).
 
 ## How it works
 
-1. **Search by the name you know.** One search covers genera, species, cultivars and everyday words, in German and English, with synonyms and other spellings. "Kirsche" lists the cherry in general first, then sweet and sour cherry.
+1. **Search by the name you know.** One search covers genera, species, cultivars and everyday words, in several languages at once, with synonyms and other spellings. "Kirsche" lists the cherry in general first, then sweet and sour cherry.
 2. **What you know is enough.** Every level is a complete answer:
 
    | You know | Tags |
@@ -38,13 +38,27 @@ editsFor(tags, hit.choice, 'de')
 
 | Function | What it does |
 |----------|--------------|
-| `searchTrees(text, { lang, limit?, within? })` | Genera, species, cultivars and groups ("Kirsche"), best first. Empty text: the most common ones. `within` a genus: its species; within a species: its cultivars |
+| `searchTrees(text, { lang, also?, limit?, within? })` | Genera, species, cultivars and groups ("Kirsche"), best first. Names are shown in `lang`; those of `also` are found as well (default: German and English). Empty text: the most common ones. `within` a genus: its species; within a species: its cultivars |
+| `loadNames(lang)` | Adds the names of a language, see below |
 | `editsFor(tags, choice, lang)` | The tag changes of a choice; `value: undefined` removes the key. `choice` `undefined` clears the kind of tree |
 | `cultivarEdit(tags, name)` | A typed cultivar, also one that is not in the list |
 | `freeEdits(tags, name)` | A scientific species name that is not in the list; empty unless its genus is known |
 | `readTags(tags)` | What the tags of a tree say, also when they are written another way (`Tilia x europaea`, `Tilia cordata 'Greenspire'`, `Prunus spec.`) |
-| `nameOf(taxon, lang)`, `taxonByName(name)`, `bySpecies(species)` | The everyday name, a taxon by its scientific name, the cultivars of a species |
-| `TAXA`, `CULTIVARS`, `GROUPS`, `DATA_UNTIL` | The data itself |
+| `nameOf(taxon, ...langs)`, `groupName(group, ...langs)`, `taxonByName(name)`, `bySpecies(species)` | The everyday name (the scientific one when there is none), a taxon by its scientific name, the cultivars of a species |
+| `TAXA`, `CULTIVARS`, `GROUPS`, `LANGS`, `DATA_UNTIL` | The data itself |
+
+### Other languages
+
+German and English are always there. Italian, French, Polish, Spanish, Japanese, Romanian, Portuguese, Russian, Dutch, Norwegian and Finnish are files of their own:
+
+```ts
+await loadNames('fr')
+const [cherry] = searchTrees('Cerisier', { lang: 'fr' })
+editsFor(tags, cherry.choice, cherry.lang ?? 'fr')
+// [{ key: 'genus', value: 'Prunus' }, { key: 'genus:fr', value: 'Cerisier' }]
+```
+
+Search and tagging use them from then on; results do not change by themselves, so render again after it. `hit.lang` is the language of the name that matched. Pass it to `editsFor`, so that a word typed in German is written to `genus:de`, also in an English editor.
 
 ## What is in the list
 

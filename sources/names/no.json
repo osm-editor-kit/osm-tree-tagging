@@ -1,0 +1,3747 @@
+{
+ "Abies": {
+  "label": "edelgranslekta",
+  "wiki": "Edelgranslekten",
+  "common": [
+   "edelgranslekta"
+  ],
+  "also": [
+   "edelgran",
+   "edelgraner",
+   "edelgranslekten"
+  ]
+ },
+ "Abies alba": {
+  "label": "Vanlig edelgran",
+  "wiki": "Vanlig edelgran",
+  "also": [
+   "Edelgran"
+  ]
+ },
+ "Abies balsamea": {
+  "label": "balsamedelgran",
+  "wiki": "Balsamedelgran",
+  "also": [
+   "balsamgran"
+  ]
+ },
+ "Abies cephalonica": {
+  "label": "gresk edelgran",
+  "wiki": "Gresk edelgran",
+  "also": [
+   "Abies cephalonica"
+  ]
+ },
+ "Abies concolor": {
+  "label": "Coloradoedelgran",
+  "wiki": "Koloradoedelgran",
+  "also": [
+   "Abies concolor",
+   "Coloradogran",
+   "Oregongran",
+   "Sierra Nevada-edelgran",
+   "Sierra Nevada-gran",
+   "koloradoedelgran"
+  ]
+ },
+ "Abies grandis": {
+  "label": "Kjempeedelgran",
+  "wiki": "Kjempeedelgran",
+  "also": [
+   "Abies grandis",
+   "Kjempe-edelgran"
+  ]
+ },
+ "Abies koreana": {
+  "label": "koreaedelgran"
+ },
+ "Abies nordmanniana": {
+  "label": "Nordmannsedelgran",
+  "wiki": "Nordmannsedelgran",
+  "also": [
+   "Abies equitrojani",
+   "Abies nordmanniana",
+   "Kaukasusgran",
+   "Nordmannsgran",
+   "Tyrkisk gran"
+  ]
+ },
+ "Abies pinsapo": {
+  "label": "Spansk edelgran",
+  "wiki": "Spansk edelgran"
+ },
+ "Abies procera": {
+  "label": "Nobelgran",
+  "wiki": "Nobelgran",
+  "common": [
+   "nobelgran"
+  ],
+  "also": [
+   "Abies procera",
+   "Nobel-edelgran"
+  ]
+ },
+ "Abies veitchii": {
+  "label": "veitchedelgran",
+  "common": [
+   "veitchedelgran"
+  ]
+ },
+ "Acacia": {
+  "label": "Akasieslekten",
+  "wiki": "Akasieslekten",
+  "also": [
+   "Acacia",
+   "Acaciaslekten",
+   "Akasie"
+  ]
+ },
+ "Acer": {
+  "label": "lønneslekten",
+  "wiki": "Lønneslekten",
+  "common": [
+   "lønneslekta"
+  ],
+  "also": [
+   "Lønn",
+   "Lønner",
+   "Lønnetre",
+   "Lønnfamilien",
+   "Lønnslekten",
+   "lønneslekta"
+  ]
+ },
+ "Acer campestre": {
+  "label": "Naverlønn",
+  "wiki": "Naverlønn"
+ },
+ "Acer cappadocicum": {
+  "label": "Tyrkerlønn",
+  "wiki": "Tyrkerlønn",
+  "common": [
+   "tyrkerlønn"
+  ],
+  "also": [
+   "Acer cappadocicum"
+  ]
+ },
+ "Acer circinatum": {
+  "label": "Vinlønn",
+  "wiki": "Vinlønn"
+ },
+ "Acer davidii": {
+  "label": "Acer davidii",
+  "wiki": "Acer davidii"
+ },
+ "Acer ginnala": {
+  "label": "sibirlønn",
+  "wiki": "Sibirlønn"
+ },
+ "Acer griseum": {
+  "label": "papirlønn",
+  "wiki": "Papirlønn",
+  "also": [
+   "kobberlønn"
+  ]
+ },
+ "Acer japonicum": {
+  "label": "japanlønn",
+  "wiki": "Japanlønn",
+  "common": [
+   "Japanlønn"
+  ]
+ },
+ "Acer monspessulanum": {
+  "label": "Fransklønn",
+  "wiki": "Fransklønn",
+  "common": [
+   "montpellierlønn"
+  ],
+  "also": [
+   "montpellierlønn"
+  ]
+ },
+ "Acer negundo": {
+  "label": "Negundo",
+  "wiki": "Asklønn",
+  "common": [
+   "Asklønn"
+  ],
+  "also": [
+   "asklønn"
+  ]
+ },
+ "Acer opalus": {
+  "label": "Italialønn",
+  "wiki": "Italialønn",
+  "common": [
+   "italialønn"
+  ]
+ },
+ "Acer palmatum": {
+  "label": "viftelønn",
+  "wiki": "Viftelønn",
+  "common": [
+   "viftelønn"
+  ]
+ },
+ "Acer platanoides": {
+  "label": "spisslønn",
+  "wiki": "Spisslønn",
+  "common": [
+   "spisslønn"
+  ]
+ },
+ "Acer pseudoplatanus": {
+  "label": "platanlønn",
+  "wiki": "Platanlønn",
+  "common": [
+   "Platanlønn"
+  ]
+ },
+ "Acer rubrum": {
+  "label": "rødlønn",
+  "wiki": "Rødlønn"
+ },
+ "Acer saccharinum": {
+  "label": "Sølvlønn",
+  "wiki": "Sølvlønn",
+  "common": [
+   "Sølvlønn"
+  ]
+ },
+ "Acer saccharum": {
+  "label": "sukkerlønn",
+  "wiki": "Sukkerlønn",
+  "common": [
+   "sukkerlønn"
+  ]
+ },
+ "Acer tataricum": {
+  "label": "Tatarlønn",
+  "wiki": "Tatarlønn"
+ },
+ "Adansonia": {
+  "label": "baobab",
+  "wiki": "Baobab",
+  "also": [
+   "Adansonia",
+   "Apebrødtre",
+   "Apebrødtrær"
+  ]
+ },
+ "Adansonia digitata": {
+  "label": "Adansonia digitata",
+  "wiki": "Adansonia digitata"
+ },
+ "Adansonia grandidieri": {
+  "label": "Adansonia grandidieri",
+  "wiki": "Adansonia grandidieri"
+ },
+ "Adenanthera pavonina": {
+  "label": "kondoritre"
+ },
+ "Aesculus": {
+  "label": "hestekastanjeslekten",
+  "wiki": "Hestekastanjeslekten",
+  "common": [
+   "Hestekastanjeslekten",
+   "hestekastanjeslekta"
+  ],
+  "also": [
+   "hestekastanjeslekta"
+  ]
+ },
+ "Aesculus × carnea": {
+  "label": "rød hestekastanje",
+  "wiki": "Rød hestekastanje"
+ },
+ "Aesculus flava": {
+  "label": "Gul hestekastanje",
+  "wiki": "Gul hestekastanje"
+ },
+ "Aesculus hippocastanum": {
+  "label": "hestekastanje",
+  "wiki": "Hestekastanje"
+ },
+ "Ailanthus": {
+  "label": "gudetreslekta",
+  "common": [
+   "gudetreslekta"
+  ]
+ },
+ "Ailanthus altissima": {
+  "label": "Gudetre",
+  "wiki": "Gudetre",
+  "common": [
+   "gudetre"
+  ]
+ },
+ "Albizia": {
+  "label": "Albizia"
+ },
+ "Albizia julibrissin": {
+  "label": "Albizia julibrissin",
+  "wiki": "Albizia julibrissin"
+ },
+ "Allocasuarina": {
+  "label": "Allocasuarina",
+  "wiki": "Allocasuarina"
+ },
+ "Alnus": {
+  "label": "oreslekten",
+  "wiki": "Oreslekten",
+  "common": [
+   "oreslekta"
+  ],
+  "also": [
+   "Alnus",
+   "Orer",
+   "Oreslekta"
+  ]
+ },
+ "Alnus cordata": {
+  "label": "italiaor",
+  "wiki": "Italiaor",
+  "also": [
+   "Italiensk or"
+  ]
+ },
+ "Alnus glutinosa": {
+  "label": "svartor",
+  "wiki": "Svartor",
+  "common": [
+   "svartor"
+  ],
+  "also": [
+   "Svart-or"
+  ]
+ },
+ "Alnus incana": {
+  "label": "gråor",
+  "wiki": "Gråor",
+  "also": [
+   "Alnus incana"
+  ]
+ },
+ "Amelanchier": {
+  "label": "Amelanchier",
+  "wiki": "Blåheggslekta",
+  "also": [
+   "Søtmispel",
+   "Søtmispelslekta"
+  ]
+ },
+ "Amelanchier × lamarckii": {
+  "label": "kanadablåhegg",
+  "common": [
+   "kanadablåhegg"
+  ]
+ },
+ "Amelanchier arborea": {
+  "label": "Tresøtmispel",
+  "wiki": "Tresøtmispel"
+ },
+ "Amelanchier laevis": {
+  "label": "Glattblåhegg",
+  "wiki": "Glattblåhegg",
+  "common": [
+   "glattblåhegg"
+  ]
+ },
+ "Amelanchier ovalis": {
+  "label": "Prydblåhegg",
+  "wiki": "Prydblåhegg",
+  "common": [
+   "Prydblåhegg"
+  ]
+ },
+ "Angophora": {
+  "label": "Angophora"
+ },
+ "Annona": {
+  "label": "Annona"
+ },
+ "Araucaria": {
+  "label": "Apeskrekkslekten",
+  "wiki": "Apeskrekkslekten",
+  "common": [
+   "Apeskrekkslekten",
+   "kranstreslekta"
+  ],
+  "also": [
+   "Skjellgranslekten",
+   "kranstreslekta"
+  ]
+ },
+ "Araucaria angustifolia": {
+  "label": "Paranafuru",
+  "wiki": "Paranafuru",
+  "also": [
+   "Araucaria angustifolia"
+  ]
+ },
+ "Araucaria araucana": {
+  "label": "Skjellgran",
+  "wiki": "Apeskrekktre",
+  "also": [
+   "apeskrekktre"
+  ]
+ },
+ "Araucaria heterophylla": {
+  "label": "stuegran",
+  "wiki": "Stuegran"
+ },
+ "Arbutus": {
+  "label": "jordbærtreslekta",
+  "wiki": "Jordbærtreslekta",
+  "common": [
+   "jordbærtreslekta"
+  ]
+ },
+ "Arbutus unedo": {
+  "label": "Jordbærtre",
+  "wiki": "Jordbærtre",
+  "also": [
+   "Arbutus unedo"
+  ]
+ },
+ "Areca": {
+  "label": "arekapalmeslekten",
+  "wiki": "Arekapalmeslekten"
+ },
+ "Artocarpus": {
+  "label": "Brødfruktslekten",
+  "wiki": "Brødfruktslekten",
+  "also": [
+   "Artocarpus",
+   "Brødfrukttrær"
+  ]
+ },
+ "Artocarpus altilis": {
+  "label": "brødfrukttre",
+  "wiki": "Brødfrukt",
+  "common": [
+   "Brødfrukt"
+  ],
+  "also": [
+   "Artocarpus altilis"
+  ]
+ },
+ "Artocarpus heterophyllus": {
+  "label": "jackfrukt",
+  "wiki": "Jackfrukt"
+ },
+ "Asimina triloba": {
+  "label": "Asimina triloba",
+  "wiki": "Asimina triloba"
+ },
+ "Averrhoa": {
+  "label": "Averrhoaceae",
+  "wiki": "Averrhoaceae"
+ },
+ "Averrhoa bilimbi": {
+  "label": "bilimbi"
+ },
+ "Azadirachta": {
+  "label": "Azadirachta",
+  "wiki": "Azadirachta"
+ },
+ "Azadirachta indica": {
+  "label": "Neem",
+  "wiki": "Neem"
+ },
+ "Bauhinia": {
+  "label": "Bauhinia"
+ },
+ "Betula": {
+  "label": "bjørkeslekten",
+  "wiki": "Bjørkeslekten",
+  "common": [
+   "bjørkeslekta"
+  ],
+  "also": [
+   "Bjørker",
+   "Bjørkeslekta",
+   "Tolkmo",
+   "bjerk",
+   "bjerketre",
+   "bjørk",
+   "bjørketre"
+  ]
+ },
+ "Betula ermanii": {
+  "label": "Kamtsjatkabjørk",
+  "wiki": "Kamtsjatkabjørk"
+ },
+ "Betula nigra": {
+  "label": "Svartbjørk",
+  "wiki": "Svartbjørk",
+  "also": [
+   "Betula nigra"
+  ]
+ },
+ "Betula papyrifera": {
+  "label": "Papirbjørk",
+  "wiki": "Papirbjørk",
+  "common": [
+   "papirbjørk"
+  ],
+  "also": [
+   "Betula papyrifera"
+  ]
+ },
+ "Betula pendula": {
+  "label": "hengebjørk",
+  "wiki": "Hengebjørk",
+  "also": [
+   "lavlandsbjørk"
+  ]
+ },
+ "Betula populifolia": {
+  "label": "Gråbjørk",
+  "wiki": "Gråbjørk"
+ },
+ "Betula pubescens": {
+  "label": "vanlig bjørk",
+  "wiki": "Vanlig bjørk",
+  "common": [
+   "Vanlig bjørk",
+   "bjørk"
+  ],
+  "also": [
+   "Betula pubescens",
+   "Dunbjørk",
+   "Europeisk hvitbjørk",
+   "Libjørk",
+   "birk",
+   "bjerk",
+   "bjørk",
+   "dunbjørk",
+   "europeisk hvitbjørk",
+   "libjørk"
+  ]
+ },
+ "Betula utilis": {
+  "label": "Himalayabjørk",
+  "wiki": "Himalayabjørk"
+ },
+ "Brachychiton": {
+  "label": "Brachychiton"
+ },
+ "Brachychiton rupestris": {
+  "label": "flasketre"
+ },
+ "Broussonetia papyrifera": {
+  "label": "Papirmorbærtre",
+  "wiki": "Papirmorbærtre"
+ },
+ "Butia capitata": {
+  "label": "Gelepalme",
+  "wiki": "Gelepalme"
+ },
+ "Buxus": {
+  "label": "buksbomslekta",
+  "wiki": "Buksbomslekta",
+  "common": [
+   "buksbomslekta"
+  ],
+  "also": [
+   "Buxus"
+  ]
+ },
+ "Buxus sempervirens": {
+  "label": "Buksbom",
+  "wiki": "Buksbom",
+  "common": [
+   "buksbom"
+  ]
+ },
+ "Caesalpinia": {
+  "label": "rødtre"
+ },
+ "Callistemon": {
+  "label": "Flaskebørsteslekten",
+  "wiki": "Flaskebørsteslekten",
+  "also": [
+   "Callistemon"
+  ]
+ },
+ "Callitris": {
+  "label": "Callitrisslekten",
+  "wiki": "Callitrisslekten",
+  "also": [
+   "Callitris",
+   "Callitris columellaris",
+   "Callitris roei"
+  ]
+ },
+ "Calocedrus": {
+  "label": "Røkelsessederslekten",
+  "wiki": "Røkelsessederslekten",
+  "common": [
+   "røkelsestreslekta"
+  ],
+  "also": [
+   "røkelsestreslekta"
+  ]
+ },
+ "Calocedrus decurrens": {
+  "label": "Californiaseder",
+  "wiki": "Røkelsestre",
+  "also": [
+   "røkelsestre"
+  ]
+ },
+ "Camellia": {
+  "label": "Camellia"
+ },
+ "Camellia japonica": {
+  "label": "Kamelia",
+  "wiki": "Kamelia",
+  "also": [
+   "Camellia japonica"
+  ]
+ },
+ "Camellia sinensis": {
+  "label": "Camellia sinensis",
+  "wiki": "Tebusk"
+ },
+ "Cananga odorata": {
+  "label": "ylang-ylang-tre"
+ },
+ "Carica": {
+  "label": "papaya"
+ },
+ "Carica papaya": {
+  "label": "papaya",
+  "wiki": "Papaya"
+ },
+ "Carpinus": {
+  "label": "agnbøkslekten",
+  "wiki": "Agnbøkslekten",
+  "common": [
+   "Agnbøk",
+   "agnbøkslekta"
+  ],
+  "also": [
+   "Agnbøker",
+   "agnbøkslekta"
+  ]
+ },
+ "Carpinus betulus": {
+  "label": "Agnbøk",
+  "wiki": "Agnbøk",
+  "common": [
+   "Agnbøk"
+  ]
+ },
+ "Carpinus caroliniana": {
+  "label": "Amerikaagnbøk",
+  "wiki": "Amerikaagnbøk"
+ },
+ "Carya": {
+  "label": "Hickory",
+  "wiki": "Hickoryslekta",
+  "common": [
+   "Hickory",
+   "hickoryslekta"
+  ],
+  "also": [
+   "hickoryslekta"
+  ]
+ },
+ "Carya cordiformis": {
+  "label": "Bitterhickory",
+  "wiki": "Bitterhickory"
+ },
+ "Carya illinoinensis": {
+  "label": "Pecannøtt",
+  "wiki": "Pekannøtt"
+ },
+ "Carya ovata": {
+  "label": "skihickory",
+  "wiki": "Skihickory"
+ },
+ "Cassia": {
+  "label": "Cassia"
+ },
+ "Castanea": {
+  "label": "kastanjeslekten",
+  "wiki": "Kastanjeslekten",
+  "common": [
+   "edelkastanjeslekta"
+  ],
+  "also": [
+   "Kastanje",
+   "Kastanjer",
+   "Kastanjetrær",
+   "edelkastanjeslekta"
+  ]
+ },
+ "Castanea dentata": {
+  "label": "Amerikakastanje",
+  "wiki": "Amerikakastanje"
+ },
+ "Castanea sativa": {
+  "label": "edelkastanje",
+  "wiki": "Edelkastanje",
+  "also": [
+   "ekte kastanje"
+  ]
+ },
+ "Casuarina": {
+  "label": "jerntreslekten",
+  "wiki": "Casuarina",
+  "also": [
+   "Casuarina"
+  ]
+ },
+ "Catalpa": {
+  "label": "Trompettre",
+  "wiki": "Trompettre"
+ },
+ "Catalpa bignonioides": {
+  "label": "Vanlig trompettre",
+  "wiki": "Vanlig trompettre"
+ },
+ "Catalpa bungei": {
+  "label": "Catalpa bungei",
+  "wiki": "Catalpa bungei"
+ },
+ "Catalpa speciosa": {
+  "label": "Prakttrompettre",
+  "wiki": "Prakttrompettre"
+ },
+ "Cecropia": {
+  "label": "Cecropia"
+ },
+ "Cedrela": {
+  "label": "Cedrela",
+  "wiki": "Cedrela"
+ },
+ "Cedrus": {
+  "label": "Sederslekten",
+  "wiki": "Sederslekten",
+  "common": [
+   "Sedere",
+   "sederslekta"
+  ],
+  "also": [
+   "Ceder",
+   "Cedertre",
+   "Cedrus",
+   "Seder",
+   "Sedere",
+   "Sedertre",
+   "Sedertrær",
+   "Sedrer",
+   "sederslekta"
+  ]
+ },
+ "Cedrus atlantica": {
+  "label": "Atlasseder",
+  "wiki": "Atlasseder",
+  "also": [
+   "Atlas-seder"
+  ]
+ },
+ "Cedrus deodara": {
+  "label": "Himalayaseder",
+  "wiki": "Himalayaseder",
+  "also": [
+   "Cedrus deodara",
+   "Himalaiaseder"
+  ]
+ },
+ "Cedrus libani": {
+  "label": "Libanonseder",
+  "wiki": "Libanonseder",
+  "also": [
+   "Cedrus libani"
+  ]
+ },
+ "Ceiba": {
+  "label": "Ceiba"
+ },
+ "Ceiba pentandra": {
+  "label": "Silkebomullstre",
+  "wiki": "Silkebomullstre",
+  "also": [
+   "Kapoktre"
+  ]
+ },
+ "Ceiba speciosa": {
+  "label": "Ceiba speciosa",
+  "wiki": "Ceiba speciosa"
+ },
+ "Celtis": {
+  "label": "nesletre",
+  "wiki": "Nesletre"
+ },
+ "Celtis australis": {
+  "label": "Australnesletre",
+  "wiki": "Australnesletre"
+ },
+ "Celtis laevigata": {
+  "label": "Celtis laevigata",
+  "wiki": "Celtis laevigata"
+ },
+ "Celtis occidentalis": {
+  "label": "Amerikanesletre",
+  "wiki": "Amerikanesletre"
+ },
+ "Cephalotaxus": {
+  "label": "Druetaksslekten",
+  "wiki": "Druetaksslekten",
+  "also": [
+   "Plommebarlindslekten"
+  ]
+ },
+ "Cephalotaxus harringtonia": {
+  "label": "Druebarlind",
+  "wiki": "Druebarlind"
+ },
+ "Ceratonia": {
+  "label": "Ceratonia",
+  "wiki": "Ceratonia"
+ },
+ "Ceratonia siliqua": {
+  "label": "johannesbrødtre",
+  "wiki": "Johannesbrødtre"
+ },
+ "Cercidiphyllum": {
+  "label": "Katsurafamilien",
+  "wiki": "Hjertetreslekta",
+  "common": [
+   "hjertetreslekta"
+  ],
+  "also": [
+   "Cercidiphyllaceae",
+   "Katsuraslekten",
+   "hjertetreslekta"
+  ]
+ },
+ "Cercidiphyllum japonicum": {
+  "label": "Hjertetre",
+  "wiki": "Hjertetre",
+  "common": [
+   "hjertetre"
+  ]
+ },
+ "Cercis": {
+  "label": "Cercis",
+  "wiki": "Cercis"
+ },
+ "Cercis canadensis": {
+  "label": "Amerikajudastre",
+  "wiki": "Amerikajudastre"
+ },
+ "Cercis siliquastrum": {
+  "label": "Judastre",
+  "wiki": "Judastre",
+  "also": [
+   "Cercis siliquastrum"
+  ]
+ },
+ "Chamaecyparis": {
+  "label": "Dvergsypresslekten",
+  "wiki": "Dvergsypresslekten",
+  "common": [
+   "lawsonsypress-slekta"
+  ],
+  "also": [
+   "Chamaecyparis",
+   "lawsonsypress-slekta"
+  ]
+ },
+ "Chamaecyparis lawsoniana": {
+  "label": "Lawsonsypress",
+  "wiki": "Lawsonsypress",
+  "also": [
+   "Chamaecyparis lawsoniana"
+  ]
+ },
+ "Chamaecyparis obtusa": {
+  "label": "Solsypress",
+  "wiki": "Solsypress",
+  "also": [
+   "Chamaecyparis obtusa",
+   "Chamaecyparis taiwanensis",
+   "Hinoki",
+   "Hinokisypress"
+  ]
+ },
+ "Chamaecyparis pisifera": {
+  "label": "Ertesypress",
+  "wiki": "Nålesypress",
+  "common": [
+   "nålesypress"
+  ],
+  "also": [
+   "Sawara",
+   "Sawarasypress",
+   "nålesypress"
+  ]
+ },
+ "Chamaerops": {
+  "label": "Chamaerops"
+ },
+ "Chamaerops humilis": {
+  "label": "Europeisk viftepalme",
+  "wiki": "Dvergpalme"
+ },
+ "Chionanthus": {
+  "label": "Chionanthus",
+  "wiki": "Chionanthus"
+ },
+ "Chionanthus retusus": {
+  "label": "Chionanthus retusus",
+  "wiki": "Chionanthus retusus"
+ },
+ "Chrysophyllum": {
+  "label": "Chrysophyllum"
+ },
+ "Cinnamomum": {
+  "label": "Kaneltreslekten",
+  "wiki": "Kaneltreslekten",
+  "also": [
+   "Kanelslekten"
+  ]
+ },
+ "Cinnamomum camphora": {
+  "label": "Kamfertre",
+  "wiki": "Kamfertre",
+  "also": [
+   "Cinnamomum camphora"
+  ]
+ },
+ "Citrus": {
+  "label": "sitrusslekta",
+  "wiki": "Sitrusslekta",
+  "common": [
+   "sitrusslekta"
+  ],
+  "also": [
+   "citrus",
+   "citrus-frukt",
+   "citrusfrukt",
+   "sitrus",
+   "sitrusfrukt",
+   "sitrusfrukter",
+   "sitrusslekten"
+  ]
+ },
+ "Citrus × aurantium": {
+  "label": "Pomerans",
+  "wiki": "Pomerans (plante)",
+  "common": [
+   "Pomerans"
+  ]
+ },
+ "Citrus × limon": {
+  "label": "sitrontre",
+  "wiki": "Sitron (plante)",
+  "common": [
+   "sitron"
+  ],
+  "also": [
+   "Citronen",
+   "Citrus ×limon",
+   "Sitron",
+   "sitrustre"
+  ]
+ },
+ "Citrus × sinensis": {
+  "label": "appelsintre",
+  "common": [
+   "appelsin"
+  ],
+  "also": [
+   "appelsin"
+  ]
+ },
+ "Cladrastis": {
+  "label": "Cladrastis"
+ },
+ "Cladrastis kentukea": {
+  "label": "Amerikagulved",
+  "wiki": "Amerikagulved"
+ },
+ "Coccoloba": {
+  "label": "Coccoloba"
+ },
+ "Cocos": {
+  "label": "Cocos"
+ },
+ "Cocos nucifera": {
+  "label": "kokospalme",
+  "wiki": "Kokospalme",
+  "common": [
+   "Kokosnøtt"
+  ],
+  "also": [
+   "Cocos nucifera"
+  ]
+ },
+ "Coffea": {
+  "label": "Kaffeplanter",
+  "wiki": "Kaffeplanter",
+  "common": [
+   "Kaffeplanter"
+  ],
+  "also": [
+   "Kaffebønner",
+   "Kaffeplantasje",
+   "Kaffeplante",
+   "Kaffeplanten"
+  ]
+ },
+ "Cordia": {
+  "label": "Cordia"
+ },
+ "Cordyline": {
+  "label": "Drakelilje",
+  "wiki": "Drakelilje"
+ },
+ "Cordyline australis": {
+  "label": "australdrakelilje",
+  "wiki": "Australdrakelilje",
+  "also": [
+   "Cordyline australis",
+   "Dracaena australis"
+  ]
+ },
+ "Cornus": {
+  "label": "kornell",
+  "wiki": "Kornell",
+  "common": [
+   "vårkornellslekta"
+  ],
+  "also": [
+   "Cornus",
+   "vårkornellslekta"
+  ]
+ },
+ "Cornus florida": {
+  "label": "Blomsterkornell",
+  "wiki": "Blomsterkornell"
+ },
+ "Cornus kousa": {
+  "label": "Koreakornell",
+  "wiki": "Koreakornell"
+ },
+ "Cornus mas": {
+  "label": "vårkornell",
+  "wiki": "Vårkornell",
+  "common": [
+   "vårkornell"
+  ]
+ },
+ "Cornus sanguinea": {
+  "label": "Villkornell",
+  "wiki": "Villkornell"
+ },
+ "Corylus": {
+  "label": "Hasselslekten",
+  "wiki": "Hasselslekten",
+  "common": [
+   "Hassel",
+   "hasselslekta"
+  ],
+  "also": [
+   "Corylaceae",
+   "Corylus",
+   "Hasler",
+   "Hasselfamilien",
+   "hasselslekta"
+  ]
+ },
+ "Corylus avellana": {
+  "label": "hassel",
+  "wiki": "Hassel",
+  "common": [
+   "Hassel"
+  ],
+  "also": [
+   "Corylus avellana",
+   "Hasselnøtt",
+   "Hasseltre"
+  ]
+ },
+ "Corylus colurna": {
+  "label": "Tyrkerhassel",
+  "wiki": "Tyrkerhassel"
+ },
+ "Corylus maxima": {
+  "label": "storhassel",
+  "common": [
+   "storhassel"
+  ],
+  "also": [
+   "Corylus maxima"
+  ]
+ },
+ "Cotinus": {
+  "label": "Cotinus",
+  "common": [
+   "parykkbuskslekta"
+  ]
+ },
+ "Cotinus coggygria": {
+  "label": "Parykkbusk",
+  "wiki": "Parykkbusk",
+  "common": [
+   "parykkbusk"
+  ]
+ },
+ "Cotoneaster": {
+  "label": "mispelslekta",
+  "wiki": "Mispelslekta",
+  "common": [
+   "mispelslekta"
+  ]
+ },
+ "Crataegus": {
+  "label": "hagtornslekta",
+  "wiki": "Hagtornslekta",
+  "common": [
+   "Hagtorner",
+   "hagtornslekta"
+  ],
+  "also": [
+   "Hagtorner"
+  ]
+ },
+ "Crataegus laevigata": {
+  "label": "Parkhagtorn",
+  "wiki": "Parkhagtorn",
+  "common": [
+   "Parkhagtorn"
+  ]
+ },
+ "Crataegus monogyna": {
+  "label": "hagtorn",
+  "wiki": "Hagtorn",
+  "common": [
+   "hagtorn"
+  ],
+  "also": [
+   "Crataegus monogyna",
+   "Vanlig hagtorn"
+  ]
+ },
+ "Cryptomeria": {
+  "label": "Sugislekten"
+ },
+ "Cryptomeria japonica": {
+  "label": "Japanseder",
+  "wiki": "Japanseder",
+  "also": [
+   "Cryptomeria japonica",
+   "Sugi"
+  ]
+ },
+ "Cunninghamia": {
+  "label": "Cunninghamiaslekten",
+  "wiki": "Cunninghamiaslekten"
+ },
+ "Cupressus": {
+  "label": "sypresslekten",
+  "wiki": "Sypresslekten",
+  "common": [
+   "sypress-slekta"
+  ],
+  "also": [
+   "Callitropsis",
+   "Gullsypresslekten",
+   "Nutkasypresslekten",
+   "Sypresser",
+   "sypress-slekta"
+  ]
+ },
+ "Cupressus arizonica": {
+  "label": "Arizonasypress",
+  "wiki": "Arizonasypress",
+  "also": [
+   "Cupressus arizonica",
+   "Cuyamacasypress",
+   "Glatt arizonasypress",
+   "Nevadasypress",
+   "San Pedro Martir-sypress",
+   "Smooth Arizona Cypress"
+  ]
+ },
+ "Cupressus lusitanica": {
+  "label": "Meksikansk sypress",
+  "wiki": "Meksikansk sypress"
+ },
+ "Cupressus macrocarpa": {
+  "label": "Montereysypress",
+  "wiki": "Montereysypress",
+  "also": [
+   "Cupressus macrocarpa"
+  ]
+ },
+ "Cupressus sempervirens": {
+  "label": "vanlig sypress",
+  "wiki": "Ekte sypress",
+  "also": [
+   "Cupressus sempervirens",
+   "Sypress"
+  ]
+ },
+ "Cycas": {
+  "label": "Konglepalmeslekten",
+  "wiki": "Konglepalmeslekten",
+  "common": [
+   "Konglepalmeslekten"
+  ],
+  "also": [
+   "Cycas"
+  ]
+ },
+ "Cycas revoluta": {
+  "label": "Sagopalme",
+  "wiki": "Sagopalme",
+  "also": [
+   "Cycas revoluta",
+   "Kongepalme"
+  ]
+ },
+ "Cydonia": {
+  "label": "kvede"
+ },
+ "Cydonia oblonga": {
+  "label": "Kvede",
+  "wiki": "Kvede"
+ },
+ "Davidia involucrata": {
+  "label": "Duetre",
+  "wiki": "Duetre",
+  "also": [
+   "Lommetørkletre"
+  ]
+ },
+ "Delonix regia": {
+  "label": "Flamboyant",
+  "wiki": "Flamboyant (tre)"
+ },
+ "Diospyros": {
+  "label": "Diospyros",
+  "wiki": "Diospyros"
+ },
+ "Diospyros kaki": {
+  "label": "Kaki",
+  "wiki": "Kakiplomme",
+  "also": [
+   "Kakifrukt",
+   "Kakiplomme",
+   "Persimon"
+  ]
+ },
+ "Diospyros lotus": {
+  "label": "Daddelplomme",
+  "wiki": "Daddelplomme"
+ },
+ "Diospyros virginiana": {
+  "label": "Diospyros virginiana",
+  "wiki": "Diospyros virginiana"
+ },
+ "Dipterocarpus": {
+  "label": "Dipterocarpus"
+ },
+ "Dracaena": {
+  "label": "Draketrær",
+  "wiki": "Draketreslekta",
+  "common": [
+   "Draketreslekta"
+  ],
+  "also": [
+   "Dracaena",
+   "Dragetrær"
+  ]
+ },
+ "Dracaena draco": {
+  "label": "Draketre",
+  "wiki": "Draketre",
+  "also": [
+   "Dracaena draco",
+   "Dragetre"
+  ]
+ },
+ "Durio zibethinus": {
+  "label": "duriantre"
+ },
+ "Elaeagnus": {
+  "label": "Sølvbuskslekten",
+  "wiki": "Sølvbuskslekten",
+  "common": [
+   "sølvbuskslekta"
+  ],
+  "also": [
+   "Elaeagnus",
+   "sølvbuskslekta"
+  ]
+ },
+ "Elaeagnus angustifolia": {
+  "label": "Smalsølvbusk",
+  "wiki": "Smalsølvbusk",
+  "common": [
+   "smalsølvbusk"
+  ]
+ },
+ "Elaeis": {
+  "label": "oljepalme"
+ },
+ "Elaeis guineensis": {
+  "label": "Oljepalme",
+  "wiki": "Oljepalme"
+ },
+ "Eriobotrya japonica": {
+  "label": "Japansk mispel",
+  "wiki": "Japansk mispel",
+  "also": [
+   "Loquat"
+  ]
+ },
+ "Erythrina": {
+  "label": "Erythrina"
+ },
+ "Erythrina crista-galli": {
+  "label": "korallbusk",
+  "wiki": "Korallbusk",
+  "also": [
+   "Ceibo",
+   "Erythrina crista-galli"
+  ]
+ },
+ "Eucalyptus": {
+  "label": "eukalyptusslekten",
+  "wiki": "Eukalyptusslekten",
+  "common": [
+   "eukalyptusslekta"
+  ],
+  "also": [
+   "Eucalyptus",
+   "Eukalypter",
+   "Eukalyptus",
+   "Eukalyptustre",
+   "eukalyptusslekta"
+  ]
+ },
+ "Eucalyptus globulus": {
+  "label": "febertre"
+ },
+ "Eucalyptus gunnii": {
+  "label": "gunnieukalyptus",
+  "common": [
+   "gunnieukalyptus"
+  ]
+ },
+ "Eucommia ulmoides": {
+  "label": "guttaperkatre",
+  "wiki": "Guttaperkatre"
+ },
+ "Euonymus": {
+  "label": "Spolebuskslekta",
+  "wiki": "Spolebuskslekta",
+  "common": [
+   "Spolebuskslekta"
+  ]
+ },
+ "Euonymus europaeus": {
+  "label": "Spolebusk",
+  "wiki": "Spolebusk",
+  "common": [
+   "spolebusk"
+  ]
+ },
+ "Fagus": {
+  "label": "bøkeslekten",
+  "wiki": "Bøkeslekten",
+  "common": [
+   "bøkeslekta"
+  ],
+  "also": [
+   "bøkeslekta"
+  ]
+ },
+ "Fagus grandifolia": {
+  "label": "Amerikabøk",
+  "wiki": "Amerikabøk"
+ },
+ "Fagus sylvatica": {
+  "label": "bøk",
+  "wiki": "Bøk",
+  "also": [
+   "Vanlig bøk"
+  ]
+ },
+ "Ficus": {
+  "label": "fikenslekten",
+  "wiki": "Fikenslekten",
+  "common": [
+   "fikenslekta"
+  ],
+  "also": [
+   "Ficus",
+   "Fiken",
+   "Fikener",
+   "Fikentrær",
+   "fikenslekta"
+  ]
+ },
+ "Ficus benjamina": {
+  "label": "bjørkefiken",
+  "wiki": "Bjørkefiken",
+  "also": [
+   "Ficus benjamina"
+  ]
+ },
+ "Ficus carica": {
+  "label": "fikentre",
+  "wiki": "Ekte fiken",
+  "also": [
+   "Ficus carica",
+   "fiken"
+  ]
+ },
+ "Ficus elastica": {
+  "label": "gummifikentre",
+  "wiki": "Gummifiken",
+  "also": [
+   "Ficus elastica",
+   "gummifiken",
+   "gummiplante"
+  ]
+ },
+ "Ficus macrophylla": {
+  "label": "magnoliafikus"
+ },
+ "Ficus microcarpa": {
+  "label": "Ficus microcarpa"
+ },
+ "Ficus religiosa": {
+  "label": "Ficus religiosa",
+  "wiki": "Gudefiken"
+ },
+ "Filicium": {
+  "label": "Filicium",
+  "wiki": "Filicium"
+ },
+ "Fraxinus": {
+  "label": "askeslekten",
+  "wiki": "Askeslekten",
+  "common": [
+   "Askeslekten",
+   "askeslekta"
+  ],
+  "also": [
+   "Asker",
+   "Asketrær",
+   "Askslekten",
+   "askeslekta"
+  ]
+ },
+ "Fraxinus americana": {
+  "label": "Kvitask",
+  "wiki": "Kvitask"
+ },
+ "Fraxinus angustifolia": {
+  "label": "Smalbladask",
+  "wiki": "Smalbladask"
+ },
+ "Fraxinus excelsior": {
+  "label": "ask",
+  "wiki": "Ask",
+  "common": [
+   "Ask"
+  ],
+  "also": [
+   "Asketre",
+   "Fraxinus excelsior",
+   "asketre"
+  ]
+ },
+ "Fraxinus nigra": {
+  "label": "Svartask",
+  "wiki": "Svartask"
+ },
+ "Fraxinus ornus": {
+  "label": "Mannaask",
+  "wiki": "Mannaask",
+  "common": [
+   "mannaask"
+  ]
+ },
+ "Fraxinus pennsylvanica": {
+  "label": "Rødask",
+  "wiki": "Rødask"
+ },
+ "Ginkgo": {
+  "label": "Ginkgo-slekta",
+  "common": [
+   "Tempeltre"
+  ],
+  "also": [
+   "Ginkgo-slekten"
+  ]
+ },
+ "Ginkgo biloba": {
+  "label": "tempeltre",
+  "wiki": "Tempeltre",
+  "also": [
+   "Ginkgo biloba",
+   "Tempeltreslekten",
+   "gingko",
+   "ginkgo",
+   "ginkgotre"
+  ]
+ },
+ "Gleditsia": {
+  "label": "Gleditsia",
+  "wiki": "Gleditsia"
+ },
+ "Gleditsia triacanthos": {
+  "label": "Korstorn",
+  "wiki": "Korstorn"
+ },
+ "Grevillea": {
+  "label": "Grevillea"
+ },
+ "Gymnocladus dioicus": {
+  "label": "Kentuckykaffe",
+  "wiki": "Kentuckykaffe"
+ },
+ "Hamamelis": {
+  "label": "Hamamelis",
+  "wiki": "Trollhassel",
+  "common": [
+   "Trollhassel"
+  ]
+ },
+ "Hamamelis × intermedia": {
+  "label": "Hybridtrollhassel",
+  "wiki": "Hybridtrollhassel"
+ },
+ "Hamamelis virginiana": {
+  "label": "Virginiatrollhassel",
+  "wiki": "Virginiatrollhassel"
+ },
+ "Handroanthus": {
+  "label": "Handroanthus",
+  "wiki": "Handroanthus"
+ },
+ "Hevea": {
+  "label": "Hevea"
+ },
+ "Hevea brasiliensis": {
+  "label": "Ekte gummitre",
+  "wiki": "Ekte gummitre",
+  "also": [
+   "Hevea brasiliensis"
+  ]
+ },
+ "Hibiscus": {
+  "label": "Hibiskus",
+  "wiki": "Hibiskus",
+  "common": [
+   "hibiskusslekta"
+  ],
+  "also": [
+   "Hibiscus",
+   "hibiskusslekta"
+  ]
+ },
+ "Hibiscus × rosa-sinensis": {
+  "also": [
+   "Hibiscus rosa sinensis",
+   "Hibiscus rosa-sinensis"
+  ]
+ },
+ "Hippophae": {
+  "label": "Tindvedslekten",
+  "wiki": "Tindvedslekta"
+ },
+ "Hippophae rhamnoides": {
+  "label": "tindved",
+  "wiki": "Tindved"
+ },
+ "Ilex": {
+  "label": "kristtornslekten",
+  "wiki": "Kristtornslekten",
+  "common": [
+   "kristtornslekta"
+  ],
+  "also": [
+   "Ilex",
+   "kristtornslekta"
+  ]
+ },
+ "Ilex aquifolium": {
+  "label": "kristtorn",
+  "wiki": "Kristtorn",
+  "common": [
+   "kristtorn"
+  ],
+  "also": [
+   "Ilex aquifolium"
+  ]
+ },
+ "Ilex paraguariensis": {
+  "label": "Ilex paraguariensis",
+  "wiki": "Ilex paraguariensis",
+  "also": [
+   "Erva mate",
+   "Erva-mate",
+   "Yerba mate",
+   "Yerbamaté"
+  ]
+ },
+ "Jacaranda": {
+  "label": "Jacaranda",
+  "wiki": "Jacaranda (slekt)"
+ },
+ "Jacaranda mimosifolia": {
+  "label": "Jacaranda",
+  "wiki": "Jacaranda"
+ },
+ "Jubaea chilensis": {
+  "label": "Chilensk vinpalme",
+  "wiki": "Chilensk vinpalme"
+ },
+ "Juglans": {
+  "label": "Valnøttslekta",
+  "wiki": "Valnøttslekta",
+  "common": [
+   "valnøttslekta"
+  ]
+ },
+ "Juglans cinerea": {
+  "label": "Smørvalnøtt",
+  "wiki": "Smørvalnøtt",
+  "common": [
+   "smørvalnøtt"
+  ]
+ },
+ "Juglans nigra": {
+  "label": "svartvalnøtt",
+  "wiki": "Svartvalnøtt"
+ },
+ "Juglans regia": {
+  "label": "valnøtt",
+  "wiki": "Valnøtt"
+ },
+ "Juniperus": {
+  "label": "einerslekten",
+  "wiki": "Einerslekten",
+  "common": [
+   "einerslekta"
+  ],
+  "also": [
+   "einerslekta"
+  ]
+ },
+ "Juniperus chinensis": {
+  "label": "Kinesisk einer",
+  "wiki": "Kinaeiner",
+  "common": [
+   "kinaeiner"
+  ],
+  "also": [
+   "Juniperus formosana",
+   "Masummuneeiner",
+   "Pfitzereiner",
+   "Procumbenseiner",
+   "Sargenteiner",
+   "kinaeiner"
+  ]
+ },
+ "Juniperus communis": {
+  "label": "einer",
+  "wiki": "Einer",
+  "also": [
+   "Juniperus",
+   "Juniperus communis",
+   "brake",
+   "brakekratt",
+   "brisk",
+   "bruse",
+   "einebær",
+   "einebærbusk",
+   "einerbusk",
+   "einerbær",
+   "enebær",
+   "fjelleiner",
+   "sprake",
+   "vanlig einer"
+  ]
+ },
+ "Juniperus phoenicea": {
+  "label": "Fønikisk einer",
+  "wiki": "Fønikiaeiner"
+ },
+ "Juniperus scopulorum": {
+  "label": "Juniperus scopulorum",
+  "wiki": "Juniperus scopulorum"
+ },
+ "Juniperus thurifera": {
+  "label": "Spansk einer",
+  "wiki": "Spansk einer",
+  "also": [
+   "Juniperus thurifera"
+  ]
+ },
+ "Juniperus virginiana": {
+  "label": "Juniperus virginiana",
+  "wiki": "Virginiaeiner",
+  "also": [
+   "Østlig einer"
+  ]
+ },
+ "Koelreuteria": {
+  "label": "Koelreuteria",
+  "wiki": "Koelreuteria"
+ },
+ "Laburnum": {
+  "label": "Gullregnslekta",
+  "wiki": "Gullregnslekta",
+  "common": [
+   "Gullregnslekta"
+  ],
+  "also": [
+   "Gullregn",
+   "Gullregnslekten",
+   "Laburnum"
+  ]
+ },
+ "Laburnum anagyroides": {
+  "label": "Gullregn",
+  "wiki": "Gullregn",
+  "common": [
+   "Gullregn"
+  ]
+ },
+ "Lagerstroemia": {
+  "label": "Lagerstroemia"
+ },
+ "Lagerstroemia indica": {
+  "label": "Lagerstroemia indica",
+  "wiki": "Lagerstroemia indica"
+ },
+ "Larix": {
+  "label": "lerkeslekta",
+  "wiki": "Lerkeslekta (botanikk)",
+  "common": [
+   "lerkeslekta"
+  ],
+  "also": [
+   "Larix",
+   "lerk",
+   "lerker",
+   "lerkeslekten",
+   "lerketre"
+  ]
+ },
+ "Larix decidua": {
+  "label": "europalerk",
+  "wiki": "Europalerk",
+  "also": [
+   "Larix decidua",
+   "europeisk lerk"
+  ]
+ },
+ "Larix kaempferi": {
+  "label": "Japanlerk",
+  "wiki": "Japanlerk",
+  "also": [
+   "Japansk lerk",
+   "Larix kaempferi"
+  ]
+ },
+ "Larix laricina": {
+  "label": "amerikalerk",
+  "wiki": "Amerikalerk"
+ },
+ "Larix sibirica": {
+  "label": "sibirlerk",
+  "wiki": "Sibirlerk",
+  "also": [
+   "Larix sibirica",
+   "sibirsk lerk"
+  ]
+ },
+ "Laurus": {
+  "label": "Laurbærslekten",
+  "wiki": "Laurbærslekten",
+  "also": [
+   "Laurus"
+  ]
+ },
+ "Laurus nobilis": {
+  "label": "Laurbær",
+  "wiki": "Laurbær",
+  "also": [
+   "Ekte laurbær",
+   "Laurbærblad",
+   "Laurus nobilis"
+  ]
+ },
+ "Leucaena leucocephala": {
+  "label": "Leucaena leucocephala",
+  "wiki": "Leucaena leucocephala"
+ },
+ "Libocedrus": {
+  "label": "Libocedrusslekten",
+  "wiki": "Libocedrusslekten"
+ },
+ "Ligustrum": {
+  "label": "Ligusterslekta",
+  "wiki": "Ligusterslekta",
+  "common": [
+   "ligusterslekta"
+  ]
+ },
+ "Ligustrum japonicum": {
+  "label": "japanliguster",
+  "common": [
+   "japanliguster"
+  ]
+ },
+ "Ligustrum lucidum": {
+  "label": "Ligustrum lucidum",
+  "wiki": "Blankliguster",
+  "common": [
+   "blankliguster"
+  ]
+ },
+ "Ligustrum vulgare": {
+  "label": "Liguster",
+  "wiki": "Liguster"
+ },
+ "Liquidambar": {
+  "label": "Ambratreslekta",
+  "wiki": "Ambratreslekta"
+ },
+ "Liquidambar formosana": {
+  "label": "Kinesisk ambratre",
+  "wiki": "Kinesisk ambratre"
+ },
+ "Liquidambar styraciflua": {
+  "label": "Ambratre",
+  "wiki": "Ambratre"
+ },
+ "Liriodendron": {
+  "label": "Tulipantreslekten",
+  "wiki": "Tulipantreslekten",
+  "also": [
+   "Liriodendro",
+   "Liriodendron",
+   "Liriodendronslekten",
+   "Tulipantre",
+   "Tulipantrær"
+  ]
+ },
+ "Liriodendron tulipifera": {
+  "label": "Tulipantre",
+  "wiki": "Tulipantre"
+ },
+ "Livistona": {
+  "label": "viftepalmer"
+ },
+ "Maackia amurensis": {
+  "label": "Amurtre",
+  "wiki": "Amurtre"
+ },
+ "Macadamia": {
+  "label": "Macadamia",
+  "wiki": "Macadamia"
+ },
+ "Maclura pomifera": {
+  "label": "Maclura pomifera",
+  "wiki": "Maclura pomifera"
+ },
+ "Magnolia": {
+  "label": "Magnoliaslekten",
+  "wiki": "Magnoliaslekten",
+  "common": [
+   "magnoliaslekta"
+  ],
+  "also": [
+   "magnoliaslekta"
+  ]
+ },
+ "Magnolia acuminata": {
+  "label": "Agurkmagnolia",
+  "wiki": "Agurkmagnolia"
+ },
+ "Magnolia denudata": {
+  "label": "Magnolia denudata"
+ },
+ "Magnolia grandiflora": {
+  "label": "Oksemagnolia",
+  "wiki": "Oksemagnolia"
+ },
+ "Magnolia kobus": {
+  "label": "Snømagnolia",
+  "wiki": "Snømagnolia"
+ },
+ "Magnolia stellata": {
+  "label": "Stjernemagnolia",
+  "wiki": "Stjernemagnolia"
+ },
+ "Magnolia virginiana": {
+  "label": "Magnolia virginiana",
+  "wiki": "Magnolia virginiana"
+ },
+ "Malus": {
+  "label": "Epleslekten",
+  "wiki": "Epleslekten",
+  "common": [
+   "Epleslekten",
+   "epleslekta"
+  ],
+  "also": [
+   "Epleslekta"
+  ]
+ },
+ "Malus × floribunda": {
+  "label": "roseeple",
+  "common": [
+   "roseeple"
+  ]
+ },
+ "Malus baccata": {
+  "label": "bæreple",
+  "common": [
+   "bæreple"
+  ]
+ },
+ "Malus domestica": {
+  "label": "eple",
+  "wiki": "Hageeple",
+  "common": [
+   "hageeple"
+  ],
+  "also": [
+   "hageeple"
+  ]
+ },
+ "Malus sargentii": {
+  "label": "sargenteple",
+  "common": [
+   "sargenteple"
+  ]
+ },
+ "Malus sylvestris": {
+  "label": "Villeple",
+  "wiki": "Villeple",
+  "common": [
+   "villeple"
+  ]
+ },
+ "Malus toringo": {
+  "label": "rogneple",
+  "common": [
+   "rogneple"
+  ]
+ },
+ "Malus trilobata": {
+  "label": "Malus trilobata",
+  "wiki": "Malus trilobata",
+  "common": [
+   "lønneeple"
+  ]
+ },
+ "Mangifera": {
+  "label": "Mangifera"
+ },
+ "Mangifera indica": {
+  "label": "mango",
+  "wiki": "Mango"
+ },
+ "Maytenus": {
+  "label": "Maytenus",
+  "wiki": "Maytenus"
+ },
+ "Melaleuca": {
+  "label": "Tetreslekten",
+  "wiki": "Tetreslekten"
+ },
+ "Melia": {
+  "label": "Melia",
+  "wiki": "Melia (botanikk)"
+ },
+ "Melia azedarach": {
+  "label": "Paternostertre",
+  "wiki": "Paternostertre"
+ },
+ "Mespilus": {
+  "label": "Mispel",
+  "wiki": "Mespilus"
+ },
+ "Mespilus germanica": {
+  "label": "Ekte mispel",
+  "wiki": "Ekte mispel",
+  "common": [
+   "Ekte mispel"
+  ]
+ },
+ "Mesua ferrea": {
+  "label": "Mesua ferrea"
+ },
+ "Metasequoia": {
+  "label": "urtidstreslekta",
+  "common": [
+   "urtidstreslekta"
+  ]
+ },
+ "Metasequoia glyptostroboides": {
+  "label": "Urtre",
+  "wiki": "Urtidstre",
+  "common": [
+   "Metasequoiaslekten",
+   "urtidstre"
+  ],
+  "also": [
+   "Metasequoia glyptostroboides",
+   "urtidstre"
+  ]
+ },
+ "Moringa": {
+  "label": "Moringa"
+ },
+ "Moringa oleifera": {
+  "label": "pepperrottre"
+ },
+ "Morus": {
+  "label": "Morbærslekten",
+  "wiki": "Morbærslekten",
+  "common": [
+   "morbærslekta"
+  ],
+  "also": [
+   "Morbær",
+   "Morbærtre",
+   "Morbærtrær",
+   "Morus",
+   "morbærslekta"
+  ]
+ },
+ "Morus alba": {
+  "label": "Hvitmorbær",
+  "wiki": "Hvitmorbær",
+  "also": [
+   "Hvit morbær",
+   "Kvit morbær",
+   "Kvitmorbær",
+   "Morus alba"
+  ]
+ },
+ "Morus nigra": {
+  "label": "Sort morbær",
+  "wiki": "Sort morbær"
+ },
+ "Musa": {
+  "label": "bananslekten",
+  "wiki": "Bananslekten"
+ },
+ "Myrica": {
+  "label": "porsslekta",
+  "wiki": "Porsslekten",
+  "common": [
+   "porsslekta"
+  ],
+  "also": [
+   "Myrica",
+   "porsslekten"
+  ]
+ },
+ "Myrica rubra": {
+  "label": "Morella rubra",
+  "wiki": "Morella rubra"
+ },
+ "Nerium": {
+  "label": "oleander"
+ },
+ "Nerium oleander": {
+  "label": "Oleander",
+  "wiki": "Oleander",
+  "common": [
+   "Oleander"
+  ],
+  "also": [
+   "Nerium oleander"
+  ]
+ },
+ "Nothofagus": {
+  "label": "Sydbøkfamilien",
+  "common": [
+   "sørbøkslekta"
+  ],
+  "also": [
+   "Nothofagaceae",
+   "Sydbøk",
+   "Sydbøkslekten",
+   "sørbøkslekta"
+  ]
+ },
+ "Nyssa": {
+  "label": "Nyssa",
+  "wiki": "Nyssa"
+ },
+ "Nyssa sylvatica": {
+  "label": "Sumptre",
+  "wiki": "Sumptre"
+ },
+ "Olea": {
+  "label": "Oliventrær",
+  "wiki": "Olea",
+  "also": [
+   "Olea"
+  ]
+ },
+ "Olea europaea": {
+  "label": "Oliven",
+  "wiki": "Oliven",
+  "also": [
+   "europeisk oliventre",
+   "oliventre"
+  ]
+ },
+ "Osmanthus": {
+  "label": "Osmanthus",
+  "wiki": "Osmanthus"
+ },
+ "Osmanthus fragrans": {
+  "label": "Osmanthus fragrans",
+  "wiki": "Osmanthus fragrans"
+ },
+ "Ostrya": {
+  "label": "Humlebøkslekten",
+  "wiki": "Humlebøkslekten"
+ },
+ "Ostrya carpinifolia": {
+  "label": "Europahumlebøk",
+  "wiki": "Europahumlebøk"
+ },
+ "Ostrya virginiana": {
+  "label": "Virginiahumlebøk",
+  "wiki": "Virginiahumlebøk"
+ },
+ "Parrotia": {
+  "label": "Parrotia",
+  "wiki": "Parrotia"
+ },
+ "Parrotia persica": {
+  "label": "Påfuglbusk",
+  "wiki": "Påfuglbusk",
+  "also": [
+   "Parrotia"
+  ]
+ },
+ "Paulownia": {
+  "label": "Paulownia",
+  "wiki": "Paulownia"
+ },
+ "Paulownia tomentosa": {
+  "label": "Keisertre",
+  "wiki": "Keisertre"
+ },
+ "Persea": {
+  "label": "Avokadoslekten",
+  "wiki": "Avokadoslekten",
+  "also": [
+   "Machilus",
+   "Persea"
+  ]
+ },
+ "Persea americana": {
+  "label": "avokado",
+  "wiki": "Avokado",
+  "also": [
+   "Alligatorpære",
+   "Avocado",
+   "Persea americana"
+  ]
+ },
+ "Phellodendron": {
+  "label": "korktreslekta",
+  "common": [
+   "korktreslekta"
+  ]
+ },
+ "Phellodendron amurense": {
+  "label": "amurkorktre"
+ },
+ "Phillyrea": {
+  "label": "Phillyrea",
+  "wiki": "Phillyrea"
+ },
+ "Phoenix": {
+  "label": "Phoenix",
+  "wiki": "Phoenix (planter)",
+  "common": [
+   "daddelpalmeslekta"
+  ]
+ },
+ "Phoenix canariensis": {
+  "label": "Kanariepalme",
+  "wiki": "Kanaripalme"
+ },
+ "Phoenix dactylifera": {
+  "label": "daddelpalme",
+  "wiki": "Daddelpalme",
+  "common": [
+   "daddelpalme"
+  ],
+  "also": [
+   "Daddel",
+   "Dadler",
+   "Phoenix dactylifera"
+  ]
+ },
+ "Phoenix roebelenii": {
+  "label": "Dvergdaddelpalme",
+  "wiki": "Dvergdaddelpalme"
+ },
+ "Photinia": {
+  "label": "fotiniaslekta",
+  "common": [
+   "fotiniaslekta"
+  ]
+ },
+ "Phytolacca": {
+  "label": "kermesbærslekta",
+  "common": [
+   "kermesbærslekta"
+  ]
+ },
+ "Picea": {
+  "label": "granslekta",
+  "wiki": "Granslekten",
+  "common": [
+   "granslekta"
+  ],
+  "also": [
+   "Gran",
+   "Graner",
+   "Granskog",
+   "Grantre",
+   "Grantrær",
+   "Picea"
+  ]
+ },
+ "Picea abies": {
+  "label": "gran",
+  "wiki": "Gran",
+  "also": [
+   "Picea abies"
+  ]
+ },
+ "Picea glauca": {
+  "label": "kvitgran",
+  "wiki": "Kvitgran",
+  "also": [
+   "Picea glauca",
+   "hvitgran"
+  ]
+ },
+ "Picea mariana": {
+  "label": "svartgran",
+  "wiki": "Svartgran"
+ },
+ "Picea obovata": {
+  "label": "Sibirgran",
+  "wiki": "Sibirgran",
+  "common": [
+   "Sibirgran"
+  ],
+  "also": [
+   "Picea obovata"
+  ]
+ },
+ "Picea omorika": {
+  "label": "Serbergran",
+  "wiki": "Serbergran"
+ },
+ "Picea orientalis": {
+  "label": "Orientgran",
+  "wiki": "Orientgran",
+  "also": [
+   "Picea orientalis"
+  ]
+ },
+ "Picea pungens": {
+  "label": "Blågran",
+  "wiki": "Blågran",
+  "also": [
+   "Picea pungens"
+  ]
+ },
+ "Picea sitchensis": {
+  "label": "sitkagran",
+  "wiki": "Sitkagran"
+ },
+ "Pinus": {
+  "label": "furuslekten",
+  "wiki": "Furuslekten",
+  "common": [
+   "Furu",
+   "furuslekta"
+  ],
+  "also": [
+   "furuslekta"
+  ]
+ },
+ "Pinus banksiana": {
+  "label": "Banksfuru",
+  "wiki": "Banksfuru",
+  "common": [
+   "banksfuru"
+  ],
+  "also": [
+   "Pinus banksiana"
+  ]
+ },
+ "Pinus canariensis": {
+  "label": "Kanarifuru",
+  "wiki": "Kanarifuru",
+  "also": [
+   "Pinus canariensis"
+  ]
+ },
+ "Pinus cembra": {
+  "label": "sembrafuru",
+  "wiki": "Sembrafuru",
+  "common": [
+   "sembrafuru"
+  ],
+  "also": [
+   "Pinus cembra",
+   "cembrafuru"
+  ]
+ },
+ "Pinus contorta": {
+  "label": "Vrifuru",
+  "wiki": "Vrifuru",
+  "common": [
+   "vrifuru"
+  ],
+  "also": [
+   "Contortafuru",
+   "Pinus contorta"
+  ]
+ },
+ "Pinus halepensis": {
+  "label": "Aleppofuru",
+  "wiki": "Aleppofuru",
+  "also": [
+   "Pinus halepensis"
+  ]
+ },
+ "Pinus mugo": {
+  "label": "Buskfuru",
+  "wiki": "Buskfuru",
+  "also": [
+   "bergfuru"
+  ]
+ },
+ "Pinus nigra": {
+  "label": "Svartfuru",
+  "wiki": "Svartfuru",
+  "common": [
+   "svartfuru"
+  ],
+  "also": [
+   "Pinus nigra",
+   "Østerriksk furu"
+  ]
+ },
+ "Pinus palustris": {
+  "label": "sumpfuru",
+  "wiki": "Sumpfuru",
+  "common": [
+   "Sumpfuru"
+  ],
+  "also": [
+   "Pinus palustris"
+  ]
+ },
+ "Pinus peuce": {
+  "label": "Silkefuru",
+  "wiki": "Silkefuru",
+  "common": [
+   "silkefuru"
+  ],
+  "also": [
+   "Makedonsk furu",
+   "Pinus peuce"
+  ]
+ },
+ "Pinus pinaster": {
+  "label": "strandfuru",
+  "wiki": "Strandfuru",
+  "also": [
+   "Klyngefuru",
+   "Pinus pinaster"
+  ]
+ },
+ "Pinus pinea": {
+  "label": "Pinje",
+  "wiki": "Pinje",
+  "also": [
+   "Pinus pinea"
+  ]
+ },
+ "Pinus ponderosa": {
+  "label": "Gullfuru",
+  "wiki": "Gullfuru",
+  "also": [
+   "Pinus ponderosa"
+  ]
+ },
+ "Pinus radiata": {
+  "label": "montereyfuru",
+  "wiki": "Montereyfuru",
+  "also": [
+   "Pinus radiata"
+  ]
+ },
+ "Pinus resinosa": {
+  "label": "Rødfuru",
+  "wiki": "Rødfuru",
+  "also": [
+   "Pinus resinosa",
+   "Raudfuru",
+   "Rød furu"
+  ]
+ },
+ "Pinus rigida": {
+  "label": "bekfuru"
+ },
+ "Pinus strobus": {
+  "label": "Weymouthfuru",
+  "wiki": "Weymouthfuru",
+  "also": [
+   "Pinus strobus"
+  ]
+ },
+ "Pinus sylvestris": {
+  "label": "furu",
+  "wiki": "Furu",
+  "also": [
+   "Pinus sylvestris",
+   "Pinus sylvestris var. hamata",
+   "Pinus sylvestris var. mongolica",
+   "lappfuru",
+   "nevadafuru"
+  ]
+ },
+ "Pinus taeda": {
+  "label": "Virakfuru",
+  "wiki": "Virakfuru"
+ },
+ "Pinus wallichiana": {
+  "label": "tårefuru",
+  "wiki": "Tårefuru",
+  "also": [
+   "Pinus wallichiana",
+   "himalayafuru"
+  ]
+ },
+ "Pistacia": {
+  "label": "Pistacia",
+  "wiki": "Pistacia"
+ },
+ "Pittosporum": {
+  "label": "Pittosporum"
+ },
+ "Platanus": {
+  "label": "platanslekta",
+  "wiki": "Platanslekta"
+ },
+ "Platanus × hispanica": {
+  "label": "Londonplatan",
+  "wiki": "Londonplatan"
+ },
+ "Platanus occidentalis": {
+  "label": "Amerikaplatan",
+  "wiki": "Amerikaplatan"
+ },
+ "Platanus orientalis": {
+  "label": "Orientplatan",
+  "wiki": "Orientplatan",
+  "also": [
+   "Platanus orientalis"
+  ]
+ },
+ "Platycladus": {
+  "label": "orienttujaslekta",
+  "common": [
+   "orienttujaslekta"
+  ]
+ },
+ "Platycladus orientalis": {
+  "label": "orientalsk tuja",
+  "wiki": "Orienttuja",
+  "also": [
+   "Kinesisk arborvitae",
+   "Platycladus",
+   "Platycladus orientalis",
+   "Platycladusslekten",
+   "orienttuja"
+  ]
+ },
+ "Plumeria": {
+  "label": "Frangipani",
+  "wiki": "Frangipani"
+ },
+ "Podocarpus": {
+  "label": "Podocarpusslekten",
+  "wiki": "Podocarpusslekten",
+  "also": [
+   "Podocarpus"
+  ]
+ },
+ "Populus": {
+  "label": "poppelslekten",
+  "wiki": "Poppelslekten",
+  "common": [
+   "poppelslekta"
+  ],
+  "also": [
+   "popler",
+   "poppel",
+   "poppelslekta"
+  ]
+ },
+ "Populus × berolinensis": {
+  "label": "Berlinerpoppel",
+  "wiki": "Berlinerpoppel"
+ },
+ "Populus × canadensis": {
+  "label": "kanadapoppel",
+  "wiki": "Kanadapoppel",
+  "also": [
+   "canadapoppel"
+  ]
+ },
+ "Populus × canescens": {
+  "label": "Gråpoppel",
+  "wiki": "Gråpoppel",
+  "common": [
+   "Gråpoppel"
+  ],
+  "also": [
+   "Populus x canescens"
+  ]
+ },
+ "Populus alba": {
+  "label": "Sølvpoppel",
+  "wiki": "Sølvpoppel",
+  "common": [
+   "Sølvpoppel"
+  ]
+ },
+ "Populus balsamifera": {
+  "label": "balsampoppel",
+  "wiki": "Balsampoppel",
+  "common": [
+   "balsampoppel"
+  ]
+ },
+ "Populus deltoides": {
+  "label": "Virginiapoppel",
+  "wiki": "Virginiapoppel",
+  "common": [
+   "virginiapoppel"
+  ]
+ },
+ "Populus grandidentata": {
+  "label": "Populus grandidentata",
+  "wiki": "Populus grandidentata"
+ },
+ "Populus nigra": {
+  "label": "Svartpoppel",
+  "wiki": "Svartpoppel",
+  "common": [
+   "Svartpoppel"
+  ]
+ },
+ "Populus simonii": {
+  "label": "kinapoppel",
+  "common": [
+   "kinapoppel"
+  ]
+ },
+ "Populus tremula": {
+  "label": "Osp",
+  "wiki": "Osp",
+  "also": [
+   "Asp"
+  ]
+ },
+ "Populus tremuloides": {
+  "label": "Amerikaosp",
+  "wiki": "Amerikaosp",
+  "common": [
+   "amerikaosp"
+  ]
+ },
+ "Populus trichocarpa": {
+  "label": "kjempepoppel",
+  "wiki": "Kjempepoppel",
+  "common": [
+   "kjempepoppel"
+  ],
+  "also": [
+   "Populus trichocarpa"
+  ]
+ },
+ "Prosopis": {
+  "label": "Prosopis",
+  "wiki": "Prosopis"
+ },
+ "Prunus": {
+  "label": "kirsebærslekta",
+  "wiki": "Kirsebærslekten",
+  "common": [
+   "kirsebærslekta"
+  ],
+  "also": [
+   "Hegg og kirsebær",
+   "Kirsebær og hegg",
+   "Prunus",
+   "kirsebærslekten"
+  ]
+ },
+ "Prunus armeniaca": {
+  "label": "aprikos",
+  "wiki": "Aprikos",
+  "common": [
+   "aprikos"
+  ],
+  "also": [
+   "Prunus armeniaca"
+  ]
+ },
+ "Prunus avium": {
+  "label": "morell",
+  "wiki": "Morell",
+  "common": [
+   "morell"
+  ],
+  "also": [
+   "Prunus avium",
+   "fuglekirsebær",
+   "søtkirsebær"
+  ]
+ },
+ "Prunus cerasifera": {
+  "label": "Kirsebærplomme",
+  "wiki": "Kirsebærplomme",
+  "common": [
+   "kirsebærplomme"
+  ]
+ },
+ "Prunus cerasus": {
+  "label": "Kirsebær",
+  "wiki": "Kirsebær",
+  "common": [
+   "surkirsebær"
+  ],
+  "also": [
+   "Prunus cerasus",
+   "surkirsebær"
+  ]
+ },
+ "Prunus domestica": {
+  "label": "plommetre",
+  "wiki": "Plomme",
+  "common": [
+   "plomme"
+  ],
+  "also": [
+   "Prunus domestica",
+   "plomme"
+  ]
+ },
+ "Prunus dulcis": {
+  "label": "mandel",
+  "also": [
+   "Almond",
+   "Bittermandel",
+   "Mandler",
+   "Prunus dulcis"
+  ]
+ },
+ "Prunus insititia": {
+  "label": "Kreke",
+  "wiki": "Kreke"
+ },
+ "Prunus laurocerasus": {
+  "label": "Laurbærhegg",
+  "wiki": "Laurbærhegg",
+  "common": [
+   "laurbærhegg"
+  ]
+ },
+ "Prunus lusitanica": {
+  "label": "Portugalhegg",
+  "wiki": "Portugalhegg"
+ },
+ "Prunus maackii": {
+  "label": "neverhegg",
+  "common": [
+   "neverhegg"
+  ]
+ },
+ "Prunus mahaleb": {
+  "label": "Mahaleb",
+  "wiki": "Mahaleb"
+ },
+ "Prunus mume": {
+  "label": "Prunus mume"
+ },
+ "Prunus padus": {
+  "label": "hegg",
+  "wiki": "Hegg",
+  "common": [
+   "hegg"
+  ]
+ },
+ "Prunus pensylvanica": {
+  "label": "Prunus pensylvanica",
+  "wiki": "Prunus pensylvanica"
+ },
+ "Prunus persica": {
+  "label": "fersken",
+  "wiki": "Fersken",
+  "common": [
+   "fersken"
+  ]
+ },
+ "Prunus serotina": {
+  "label": "Romhegg",
+  "wiki": "Romhegg",
+  "common": [
+   "romhegg"
+  ]
+ },
+ "Prunus serrulata": {
+  "label": "Japankirsebær",
+  "wiki": "Japankirsebær"
+ },
+ "Prunus spinosa": {
+  "label": "slåpetorn",
+  "wiki": "Slåpetorn",
+  "common": [
+   "Slåpetorn"
+  ],
+  "also": [
+   "slåper"
+  ]
+ },
+ "Prunus virginiana": {
+  "label": "Virginiahegg",
+  "wiki": "Virginiahegg",
+  "common": [
+   "virginiahegg"
+  ]
+ },
+ "Pseudotsuga": {
+  "label": "Douglasgranslekten",
+  "wiki": "Douglasgranslekten",
+  "common": [
+   "douglasgranslekta"
+  ],
+  "also": [
+   "Douglasgran",
+   "Douglasgraner",
+   "Pseudotsuga",
+   "douglasgranslekta"
+  ]
+ },
+ "Pseudotsuga menziesii": {
+  "label": "Douglasgran",
+  "wiki": "Douglasgran",
+  "also": [
+   "Blå douglasgran",
+   "Colorado-douglasgran",
+   "Grå douglasgran",
+   "Grønn douglasgran",
+   "Kyst-douglasgran",
+   "Kystdouglasgran",
+   "Oregon-douglasgran",
+   "Rocky Mountain douglasgran",
+   "Rocky Mountain-douglasgran",
+   "Rocky Mountains-douglasgran"
+  ]
+ },
+ "Psidium": {
+  "label": "Guavaslekten",
+  "wiki": "Guavaslekten"
+ },
+ "Psidium guajava": {
+  "label": "Guava",
+  "wiki": "Guava",
+  "also": [
+   "Guajava"
+  ]
+ },
+ "Pterocarya": {
+  "label": "Pterocarya",
+  "wiki": "Vingenøttslekta",
+  "common": [
+   "vingenøttslekta"
+  ],
+  "also": [
+   "Vingenøtt",
+   "Vingenøttslekten",
+   "Vingevalnøtt",
+   "Vingevalnøttslekten"
+  ]
+ },
+ "Pterocarya fraxinifolia": {
+  "label": "Vanlig vingenøtt",
+  "wiki": "Vanlig vingenøtt"
+ },
+ "Pterocarya stenoptera": {
+  "label": "Kinesisk vingenøtt",
+  "wiki": "Kinesisk vingenøtt"
+ },
+ "Punica": {
+  "label": "granatepleslekta",
+  "wiki": "Granatepleslekta",
+  "common": [
+   "granatepleslekta"
+  ],
+  "also": [
+   "Granatepler",
+   "Granatepleslekten",
+   "Punica"
+  ]
+ },
+ "Punica granatum": {
+  "label": "granateple",
+  "wiki": "Granateple",
+  "common": [
+   "granateple"
+  ],
+  "also": [
+   "Punica granatum"
+  ]
+ },
+ "Pyrus": {
+  "label": "pære",
+  "wiki": "Pæreslekta",
+  "common": [
+   "pæreslekta"
+  ],
+  "also": [
+   "Pæreslekta"
+  ]
+ },
+ "Pyrus communis": {
+  "label": "Pæretre",
+  "wiki": "Pære"
+ },
+ "Pyrus pyrifolia": {
+  "label": "Pyrus pyrifolia"
+ },
+ "Quercus": {
+  "label": "eikeslekta",
+  "wiki": "Eikeslekta",
+  "common": [
+   "Eik",
+   "eikeslekta"
+  ],
+  "also": [
+   "eikeslekten",
+   "ek"
+  ]
+ },
+ "Quercus acutissima": {
+  "label": "Quercus acutissima",
+  "wiki": "Quercus acutissima"
+ },
+ "Quercus agrifolia": {
+  "label": "Quercus agrifolia",
+  "wiki": "Quercus agrifolia"
+ },
+ "Quercus alba": {
+  "label": "Kviteik",
+  "wiki": "Kviteik"
+ },
+ "Quercus castaneifolia": {
+  "label": "Kastanjebladeik",
+  "wiki": "Kastanjebladeik"
+ },
+ "Quercus cerris": {
+  "label": "Frynseeik",
+  "wiki": "Frynseeik",
+  "common": [
+   "frynseeik"
+  ]
+ },
+ "Quercus coccinea": {
+  "label": "Skarlageneik",
+  "wiki": "Skarlageneik"
+ },
+ "Quercus faginea": {
+  "label": "Portugaleik",
+  "wiki": "Portugaleik"
+ },
+ "Quercus frainetto": {
+  "label": "Ungareik",
+  "wiki": "Ungareik"
+ },
+ "Quercus fusiformis": {
+  "label": "Quercus fusiformis"
+ },
+ "Quercus ilex": {
+  "label": "Steineik",
+  "wiki": "Steineik"
+ },
+ "Quercus macranthera": {
+  "label": "Kongseik",
+  "wiki": "Kongseik"
+ },
+ "Quercus macrocarpa": {
+  "label": "Borreeik",
+  "wiki": "Borreeik",
+  "also": [
+   "Quercus macrocarpa"
+  ]
+ },
+ "Quercus myrsinifolia": {
+  "label": "Quercus myrsinifolia",
+  "wiki": "Quercus myrsinifolia"
+ },
+ "Quercus palustris": {
+  "label": "Sumpeik",
+  "wiki": "Sumpeik"
+ },
+ "Quercus petraea": {
+  "label": "vintereik",
+  "wiki": "Vintereik"
+ },
+ "Quercus phellos": {
+  "label": "Pileik",
+  "wiki": "Pileik"
+ },
+ "Quercus pubescens": {
+  "label": "Duneik",
+  "wiki": "Duneik"
+ },
+ "Quercus robur": {
+  "label": "sommereik",
+  "wiki": "Sommereik",
+  "also": [
+   "ek",
+   "eketre"
+  ]
+ },
+ "Quercus rubra": {
+  "label": "Rødeik",
+  "wiki": "Rødeik",
+  "common": [
+   "rødeik"
+  ]
+ },
+ "Quercus suber": {
+  "label": "Korkeik",
+  "wiki": "Korkeik"
+ },
+ "Quercus virginiana": {
+  "label": "Quercus virginiana",
+  "wiki": "Quercus virginiana"
+ },
+ "Quillaja": {
+  "label": "Quillajaceae"
+ },
+ "Quillaja saponaria": {
+  "label": "såpetre"
+ },
+ "Rhamnus": {
+  "label": "Geitvedslekten",
+  "wiki": "Geitvedslekten",
+  "common": [
+   "geitvedslekta"
+  ],
+  "also": [
+   "geitvedslekta"
+  ]
+ },
+ "Rhamnus alaternus": {
+  "label": "Rhamnus alaternus",
+  "wiki": "Rhamnus alaternus"
+ },
+ "Rhamnus cathartica": {
+  "label": "Geitved",
+  "wiki": "Geitved",
+  "common": [
+   "Geitved"
+  ],
+  "also": [
+   "Rhamnus cathartica",
+   "Rhamnus catharticus"
+  ]
+ },
+ "Rhododendron": {
+  "label": "Rododendron",
+  "wiki": "Rhododendronslekta",
+  "common": [
+   "rhododendronslekta"
+  ],
+  "also": [
+   "Alperose",
+   "Asalea",
+   "Rhododendron",
+   "Rhododendronslekten",
+   "Rododendronslekta",
+   "rhododendronslekta"
+  ]
+ },
+ "Rhododendron catawbiense": {
+  "label": "parkrhododendron",
+  "common": [
+   "parkrhododendron"
+  ]
+ },
+ "Rhus": {
+  "label": "Sumakslekta",
+  "wiki": "Sumakslekta",
+  "common": [
+   "sumakslekta"
+  ],
+  "also": [
+   "Sumak"
+  ]
+ },
+ "Rhus typhina": {
+  "label": "Hjortesumak",
+  "wiki": "Hjortesumak",
+  "common": [
+   "hjortesumak"
+  ],
+  "also": [
+   "Rhus typhina"
+  ]
+ },
+ "Ribes": {
+  "label": "ripsslekta",
+  "wiki": "Ripsslekta",
+  "common": [
+   "ripsslekta"
+  ],
+  "also": [
+   "Rips"
+  ]
+ },
+ "Ribes rubrum": {
+  "label": "Hagerips",
+  "wiki": "Hagerips",
+  "common": [
+   "hagerips"
+  ],
+  "also": [
+   "Ribes rubrum",
+   "Ripsbær",
+   "rips"
+  ]
+ },
+ "Robinia": {
+  "label": "Robiniaslekta",
+  "wiki": "Robiniaslekta",
+  "common": [
+   "robiniaslekta"
+  ]
+ },
+ "Robinia pseudoacacia": {
+  "label": "Robinia",
+  "wiki": "Robinia",
+  "common": [
+   "robinia"
+  ],
+  "also": [
+   "Falsk akasie",
+   "Storrobinia"
+  ]
+ },
+ "Roystonea": {
+  "label": "Roystonea"
+ },
+ "Roystonea regia": {
+  "label": "kongepalme"
+ },
+ "Sabal": {
+  "label": "Sabal",
+  "wiki": "Sabal"
+ },
+ "Sabal palmetto": {
+  "label": "Sabal palmetto",
+  "wiki": "Sabal palmetto"
+ },
+ "Salix": {
+  "label": "vierslekta",
+  "wiki": "Vierslekten",
+  "common": [
+   "vierslekta"
+  ],
+  "also": [
+   "Salix",
+   "vier",
+   "viere",
+   "vierslekten"
+  ]
+ },
+ "Salix alba": {
+  "label": "Hvitpil",
+  "wiki": "Hvitpil",
+  "common": [
+   "Hvitpil"
+  ],
+  "also": [
+   "Hengepil",
+   "Kvitpil",
+   "Salix alba"
+  ]
+ },
+ "Salix babylonica": {
+  "label": "tårepil",
+  "common": [
+   "tårepil"
+  ]
+ },
+ "Salix caprea": {
+  "label": "selje",
+  "wiki": "Selje (tre)",
+  "also": [
+   "Salix caprea",
+   "Silkeselje"
+  ]
+ },
+ "Salix cinerea": {
+  "label": "Gråselje",
+  "wiki": "Gråselje",
+  "common": [
+   "Gråselje"
+  ],
+  "also": [
+   "Salix cinerea"
+  ]
+ },
+ "Salix fragilis": {
+  "label": "grønnpil",
+  "also": [
+   "Salix × fragilis"
+  ]
+ },
+ "Salix viminalis": {
+  "label": "Kurvpil",
+  "wiki": "Kurvpil",
+  "common": [
+   "Kurvpil"
+  ],
+  "also": [
+   "Korgpil"
+  ]
+ },
+ "Sambucus": {
+  "label": "hylleslekta",
+  "wiki": "Hylleslekta",
+  "common": [
+   "Hyll",
+   "hylleslekta"
+  ],
+  "also": [
+   "Sambucaceae",
+   "Sambucus",
+   "hyll"
+  ]
+ },
+ "Sambucus nigra": {
+  "label": "svarthyll",
+  "wiki": "Svarthyll",
+  "common": [
+   "svarthyll"
+  ],
+  "also": [
+   "Sambucus nigra"
+  ]
+ },
+ "Santalum": {
+  "label": "Sandeltre"
+ },
+ "Schinus molle": {
+  "label": "Peppertre",
+  "wiki": "Peppertre"
+ },
+ "Schinus terebinthifolia": {
+  "label": "Brasiliansk peppertre",
+  "wiki": "Brasiliansk peppertre",
+  "also": [
+   "Schinus terebinthifolia",
+   "rosa pepper"
+  ]
+ },
+ "Senna": {
+  "label": "sennaslekten",
+  "wiki": "Sennaslekten",
+  "common": [
+   "sennaslekta"
+  ],
+  "also": [
+   "sennaslekta"
+  ]
+ },
+ "Sequoia": {
+  "label": "Redwoodslekten",
+  "wiki": "Redwoodslekten",
+  "also": [
+   "Sequoia"
+  ]
+ },
+ "Sequoia sempervirens": {
+  "label": "Kystsequoia",
+  "wiki": "Kystsequoia",
+  "also": [
+   "Kyst-redwood",
+   "Redwood",
+   "Redwoodtre"
+  ]
+ },
+ "Sequoiadendron": {
+  "label": "Kjempesequoiaslekten",
+  "wiki": "Kjempesequoiaslekten",
+  "also": [
+   "mammuttreslekta"
+  ]
+ },
+ "Sequoiadendron giganteum": {
+  "label": "Mammuttre",
+  "wiki": "Mammuttre",
+  "also": [
+   "Kjempesequoia",
+   "Kjempesequoiatre",
+   "Kjempesequoiatrær",
+   "Mammuttrær",
+   "Sequoia gigantea",
+   "Sequoiadendron giganteum"
+  ]
+ },
+ "Sophora": {
+  "label": "Sophora"
+ },
+ "Sorbus": {
+  "label": "rognslekta",
+  "wiki": "Asalslekten",
+  "also": [
+   "asal",
+   "asalslekta",
+   "asalslekten"
+  ]
+ },
+ "Sorbus aria": {
+  "label": "sølvasal",
+  "wiki": "Sølvasal",
+  "common": [
+   "Sølvasal"
+  ],
+  "also": [
+   "Osloasal"
+  ]
+ },
+ "Sorbus aucuparia": {
+  "label": "rogn",
+  "wiki": "Rogn",
+  "also": [
+   "Sorbus aucuparia",
+   "rognebærtre"
+  ]
+ },
+ "Sorbus commixta": {
+  "label": "korearogn",
+  "common": [
+   "korearogn"
+  ]
+ },
+ "Sorbus domestica": {
+  "label": "Edelrogn",
+  "wiki": "Edelrogn"
+ },
+ "Sorbus hybrida": {
+  "label": "Rognasal"
+ },
+ "Sorbus intermedia": {
+  "label": "svensk asal"
+ },
+ "Sorbus latifolia": {
+  "label": "Breiasal",
+  "wiki": "Breiasal",
+  "also": [
+   "bredasal"
+  ]
+ },
+ "Sorbus torminalis": {
+  "label": "Tarmvriasal",
+  "wiki": "Tarmvriasal",
+  "common": [
+   "Tarmvriasal"
+  ]
+ },
+ "Spathodea campanulata": {
+  "label": "afrikansk tulipantre",
+  "wiki": "Afrikansk tulipantre",
+  "also": [
+   "tropisk tulipantre"
+  ]
+ },
+ "Spondias": {
+  "label": "Spondias",
+  "wiki": "Spondias"
+ },
+ "Staphylea": {
+  "label": "Staphylea"
+ },
+ "Staphylea pinnata": {
+  "label": "Staphylea pinnata",
+  "wiki": "Vanlig blærenøtt"
+ },
+ "Styphnolobium japonicum": {
+  "label": "Pagodetre",
+  "wiki": "Pagodetre"
+ },
+ "Syringa": {
+  "label": "syrinslekta",
+  "wiki": "Syrinslekta",
+  "common": [
+   "Syriner",
+   "syrinslekta"
+  ],
+  "also": [
+   "syrinslekten"
+  ]
+ },
+ "Syringa reticulata": {
+  "label": "ligustersyrin",
+  "common": [
+   "ligustersyrin"
+  ]
+ },
+ "Syringa vulgaris": {
+  "label": "syrin",
+  "wiki": "Syrin",
+  "common": [
+   "syrin"
+  ]
+ },
+ "Syzygium": {
+  "label": "Syzygium",
+  "wiki": "Syzygium",
+  "also": [
+   "Acmenosperma",
+   "Nellikslekten"
+  ]
+ },
+ "Tabebuia": {
+  "label": "Tabebuia",
+  "wiki": "Tabebuia"
+ },
+ "Tamarindus indica": {
+  "label": "Tamarind",
+  "wiki": "Tamarind"
+ },
+ "Tamarix": {
+  "label": "Tamariskslekta",
+  "wiki": "Tamariskslekta",
+  "common": [
+   "tamariskslekta"
+  ]
+ },
+ "Tamarix gallica": {
+  "label": "Tamarix gallica",
+  "wiki": "Salttamarisk"
+ },
+ "Taxodium": {
+  "label": "Sumpsypresslekten",
+  "common": [
+   "Sumpsypresslekten",
+   "sumpsypress-slekta"
+  ],
+  "also": [
+   "Taxodium",
+   "Taxodiumslekten",
+   "sumpsypress-slekta"
+  ]
+ },
+ "Taxodium distichum": {
+  "label": "sumpsypress",
+  "wiki": "Sumpsypress",
+  "also": [
+   "Taxodium distichum"
+  ]
+ },
+ "Taxus": {
+  "label": "Barlindslekten",
+  "wiki": "Barlindslekten",
+  "common": [
+   "barlindslekta"
+  ],
+  "also": [
+   "barlindslekta"
+  ]
+ },
+ "Taxus baccata": {
+  "label": "barlind",
+  "wiki": "Barlind",
+  "common": [
+   "barlind"
+  ],
+  "also": [
+   "Europeisk barlind",
+   "Gullbarlind",
+   "Irsk barlind",
+   "Taxus baccata",
+   "Vanlig barlind",
+   "Westfelton-barlind",
+   "Westfeltonbarlind"
+  ]
+ },
+ "Taxus cuspidata": {
+  "label": "japanbarlind",
+  "wiki": "Japanbarlind",
+  "common": [
+   "Japansk barlind",
+   "japanbarlind"
+  ],
+  "also": [
+   "Taxus cuspidata"
+  ]
+ },
+ "Tecoma": {
+  "label": "Tecoma",
+  "wiki": "Tecoma"
+ },
+ "Tecoma stans": {
+  "label": "Tecoma stans",
+  "wiki": "Tecoma stans"
+ },
+ "Tectona": {
+  "label": "teak",
+  "wiki": "Teak"
+ },
+ "Tectona grandis": {
+  "label": "Teak",
+  "also": [
+   "Tectona"
+  ]
+ },
+ "Terminalia": {
+  "label": "Terminalia",
+  "wiki": "Terminalia"
+ },
+ "Terminalia catappa": {
+  "label": "Terminalia catappa",
+  "wiki": "Terminalia catappa"
+ },
+ "Theobroma": {
+  "label": "Theobroma"
+ },
+ "Theobroma cacao": {
+  "label": "kakaotre",
+  "wiki": "Kakaotre",
+  "also": [
+   "Kakaodyrking",
+   "Theobroma cacao"
+  ]
+ },
+ "Thuja": {
+  "label": "Tujaslekten",
+  "wiki": "Tujaslekten",
+  "common": [
+   "tujaslekta"
+  ],
+  "also": [
+   "Thuja",
+   "Thujaslekten",
+   "Tuja",
+   "Tujaer",
+   "tujaslekta"
+  ]
+ },
+ "Thuja occidentalis": {
+  "label": "tuja",
+  "wiki": "Tuja",
+  "also": [
+   "vanlig tuja",
+   "østamerikansk tuja"
+  ]
+ },
+ "Thuja plicata": {
+  "label": "Kjempetuja",
+  "wiki": "Kjempetuja"
+ },
+ "Thuja standishii": {
+  "label": "Japantuja",
+  "wiki": "Japantuja",
+  "also": [
+   "Japansk tuja",
+   "Thuja standishii"
+  ]
+ },
+ "Thujopsis": {
+  "label": "Thujopsis",
+  "wiki": "Thujopsis",
+  "common": [
+   "vokstujaslekta"
+  ]
+ },
+ "Thujopsis dolabrata": {
+  "label": "Thujopsis dolabrata",
+  "common": [
+   "vokstuja"
+  ],
+  "also": [
+   "Asunaro",
+   "Hiba",
+   "Thujopsis dolabrata var. dolabrata",
+   "Thujopsis dolabrata var. hondai",
+   "Thujopsisslekten"
+  ]
+ },
+ "Tilia": {
+  "label": "lindeslekta",
+  "wiki": "Lindeslekten",
+  "common": [
+   "lindeslekta"
+  ],
+  "also": [
+   "lind",
+   "linder",
+   "lindeslekten",
+   "lindetre"
+  ]
+ },
+ "Tilia × euchlora": {
+  "label": "krimlind",
+  "wiki": "Krimlind"
+ },
+ "Tilia × europaea": {
+  "label": "parklind",
+  "wiki": "Parklind",
+  "also": [
+   "Tilia cordata × platyphyllos"
+  ]
+ },
+ "Tilia americana": {
+  "label": "svartlind",
+  "wiki": "Svartlind"
+ },
+ "Tilia cordata": {
+  "label": "lind",
+  "wiki": "Lind",
+  "also": [
+   "lindetre",
+   "vanlig lind"
+  ]
+ },
+ "Tilia dasystyla": {
+  "label": "kaukasuslind",
+  "wiki": "Kaukasuslind"
+ },
+ "Tilia platyphyllos": {
+  "label": "Storlind",
+  "wiki": "Storlind"
+ },
+ "Tilia tomentosa": {
+  "label": "Sølvlind",
+  "wiki": "Sølvlind"
+ },
+ "Toona": {
+  "label": "Toona",
+  "wiki": "Toona"
+ },
+ "Toona sinensis": {
+  "label": "Toona sinensis",
+  "wiki": "Toona sinensis"
+ },
+ "Torreya": {
+  "label": "Nøttebarlindslekten",
+  "wiki": "Nøttebarlindslekten"
+ },
+ "Trachycarpus": {
+  "label": "Trachycarpus",
+  "wiki": "Trachycarpus"
+ },
+ "Trachycarpus fortunei": {
+  "label": "Vindmøllepalme",
+  "wiki": "Vindmøllepalme",
+  "common": [
+   "Vindmøllepalme"
+  ],
+  "also": [
+   "Trachycarpus fortunei"
+  ]
+ },
+ "Triadica sebifera": {
+  "label": "talgtre"
+ },
+ "Tsuga": {
+  "label": "Hemlokkslekten",
+  "wiki": "Hemlokkslekten",
+  "common": [
+   "hemlokkslekta"
+  ],
+  "also": [
+   "Hemlokk",
+   "Tsuga",
+   "hemlokkslekta"
+  ]
+ },
+ "Tsuga canadensis": {
+  "label": "Canadahemlokk",
+  "wiki": "Kanadahemlokk",
+  "also": [
+   "Kanadahemlokk",
+   "Tsuga canadensis",
+   "Østamerikansk hemlokk"
+  ]
+ },
+ "Tsuga heterophylla": {
+  "label": "Vestamerikansk hemlokk",
+  "wiki": "Vestamerikansk hemlokk",
+  "also": [
+   "Tsuga heterophylla"
+  ]
+ },
+ "Ulmus": {
+  "label": "almeslekta",
+  "wiki": "Almeslekta",
+  "common": [
+   "Almeslekta"
+  ],
+  "also": [
+   "Ulmus",
+   "almer",
+   "almeslekten"
+  ]
+ },
+ "Ulmus americana": {
+  "label": "kvitalm",
+  "wiki": "Kvitalm",
+  "also": [
+   "Ulmus americana",
+   "hvitalm"
+  ]
+ },
+ "Ulmus glabra": {
+  "label": "alm",
+  "wiki": "Alm"
+ },
+ "Ulmus laevis": {
+  "label": "Vrangalm",
+  "wiki": "Vrangalm"
+ },
+ "Ulmus minor": {
+  "label": "Lundalm",
+  "wiki": "Lundalm",
+  "common": [
+   "Lundalm"
+  ]
+ },
+ "Ulmus parvifolia": {
+  "label": "Kinesisk alm",
+  "wiki": "Kinesisk alm"
+ },
+ "Ulmus pumila": {
+  "label": "Ulmus pumila",
+  "wiki": "Dvergalm"
+ },
+ "Vachellia": {
+  "label": "Vachellia"
+ },
+ "Vachellia nilotica": {
+  "label": "Vachellia nilotica"
+ },
+ "Viburnum": {
+  "label": "korsvedslekta",
+  "wiki": "Korsvedslekta",
+  "common": [
+   "Krossvedslekta",
+   "korsvedslekta"
+  ],
+  "also": [
+   "krossvedslekta"
+  ]
+ },
+ "Viburnum tinus": {
+  "label": "Laurbærkrossved",
+  "wiki": "Laurbærkorsved",
+  "also": [
+   "Viburnum tinus"
+  ]
+ },
+ "Washingtonia": {
+  "label": "Washingtonia",
+  "wiki": "Washingtonia"
+ },
+ "Washingtonia filifera": {
+  "label": "Washingtonia filifera",
+  "wiki": "Washingtonia filifera"
+ },
+ "Washingtonia robusta": {
+  "label": "Meksikansk viftepalme",
+  "wiki": "Meksikansk viftepalme",
+  "also": [
+   "Washingtonia robusta"
+  ]
+ },
+ "Wisteria": {
+  "label": "Wisteria",
+  "wiki": "Blåregnslekta",
+  "common": [
+   "blåregnslekta"
+  ]
+ },
+ "Wisteria floribunda": {
+  "label": "Wisteria floribunda"
+ },
+ "Wodyetia": {
+  "label": "Wodyetia"
+ },
+ "Wodyetia bifurcata": {
+  "label": "Wodyetia bifurcata"
+ },
+ "Xanthorrhoea": {
+  "label": "Gresstre",
+  "wiki": "Gresstre"
+ },
+ "Yucca": {
+  "label": "Yucca",
+  "wiki": "Yucca"
+ },
+ "Zelkova": {
+  "label": "Zelkova",
+  "wiki": "Zelkova"
+ },
+ "Zelkova carpinifolia": {
+  "label": "Kaukasisk alm",
+  "wiki": "Kaukasisk alm"
+ },
+ "Zelkova serrata": {
+  "label": "Keaki",
+  "wiki": "Keaki"
+ },
+ "Ziziphus": {
+  "label": "Ziziphus",
+  "wiki": "Ziziphus"
+ },
+ "Ziziphus mauritiana": {
+  "label": "Indiajujube",
+  "wiki": "Indiajujube"
+ }
+}

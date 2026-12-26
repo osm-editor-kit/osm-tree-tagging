@@ -7,11 +7,19 @@ import cultivarFile from '../packages/data/curated/cultivars.json'
 import fruit from '../packages/data/curated/fruit.json'
 import genusFile from '../packages/data/curated/genera.json'
 import decisions from '../packages/data/curated/names.json'
-import type { Cultivar, Data, Taxon } from '../packages/data/src/types.ts'
+import { MORE_LANGS } from '../packages/data/src/languages.ts'
+import { fold as sameName } from '../packages/data/src/lookup.ts'
+import type { Cultivar, Data, Group, Taxon } from '../packages/data/src/types.ts'
 import { plain, ROOT, source } from './lib.ts'
 
 /** In the list: this often among the trees of Germany, or this often worldwide */
 const MIN_USES = 5
+/** Everything else among the names of these languages is a transcription or English */
+const OWN_SCRIPT: Record<string, RegExp> = {
+  ja: /^[\u3040-\u30ff\u4e00-\u9fff]+$/,
+  ru: /^[\u0400-\u04ff -]+$/,
+}
+type Candidates = { label?: string; wiki?: string; common?: string[]; also?: string[] }
 const MIN_USES_WORLD = 100
 /** An accepted name that hardly any mapper uses does not replace the name they do use */
 const MIN_SHARE = 0.2
@@ -23,7 +31,14 @@ type Gbif = {
   canonicalName?: string
   rank?: string
   class?: string
-  accepted?: { rank: string; scientificName: string; canonicalName: string }
+  family?: string
+  accepted?: {
+    rank: string
+    scientificName: string
+    canonicalName: string
+    family?: string
+    class?: string
+  }
 }
 type Item = {
   id: string
@@ -237,8 +252,7 @@ for (const [key, entry] of byPlain) {
     uses,
     ...(item && { wikidata: item.id }),
     ...(override && { fruit: true as const }),
-    de,
-    en,
+    names: { de, en },
     ...(synonyms.length && { synonyms: synonyms.map(written).sort() }),
   })
 }
@@ -297,8 +311,7 @@ for (const genus of new Set([
     rank: 'genus',
     uses,
     ...(item && { wikidata: item.id }),
-    de: names('de'),
-    en: names('en'),
+    names: { de: names('de'), en: names('en') },
     ...(synonyms.length && { synonyms }),
   })
 }
@@ -409,16 +422,74 @@ const stats = {
   genera: taxa.filter((t) => t.rank === 'genus').length,
   species: taxa.filter((t) => t.rank === 'species').length,
   cultivars: cultivars.length,
-  speciesWithGerman: taxa.filter((t) => t.rank === 'species' && t.de.length).length,
-  speciesWithEnglish: taxa.filter((t) => t.rank === 'species' && t.en.length).length,
+  speciesWithGerman: taxa.filter((t) => t.rank === 'species' && t.names.de?.length).length,
+  speciesWithEnglish: taxa.filter((t) => t.rank === 'species' && t.names.en?.length).length,
   speciesWithTwoReferences: taxa.filter((t) => t.rank === 'species' && t.wikidata).length,
   coveredSpeciesTagsGermany: coverage(usage.species),
   coveredSpeciesTagsWorld: coverage(world.species),
   coveredCultivarTagsGermany: +(cultivarCovered / cultivarTotal).toFixed(4),
 }
-const data: Data = { dataUntil: usage.dataUntil, taxa, groups: genusFile.groups }
+
+// --- the other languages: candidates of 3-names.ts, put right by packages/data/curated/names/<lang>.json
+type Curated = {
+  groups: Record<string, string[]>
+  genera: Record<string, string[]>
+  species: Record<string, string[]>
+}
+const inOsm = await read<Record<string, Record<'species' | 'genus', Record<string, number>>>>('names/in-osm.json') // prettier-ignore
+const groups: Group[] = genusFile.groups.map((group) => ({ ...group, names: { ...group.names } }))
+const languages: Record<string, { genera: number; species: number; coveredNamesInOsm: number }> = {}
+const unknownNames: string[] = []
+for (const lang of MORE_LANGS) {
+  const candidates = await read<Record<string, Candidates>>(`names/${lang}.json`)
+  const curated = (await Bun.file(`${ROOT}packages/data/curated/names/${lang}.json`).json()) as Curated // prettier-ignore
+  for (const name of [...Object.keys(curated.genera), ...Object.keys(curated.species)])
+    if (!known.has(plain(name))) throw new Error(`curated/names/${lang}.json: ${name} is not in the list`) // prettier-ignore
+  for (const group of groups) if (curated.groups[group.id]?.length) group.names[lang] = curated.groups[group.id]! // prettier-ignore
+  const byLatin: Record<string, string[]> = {}
+  for (const { latin, rank, synonyms = [] } of taxa) {
+    const own = curated[rank === 'genus' ? 'genera' : 'species'][latin]
+    const { label, wiki, common = [], also = [] } = candidates[latin] ?? {}
+    const scientific = [latin, ...synonyms].map(plain)
+    const names =
+      own ??
+      (rank === 'genus'
+        ? []
+        : unique([wiki, label, ...common, ...also]).filter(
+            (name): name is string =>
+              !!name &&
+              !scientific.includes(plain(name)) &&
+              !isLatin(name, latin) &&
+              !isScientific(name) &&
+              !/[×(,;/]|\d|aceae$/.test(name) &&
+              name.length < 45 &&
+              (OWN_SCRIPT[lang]?.test(name) ?? true),
+          ))
+    if (names.length) byLatin[latin] = names.slice(0, 6).map((name) => name[0]!.toUpperCase() + name.slice(1)) // prettier-ignore
+  }
+  await Bun.write(`${ROOT}packages/data/src/generated/names/${lang}.ts`, `const names: Record<string, string[]> = ${JSON.stringify(byLatin)}\nexport default names\n`) // prettier-ignore
+  const words = new Set([...Object.values(byLatin).flat(), ...groups.flatMap((group) => group.names[lang] ?? [])].map(sameName)) // prettier-ignore
+  const used = Object.entries({ ...inOsm[lang]!.genus, ...inOsm[lang]!.species })
+  const sum = (list: typeof used) => list.reduce((total, [, uses]) => total + uses, 0)
+  const missing = used.filter(([name]) => !words.has(sameName(name)))
+  const has = (rank: Taxon['rank']) => taxa.filter((t) => t.rank === rank && byLatin[t.latin]).length // prettier-ignore
+  languages[lang] = { genera: has('genus'), species: has('species'), coveredNamesInOsm: +(1 - sum(missing) / sum(used)).toFixed(3) } // prettier-ignore
+  unknownNames.push(...missing.slice(0, 12).map(([name, uses]) => `- ${lang}: ${name} (${uses})`))
+}
+section(
+  'Names mappers write in the other languages that we do not know, the most used',
+  unknownNames,
+)
+const data: Data = { dataUntil: usage.dataUntil, taxa, groups }
 await Bun.write(`${ROOT}packages/data/src/generated/taxa.json`, JSON.stringify(data))
 await Bun.write(`${ROOT}packages/data/src/generated/cultivars.json`, JSON.stringify(cultivars))
+// the family tree of the preview page; editors do not need families, so they are not in the package
+const families: Record<string, { class: string; genera: string[] }> = {}
+for (const { latin } of taxa.filter(({ rank }) => rank === 'genus')) {
+  const { family, class: of } = gbif[latin] ?? ({} as Partial<Gbif>)
+  if (family && of) (families[family] ??= { class: of, genera: [] }).genera.push(latin)
+}
+await Bun.write(`${ROOT}apps/demo/src/generated/families.json`, JSON.stringify(families))
 section('Names in use that the references do not know', dropped)
 section('Species with one reference only (GBIF, no Wikidata item)', oneReference)
 section('Species without a German name', noGerman)
@@ -431,6 +502,6 @@ section(
 )
 await Bun.write(
   `${ROOT}docs/review.md`,
-  `# What to look at after a build\n\nWritten by \`scripts/4-build.ts\`; numbers in brackets are uses in OSM: worldwide (${world.dataUntil.slice(0, 10)}), or trees in Germany (${usage.dataUntil.slice(0, 10)}) where that is more.\n\n\`\`\`json\n${JSON.stringify(stats, null, 2)}\n\`\`\`\n\n${report.join('\n')}`,
+  `# What to look at after a build\n\nWritten by \`scripts/4-build.ts\`; numbers in brackets are uses in OSM: worldwide (${world.dataUntil.slice(0, 10)}), or trees in Germany (${usage.dataUntil.slice(0, 10)}) where that is more.\n\n\`\`\`json\n${JSON.stringify({ ...stats, languages }, null, 2)}\n\`\`\`\n\n${report.join('\n')}`,
 )
-console.log(stats)
+console.log(stats, languages)
