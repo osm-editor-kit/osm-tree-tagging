@@ -46,7 +46,11 @@ export function TaggingPage() {
   const within = parents[level]
 
   const setTags = (next: TagRecord, replace: boolean) =>
-    navigate({ search: { tags: Object.keys(next).length > 0 ? next : undefined }, replace })
+    navigate({
+      search: { tags: Object.keys(next).length > 0 ? next : undefined },
+      replace,
+      resetScroll: false,
+    })
   const write = (list: TagEdit[]) => {
     setEdits(list)
     void setTags(applyEdits(tags, list), false)

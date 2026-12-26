@@ -134,7 +134,10 @@ export function TreePage() {
                         isOpen={node === path[depth]}
                         isSelected={node === selected}
                         onClick={() =>
-                          void navigate({ search: (old) => ({ ...old, at: node.id }) })
+                          void navigate({
+                            search: (old) => ({ ...old, at: node.id }),
+                            resetScroll: false,
+                          })
                         }
                       />
                     ) : (

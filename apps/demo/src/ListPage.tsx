@@ -32,7 +32,7 @@ export function ListPage() {
   const { q = '', lang = 'de' } = route.useSearch()
   const navigate = route.useNavigate()
   const change = (next: { q?: string | undefined; lang?: Lang }) =>
-    void navigate({ search: (old) => ({ ...old, ...next }), replace: true })
+    void navigate({ search: (old) => ({ ...old, ...next }), replace: true, resetScroll: false })
   return (
     <Card aria-label="All trees in the list">
       <p className="text-sm text-gray-600 dark:text-gray-400">
