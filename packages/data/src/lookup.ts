@@ -96,6 +96,14 @@ export const findTaxon = taxonByName
 
 const cultivarsOf = Map.groupBy(CULTIVARS, ({ species }) => species)
 export const bySpecies = (latin: string): readonly Cultivar[] => cultivarsOf.get(latin) ?? []
+/** The scientific name of a group: its subspecies, or the genus it is part of */
+export const latinOfGroup = (group: Group) => group.taxon ?? group.genus
+/** `Prunus domestica ssp. syriaca`, `Prunus domestica syriaca` → the mirabelle */
+const subspeciesKey = (name: string) => fold(name).replace(/ (subsp|ssp|var) /, ' ')
+export const groupByTaxon = (name: string | undefined) =>
+  name
+    ? GROUPS.find(({ taxon }) => taxon && subspeciesKey(taxon) === subspeciesKey(name))
+    : undefined
 export const groupById = (id: string) => GROUPS.find((group) => group.id === id)
 
 const byId = new Map(

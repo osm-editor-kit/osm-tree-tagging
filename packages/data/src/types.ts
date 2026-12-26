@@ -29,8 +29,11 @@ export type Cultivar = {
   also?: string[]
 }
 
-/** An everyday name that is no botanical rank: a cherry is several species of Prunus */
-export type Group = { id: string; genus: string; names: Names }
+/**
+ * An everyday name that is neither a genus nor a species. A cherry is several species of Prunus. A mirabelle is less than a
+ * species: it has `species`, and in `taxon` its subspecies
+ */
+export type Group = { id: string; genus: string; species?: string; taxon?: string; names: Names }
 
 export type Data = { dataUntil: string; taxa: Taxon[]; groups: Group[] }
 export type Tags = Readonly<Record<string, string | undefined>>

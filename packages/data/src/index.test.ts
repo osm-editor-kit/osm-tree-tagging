@@ -76,8 +76,8 @@ describe('search', () => {
     ['Sauerkirsche', 'Prunus cerasus'],
     ['Apfel', 'Malus'],
     ['Birne', 'Pyrus'],
-    ['Zwetschge', 'Prunus domestica'],
-    ['Mirabelle', 'Prunus domestica'],
+    ['Zwetschge', 'group:zwetschge'],
+    ['Mirabelle', 'group:mirabelle'],
     ['Walnuss', 'Juglans'],
     ['Quitte', 'Cydonia'],
     ['Linde', 'Tilia'],
@@ -87,7 +87,12 @@ describe('search', () => {
     ['Tilia x europaea', 'Tilia × europaea'],
     ['Platanus acerifolia', 'Platanus × hispanica'],
     ['Burlat', "Prunus avium 'Burlat'"],
-    ['Boskoop', "Malus domestica 'Schöner aus Boskoop'"],
+    ['Boskoop', "Malus domestica 'Boskoop'"],
+    ['Schöner aus Boskoop', "Malus domestica 'Boskoop'"],
+    ['Roter Boskoop', "Malus domestica 'Roter Boskoop'"],
+    ['Kaiser Wilhelm', "Malus domestica 'Kaiser Wilhelm'"],
+    ['Peter Broich', "Malus domestica 'Kaiser Wilhelm'"],
+    ['Gute Luise', "Pyrus communis 'Gute Luise'"],
     ['Napoleonskirsche', "Prunus avium 'Große Prinzessin'"],
   ])('%s → %s first', (text, expected) => expect(found(text)[0]).toBe(expected))
   test('a word for several trees offers them all', () => {
@@ -548,4 +553,66 @@ describe('search by leaves', () => {
   test('a tree with other leaves is found when nothing else is', () => {
     expect(latinOf('Rotfichte', 'broadleaved')).toContain('Picea abies')
   })
+})
+
+describe('kinds of plum: less than a species', () => {
+  const apply = (tags: Tags, edits: readonly { key: string; value: string | undefined }[]) => {
+    const next: Record<string, string | undefined> = { ...tags }
+    for (const { key, value } of edits) {
+      if (value === undefined) delete next[key]
+      else next[key] = value
+    }
+    return next
+  }
+  const plum = { genus: 'Prunus', species: 'Prunus domestica' }
+  const mirabelle = { ...plum, taxon: 'Prunus domestica subsp. syriaca' }
+  const choose = (tags: Tags, text: string, lang: Lang = 'de') =>
+    apply(tags, editsFor(tags, searchTrees(text, { lang })[0]!.choice, lang))
+  test('the word is kept in taxon', () => {
+    expect(choose({}, 'Mirabelle')).toEqual(mirabelle)
+    expect(choose({}, 'Greengage', 'en').taxon).toBe('Prunus domestica subsp. italica')
+    expect(choose(mirabelle, 'Zwetschge').taxon).toBe('Prunus domestica subsp. domestica')
+    expect(choose(mirabelle, 'Mirabelle')).toEqual(mirabelle)
+  })
+  test('it goes with a choice that says something else', () => {
+    expect(choose(mirabelle, 'Pflaume')).toEqual(plum)
+    expect(choose(mirabelle, 'Süßkirsche')).toEqual({ genus: 'Prunus', species: 'Prunus avium' })
+    expect(apply(mirabelle, editsFor(mirabelle, undefined, 'de'))).toEqual({})
+    expect(choose({ ...plum, 'species:de': 'Mirabelle' }, 'Pflaume')['species:de']).toBe('Pflaume')
+    expect(choose({ ...plum, 'taxon:de': 'Mirabelle' }, 'Zwetschge')).toEqual({ ...plum, taxon: 'Prunus domestica subsp. domestica' }) // prettier-ignore
+  })
+  test('a known cultivar says it already, a typed one does not', () => {
+    expect(choose(mirabelle, 'Mirabelle von Nancy')).toEqual({ ...plum, 'taxon:cultivar': 'Mirabelle von Nancy' }) // prettier-ignore
+    const typed = apply(mirabelle, cultivarEdit(mirabelle, 'Hellgelbe'))
+    expect(typed).toEqual({ ...plum, taxon: "Prunus domestica subsp. syriaca 'Hellgelbe'", 'taxon:cultivar': 'Hellgelbe' }) // prettier-ignore
+    expect(readTags(typed).group?.id).toBe('mirabelle')
+    expect(apply(typed, cultivarEdit(typed, ''))).toEqual(mirabelle)
+  })
+  test('read in the ways mappers write it', () => {
+    for (const tags of [
+      mirabelle,
+      { taxon: 'Prunus domestica ssp. syriaca' },
+      { species: 'Prunus domestica syriaca' },
+      { ...plum, 'species:de': 'Mirabelle' },
+    ] as Tags[]) {
+      expect(readTags(tags).group?.id).toBe('mirabelle')
+      expect(readTags(tags).taxon?.latin).toBe('Prunus domestica')
+    }
+    expect(readTags({ species: 'Prunus avium', taxon: 'Prunus domestica subsp. syriaca' }).group).toBeUndefined() // prettier-ignore
+    expect(readTags(plum).group).toBeUndefined()
+  })
+  test('found among the species of Prunus, and in a name', () => {
+    expect(searchTrees('Mirabelle', { lang: 'de', within: taxonByName('Prunus')! })[0]?.name).toBe('Mirabelle') // prettier-ignore
+    const tree = { natural: 'tree', name: 'Mirabelle' }
+    expect(apply(tree, kindInName(tree)!)).toMatchObject(mirabelle)
+    const known = { ...tree, ...plum }
+    expect(apply(known, kindInName(known)!)).toMatchObject(mirabelle)
+    expect(kindInName({ ...tree, species: 'Prunus avium' })).toBeUndefined()
+  })
+})
+
+test('no cultivar has a name of another one as its other name', () => {
+  for (const { species, also = [] } of CULTIVARS)
+    for (const other of also)
+      expect(bySpecies(species).find(({ name }) => name === other)).toBeUndefined()
 })

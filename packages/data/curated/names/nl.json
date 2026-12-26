@@ -2,7 +2,10 @@
   "about": "Dutch names checked by hand: Heukels' standard names with the common everyday word first where the two differ (Taxus, Veldesdoorn), Belgian and spelling variants after them; cultivar names such as \"Rode beuk\" or \"Italiaanse populier\" are left out.",
   "groups": {
     "cherry": ["Kers", "Kersenboom", "Kerselaar"],
-    "flowering-cherry": ["Sierkers"]
+    "flowering-cherry": ["Sierkers"],
+    "zwetschge": ["Kwets"],
+    "mirabelle": ["Mirabel"],
+    "greengage": ["Reine-claude"]
   },
   "genera": {
     "Acer": ["Esdoorn"],

@@ -2,7 +2,10 @@
   "about": "Genus names in the singular, with the fruit next to the tree where people say either; species names with their accents, without plurals, cultivars and products. 'Prunier de Pissard' and 'Frêne d'Australie' are left out, as they mean a cultivar.",
   "groups": {
     "cherry": ["Cerisier", "Cerise"],
-    "flowering-cherry": ["Cerisier à fleurs", "Cerisier d'ornement"]
+    "flowering-cherry": ["Cerisier à fleurs", "Cerisier d'ornement"],
+    "zwetschge": ["Quetschier", "Quetsche"],
+    "mirabelle": ["Mirabellier", "Mirabelle"],
+    "greengage": ["Reine-claudier", "Reine-claude"]
   },
   "genera": {
     "Acer": ["Érable"],

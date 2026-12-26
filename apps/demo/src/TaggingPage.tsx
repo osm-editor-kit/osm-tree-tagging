@@ -7,6 +7,7 @@ import {
   freeEdits,
   genusOf,
   groupName,
+  latinOfGroup,
   type Hit,
   type Lang,
   LANGS,
@@ -177,8 +178,8 @@ function Levels(props: {
   const named = (taxon: Taxon | undefined) =>
     taxon && { name: nameOf(taxon, 'en'), latin: taxon.latin }
   const steps = [
-    { id: 'genus', title: 'Genus', value: reading.group && genus ? { name: groupName(reading.group, 'en'), latin: genus.latin } : named(genus), isOpen: true },
-    { id: 'species', title: 'Species', value: named(species), isOpen: !!genus },
+    { id: 'genus', title: 'Genus', value: reading.group && !reading.group.species && genus ? { name: groupName(reading.group, 'en'), latin: genus.latin } : named(genus), isOpen: true },
+    { id: 'species', title: 'Species', value: reading.group?.taxon ? { name: groupName(reading.group, 'en'), latin: reading.group.taxon } : named(species), isOpen: !!genus },
     { id: 'cultivar', title: 'Cultivar', value: reading.cultivar ? { name: reading.cultivar, latin: undefined } : undefined, isOpen: !!species },
   ] as const // prettier-ignore
   return (
@@ -238,7 +239,7 @@ function TagsInput(props: { tags: TagRecord; onChange: (tags: TagRecord) => void
 
 function ReadsAs(props: { reading: Reading; leafType: string | undefined }) {
   const { taxon, group, genus, species, cultivar } = props.reading
-  const latin = taxon?.latin ?? species ?? genus
+  const latin = group?.taxon ?? taxon?.latin ?? species ?? genus
   if (!latin)
     return (
       <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
@@ -310,14 +311,20 @@ const latinOf = (choice: Choice) =>
   choice.kind === 'taxon'
     ? choice.taxon.latin
     : choice.kind === 'group'
-      ? choice.group.genus
+      ? latinOfGroup(choice.group)
       : choice.cultivar.species
 const rankOf = (choice: Choice) =>
-  choice.kind === 'taxon' ? choice.taxon.rank : choice.kind === 'group' ? 'genus' : 'cultivar'
+  choice.kind === 'taxon'
+    ? choice.taxon.rank
+    : choice.kind === 'cultivar'
+      ? 'cultivar'
+      : choice.group.species
+        ? 'subspecies'
+        : 'genus'
 
 /** The choice the tags stand for now */
 function chosen({ taxon, group, cultivar }: Reading): Hit | undefined {
-  if (group) return { choice: { kind: 'group', group }, name: groupName(group, 'en') }
+  if (group && !cultivar) return { choice: { kind: 'group', group }, name: groupName(group, 'en') }
   if (!taxon) return undefined
   const known =
     cultivar &&

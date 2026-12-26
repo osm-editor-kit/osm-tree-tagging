@@ -18,7 +18,8 @@ Values from OSM never go into the list by themselves. `s Black` is used 803 time
 - **Old names that meant several trees** (`Ulmus campestris`, `Crataegus oxyacantha`) are left out: turning them into one of these would be a guess (`skip` in `curated/names.json`).
 - **Fruit cultivars**: from Wikidata, when they have an article in the German Wikipedia, are used in OSM, or have a German label and at least two Wikipedia articles.
 - **Street tree cultivars** ('Greenspire', 'Columnare'): from use in OSM, each looked at by hand (`curated/cultivars.json`).
-- **Groups**: "Kirsche" and "Zierkirsche", see [tagging.md](tagging.md#what-we-write).
+- **Names of fruit cultivars**: Wikidata's label is often the pomological main name. The name mappers use is written instead, when it has at least 3 uses and more than the label, or is plainly the usual one ('Stuttgarter Geißhirtle'); the label stays findable. A name that means a cultivar of its own ('Roter Boskoop', 'Gala') is no other name of a second one, and one that means several ('Schafsnase') belongs to none. By hand in `curated/fruit-cultivars.json`, which also adds cultivars from OSM that Wikidata lacks. These have no second reference.
+- **Groups**: "Kirsche" and "Zierkirsche", "Mirabelle" and the other kinds of plum, see [tagging.md](tagging.md#what-we-write).
 
 The numbers of the last build and what to look at by hand are in [review.md](review.md).
 

@@ -36,8 +36,8 @@
     "Prunus domestica": {
       "de": "Pflaume",
       "en": "Plum",
-      "deAlso": ["Zwetschge", "Zwetsche", "Zwetschke", "Pflaumenbaum", "Mirabelle", "Reneklode"],
-      "enAlso": ["Plum tree", "Damson", "Greengage", "Mirabelle"]
+      "deAlso": ["Pflaumenbaum"],
+      "enAlso": ["Plum tree"]
     },
     "Prunus cerasifera": {
       "de": "Kirschpflaume",

@@ -61,7 +61,15 @@ export function kindInName(tags: Tags): TagEdit[] | undefined {
   const genus = choice.kind === 'group' ? choice.group.genus : kind && genusOf(kind.latin)
   if (said.genus && said.genus !== genus) return undefined
   if (said.species && kind?.rank === 'species' && said.taxon !== kind) return undefined
+  const below = choice.kind === 'group' && choice.group.species ? choice.group : undefined
+  if (below && said.species && said.taxon?.latin !== below.species) return undefined
+  if (below && said.group && said.group !== below) return undefined
   // what is tagged is as exact as the name, or more so
-  if (said.species || (said.genus && kind?.rank === 'genus') || (said.group && !kind)) return [gone]
+  if (
+    (said.species && (!below || said.group === below || said.cultivar)) ||
+    (said.genus && kind?.rank === 'genus') ||
+    (said.group && !kind && !below)
+  )
+    return [gone]
   return [...withLeaves(tags, editsFor(tags, choice, lang ?? 'en')), gone]
 }

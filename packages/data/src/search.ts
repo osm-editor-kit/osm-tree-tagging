@@ -218,6 +218,7 @@ function search(query: string, options: SearchOptions): Hit[] {
 function inGenus(choice: Choice, genus: string) {
   if (choice.kind === 'taxon')
     return choice.taxon.rank === 'species' && genusOf(choice.taxon.latin) === genus
+  if (choice.kind === 'group') return !!choice.group.species && choice.group.genus === genus
   return false
 }
 

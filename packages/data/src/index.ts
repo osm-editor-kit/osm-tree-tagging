@@ -14,6 +14,7 @@ export {
   DATA_UNTIL,
   genusOf,
   groupName,
+  latinOfGroup,
   GROUPS,
   loadedLangs,
   loadNames,

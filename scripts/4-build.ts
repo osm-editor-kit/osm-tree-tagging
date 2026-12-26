@@ -4,6 +4,7 @@
  * The rules, and why: docs/data.md. What to look at by hand after a build: docs/review.md (written here).
  */
 import cultivarFile from '../packages/data/curated/cultivars.json'
+import fruitCultivarFile from '../packages/data/curated/fruit-cultivars.json'
 import fruit from '../packages/data/curated/fruit.json'
 import genusFile from '../packages/data/curated/genera.json'
 import decisions from '../packages/data/curated/names.json'
@@ -356,6 +357,7 @@ const known = new Map(taxa.map((taxon) => [plain(taxon.latin), taxon]))
 const fold = (text: string) =>
   text
     .toLowerCase()
+    .replaceAll('ß', 'ss')
     .normalize('NFD')
     .replace(/[^a-z0-9]/g, '')
 const usedCultivars = new Map<string, number>()
@@ -371,9 +373,10 @@ const usesOf = (species: string, names: string[]) =>
   )
 const cultivars: Cultivar[] = []
 const noSpecies: string[] = []
-for (const [species, list] of Object.entries(
-  cultivarFile.cultivars as unknown as Record<string, (string | string[])[]>,
-)) {
+for (const [species, list] of [
+  ...Object.entries(cultivarFile.cultivars as unknown as Record<string, (string | string[])[]>),
+  ...Object.entries(fruitCultivarFile.add as Record<string, (string | string[])[]>),
+]) {
   const taxon = known.get(plain(species))
   if (!taxon) {
     noSpecies.push(`- ${species}`)
@@ -389,25 +392,44 @@ for (const [species, list] of Object.entries(
     })
   }
 }
-const seen = new Set<string>()
+const seen = new Set(cultivars.map(({ species, name }) => `${species}|${fold(name)}`))
+type Correction = { name?: string; also?: string[]; not?: string[] }
+const correctedById = fruitCultivarFile.byId as Record<string, Correction>
+const correctedByName = fruitCultivarFile.byName as Record<string, Record<string, Correction>>
+const corrections = new Set<Correction>([
+  ...Object.values(correctedById),
+  ...Object.values(correctedByName).flatMap((names) => Object.values(names)),
+])
 const clean = (label: string) =>
   (/[‘'ʽ"„](.+)[’'“"]\s*$/.exec(label)?.[1] ?? label)
     .replace(/^(Malus|Pyrus|Prunus) \S+ /, '')
     .replace(/\s*\((Apfel|Birne|Kirsche|Pflaume|Apfelsorte|Birnensorte)\)$/, '')
     .trim()
 for (const item of fruitCultivars) {
-  const name = item.de ? clean(item.de) : item.en ? clean(item.en) : undefined
+  const label = item.de ? clean(item.de) : item.en ? clean(item.en) : undefined
   if (
-    !name ||
-    /^Q\d+$|^(Zierapfel|Tafelapfel|Kochapfel|Mostapfel|Calville|Apfel|Birne)$/i.test(name)
+    !label ||
+    /^Q\d+$|^(Zierapfel|Tafelapfel|Kochapfel|Mostapfel|Calville|Apfel|Birne)$/i.test(label)
   )
     continue
-  const also = unique([item.en && clean(item.en), ...(item.also ?? []).map(clean)])
+  const correction = correctedById[item.id] ?? correctedByName[item.species]?.[label]
+  if (correction) corrections.delete(correction)
+  const name = correction?.name ?? label
+  const not = (correction?.not ?? []).map(fold)
+  const also = unique([
+    ...(correction?.also ?? []),
+    label,
+    item.en && clean(item.en),
+    ...(item.also ?? []).map(clean),
+  ])
     .filter(
       (other) =>
-        fold(other) !== fold(name) && other.length < 40 && !/ x | × |^http|\d{2}/.test(other),
+        fold(other) !== fold(name) &&
+        !not.includes(fold(other)) &&
+        other.length < 40 &&
+        !/ x | × |^http|\d{2}/.test(other),
     )
-    .slice(0, 8)
+    .slice(0, 10)
   const uses = usesOf(item.species, [name, ...also])
   if (!item.dewiki && !uses && !(item.de && item.links >= 2)) continue
   const key = `${item.species}|${fold(name)}`
@@ -420,6 +442,19 @@ for (const item of fruitCultivars) {
     wikidata: item.id,
     ...(also.length && { also }),
   })
+}
+if (corrections.size > 0)
+  throw new Error(
+    `curated/fruit-cultivars.json: not in Wikidata: ${JSON.stringify([...corrections])}`,
+  )
+// "Gala" is a cultivar, so it is not also another name of 'Royal Gala'
+const ownNames = new Set(cultivars.map(({ species, name }) => `${species}|${fold(name)}`))
+for (const cultivar of cultivars) {
+  const own = cultivar.also?.filter((other) => !ownNames.has(`${cultivar.species}|${fold(other)}`))
+  if (own?.length === cultivar.also?.length) continue
+  if (own?.length) cultivar.also = own
+  else delete cultivar.also
+  cultivar.uses = usesOf(cultivar.species, [cultivar.name, ...(own ?? [])])
 }
 cultivars.sort(
   (a, b) =>

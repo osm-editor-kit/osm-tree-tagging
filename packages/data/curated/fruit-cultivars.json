@@ -1,0 +1,57 @@
+{
+  "about": "Corrections to the fruit cultivars of Wikidata, by their id. Wikidata's label is often the pomological main name, not the one people use. `name`: the name that is written instead, because mappers write it (3 uses or more, and more often than the label) or because it is the usual one; the label stays findable. `also`: more spellings that are understood. `not`: names Wikidata gives as another name, but which mean a different or no single cultivar. `add`: cultivars in OSM that Wikidata does not have.",
+  "byId": {
+    "Q504565": { "name": "Boskoop", "also": ["Boskop"], "not": ["Roter Boskoop"] },
+    "Q1721545": { "name": "Kaiser Wilhelm" },
+    "Q890833": { "name": "Rheinischer Bohnapfel" },
+    "Q2024669": { "name": "Ontario" },
+    "Q1911153": { "name": "Maunzenapfel" },
+    "Q41781179": { "name": "Grahams Jubiläumsapfel" },
+    "Q1331071": { "name": "Goldrenette von Blenheim" },
+    "Q116780191": { "name": "The Czar" },
+    "Q1619236": { "name": "Kernechter vom Vorgebirge" },
+    "Q1796739": { "name": "Köstliche von Charneux" },
+    "Q2642590": { "name": "Alexander Lucas" },
+    "Q20730585": { "name": "Gute Luise" },
+    "Q3899624": { "name": "Martinsbirne" },
+    "Q23021228": { "name": "Großer Katzenkopf" },
+    "Q2359521": { "name": "Stuttgarter Geißhirtle" }
+  },
+  "byName": {
+    "Malus domestica": {
+      "Apfel von Croncels": { "name": "Transparent von Croncels" },
+      "Gelber Bellefleur": { "not": ["Schafsnase"] },
+      "Jakob Fischer": { "also": ["Jacob Fischer"] },
+      "Jakob Lebel": { "also": ["Jacob Lebel"] },
+      "Berlepsch": { "also": ["Freiherr von Berlepsch"] },
+      "Laxtons Superb": { "also": ["Laxton Superb"] },
+      "Gewürzluiken": { "also": ["Gewürzluike"] }
+    },
+    "Prunus domestica": {
+      "Victoria": { "name": "Königin Viktoria", "also": ["Königin Victoria"] },
+      "Mirabelle von Nancy": { "also": ["Nancymirabelle", "Mirabelle de Nancy"] },
+      "Große Grüne Reneklode": { "also": ["Große Grüne Reneclaude"] }
+    },
+    "Pyrus communis": {
+      "Conference": { "also": ["Conferencebirne"] },
+      "Doppelte Philippsbirne": { "also": ["Doppelte Phillippsbirne"] }
+    }
+  },
+  "add": {
+    "Malus domestica": [
+      ["Roter Boskoop", "Roter Boskop"],
+      "Rheinische Schafsnase",
+      "Rheinisches Seidenhemdchen",
+      "Roter Berlepsch",
+      "Roter James Grieve"
+    ],
+    "Pyrus communis": [
+      "Bayerische Weinbirne",
+      "Champagner Bratbirne",
+      "Grüne Jagdbirne",
+      "Kirchensaller Mostbirne",
+      "Nägelesbirne"
+    ],
+    "Prunus domestica": ["Fränkische Hauszwetsche"]
+  }
+}

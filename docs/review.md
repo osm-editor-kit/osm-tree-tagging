@@ -6,13 +6,13 @@ Written by `scripts/4-build.ts`; numbers in brackets are uses in OSM: worldwide 
 {
   "genera": 245,
   "species": 601,
-  "cultivars": 831,
+  "cultivars": 842,
   "speciesWithGerman": 462,
   "speciesWithEnglish": 543,
   "speciesWithTwoReferences": 589,
   "coveredSpeciesTagsGermany": 0.9975,
   "coveredSpeciesTagsWorld": 0.9771,
-  "coveredCultivarTagsGermany": 0.9572,
+  "coveredCultivarTagsGermany": 0.9597,
   "languages": {
     "it": {
       "genera": 145,
@@ -505,7 +505,7 @@ Written by `scripts/4-build.ts`; numbers in brackets are uses in OSM: worldwide 
 
 None.
 
-## Cultivars in use that we do not know, 10 uses or more (40)
+## Cultivars in use that we do not know, 10 uses or more (39)
 
 - pyrus communis|spec (87)
 - prunus maackii|amberbeauty (85)
@@ -538,7 +538,6 @@ None.
 - aesculus flava|vestita (14)
 - salix matsudana|tortuosa (14)
 - acer campestre|buergerianum (13)
-- malus domestica|boskop (13)
 - ulmus glabra|exoniensis (13)
 - ulmus hollandica|plantijn (13)
 - acer rubrum|autumnblaze (12)

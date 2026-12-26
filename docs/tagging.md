@@ -15,13 +15,14 @@ What the community discussed, what mappers do, and what this package writes. Rea
 | "Kirsche", nothing more | `genus=Prunus` `genus:de=Kirsche` |
 | Genus: lime | `genus=Tilia` |
 | Species: small-leaved lime | `genus=Tilia` `species=Tilia cordata` |
+| Less than a species: "Mirabelle" | `genus=Prunus` `species=Prunus domestica` `taxon=Prunus domestica subsp. syriaca` |
 | Cultivar: 'Greenspire' | `genus=Tilia` `species=Tilia cordata` `taxon:cultivar=Greenspire` |
 
 1. **`genus` always goes with `species`.** The wiki calls it unnecessary but often useful. 87 % of the trees in Germany with a species have both.
 2. **`species` holds two words**, genus and species, without author names, without a cultivar.
 3. **The cultivar goes into `taxon:cultivar`**, without quotes and without `cv.`. One that is noted beside a genus stays when the species is added, unless the list knows it from another species only.
 4. **Hybrids get `×`**: `Tilia × europaea`. The letter `x` is understood when reading. This is the botanical spelling, but not the majority: see the numbers below.
-5. **`taxon` is never added.** When a tree has it, it is kept in step with the choice. It is read like the other keys, with the cultivar in quotes or after `cv.`, and so is `taxon:wikidata`.
+5. **`taxon` is added for one thing only: the kinds of plum** (rule 12). When a tree has it, it is kept in step with the choice. It is read like the other keys, with the cultivar in quotes or after `cv.`, and so is `taxon:wikidata`.
 6. **Keys that repeat the name are never added, but never left wrong**: `species:de`, `species:wikidata` and the like are corrected or removed when the species changes. The same goes for `cultivar:wikidata`, `taxon:wikidata` and `taxon:de` when the cultivar changes. No `*:wikidata` is added, as the id follows from the name. For *Prunus* and *Sorbus* `genus:de` (and every other language) is removed, as they have no one everyday name.
 7. **Accepted names are written, synonyms are understood.** So is `e` for `ae`: the example in the wiki of `taxon:cultivar` says `Tilia × europea`, the name is `Tilia × europaea`. The exceptions are in [data.md](data.md#which-scientific-name).
 8. **"Kirsche" is no botanical rank.** Cherries are several species of *Prunus*, which also holds plums and almonds. `genus=Prunus` alone would lose what the mapper knew, so the word goes into `genus:de` (`genus:en=Cherry`, `genus:fr=Cerisier`: the language the mapper typed). Mappers do this already: of the trees with `genus=Prunus`, 441 have `genus:de=Kirschbaum` and 322 `genus:de=Kirsche`. It is our weakest rule, because the word is not a name of the genus. The alternative is to drop it.
@@ -29,6 +30,8 @@ What the community discussed, what mappers do, and what this package writes. Rea
 9. **Needles or broad leaves is the first filter, and the coarsest answer.** Who does not know the tree tags only `leaf_type`. Whether it is bare in winter is a property of the kind of tree: it is asked, and only as an extra, where the name does not say it.
 10. **`name` is no place for the kind.** `kindInName` offers to move `name=Linde` to `genus=Tilia`, only when the whole name is a kind of tree and nothing contradicts it. It is an offer: a tree may really be called so.
 11. **The leaves follow from the name.** A choice also writes `leaf_type` and `leaf_cycle` where the name decides them, as maps and other apps read them and not the species. Where it does not (oaks as a genus, palms), nothing is written, and what followed from the old name goes. `leafless`, `semi_deciduous` and `semi_evergreen` are kept: they tell about this very tree. In tags that were there before, a contradiction is only reported (`leafConflicts`): the species may be the wrong one.
+12. **"Mirabelle", "Zwetschge", "Reneklode" and "Kriechenpflaume" are subspecies of the plum.** `species` alone would lose the word, and it holds two words only. `taxon` is for any rank, and mappers use it: `taxon=Prunus domestica subsp. syriaca` is on 350 objects, more than `taxon:de=Mirabelle` (99) and `species:de=Mirabelle` (59) (taginfo, December 2026). It is also the same in every language. All these ways are read. A cultivar from the list ('Mirabelle von Nancy') says it already, so `taxon` goes when one is chosen.
+13. **A cultivar gets the name mappers write**, not the pomological main name: `Kaiser Wilhelm`, not `Peter Broich`. How that is decided: [data.md](data.md#what-gets-in).
 
 ## The discussion
 

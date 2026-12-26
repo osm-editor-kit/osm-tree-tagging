@@ -324,6 +324,46 @@
         "de": ["Zierkirsche", "Zier-Kirsche"],
         "en": ["Flowering cherry", "Ornamental cherry"]
       }
+    },
+    {
+      "id": "zwetschge",
+      "genus": "Prunus",
+      "species": "Prunus domestica",
+      "taxon": "Prunus domestica subsp. domestica",
+      "names": {
+        "de": ["Zwetschge", "Zwetsche", "Zwetschke", "Zwetschgenbaum"],
+        "en": ["Prune plum", "Zwetschge", "Quetsche"]
+      }
+    },
+    {
+      "id": "mirabelle",
+      "genus": "Prunus",
+      "species": "Prunus domestica",
+      "taxon": "Prunus domestica subsp. syriaca",
+      "names": {
+        "de": ["Mirabelle", "Mirabellenbaum"],
+        "en": ["Mirabelle plum", "Mirabelle"]
+      }
+    },
+    {
+      "id": "greengage",
+      "genus": "Prunus",
+      "species": "Prunus domestica",
+      "taxon": "Prunus domestica subsp. italica",
+      "names": {
+        "de": ["Reneklode", "Reineclaude", "Ringlotte"],
+        "en": ["Greengage", "Gage"]
+      }
+    },
+    {
+      "id": "damson",
+      "genus": "Prunus",
+      "species": "Prunus domestica",
+      "taxon": "Prunus domestica subsp. insititia",
+      "names": {
+        "de": ["Kriechenpflaume", "Haferpflaume", "Kriecherl"],
+        "en": ["Damson", "Bullace"]
+      }
     }
   ],
   "keep": ["Eriobotrya"]

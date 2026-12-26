@@ -9,6 +9,7 @@ import {
   findTaxon,
   genusOf,
   groupById,
+  groupByTaxon,
   groupName,
   GROUPS,
   sameText,
@@ -55,13 +56,21 @@ export function readTags(tags: Tags): Reading {
   const species = names.find((name) => name.includes(' '))
   const genus = splitName(tags.genus).name ?? species?.split(' ')[0] ?? names[0]
   // a Wikidata id alone names the tree too
+  const below = parts.map((part) => groupByTaxon(part.name)).find(Boolean)
   const taxon = species
-    ? taxonByName(species)
+    ? (taxonByName(species) ?? (below?.species ? findTaxon(below.species) : undefined))
     : (taxonById(tags['species:wikidata']) ??
       taxonById(tags['taxon:wikidata']) ??
       taxonByName(genus ?? '') ??
       taxonById(tags['genus:wikidata']))
-  const group = species || !genus ? undefined : groupOf(tags, genus)
+  const group =
+    taxon?.rank === 'species'
+      ? below?.species === taxon.latin
+        ? below
+        : groupBelow(tags, taxon)
+      : species || !genus
+        ? undefined
+        : groupOf(tags, genus)
   return {
     ...(genus && { genus }),
     ...(species && { species }),
@@ -71,17 +80,24 @@ export function readTags(tags: Tags): Reading {
   }
 }
 
+/** `species:de=Mirabelle` beside `species=Prunus domestica` */
+function groupBelow(tags: Tags, species: Taxon) {
+  const said = Object.entries(tags).flatMap(([key, name]) =>
+    /^(species|taxon):[a-z]{2}$/.test(key) && name !== undefined ? [name] : [],
+  )
+  return GROUPS.find((group) => group.species === species.latin && isNamed(group, said))
+}
+
+const isNamed = (group: Group, said: readonly string[]) =>
+  Object.values(group.names).some((names) =>
+    names.some((name) => said.some((other) => sameText(name, other))),
+  )
+
 function groupOf(tags: Tags, genus: string) {
   const said = Object.entries(tags).flatMap(([key, name]) =>
     /^(genus|species):[a-z]{2}$/.test(key) && name !== undefined ? [name] : [],
   )
-  return GROUPS.find(
-    (group) =>
-      group.genus === genus &&
-      Object.values(group.names).some((names) =>
-        names.some((name) => said.some((other) => sameText(name, other))),
-      ),
-  )
+  return GROUPS.find((group) => !group.species && group.genus === genus && isNamed(group, said))
 }
 
 const groupWords = GROUPS.flatMap(({ names }) => Object.values(names).flat())
@@ -134,10 +150,12 @@ function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: 
       ? findTaxon(choice.cultivar.species)
       : choice.kind === 'taxon' && choice.taxon.rank === 'species'
         ? choice.taxon
-        : undefined
+        : choice.kind === 'group' && choice.group.species
+          ? findTaxon(choice.group.species)
+          : undefined
   const genus = !choice
     ? undefined
-    : choice.kind === 'group'
+    : choice.kind === 'group' && !species
       ? taxonByName(choice.group.genus)
       : species
         ? taxonByName(genusOf(species.latin))
@@ -157,10 +175,22 @@ function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: 
       ? choice.cultivar.name
       : before.cultivar && choice?.kind === 'taxon' && stays(before, choice.taxon)
         ? before.cultivar
-        : undefined
+        : choice?.kind === 'group' && choice.group.species && before.group === choice.group
+          ? before.cultivar
+          : undefined
   if (cultivar) next['taxon:cultivar'] = cultivar
-  if (tags.taxon !== undefined && (species ?? genus))
-    next.taxon = `${(species ?? genus)!.latin}${cultivar ? ` '${cultivar}'` : ''}`
+  // a mirabelle is less than a species: only `taxon` has room for it. A cultivar the data knows says it already
+  const below =
+    choice?.kind === 'group'
+      ? choice.group
+      : choice?.kind === 'cultivar' &&
+          before.taxon === species &&
+          !bySpecies(choice.cultivar.species).some(({ name }) => name === choice.cultivar.name)
+        ? before.group
+        : undefined
+  const isOurs = before.group?.taxon !== undefined && groupByTaxon(splitName(tags.taxon).name) === before.group // prettier-ignore
+  const taxonName = below?.taxon ?? (tags.taxon !== undefined && !isOurs ? (species ?? genus)?.latin : undefined) // prettier-ignore
+  if (taxonName) next.taxon = `${taxonName}${cultivar ? ` '${cultivar}'` : ''}`
   for (const [rank, taxon, was] of [
     ['species', species, before.species ? taxonByName(before.species) : undefined],
     ['genus', genus, before.genus ? taxonByName(before.genus) : undefined],
@@ -178,10 +208,18 @@ function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: 
     }
   }
   // `taxon:de` and the like: right as long as neither the species nor the cultivar changed
-  if (species && before.taxon === species && cultivar === before.cultivar)
+  const isSameGroup = before.group === below
+  if (species && before.taxon === species && isSameGroup && cultivar === before.cultivar)
     for (const key of Object.keys(tags))
       if (/^(taxon|cultivar):(?!cultivar$)/.test(key)) next[key] = tags[key]
-  if (choice?.kind === 'group') {
+  // `species:de=Mirabelle`: right only as long as it is one
+  if (species && !isSameGroup)
+    for (const key of Object.keys(tags).filter((name) => name.startsWith('species:'))) {
+      const known = LANGS.find((code) => key === `species:${code}`)
+      if (known && next[key] !== undefined)
+        next[key] = below?.names[known]?.[0] ?? species.names[known]?.[0]
+    }
+  if (choice?.kind === 'group' && !choice.group.species) {
     for (const key of Object.keys(tags))
       if (key.startsWith('genus:') && key !== 'genus:wikidata') next[key] = undefined
     // a language without a word for it writes the English one, under its key
@@ -210,7 +248,9 @@ export function cultivarEdit(tags: Tags, typed: string): TagEdit[] {
       name ? reading : { ...reading, cultivar: undefined },
       name
         ? { kind: 'cultivar', cultivar: { species: species.latin, name, uses: 0 } }
-        : { kind: 'taxon', taxon: species },
+        : reading.group
+          ? { kind: 'group', group: reading.group }
+          : { kind: 'taxon', taxon: species },
       'de',
     )
   return [{ key: 'taxon:cultivar', value: name || undefined }]
