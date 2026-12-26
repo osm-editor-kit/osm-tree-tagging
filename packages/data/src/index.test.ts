@@ -240,6 +240,14 @@ describe('reading', () => {
       'Pallida',
     ],
     [{ taxon: 'Prunus spec.' }, 'Prunus', undefined],
+    [{ taxon: 'Tilia cordata cv. Greenspire' }, 'Tilia cordata', 'Greenspire'],
+    [{ taxon: 'Tilia cordata cv. ‘Rancho’' }, 'Tilia cordata', 'Rancho'],
+    [{ taxon: 'Pyrus calleryana cv.' }, 'Pyrus calleryana', undefined],
+    [
+      { species: 'Tilia × europea', 'taxon:cultivar': 'Pallida', 'taxon:de': 'Kaiserlinde' },
+      'Tilia × europaea',
+      'Pallida',
+    ],
     [{ genus: 'Prunus', species: 'Prunus' }, 'Prunus', undefined],
   ] as [Tags, string, string | undefined][])('%j', (tags, name, cultivar) => {
     const reading = readTags(tags)
@@ -247,6 +255,21 @@ describe('reading', () => {
   })
   test('a Wikidata id alone', () => {
     expect(readTags({ 'species:wikidata': 'Q165137' }).taxon?.latin).toBe('Prunus avium')
+    expect(readTags({ 'taxon:wikidata': 'Q165137' }).taxon?.latin).toBe('Prunus avium')
+  })
+  test('what says the cultivar in other words goes with it, and stays with it', () => {
+    const tags: Tags = {
+      genus: 'Tilia',
+      species: 'Tilia × europaea',
+      taxon: "Tilia × europaea 'Pallida'",
+      'taxon:cultivar': 'Pallida',
+      'taxon:de': 'Kaiserlinde',
+      'cultivar:wikidata': 'Q1',
+    }
+    expect(cultivarEdit(tags, 'Pallida')).toEqual([])
+    expect(after(tags, 'Winterlinde')).toMatchObject({ taxon: 'Tilia cordata' })
+    for (const key of ['taxon:cultivar', 'taxon:de', 'cultivar:wikidata'])
+      expect(after(tags, 'Winterlinde')).not.toHaveProperty([key])
   })
   test('the everyday name of a group', () => {
     expect(readTags({ genus: 'Prunus', 'genus:de': 'Kirschbaum' }).group?.id).toBe('cherry')

@@ -79,8 +79,19 @@ const byName = new Map<string, Taxon>()
 for (const taxon of TAXA)
   for (const synonym of taxon.synonyms ?? []) byName.set(nameKey(synonym), taxon)
 for (const taxon of TAXA) byName.set(nameKey(taxon.latin), taxon)
-/** By accepted name or synonym, in any spelling of the hybrid sign */
-export const taxonByName = (name: string) => byName.get(nameKey(name))
+/** `europea` for `europaea`: the wiki's own example has it. Only for names that are not known as written */
+const looseKey = (name: string) => nameKey(name).replaceAll('ae', 'e')
+const byLooseName = new Map<string, Taxon | undefined>()
+for (const [key, taxon] of byName) {
+  const loose = looseKey(key)
+  byLooseName.set(
+    loose,
+    byLooseName.has(loose) && byLooseName.get(loose) !== taxon ? undefined : taxon,
+  )
+}
+/** By accepted name or synonym, in any spelling of the hybrid sign, also with `e` for `ae` */
+export const taxonByName = (name: string) =>
+  byName.get(nameKey(name)) ?? byLooseName.get(looseKey(name))
 export const findTaxon = taxonByName
 
 const cultivarsOf = Map.groupBy(CULTIVARS, ({ species }) => species)

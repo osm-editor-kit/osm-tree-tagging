@@ -35,11 +35,14 @@ export type Reading = {
 const QUOTES = /['‘’"“”„]/g
 const QUOTED = /\s['‘’"“„]\s*(.+?)\s*['‘’"”“]\s*$/
 
+/** `Tilia cordata cv. Greenspire`, as the wiki of `taxon` suggests it */
+const AFTER_CV = /\scv\.?\s+([^'‘’"“”„]+)$/i
+
 /** `Tilia cordata 'Greenspire'` → name and cultivar; `Prunus spec.` → `Prunus` */
 export function splitName(value: string | undefined): { name?: string; cultivar?: string } {
   if (!value) return {}
-  const cultivar = QUOTED.exec(value)?.[1]
-  const name = value.replace(QUOTED, '').replace(UNSPECIFIC, '').trim()
+  const cultivar = (QUOTED.exec(value) ?? AFTER_CV.exec(value))?.[1]?.trim()
+  const name = value.replace(QUOTED, '').replace(AFTER_CV, '').replace(UNSPECIFIC, '').trim()
   return { ...(name && { name }), ...(cultivar && { cultivar }) }
 }
 
@@ -55,6 +58,7 @@ export function readTags(tags: Tags): Reading {
   const taxon = species
     ? taxonByName(species)
     : (taxonById(tags['species:wikidata']) ??
+      taxonById(tags['taxon:wikidata']) ??
       taxonByName(genus ?? '') ??
       taxonById(tags['genus:wikidata']))
   const group = species || !genus ? undefined : groupOf(tags, genus)
@@ -97,7 +101,7 @@ function fits(cultivar: string, genus: string, species: Taxon) {
 }
 
 /** Keys that repeat a rank in other words. They describe the old value, so they cannot stay when it changes */
-const COMPANION = /^(genus|species|taxon):(?!cultivar$)/
+const COMPANION = /^(genus|species|taxon|cultivar):(?!cultivar$)/
 
 /** The same kind again, or the species of the genus that was known: the cultivar is still true */
 const stays = (before: Reading, chosen: Taxon) =>
@@ -175,7 +179,8 @@ function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: 
   }
   // `taxon:de` and the like: right as long as neither the species nor the cultivar changed
   if (species && before.taxon === species && cultivar === before.cultivar)
-    for (const key of Object.keys(tags)) if (/^taxon:(?!cultivar$)/.test(key)) next[key] = tags[key]
+    for (const key of Object.keys(tags))
+      if (/^(taxon|cultivar):(?!cultivar$)/.test(key)) next[key] = tags[key]
   if (choice?.kind === 'group') {
     for (const key of Object.keys(tags))
       if (key.startsWith('genus:') && key !== 'genus:wikidata') next[key] = undefined
