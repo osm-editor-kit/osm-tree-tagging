@@ -1,0 +1,328 @@
+import { describe, expect, test } from 'bun:test'
+import {
+  bySpecies,
+  CULTIVARS,
+  editsFor,
+  freeEdits,
+  GROUPS,
+  type Hit,
+  type Lang,
+  readTags,
+  searchTrees,
+  type Tags,
+  TAXA,
+  taxonByName,
+  cultivarEdit,
+} from './index.ts'
+
+const latin = ({ choice }: Hit) =>
+  choice.kind === 'taxon'
+    ? choice.taxon.latin
+    : choice.kind === 'group'
+      ? `group:${choice.group.id}`
+      : `${choice.cultivar.species} '${choice.cultivar.name}'`
+const found = (text: string, lang: Lang = 'de') => searchTrees(text, { lang }).map(latin)
+/** The tags after a choice */
+function after(tags: Tags, text: string, lang: Lang = 'de') {
+  const next: Record<string, string | undefined> = { ...tags }
+  for (const { key, value } of editsFor(tags, searchTrees(text, { lang })[0]!.choice, lang))
+    next[key] = value
+  return Object.fromEntries(Object.entries(next).filter(([, value]) => value !== undefined))
+}
+
+describe('the data', () => {
+  test('one entry per name, every species has its genus, every cultivar its species', () => {
+    expect(new Set(TAXA.map((t) => t.latin)).size).toBe(TAXA.length)
+    for (const taxon of TAXA) {
+      expect(taxon.latin).toMatch(/^[A-Z][a-z]+( (× )?[a-z-]+)?$/)
+      if (taxon.rank === 'species')
+        expect(taxonByName(taxon.latin.split(' ')[0]!)?.rank).toBe('genus')
+      for (const synonym of taxon.synonyms ?? []) expect(taxonByName(synonym)).toBe(taxon)
+    }
+    for (const cultivar of CULTIVARS) {
+      expect(taxonByName(cultivar.species)?.latin).toBe(cultivar.species)
+      expect(cultivar.name).not.toMatch(/^['‘"]|['’"]$|^s |^spec/)
+    }
+    for (const group of GROUPS) expect(taxonByName(group.genus)?.rank).toBe('genus')
+  })
+  test('no everyday word became a genus', () => {
+    for (const word of ['Apfel', 'Linde', 'Kastanie', 'Oak', 'Domestica'])
+      expect(taxonByName(word)).toBeUndefined()
+  })
+  test('the curated fruit trees have a name in both languages', () => {
+    const fruit = TAXA.filter((t) => t.fruit)
+    expect(fruit.length).toBe(30)
+    for (const taxon of fruit) expect([taxon.de[0], taxon.en[0]]).not.toContain(undefined)
+  })
+})
+
+describe('search', () => {
+  test.each([
+    ['Kirsche', 'group:cherry'],
+    ['kirschbaum', 'group:cherry'],
+    ['Süßkirsche', 'Prunus avium'],
+    ['susskirsche', 'Prunus avium'],
+    ['Sauerkirsche', 'Prunus cerasus'],
+    ['Apfel', 'Malus'],
+    ['Birne', 'Pyrus'],
+    ['Zwetschge', 'Prunus domestica'],
+    ['Mirabelle', 'Prunus domestica'],
+    ['Walnuss', 'Juglans'],
+    ['Quitte', 'Cydonia'],
+    ['Linde', 'Tilia'],
+    ['Winterlinde', 'Tilia cordata'],
+    ['winter-linde', 'Tilia cordata'],
+    ['Prunus av', 'Prunus avium'],
+    ['Tilia x europaea', 'Tilia × europaea'],
+    ['Platanus acerifolia', 'Platanus × hispanica'],
+    ['Burlat', "Prunus avium 'Burlat'"],
+    ['Boskoop', "Malus domestica 'Schöner aus Boskoop'"],
+    ['Napoleonskirsche', "Prunus avium 'Große Prinzessin'"],
+  ])('%s → %s first', (text, expected) => expect(found(text)[0]).toBe(expected))
+  test('a word for several trees offers them all', () => {
+    expect(found('Kirsche')).toEqual(expect.arrayContaining(['Prunus avium', 'Prunus cerasus']))
+    expect(found('Kastanie')).toEqual(
+      expect.arrayContaining(['Aesculus', 'Castanea', 'Castanea sativa', 'Aesculus hippocastanum']),
+    )
+  })
+  test('compounds count as the kind they end with', () => {
+    expect(found('Linde').slice(0, 5)).toContain('Tilia cordata')
+  })
+  test('English', () => {
+    expect(found('cherry', 'en')[0]).toBe('group:cherry')
+    expect(found('sweet cherry', 'en')[0]).toBe('Prunus avium')
+    expect(found('oak', 'en')[0]).toBe('Quercus')
+  })
+  test('within a species only its cultivars, within a genus only its species', () => {
+    const avium = taxonByName('Prunus avium')!
+    expect(searchTrees('', { lang: 'de', within: avium, limit: 99 }).length).toBe(
+      bySpecies('Prunus avium').length,
+    )
+    expect(searchTrees('', { lang: 'de', within: taxonByName('Tilia')! }).map(latin)).toContain(
+      'Tilia cordata',
+    )
+  })
+  test('nothing for nonsense', () => expect(found('xyzzy')).toEqual([]))
+})
+
+describe('writing', () => {
+  const tree = { natural: 'tree' }
+  test('as much as one knows, and no more', () => {
+    expect(after(tree, 'Kirsche')).toEqual({
+      natural: 'tree',
+      genus: 'Prunus',
+      'genus:de': 'Kirsche',
+    })
+    expect(after(tree, 'cherry', 'en')).toEqual({
+      natural: 'tree',
+      genus: 'Prunus',
+      'genus:en': 'Cherry',
+    })
+    expect(after(tree, 'Linde')).toEqual({ natural: 'tree', genus: 'Tilia' })
+    expect(after(tree, 'Süßkirsche')).toEqual({
+      natural: 'tree',
+      genus: 'Prunus',
+      species: 'Prunus avium',
+    })
+    expect(after(tree, 'Burlat')).toEqual({
+      natural: 'tree',
+      genus: 'Prunus',
+      species: 'Prunus avium',
+      'taxon:cultivar': 'Burlat',
+    })
+  })
+  test('from the group to the species: its name for the genus goes', () => {
+    expect(after(after(tree, 'Kirsche'), 'Süßkirsche')).toEqual({
+      natural: 'tree',
+      genus: 'Prunus',
+      species: 'Prunus avium',
+    })
+  })
+  test('another species: what described the old one goes with it or is put right', () => {
+    const lime = {
+      natural: 'tree',
+      height: '12',
+      genus: 'Tilia',
+      'genus:de': 'Linde',
+      species: 'Tilia cordata',
+      'species:de': 'Winter-Linde',
+      'species:wikidata': 'Q158776',
+      'species:wikipedia': 'de:Winterlinde',
+      'taxon:cultivar': 'Greenspire',
+    }
+    expect(after(lime, 'Süßkirsche')).toEqual({
+      natural: 'tree',
+      height: '12',
+      genus: 'Prunus',
+      species: 'Prunus avium',
+      'species:de': 'Süßkirsche',
+      'species:wikidata': 'Q165137',
+    })
+  })
+  test('a cultivar added to a species leaves the other tags alone', () => {
+    const cherry = {
+      genus: 'Prunus',
+      species: 'Prunus avium',
+      'species:de': 'Vogel-Kirsche',
+      'species:wikidata': 'Q165137',
+      'species:fr': 'Merisier',
+    }
+    expect(after(cherry, 'Burlat')).toEqual({ ...cherry, 'taxon:cultivar': 'Burlat' })
+  })
+  test('another spelling of the same species is put right, the rest stays', () => {
+    const plane = {
+      species: 'Platanus x acerifolia',
+      'species:de': 'Platane',
+      'taxon:cultivar': 'Huissen',
+    }
+    expect(after(plane, 'Platanus hispanica')).toEqual({
+      genus: 'Platanus',
+      species: 'Platanus × hispanica',
+      'species:de': 'Platane',
+      'taxon:cultivar': 'Huissen',
+    })
+  })
+  test('taxon is kept in step where it is used, never added', () => {
+    expect(after({ taxon: 'Prunus spec.' }, 'Burlat').taxon).toBe("Prunus avium 'Burlat'")
+  })
+  test('the same choice twice changes nothing', () => {
+    for (const text of ['Kirsche', 'Linde', 'Süßkirsche', 'Burlat'])
+      expect(
+        editsFor(after(tree, text), searchTrees(text, { lang: 'de' })[0]!.choice, 'de'),
+      ).toEqual([])
+  })
+  test('removing takes every key of the kind, and nothing else', () => {
+    const tags = {
+      natural: 'tree',
+      leaf_type: 'broadleaved',
+      genus: 'Tilia',
+      'species:de': 'Winterlinde',
+      'taxon:cultivar': 'X',
+    }
+    expect(
+      editsFor(tags, undefined, 'de')
+        .map(({ key }) => key)
+        .sort(),
+    ).toEqual(['genus', 'species:de', 'taxon:cultivar'])
+  })
+  test('unknown names: a Latin one is taken, anything else is not', () => {
+    expect(freeEdits({}, 'Prunus incisa')).toEqual([
+      { key: 'genus', value: 'Prunus' },
+      { key: 'species', value: 'Prunus incisa' },
+    ])
+    expect(freeEdits({}, 'Krummer Baum')).toEqual([])
+    for (const text of ['baum', 'Kirsche', 'Grosse linde', 'Kirsche rot']) {
+      expect(freeEdits({}, text)).toEqual([])
+    }
+    expect(cultivarEdit({ species: 'Malus domestica', genus: 'Malus' }, "'Omas Apfel'")).toEqual([
+      { key: 'taxon:cultivar', value: 'Omas Apfel' },
+    ])
+  })
+})
+
+describe('reading', () => {
+  test.each([
+    [{ species: "Tilia cordata 'Greenspire'" }, 'Tilia cordata', 'Greenspire'],
+    [{ species: "Crataegus laevigata 'Paul's Scarlet'" }, 'Crataegus laevigata', "Paul's Scarlet"],
+    [
+      { genus: 'Tilia', species: 'Tilia x europaea', 'taxon:cultivar': "'Pallida'" },
+      'Tilia × europaea',
+      'Pallida',
+    ],
+    [{ taxon: 'Prunus spec.' }, 'Prunus', undefined],
+    [{ genus: 'Prunus', species: 'Prunus' }, 'Prunus', undefined],
+  ] as [Tags, string, string | undefined][])('%j', (tags, name, cultivar) => {
+    const reading = readTags(tags)
+    expect([reading.taxon?.latin, reading.cultivar]).toEqual([name, cultivar])
+  })
+  test('a Wikidata id alone', () => {
+    expect(readTags({ 'species:wikidata': 'Q165137' }).taxon?.latin).toBe('Prunus avium')
+  })
+  test('the everyday name of a group', () => {
+    expect(readTags({ genus: 'Prunus', 'genus:de': 'Kirschbaum' }).group?.id).toBe('cherry')
+    expect(readTags({ genus: 'Prunus' }).group).toBeUndefined()
+  })
+})
+
+describe('found by the review of December 2026', () => {
+  const apply = (tags: Tags, edits: { key: string; value: string | undefined }[]) =>
+    Object.fromEntries(
+      Object.entries({ ...tags, ...Object.fromEntries(edits.map((e) => [e.key, e.value])) }).filter(
+        ([, value]) => value !== undefined,
+      ),
+    )
+  const pick = (tags: Tags, name: string) =>
+    apply(tags, editsFor(tags, { kind: 'taxon', taxon: taxonByName(name)! }, 'de'))
+
+  test('a label of the search is never a value', () => {
+    const lime = { genus: 'Tilia', 'genus:de': 'Linde', 'genus:en': 'Lime' }
+    expect(pick(lime, 'Prunus avium')).toEqual({ genus: 'Prunus', species: 'Prunus avium' })
+    expect(pick(lime, 'Sorbus aucuparia')).toEqual({ genus: 'Sorbus', species: 'Sorbus aucuparia' })
+    expect(pick(lime, 'Quercus robur')).toMatchObject({ 'genus:de': 'Eiche', 'genus:en': 'Oak' })
+  })
+  test('"Kirsche" does not stay on a plum', () => {
+    const cherry = { genus: 'Prunus', 'genus:de': 'Kirsche', species: 'Prunus avium' }
+    expect(pick(cherry, 'Prunus domestica')).toEqual({
+      genus: 'Prunus',
+      species: 'Prunus domestica',
+    })
+    expect(pick(cherry, 'Prunus avium')).toEqual(cherry)
+  })
+  test('a cultivar noted beside the genus stays, unless it is of another species', () => {
+    const tags = { genus: 'Malus', 'taxon:cultivar': 'Boskoop' }
+    expect(pick(tags, 'Malus domestica')).toEqual({ ...tags, species: 'Malus domestica' })
+    expect(pick(tags, 'Malus')).toEqual(tags)
+    expect(pick({ ...tags, 'taxon:cultivar': 'Elstar' }, 'Malus sylvestris')).toEqual({
+      genus: 'Malus',
+      species: 'Malus sylvestris',
+    })
+    expect(pick({ genus: 'Malus', species: 'Malus domestica', 'taxon:cultivar': 'Boskoop' }, 'Malus')).toEqual({ genus: 'Malus' }) // prettier-ignore
+  })
+  test('what cannot be looked for finds nothing', () => {
+    for (const text of ['дуб', '桜', '?', '-'])
+      expect(searchTrees(text, { lang: 'de' })).toEqual([])
+  })
+  test('"sp." is the genus', () => {
+    for (const text of ['Prunus sp.', 'Prunus spec', 'Prunus species', 'Prunus cv.']) {
+      expect(freeEdits({}, text)).toEqual([])
+      expect(found(text)[0]).toBe('Prunus')
+    }
+    expect(found('Malus sp.')[0]).toBe('Malus')
+  })
+  test('a typed scientific name keeps what is still true', () => {
+    const cherry = { genus: 'Prunus', species: 'Prunus incisa', 'species:de': 'Fuji-Kirsche', 'taxon:cultivar': 'Kojou-no-mai', taxon: 'Prunus incisa' } // prettier-ignore
+    expect(freeEdits(cherry, 'Prunus incisa')).toEqual([])
+    const lime = { genus: 'Tilia', 'genus:de': 'Linde', taxon: 'Tilia' }
+    expect(apply(lime, freeEdits(lime, 'Tilia mongolica'))).toEqual({
+      genus: 'Tilia',
+      'genus:de': 'Linde',
+      species: 'Tilia mongolica',
+      taxon: 'Tilia mongolica',
+    })
+    expect(apply({}, freeEdits({}, 'Platanus acerifolia')).species).toBe(
+      taxonByName('Platanus acerifolia')!.latin,
+    )
+  })
+  test('no beetles, no split genera', () => {
+    for (const name of ['Tillia', 'Tilius', 'Columella']) expect(taxonByName(name)).toBeUndefined()
+    expect(taxonByName('Cerasus')?.latin).toBe('Prunus')
+  })
+  test.each([
+    ['Kastanie', 'Aesculus'],
+    ['Edelkastanie', 'Castanea'],
+    ['Palme', 'Trachycarpus'],
+    ['Blutbuche', "Fagus sylvatica 'Purpurea'"],
+    ['Kugelahorn', "Acer platanoides 'Globosum'"],
+    ['Säuleneiche', "Quercus robur 'Fastigiata'"],
+    ['Kugelrobinie', "Robinia pseudoacacia 'Umbraculifera'"],
+    ['Suesskirsche', 'Prunus avium'],
+    ["Tilia cordata 'Greenspire'", "Tilia cordata 'Greenspire'"],
+    ['Winterlinde Greenspire', "Tilia cordata 'Greenspire'"],
+  ])('%s', (text, first) => {
+    expect(found(text)[0]).toBe(first)
+  })
+  test('Blutahorn is a Norway maple, Obstbaum is not a stone fruit', () => {
+    expect(found('Blutahorn').every((hit) => hit.startsWith('Acer platanoides'))).toBe(true)
+    expect(found('Obstbaum')).toEqual([])
+  })
+})

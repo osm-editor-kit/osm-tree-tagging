@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light dark;
+  --line: light-dark(#d9dde1, #3a3f45);
+  --muted: light-dark(#5b646d, #a0a8b0);
+  --panel: light-dark(#fff, #1d2024);
+  --hover: light-dark(#eef4ee, #29332b);
+  --accent: light-dark(#26713a, #7fcf93);
+  font:
+    15px/1.45 system-ui,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: light-dark(#f4f6f5, #141618);
+}
+header,
+main,
+footer {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: end;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 24px;
+}
+h2 {
+  font-size: 17px;
+}
+h3 {
+  font-size: 14px;
+}
+p,
+footer {
+  color: var(--muted);
+}
+a {
+  color: var(--accent);
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: 20px;
+}
+section {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  min-width: 0;
+  padding: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.wide {
+  grid-column: 1 / -1;
+}
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+input,
+textarea {
+  width: 100%;
+}
+button {
+  cursor: pointer;
+}
+textarea,
+pre {
+  font-family: ui-monospace, monospace;
+  font-size: 13px;
+}
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+}
+#hits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 380px;
+  overflow-y: auto;
+}
+#hits button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 12px;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: none;
+}
+#hits button:is(:hover, :focus-visible),
+#hits li:first-child button.typed {
+  background: var(--hover);
+}
+i,
+small {
+  color: var(--muted);
+}
+.scroll {
+  overflow: auto;
+  max-height: 70vh;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+}
+th {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+}
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 6px 10px 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.number {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6537 @@
+{
+ "Abies": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684876,
+  "scientificName": "Abies Mill.",
+  "canonicalName": "Abies",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685484,
+  "scientificName": "Abies alba Mill.",
+  "canonicalName": "Abies alba",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies cephalonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685326,
+  "scientificName": "Abies cephalonica Loudon",
+  "canonicalName": "Abies cephalonica",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies cilicica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685628,
+  "scientificName": "Abies cilicica (Antoine & Kotschy) Carrière",
+  "canonicalName": "Abies cilicica",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies concolor": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685580,
+  "scientificName": "Abies concolor (Gordon) Lindl. ex Hildebr.",
+  "canonicalName": "Abies concolor",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies firma": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685414,
+  "scientificName": "Abies firma Siebold & Zucc.",
+  "canonicalName": "Abies firma",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies grandis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685361,
+  "scientificName": "Abies grandis (Douglas ex D.Don) Lindl.",
+  "canonicalName": "Abies grandis",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies homolepis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685663,
+  "scientificName": "Abies homolepis Siebold & Zucc.",
+  "canonicalName": "Abies homolepis",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies koreana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685681,
+  "scientificName": "Abies koreana E.H.Wilson",
+  "canonicalName": "Abies koreana",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies nordmanniana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685552,
+  "scientificName": "Abies nordmanniana (Steven) Spach",
+  "canonicalName": "Abies nordmanniana",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies numidica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685546,
+  "scientificName": "Abies numidica de Lannoy ex Carrière",
+  "canonicalName": "Abies numidica",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies pinsapo": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685464,
+  "scientificName": "Abies pinsapo Boiss.",
+  "canonicalName": "Abies pinsapo",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies procera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685308,
+  "scientificName": "Abies procera Rehd.",
+  "canonicalName": "Abies procera",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Abies veitchii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685400,
+  "scientificName": "Abies veitchii Lindl.",
+  "canonicalName": "Abies veitchii",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Acacia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2978223,
+  "scientificName": "Acacia Mill.",
+  "canonicalName": "Acacia",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3189834,
+  "scientificName": "Acer L.",
+  "canonicalName": "Acer",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer buergerianum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7100404,
+  "scientificName": "Acer buergerianum Miq.",
+  "canonicalName": "Acer buergerianum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer campestre": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189863,
+  "scientificName": "Acer campestre L.",
+  "canonicalName": "Acer campestre",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer cappadocicum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7262908,
+  "scientificName": "Acer cappadocicum Gled.",
+  "canonicalName": "Acer cappadocicum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer circinatum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189884,
+  "scientificName": "Acer circinatum Pursh",
+  "canonicalName": "Acer circinatum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer cissifolium": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3768287,
+  "scientificName": "Acer cissifolium (Siebold & Zucc.) K.Koch",
+  "canonicalName": "Acer cissifolium",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer davidii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7262943,
+  "scientificName": "Acer davidii Franch.",
+  "canonicalName": "Acer davidii",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer freemanii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7379930,
+  "scientificName": "Acer × freemanii A.E.Murray",
+  "canonicalName": "Acer freemanii",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer ginnala": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3189845,
+  "scientificName": "Acer ginnala Maxim.",
+  "canonicalName": "Acer ginnala",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Acer tataricum subsp. ginnala (Maxim.) Wesm.",
+   "canonicalName": "Acer tataricum ginnala"
+  }
+ },
+ "Acer griseum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3768452,
+  "scientificName": "Acer griseum (Franch.) Pax",
+  "canonicalName": "Acer griseum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer japonicum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3767816,
+  "scientificName": "Acer japonicum Thunb.",
+  "canonicalName": "Acer japonicum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer monspessulanum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7262958,
+  "scientificName": "Acer monspessulanum L.",
+  "canonicalName": "Acer monspessulanum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer neglectum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 7262923,
+  "scientificName": "Acer × neglectum Lange",
+  "canonicalName": "Acer neglectum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Acer ×zoeschense Pax",
+   "canonicalName": "Acer zoeschense"
+  }
+ },
+ "Acer negundo": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189866,
+  "scientificName": "Acer negundo L.",
+  "canonicalName": "Acer negundo",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer opalus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7100278,
+  "scientificName": "Acer opalus Mill.",
+  "canonicalName": "Acer opalus",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer palmatum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189882,
+  "scientificName": "Acer palmatum Thunb.",
+  "canonicalName": "Acer palmatum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer platanoides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189846,
+  "scientificName": "Acer platanoides L.",
+  "canonicalName": "Acer platanoides",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer pseudoplatanus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189870,
+  "scientificName": "Acer pseudoplatanus L.",
+  "canonicalName": "Acer pseudoplatanus",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer rubrum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189883,
+  "scientificName": "Acer rubrum L.",
+  "canonicalName": "Acer rubrum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer saccharinum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189837,
+  "scientificName": "Acer saccharinum L.",
+  "canonicalName": "Acer saccharinum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer saccharum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189859,
+  "scientificName": "Acer saccharum Marshall",
+  "canonicalName": "Acer saccharum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer tataricum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189843,
+  "scientificName": "Acer tataricum L.",
+  "canonicalName": "Acer tataricum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acer truncatum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7263012,
+  "scientificName": "Acer truncatum Bunge",
+  "canonicalName": "Acer truncatum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Acerifolia": {
+  "matchType": "NONE"
+ },
+ "Aeculus": {
+  "matchType": "NONE"
+ },
+ "Aesculus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3189801,
+  "scientificName": "Aesculus L.",
+  "canonicalName": "Aesculus",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus × carnea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189809,
+  "scientificName": "Aesculus × carnea Hayne",
+  "canonicalName": "Aesculus carnea",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus carnea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189809,
+  "scientificName": "Aesculus × carnea Hayne",
+  "canonicalName": "Aesculus carnea",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus flava": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189824,
+  "scientificName": "Aesculus flava Sol.",
+  "canonicalName": "Aesculus flava",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus glabra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189806,
+  "scientificName": "Aesculus glabra Willd.",
+  "canonicalName": "Aesculus glabra",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus hippocastanum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189815,
+  "scientificName": "Aesculus hippocastanum L.",
+  "canonicalName": "Aesculus hippocastanum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus indica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8566446,
+  "scientificName": "Aesculus indica (Colebr. ex Cambess.) Hook.",
+  "canonicalName": "Aesculus indica",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus pavia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189807,
+  "scientificName": "Aesculus pavia L.",
+  "canonicalName": "Aesculus pavia",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aesculus turbinata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3189819,
+  "scientificName": "Aesculus turbinata Blume",
+  "canonicalName": "Aesculus turbinata",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ahorn": {
+  "matchType": "NONE"
+ },
+ "Ahorne": {
+  "matchType": "NONE"
+ },
+ "Ailanthus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190652,
+  "scientificName": "Ailanthus Desf.",
+  "canonicalName": "Ailanthus",
+  "family": "Simaroubaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ailanthus altissima": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3190653,
+  "scientificName": "Ailanthus altissima (Mill.) Swingle",
+  "canonicalName": "Ailanthus altissima",
+  "family": "Simaroubaceae",
+  "class": "Magnoliopsida"
+ },
+ "Albizia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2972897,
+  "scientificName": "Albizia Durazz.",
+  "canonicalName": "Albizia",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Albizia julibrissin": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2972983,
+  "scientificName": "Albizia julibrissin Durazz.",
+  "canonicalName": "Albizia julibrissin",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alkmene": {
+  "matchType": "NONE"
+ },
+ "Alnus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2876099,
+  "scientificName": "Alnus Mill.",
+  "canonicalName": "Alnus",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus × spaethii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 4097656,
+  "scientificName": "Alnus × spaethii Callier",
+  "canonicalName": "Alnus spaethii",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus cordata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2876607,
+  "scientificName": "Alnus cordata (Loisel.) Duby",
+  "canonicalName": "Alnus cordata",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus glutinosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2876213,
+  "scientificName": "Alnus glutinosa (L.) Gaertn.",
+  "canonicalName": "Alnus glutinosa",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus incana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 9148577,
+  "scientificName": "Alnus incana (L.) Moench",
+  "canonicalName": "Alnus incana",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2876196,
+  "scientificName": "Alnus japonica (Thunb.) Steud.",
+  "canonicalName": "Alnus japonica",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus spaethii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 4097656,
+  "scientificName": "Alnus × spaethii Callier",
+  "canonicalName": "Alnus spaethii",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Alnus viridis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2876280,
+  "scientificName": "Alnus viridis (Chaix) DC.",
+  "canonicalName": "Alnus viridis",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Alnus alnobetula subsp. alnobetula",
+   "canonicalName": "Alnus alnobetula alnobetula"
+  }
+ },
+ "Amanogawa": {
+  "matchType": "NONE"
+ },
+ "Amber": {
+  "matchType": "NONE"
+ },
+ "Amelanchier": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3023817,
+  "scientificName": "Amelanchier Medik.",
+  "canonicalName": "Amelanchier",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Amelanchier arborea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3024052,
+  "scientificName": "Amelanchier arborea (F.Michx.) Fernald",
+  "canonicalName": "Amelanchier arborea",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Amelanchier canadensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023833,
+  "scientificName": "Amelanchier canadensis (L.) Medik.",
+  "canonicalName": "Amelanchier canadensis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Amelanchier laevis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023832,
+  "scientificName": "Amelanchier laevis Wiegand",
+  "canonicalName": "Amelanchier laevis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Amelanchier lamarckii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3024109,
+  "scientificName": "Amelanchier × lamarckii F.G.Schroed.",
+  "canonicalName": "Amelanchier lamarckii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Amelanchier ovalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023878,
+  "scientificName": "Amelanchier ovalis Medik.",
+  "canonicalName": "Amelanchier ovalis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Amygdaleae": {
+  "matchType": "NONE"
+ },
+ "Apfel": {
+  "matchType": "NONE"
+ },
+ "Apfel birne": {
+  "matchType": "NONE"
+ },
+ "Apfelbaum": {
+  "matchType": "NONE"
+ },
+ "Apple": {
+  "matchType": "NONE"
+ },
+ "Araucaria": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684910,
+  "scientificName": "Araucaria Juss.",
+  "canonicalName": "Araucaria",
+  "family": "Araucariaceae",
+  "class": "Pinopsida"
+ },
+ "Araucaria araucana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684984,
+  "scientificName": "Araucaria araucana (Molina) K.Koch",
+  "canonicalName": "Araucaria araucana",
+  "family": "Araucariaceae",
+  "class": "Pinopsida"
+ },
+ "Arbutus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2882796,
+  "scientificName": "Arbutus L.",
+  "canonicalName": "Arbutus",
+  "family": "Ericaceae",
+  "class": "Magnoliopsida"
+ },
+ "Arecaceae": {
+  "matchType": "NONE"
+ },
+ "Aria": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3025452,
+  "scientificName": "Aria (Pers.) Host",
+  "canonicalName": "Aria",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Aria edulis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8411755,
+  "scientificName": "Aria edulis (Willd.) M.Roem.",
+  "canonicalName": "Aria edulis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Asimina": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3158021,
+  "scientificName": "Asimina Adans.",
+  "canonicalName": "Asimina",
+  "family": "Annonaceae",
+  "class": "Magnoliopsida"
+ },
+ "Asimina triloba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3158040,
+  "scientificName": "Asimina triloba (L.) Dunal",
+  "canonicalName": "Asimina triloba",
+  "family": "Annonaceae",
+  "class": "Magnoliopsida"
+ },
+ "Beech": {
+  "matchType": "NONE"
+ },
+ "Bergahorn": {
+  "matchType": "NONE"
+ },
+ "Betula": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2875008,
+  "scientificName": "Betula L.",
+  "canonicalName": "Betula",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5331684,
+  "scientificName": "Betula alba L.",
+  "canonicalName": "Betula alba",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "VARIETY",
+   "scientificName": "Betula pubescens var. pubescens",
+   "canonicalName": "Betula pubescens pubescens"
+  }
+ },
+ "Betula albosinensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5331592,
+  "scientificName": "Betula albosinensis Burkill",
+  "canonicalName": "Betula albosinensis",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Betula utilis subsp. albosinensis (Burkill) Ashburner & McAll.",
+   "canonicalName": "Betula utilis albosinensis"
+  }
+ },
+ "Betula alleghaniensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5331779,
+  "scientificName": "Betula alleghaniensis Britton",
+  "canonicalName": "Betula alleghaniensis",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula ermanii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5332231,
+  "scientificName": "Betula ermanii Cham.",
+  "canonicalName": "Betula ermanii",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula lenta": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5331709,
+  "scientificName": "Betula lenta L.",
+  "canonicalName": "Betula lenta",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula maximowicziana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5332256,
+  "scientificName": "Betula maximowicziana Regel",
+  "canonicalName": "Betula maximowicziana",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5331532,
+  "scientificName": "Betula nigra L.",
+  "canonicalName": "Betula nigra",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula papyrifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5332120,
+  "scientificName": "Betula papyrifera Marshall",
+  "canonicalName": "Betula papyrifera",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula pendula": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5331916,
+  "scientificName": "Betula pendula Roth",
+  "canonicalName": "Betula pendula",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula pubescens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 9118014,
+  "scientificName": "Betula pubescens Ehrh.",
+  "canonicalName": "Betula pubescens",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula utilis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5332157,
+  "scientificName": "Betula utilis D.Don",
+  "canonicalName": "Betula utilis",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Betula verrucosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5331989,
+  "scientificName": "Betula verrucosa Ehrh.",
+  "canonicalName": "Betula verrucosa",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Betula pendula subsp. pendula",
+   "canonicalName": "Betula pendula pendula"
+  }
+ },
+ "Betulaceae": {
+  "matchType": "NONE"
+ },
+ "Betulus": {
+  "matchType": "NONE"
+ },
+ "Birch": {
+  "matchType": "NONE"
+ },
+ "Birke": {
+  "matchType": "NONE"
+ },
+ "Birken": {
+  "matchType": "NONE"
+ },
+ "Birne": {
+  "matchType": "NONE"
+ },
+ "Birnen": {
+  "matchType": "NONE"
+ },
+ "Borkhausenia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 9747393,
+  "scientificName": "Borkhausenia Sennikov & Kurtto",
+  "canonicalName": "Borkhausenia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Scandosorbus Sennikov",
+   "canonicalName": "Scandosorbus"
+  }
+ },
+ "Borkhausenia intermedia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 9541009,
+  "scientificName": "Borkhausenia intermedia (Ehrh.) Sennikov & Kurtto",
+  "canonicalName": "Borkhausenia intermedia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Scandosorbus ×intermedia (Ehrh.) Sennikov",
+   "canonicalName": "Scandosorbus intermedia"
+  }
+ },
+ "Boskoop": {
+  "matchType": "NONE"
+ },
+ "Broussonetia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984643,
+  "scientificName": "Broussonetia Vent.",
+  "canonicalName": "Broussonetia",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Buch": {
+  "matchType": "NONE"
+ },
+ "Burlat": {
+  "matchType": "NONE"
+ },
+ "Buxus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984666,
+  "scientificName": "Buxus L.",
+  "canonicalName": "Buxus",
+  "family": "Buxaceae",
+  "class": "Magnoliopsida"
+ },
+ "Buxus sempervirens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2984671,
+  "scientificName": "Buxus sempervirens L.",
+  "canonicalName": "Buxus sempervirens",
+  "family": "Buxaceae",
+  "class": "Magnoliopsida"
+ },
+ "Callery": {
+  "matchType": "NONE"
+ },
+ "Callery pear": {
+  "matchType": "NONE"
+ },
+ "Calocedrus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2683935,
+  "scientificName": "Calocedrus Kurz",
+  "canonicalName": "Calocedrus",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Calocedrus decurrens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683936,
+  "scientificName": "Calocedrus decurrens (Torr.) Florin",
+  "canonicalName": "Calocedrus decurrens",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Campestre": {
+  "matchType": "NONE"
+ },
+ "Caprinus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 4628231,
+  "scientificName": "Caprinus Montfort, 1810",
+  "canonicalName": "Caprinus",
+  "family": "Pleurodontidae",
+  "class": "Gastropoda",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Pleurodonte Fischer von Waldheim, 1807",
+   "canonicalName": "Pleurodonte"
+  }
+ },
+ "Caprinus betulus": {
+  "matchType": "NONE"
+ },
+ "Carpinus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2875770,
+  "scientificName": "Carpinus L.",
+  "canonicalName": "Carpinus",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Carpinus betulus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2875818,
+  "scientificName": "Carpinus betulus L.",
+  "canonicalName": "Carpinus betulus",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Carpinus caroliniana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2875842,
+  "scientificName": "Carpinus caroliniana Walter",
+  "canonicalName": "Carpinus caroliniana",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Carya": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3054287,
+  "scientificName": "Carya Nutt.",
+  "canonicalName": "Carya",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Carya alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3054302,
+  "scientificName": "Carya alba (L.) Nutt.",
+  "canonicalName": "Carya alba",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Castanea": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2882140,
+  "scientificName": "Castanea Mill.",
+  "canonicalName": "Castanea",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Castanea sativa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5333294,
+  "scientificName": "Castanea sativa Mill.",
+  "canonicalName": "Castanea sativa",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Catalpa": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3172611,
+  "scientificName": "Catalpa Scop.",
+  "canonicalName": "Catalpa",
+  "family": "Bignoniaceae",
+  "class": "Magnoliopsida"
+ },
+ "Catalpa bignonioides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172615,
+  "scientificName": "Catalpa bignonioides Walter",
+  "canonicalName": "Catalpa bignonioides",
+  "family": "Bignoniaceae",
+  "class": "Magnoliopsida"
+ },
+ "Catalpa speciosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172612,
+  "scientificName": "Catalpa speciosa (Warder ex Barney) Warder ex Engelm.",
+  "canonicalName": "Catalpa speciosa",
+  "family": "Bignoniaceae",
+  "class": "Magnoliopsida"
+ },
+ "Catanea": {
+  "matchType": "NONE"
+ },
+ "Catanea sativa": {
+  "matchType": "NONE"
+ },
+ "Cedrus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2685742,
+  "scientificName": "Cedrus Trew",
+  "canonicalName": "Cedrus",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Cedrus atlantica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284702,
+  "scientificName": "Cedrus atlantica (Endl.) Manetti ex Carriere",
+  "canonicalName": "Cedrus atlantica",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Cedrus deodara": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284698,
+  "scientificName": "Cedrus deodara (Lamb.) G.Don",
+  "canonicalName": "Cedrus deodara",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Cedrus libani": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284682,
+  "scientificName": "Cedrus libani A.Rich.",
+  "canonicalName": "Cedrus libani",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Celtis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984479,
+  "scientificName": "Celtis L.",
+  "canonicalName": "Celtis",
+  "family": "Cannabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Celtis australis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2984492,
+  "scientificName": "Celtis australis L.",
+  "canonicalName": "Celtis australis",
+  "family": "Cannabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Celtis laevigata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2984491,
+  "scientificName": "Celtis laevigata Willd.",
+  "canonicalName": "Celtis laevigata",
+  "family": "Cannabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Celtis occidentalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2984481,
+  "scientificName": "Celtis occidentalis L.",
+  "canonicalName": "Celtis occidentalis",
+  "family": "Cannabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cephalotaxus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2685260,
+  "scientificName": "Cephalotaxus Siebold & Zucc. ex Endl.",
+  "canonicalName": "Cephalotaxus",
+  "family": "Cephalotaxaceae",
+  "class": "Pinopsida"
+ },
+ "Cephalotaxus harringtonia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 6360715,
+  "scientificName": "Cephalotaxus harringtonia (Knight ex J.Forbes) K.Koch",
+  "canonicalName": "Cephalotaxus harringtonia",
+  "family": "Cephalotaxaceae",
+  "class": "Pinopsida"
+ },
+ "Cerasus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 7884917,
+  "scientificName": "Cerasus Mill.",
+  "canonicalName": "Cerasus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Prunus L.",
+   "canonicalName": "Prunus"
+  }
+ },
+ "Cerasus serrulata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3022610,
+  "scientificName": "Cerasus serrulata (Lindl.) G.Don ex Loudon",
+  "canonicalName": "Cerasus serrulata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Prunus serrulata Lindl.",
+   "canonicalName": "Prunus serrulata"
+  }
+ },
+ "Cercidiphyllum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3152838,
+  "scientificName": "Cercidiphyllum Siebold & Zucc.",
+  "canonicalName": "Cercidiphyllum",
+  "family": "Cercidiphyllaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cercidiphyllum japonicum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8060423,
+  "scientificName": "Cercidiphyllum japonicum Siebold & Zucc.",
+  "canonicalName": "Cercidiphyllum japonicum",
+  "family": "Cercidiphyllaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cercis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2955919,
+  "scientificName": "Cercis L.",
+  "canonicalName": "Cercis",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cercis canadensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5353583,
+  "scientificName": "Cercis canadensis L.",
+  "canonicalName": "Cercis canadensis",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cercis siliquastrum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5353590,
+  "scientificName": "Cercis siliquastrum L.",
+  "canonicalName": "Cercis siliquastrum",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Chamaecyparis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2683848,
+  "scientificName": "Chamaecyparis Spach",
+  "canonicalName": "Chamaecyparis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Chamaecyparis lawsoniana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683866,
+  "scientificName": "Chamaecyparis lawsoniana (A.Murray bis) Parl.",
+  "canonicalName": "Chamaecyparis lawsoniana",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Chamaecyparis nootkatensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2683900,
+  "scientificName": "Chamaecyparis nootkatensis (D.Don) Spach",
+  "canonicalName": "Chamaecyparis nootkatensis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Xanthocyparis nootkatensis (D.Don) Farjon & Harder",
+   "canonicalName": "Xanthocyparis nootkatensis"
+  }
+ },
+ "Chamaecyparis obtusa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683849,
+  "scientificName": "Chamaecyparis obtusa (Siebold & Zucc.) Endl.",
+  "canonicalName": "Chamaecyparis obtusa",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Chamaecyparis pisifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683880,
+  "scientificName": "Chamaecyparis pisifera (Siebold & Zucc.) Endl.",
+  "canonicalName": "Chamaecyparis pisifera",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cherry": {
+  "matchType": "NONE"
+ },
+ "Chestnut": {
+  "matchType": "NONE"
+ },
+ "Citrus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190155,
+  "scientificName": "Citrus L.",
+  "canonicalName": "Citrus",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida"
+ },
+ "Citrus × sinensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3190158,
+  "scientificName": "Citrus sinensis (Mill.) Pers., 1806",
+  "canonicalName": "Citrus sinensis",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Citrus ×aurantium L.",
+   "canonicalName": "Citrus aurantium"
+  }
+ },
+ "Cladastris": {
+  "matchType": "NONE"
+ },
+ "Cladastris lutea": {
+  "matchType": "NONE"
+ },
+ "Cladrastis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2945508,
+  "scientificName": "Cladrastis Raf.",
+  "canonicalName": "Cladrastis",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cladrastis lutea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2945521,
+  "scientificName": "Cladrastis lutea (F.Michx.) K.Koch",
+  "canonicalName": "Cladrastis lutea",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Cladrastis kentukea (Dum.Cours.) Rudd",
+   "canonicalName": "Cladrastis kentukea"
+  }
+ },
+ "Clerodendrum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2925347,
+  "scientificName": "Clerodendrum L.",
+  "canonicalName": "Clerodendrum",
+  "family": "Lamiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Clerodendrum trichotomum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2925366,
+  "scientificName": "Clerodendrum trichotomum Thunb.",
+  "canonicalName": "Clerodendrum trichotomum",
+  "family": "Lamiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Columella": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2293949,
+  "scientificName": "Columella Westerlund, 1878",
+  "canonicalName": "Columella",
+  "family": "Truncatellinidae",
+  "class": "Gastropoda"
+ },
+ "Copper": {
+  "matchType": "NONE"
+ },
+ "Copper beech": {
+  "matchType": "NONE"
+ },
+ "Cormus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3025305,
+  "scientificName": "Cormus Spach",
+  "canonicalName": "Cormus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cormus domestica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3013215,
+  "scientificName": "Cormus domestica (L.) Spach",
+  "canonicalName": "Cormus domestica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cornus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3082226,
+  "scientificName": "Cornus L.",
+  "canonicalName": "Cornus",
+  "family": "Cornaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cornus alternifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3082242,
+  "scientificName": "Cornus alternifolia L.f.",
+  "canonicalName": "Cornus alternifolia",
+  "family": "Cornaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cornus florida": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3082240,
+  "scientificName": "Cornus florida L.",
+  "canonicalName": "Cornus florida",
+  "family": "Cornaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cornus kousa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3082274,
+  "scientificName": "Cornus kousa Bürger ex Hance",
+  "canonicalName": "Cornus kousa",
+  "family": "Cornaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cornus mas": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3082263,
+  "scientificName": "Cornus mas L.",
+  "canonicalName": "Cornus mas",
+  "family": "Cornaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cornus sanguinea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3082234,
+  "scientificName": "Cornus sanguinea L.",
+  "canonicalName": "Cornus sanguinea",
+  "family": "Cornaceae",
+  "class": "Magnoliopsida"
+ },
+ "Corylus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2875967,
+  "scientificName": "Corylus L.",
+  "canonicalName": "Corylus",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Corylus avellana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2875979,
+  "scientificName": "Corylus avellana L.",
+  "canonicalName": "Corylus avellana",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Corylus columna": {
+  "matchType": "NONE"
+ },
+ "Corylus colurna": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2875968,
+  "scientificName": "Corylus colurna L.",
+  "canonicalName": "Corylus colurna",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Corylus maxima": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2876049,
+  "scientificName": "Corylus maxima Mill.",
+  "canonicalName": "Corylus maxima",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cotinus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190519,
+  "scientificName": "Cotinus Mill.",
+  "canonicalName": "Cotinus",
+  "family": "Anacardiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cotinus coggygria": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3190522,
+  "scientificName": "Cotinus coggygria Scop.",
+  "canonicalName": "Cotinus coggygria",
+  "family": "Anacardiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cotoneaster": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3025563,
+  "scientificName": "Cotoneaster Medik.",
+  "canonicalName": "Cotoneaster",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3013395,
+  "scientificName": "Crataegus L.",
+  "canonicalName": "Crataegus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus × carrierei": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3014886,
+  "scientificName": "Crataegus carrierei Hort.Vauvel",
+  "canonicalName": "Crataegus carrierei",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus × lavalleei": {
+  "matchType": "NONE"
+ },
+ "Crataegus × lavallei": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3014883,
+  "scientificName": "Crataegus × lavallei Hérincq ex Lavallée",
+  "canonicalName": "Crataegus lavallei",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus crus-galli": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3013404,
+  "scientificName": "Crataegus crus-galli L.",
+  "canonicalName": "Crataegus crus-galli",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus laaevigata": {
+  "matchType": "FUZZY",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8252683,
+  "scientificName": "Crataegus laevigata (Poir.) DC.",
+  "canonicalName": "Crataegus laevigata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus laevigata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8252683,
+  "scientificName": "Crataegus laevigata (Poir.) DC.",
+  "canonicalName": "Crataegus laevigata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus lavallei": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3014883,
+  "scientificName": "Crataegus × lavallei Hérincq ex Lavallée",
+  "canonicalName": "Crataegus lavallei",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus monogyna": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 9220780,
+  "scientificName": "Crataegus monogyna Jacq.",
+  "canonicalName": "Crataegus monogyna",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3015596,
+  "scientificName": "Crataegus nigra Waldst. & Kit.",
+  "canonicalName": "Crataegus nigra",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Crataegus pedicellata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 11935612,
+  "scientificName": "Crataegus pedicellata Sarg.",
+  "canonicalName": "Crataegus pedicellata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Crataegus coccinea L.",
+   "canonicalName": "Crataegus coccinea"
+  }
+ },
+ "Crataegus persimilis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3015457,
+  "scientificName": "Crataegus persimilis Sarg.",
+  "canonicalName": "Crataegus persimilis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cretaegus": {
+  "matchType": "NONE"
+ },
+ "Cretaegus × lavallei": {
+  "matchType": "NONE"
+ },
+ "Cryptomeria": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2683915,
+  "scientificName": "Cryptomeria D.Don",
+  "canonicalName": "Cryptomeria",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cryptomeria japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284237,
+  "scientificName": "Cryptomeria japonica (Thunb. ex L.f.) D.Don",
+  "canonicalName": "Cryptomeria japonica",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cunninghamia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684138,
+  "scientificName": "Cunninghamia R.Br.",
+  "canonicalName": "Cunninghamia",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cunninghamia lanceolata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284278,
+  "scientificName": "Cunninghamia lanceolata (Lamb.) Hook.",
+  "canonicalName": "Cunninghamia lanceolata",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cupressaceae": {
+  "matchType": "NONE"
+ },
+ "Cupressus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 10225588,
+  "scientificName": "Cupressus L.",
+  "canonicalName": "Cupressus",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cupressus arizonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683969,
+  "scientificName": "Cupressus arizonica Greene",
+  "canonicalName": "Cupressus arizonica",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cupressus sempervirens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684030,
+  "scientificName": "Cupressus sempervirens L.",
+  "canonicalName": "Cupressus sempervirens",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Cycas": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2683206,
+  "scientificName": "Cycas L.",
+  "canonicalName": "Cycas",
+  "family": "Cycadaceae",
+  "class": "Cycadopsida"
+ },
+ "Cycas revoluta": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683217,
+  "scientificName": "Cycas revoluta Thunb.",
+  "canonicalName": "Cycas revoluta",
+  "family": "Cycadaceae",
+  "class": "Cycadopsida"
+ },
+ "Cydonia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2986441,
+  "scientificName": "Cydonia Tourn. ex Mill",
+  "canonicalName": "Cydonia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Cydonia oblonga": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5362215,
+  "scientificName": "Cydonia oblonga Mill.",
+  "canonicalName": "Cydonia oblonga",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Davidia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3231426,
+  "scientificName": "Davidia Baill.",
+  "canonicalName": "Davidia",
+  "family": "Nyssaceae",
+  "class": "Magnoliopsida"
+ },
+ "Davidia involucrata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7322122,
+  "scientificName": "Davidia involucrata Baill.",
+  "canonicalName": "Davidia involucrata",
+  "family": "Nyssaceae",
+  "class": "Magnoliopsida"
+ },
+ "Diospyros": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3030169,
+  "scientificName": "Diospyros L.",
+  "canonicalName": "Diospyros",
+  "family": "Ebenaceae",
+  "class": "Magnoliopsida"
+ },
+ "Diospyros kaki": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3032984,
+  "scientificName": "Diospyros kaki L.f.",
+  "canonicalName": "Diospyros kaki",
+  "family": "Ebenaceae",
+  "class": "Magnoliopsida"
+ },
+ "Diospyros lotus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3032980,
+  "scientificName": "Diospyros lotus L.",
+  "canonicalName": "Diospyros lotus",
+  "family": "Ebenaceae",
+  "class": "Magnoliopsida"
+ },
+ "Domestica": {
+  "matchType": "NONE"
+ },
+ "Edulis": {
+  "matchType": "NONE"
+ },
+ "Eibe": {
+  "matchType": "NONE"
+ },
+ "Eiche": {
+  "matchType": "NONE"
+ },
+ "Eichen": {
+  "matchType": "NONE"
+ },
+ "Elaeagnus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3039266,
+  "scientificName": "Elaeagnus L.",
+  "canonicalName": "Elaeagnus",
+  "family": "Elaeagnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Elaeagnus angustifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3039269,
+  "scientificName": "Elaeagnus angustifolia L.",
+  "canonicalName": "Elaeagnus angustifolia",
+  "family": "Elaeagnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Eriobotrya": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 3024121,
+  "scientificName": "Eriobotrya Lindl.",
+  "canonicalName": "Eriobotrya",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Rhaphiolepis Lindl.",
+   "canonicalName": "Rhaphiolepis"
+  }
+ },
+ "Eriobotrya japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3024146,
+  "scientificName": "Eriobotrya japonica (Thunb.) Lindl.",
+  "canonicalName": "Eriobotrya japonica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Rhaphiolepis bibas (Lour.) Galasso & Banfi",
+   "canonicalName": "Rhaphiolepis bibas"
+  }
+ },
+ "Erle": {
+  "matchType": "NONE"
+ },
+ "Esskastanie": {
+  "matchType": "NONE"
+ },
+ "Eucalyptus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 7493935,
+  "scientificName": "Eucalyptus L'Hér.",
+  "canonicalName": "Eucalyptus",
+  "family": "Myrtaceae",
+  "class": "Magnoliopsida"
+ },
+ "Eucalyptus gunnii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3176283,
+  "scientificName": "Eucalyptus gunnii Hook.fil.",
+  "canonicalName": "Eucalyptus gunnii",
+  "family": "Myrtaceae",
+  "class": "Magnoliopsida"
+ },
+ "Eucommia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3723583,
+  "scientificName": "Eucommia Oliv.",
+  "canonicalName": "Eucommia",
+  "family": "Eucommiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Eucommia ulmoides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3723584,
+  "scientificName": "Eucommia ulmoides Oliv.",
+  "canonicalName": "Eucommia ulmoides",
+  "family": "Eucommiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Euonymus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3169115,
+  "scientificName": "Euonymus L.",
+  "canonicalName": "Euonymus",
+  "family": "Celastraceae",
+  "class": "Magnoliopsida"
+ },
+ "Euonymus alatus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3169120,
+  "scientificName": "Euonymus alatus (Thunb.) Siebold",
+  "canonicalName": "Euonymus alatus",
+  "family": "Celastraceae",
+  "class": "Magnoliopsida"
+ },
+ "Euonymus europaeus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3169131,
+  "scientificName": "Euonymus europaeus L.",
+  "canonicalName": "Euonymus europaeus",
+  "family": "Celastraceae",
+  "class": "Magnoliopsida"
+ },
+ "Fagaceae": {
+  "matchType": "NONE"
+ },
+ "Fagales": {
+  "matchType": "NONE"
+ },
+ "Fagus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2874875,
+  "scientificName": "Fagus L.",
+  "canonicalName": "Fagus",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fagus sylvatica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2882316,
+  "scientificName": "Fagus sylvatica L.",
+  "canonicalName": "Fagus sylvatica",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Feldahorn": {
+  "matchType": "NONE"
+ },
+ "Felsenbirne": {
+  "matchType": "NONE"
+ },
+ "Ficus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984588,
+  "scientificName": "Ficus L.",
+  "canonicalName": "Ficus",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Ficus carica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361909,
+  "scientificName": "Ficus carica L.",
+  "canonicalName": "Ficus carica",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Fleischrote": {
+  "matchType": "NONE"
+ },
+ "Fleischrote rosskastanie": {
+  "matchType": "NONE"
+ },
+ "Flieder": {
+  "matchType": "NONE"
+ },
+ "Frangula": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3039453,
+  "scientificName": "Frangula Mill.",
+  "canonicalName": "Frangula",
+  "family": "Rhamnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Frangula alnus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3039454,
+  "scientificName": "Frangula alnus Mill.",
+  "canonicalName": "Frangula alnus",
+  "family": "Rhamnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3172323,
+  "scientificName": "Fraxinus Tourn. ex L.",
+  "canonicalName": "Fraxinus",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus americana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172327,
+  "scientificName": "Fraxinus americana L.",
+  "canonicalName": "Fraxinus americana",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus angustifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7325877,
+  "scientificName": "Fraxinus angustifolia Vahl",
+  "canonicalName": "Fraxinus angustifolia",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus excelsior": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172358,
+  "scientificName": "Fraxinus excelsior L.",
+  "canonicalName": "Fraxinus excelsior",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172369,
+  "scientificName": "Fraxinus nigra Marshall",
+  "canonicalName": "Fraxinus nigra",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus ornus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172347,
+  "scientificName": "Fraxinus ornus L.",
+  "canonicalName": "Fraxinus ornus",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus pennsylvanica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172348,
+  "scientificName": "Fraxinus pennsylvanica Marshall",
+  "canonicalName": "Fraxinus pennsylvanica",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Fraxinus uhdei": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172371,
+  "scientificName": "Fraxinus uhdei (Wenz.) Lingelsh.",
+  "canonicalName": "Fraxinus uhdei",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Gelbe": {
+  "matchType": "NONE"
+ },
+ "Gellerts": {
+  "matchType": "NONE"
+ },
+ "Gellerts butterbirne": {
+  "matchType": "NONE"
+ },
+ "Gerlenhofen": {
+  "matchType": "NONE"
+ },
+ "Gingko": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 4275222,
+  "scientificName": "Gingko L.",
+  "canonicalName": "Gingko",
+  "family": "Ginkgoaceae",
+  "class": "Ginkgoopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Ginkgo L.",
+   "canonicalName": "Ginkgo"
+  }
+ },
+ "Gingko biloba": {
+  "matchType": "NONE"
+ },
+ "Ginkgo": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2687884,
+  "scientificName": "Ginkgo L.",
+  "canonicalName": "Ginkgo",
+  "family": "Ginkgoaceae",
+  "class": "Ginkgoopsida"
+ },
+ "Ginkgo biloba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2687885,
+  "scientificName": "Ginkgo biloba L.",
+  "canonicalName": "Ginkgo biloba",
+  "family": "Ginkgoaceae",
+  "class": "Ginkgoopsida"
+ },
+ "Ginko": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 4275223,
+  "scientificName": "Ginko L.",
+  "canonicalName": "Ginko",
+  "family": "Ginkgoaceae",
+  "class": "Ginkgoopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Ginkgo L.",
+   "canonicalName": "Ginkgo"
+  }
+ },
+ "Ginko biloba": {
+  "matchType": "NONE"
+ },
+ "Gleditschia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "DOUBTFUL",
+  "key": 2963240,
+  "scientificName": "Gleditschia",
+  "canonicalName": "Gleditschia"
+ },
+ "Gleditschia triacanthos": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2959477,
+  "scientificName": "Gleditschia triacanthos L.",
+  "canonicalName": "Gleditschia triacanthos",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Gleditsia triacanthos L.",
+   "canonicalName": "Gleditsia triacanthos"
+  }
+ },
+ "Gleditsia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2959442,
+  "scientificName": "Gleditsia L.",
+  "canonicalName": "Gleditsia",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Gleditsia triacanthos": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2959443,
+  "scientificName": "Gleditsia triacanthos L.",
+  "canonicalName": "Gleditsia triacanthos",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Gliricidia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2953982,
+  "scientificName": "Gliricidia Kunth",
+  "canonicalName": "Gliricidia",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Gliricidia sepium": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8082978,
+  "scientificName": "Gliricidia sepium (Jacq.) Kunth",
+  "canonicalName": "Gliricidia sepium",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Goldrenette": {
+  "matchType": "NONE"
+ },
+ "Gute": {
+  "matchType": "NONE"
+ },
+ "Gute graue": {
+  "matchType": "NONE"
+ },
+ "Gymnocladus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2944210,
+  "scientificName": "Gymnocladus Lam.",
+  "canonicalName": "Gymnocladus",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Gymnocladus dioicus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2944215,
+  "scientificName": "Gymnocladus dioicus (L.) K.Koch",
+  "canonicalName": "Gymnocladus dioicus",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hainbuche": {
+  "matchType": "NONE"
+ },
+ "Halesia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3032919,
+  "scientificName": "Halesia Ellis ex L.",
+  "canonicalName": "Halesia",
+  "family": "Styracaceae",
+  "class": "Magnoliopsida"
+ },
+ "Halesia carolina": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5371655,
+  "scientificName": "Halesia carolina L.",
+  "canonicalName": "Halesia carolina",
+  "family": "Styracaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hamamelis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3152826,
+  "scientificName": "Hamamelis L.",
+  "canonicalName": "Hamamelis",
+  "family": "Hamamelidaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hamamelis × intermedia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3702531,
+  "scientificName": "Hamamelis × intermedia Rehder",
+  "canonicalName": "Hamamelis intermedia",
+  "family": "Hamamelidaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hamamelis viginiana": {
+  "matchType": "NONE"
+ },
+ "Hamamelis virginiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152827,
+  "scientificName": "Hamamelis virginiana L.",
+  "canonicalName": "Hamamelis virginiana",
+  "family": "Hamamelidaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hauszwetsche": {
+  "matchType": "NONE"
+ },
+ "Hedelfinger": {
+  "matchType": "NONE"
+ },
+ "Hedelfinger riesenkirsche": {
+  "matchType": "NONE"
+ },
+ "Hedera": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "DOUBTFUL",
+  "key": 3036021,
+  "scientificName": "Hedera L.",
+  "canonicalName": "Hedera",
+  "family": "Araliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hippocastanea": {
+  "matchType": "NONE"
+ },
+ "Hippocastanum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 10984924,
+  "scientificName": "Hippocastanum Mill.",
+  "canonicalName": "Hippocastanum",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Aesculus L.",
+   "canonicalName": "Aesculus"
+  }
+ },
+ "Hippophae": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3039284,
+  "scientificName": "Hippophae L.",
+  "canonicalName": "Hippophae",
+  "family": "Elaeagnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Hippophae rhamnoides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3039285,
+  "scientificName": "Hippophae rhamnoides L.",
+  "canonicalName": "Hippophae rhamnoides",
+  "family": "Elaeagnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ilex": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 10792217,
+  "scientificName": "Ilex L.L.",
+  "canonicalName": "Ilex",
+  "family": "Aquifoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ilex aquifolia": {
+  "matchType": "FUZZY",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5414222,
+  "scientificName": "Ilex aquifolium L.",
+  "canonicalName": "Ilex aquifolium",
+  "family": "Aquifoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ilex aquifolium": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5414222,
+  "scientificName": "Ilex aquifolium L.",
+  "canonicalName": "Ilex aquifolium",
+  "family": "Aquifoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Jakob": {
+  "matchType": "NONE"
+ },
+ "Jakob fischer": {
+  "matchType": "NONE"
+ },
+ "Japanischer": {
+  "matchType": "NONE"
+ },
+ "Japanischer schnurbaum": {
+  "matchType": "NONE"
+ },
+ "Jubaea": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2735137,
+  "scientificName": "Jubaea Kunth",
+  "canonicalName": "Jubaea",
+  "family": "Arecaceae",
+  "class": "Liliopsida"
+ },
+ "Jubaea chilensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2735138,
+  "scientificName": "Jubaea chilensis (Molina) Baill.",
+  "canonicalName": "Jubaea chilensis",
+  "family": "Arecaceae",
+  "class": "Liliopsida"
+ },
+ "Juglans": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3054350,
+  "scientificName": "Juglans L.",
+  "canonicalName": "Juglans",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Juglans ailantifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3054366,
+  "scientificName": "Juglans ailantifolia Carrière",
+  "canonicalName": "Juglans ailantifolia",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Juglans cinerea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3054352,
+  "scientificName": "Juglans cinerea L.",
+  "canonicalName": "Juglans cinerea",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Juglans mandshurica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 4205640,
+  "scientificName": "Juglans mandshurica Maxim.",
+  "canonicalName": "Juglans mandshurica",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Juglans nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3054357,
+  "scientificName": "Juglans nigra L.",
+  "canonicalName": "Juglans nigra",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Juglans regia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3054368,
+  "scientificName": "Juglans regia L.",
+  "canonicalName": "Juglans regia",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Juglans regiasaa": {
+  "matchType": "NONE"
+ },
+ "Juglans regina": {
+  "matchType": "NONE"
+ },
+ "Juglas": {
+  "matchType": "NONE"
+ },
+ "Juglas regia": {
+  "matchType": "NONE"
+ },
+ "Juniperus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684359,
+  "scientificName": "Juniperus L.",
+  "canonicalName": "Juniperus",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Juniperus chinensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684363,
+  "scientificName": "Juniperus chinensis L.",
+  "canonicalName": "Juniperus chinensis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Juniperus communis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684709,
+  "scientificName": "Juniperus communis L.",
+  "canonicalName": "Juniperus communis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Juniperus scopulorum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684773,
+  "scientificName": "Juniperus scopulorum Sarg.",
+  "canonicalName": "Juniperus scopulorum",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Juniperus virginiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684391,
+  "scientificName": "Juniperus virginiana L.",
+  "canonicalName": "Juniperus virginiana",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Kaiser": {
+  "matchType": "NONE"
+ },
+ "Kaiser wilhelm": {
+  "matchType": "NONE"
+ },
+ "Karpatiosorbus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 9755562,
+  "scientificName": "Karpatiosorbus Sennikov & Kurtto",
+  "canonicalName": "Karpatiosorbus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Karpatiosorbus devoniensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 9489928,
+  "scientificName": "Karpatiosorbus devoniensis (E.F.Warb.) Sennikov & Kurtto",
+  "canonicalName": "Karpatiosorbus devoniensis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Kastanie": {
+  "matchType": "NONE"
+ },
+ "Kiefer": {
+  "matchType": "NONE"
+ },
+ "Kirsche": {
+  "matchType": "NONE"
+ },
+ "Koelreuteria": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190053,
+  "scientificName": "Koelreuteria Laxm.",
+  "canonicalName": "Koelreuteria",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Koelreuteria paniculata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5421180,
+  "scientificName": "Koelreuteria paniculata Laxm.",
+  "canonicalName": "Koelreuteria paniculata",
+  "family": "Sapindaceae",
+  "class": "Magnoliopsida"
+ },
+ "Kolkwitzia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2888705,
+  "scientificName": "Kolkwitzia Graebn.",
+  "canonicalName": "Kolkwitzia",
+  "family": "Caprifoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Kolkwitzia amabilis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2888706,
+  "scientificName": "Kolkwitzia amabilis Graebn.",
+  "canonicalName": "Kolkwitzia amabilis",
+  "family": "Caprifoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Kopflinde": {
+  "matchType": "NONE"
+ },
+ "Laburnum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3234737,
+  "scientificName": "Laburnum Fabr.",
+  "canonicalName": "Laburnum",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Laburnum anagyroides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5356345,
+  "scientificName": "Laburnum anagyroides Medik.",
+  "canonicalName": "Laburnum anagyroides",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Laburnum watereri": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5356351,
+  "scientificName": "Laburnum × watereri (A.C.Rosenthal & Bermann) Dippel",
+  "canonicalName": "Laburnum watereri",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Lagerstroemia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3188723,
+  "scientificName": "Lagerstroemia L.",
+  "canonicalName": "Lagerstroemia",
+  "family": "Lythraceae",
+  "class": "Magnoliopsida"
+ },
+ "Larix": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2686156,
+  "scientificName": "Larix Mill.",
+  "canonicalName": "Larix",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Larix decidua": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2686212,
+  "scientificName": "Larix decidua Mill.",
+  "canonicalName": "Larix decidua",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Larix kaempferi": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2686157,
+  "scientificName": "Larix kaempferi (Lamb.) Carrière",
+  "canonicalName": "Larix kaempferi",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Ligustrum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3172289,
+  "scientificName": "Ligustrum L.",
+  "canonicalName": "Ligustrum",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Lilidendron": {
+  "matchType": "NONE"
+ },
+ "Lilidendron tulipifera": {
+  "matchType": "NONE"
+ },
+ "Liliodendron": {
+  "matchType": "NONE"
+ },
+ "Liliodendron tulipiferia": {
+  "matchType": "NONE"
+ },
+ "Lime": {
+  "matchType": "NONE"
+ },
+ "Linde": {
+  "matchType": "NONE"
+ },
+ "Linden": {
+  "matchType": "NONE"
+ },
+ "Liquidambar": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3152823,
+  "scientificName": "Liquidambar L.",
+  "canonicalName": "Liquidambar",
+  "family": "Altingiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Liquidambar styraciflua": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152824,
+  "scientificName": "Liquidambar styraciflua L.",
+  "canonicalName": "Liquidambar styraciflua",
+  "family": "Altingiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Liriodendron": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3152860,
+  "scientificName": "Liriodendron L.",
+  "canonicalName": "Liriodendron",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Liriodendron tulipifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152861,
+  "scientificName": "Liriodendron tulipifera L.",
+  "canonicalName": "Liriodendron tulipifera",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Maclura": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984579,
+  "scientificName": "Maclura Nutt.",
+  "canonicalName": "Maclura",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Maclura pomifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2984580,
+  "scientificName": "Maclura pomifera (Raf. ex Sarg.) C.K.Schneid.",
+  "canonicalName": "Maclura pomifera",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2888195,
+  "scientificName": "Magnolia Plum. ex L.",
+  "canonicalName": "Magnolia",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia × soulangeana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7925303,
+  "scientificName": "Magnolia × soulangeana Soul.-Bod.",
+  "canonicalName": "Magnolia soulangeana",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia acuminata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3153837,
+  "scientificName": "Magnolia acuminata (L.) L.",
+  "canonicalName": "Magnolia acuminata",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia denudata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3153582,
+  "scientificName": "Magnolia denudata Desr.",
+  "canonicalName": "Magnolia denudata",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia grandiflora": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 9605163,
+  "scientificName": "Magnolia grandiflora L.",
+  "canonicalName": "Magnolia grandiflora",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia kobus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3153260,
+  "scientificName": "Magnolia kobus DC.",
+  "canonicalName": "Magnolia kobus",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia liliiflora": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3153228,
+  "scientificName": "Magnolia liliiflora Desr.",
+  "canonicalName": "Magnolia liliiflora",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia loebneri": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3987841,
+  "scientificName": "Magnolia × loebneri Kache",
+  "canonicalName": "Magnolia loebneri",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia soulangiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 4274973,
+  "scientificName": "Magnolia × soulangiana Soul.-Bod.",
+  "canonicalName": "Magnolia soulangiana",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Magnolia ×soulangeana Soul.-Bod.",
+   "canonicalName": "Magnolia soulangeana"
+  }
+ },
+ "Magnolia stellata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3153912,
+  "scientificName": "Magnolia stellata (Siebold & Zucc.) Maxim.",
+  "canonicalName": "Magnolia stellata",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Magnolia tripetala": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3153215,
+  "scientificName": "Magnolia tripetala (L.) L.",
+  "canonicalName": "Magnolia tripetala",
+  "family": "Magnoliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3001068,
+  "scientificName": "Malus Mill.",
+  "canonicalName": "Malus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus × adstringens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "DOUBTFUL",
+  "key": 3001243,
+  "scientificName": "Malus × adstringens Zabel",
+  "canonicalName": "Malus adstringens",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus × moerlandsii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "DOUBTFUL",
+  "key": 3001672,
+  "scientificName": "Malus × moerlandsii J.Door.",
+  "canonicalName": "Malus moerlandsii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus × purpurea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001270,
+  "scientificName": "Malus × purpurea (A.Barbier) Rehder",
+  "canonicalName": "Malus purpurea",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus × zumi": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001536,
+  "scientificName": "Malus × zumi (Matsum.) Rehder",
+  "canonicalName": "Malus zumi",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus alba": {
+  "matchType": "NONE"
+ },
+ "Malus baccata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001362,
+  "scientificName": "Malus baccata (L.) Borkh.",
+  "canonicalName": "Malus baccata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus domestica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001244,
+  "scientificName": "Malus domestica (Suckow) Borkh.",
+  "canonicalName": "Malus domestica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus domesticus": {
+  "matchType": "FUZZY",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001244,
+  "scientificName": "Malus domestica (Suckow) Borkh.",
+  "canonicalName": "Malus domestica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus floribunda": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001365,
+  "scientificName": "Malus × floribunda Siebold ex Van Houtte",
+  "canonicalName": "Malus floribunda",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus niedzwetzkyana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3001327,
+  "scientificName": "Malus niedzwetzkyana Dieck ex Koehne",
+  "canonicalName": "Malus niedzwetzkyana",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Malus domestica (Suckow) Borkh.",
+   "canonicalName": "Malus domestica"
+  }
+ },
+ "Malus pumila": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3001093,
+  "scientificName": "Malus pumila Mill.",
+  "canonicalName": "Malus pumila",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Malus domestica (Suckow) Borkh.",
+   "canonicalName": "Malus domestica"
+  }
+ },
+ "Malus purpurea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001270,
+  "scientificName": "Malus × purpurea (A.Barbier) Rehder",
+  "canonicalName": "Malus purpurea",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus red": {
+  "matchType": "NONE"
+ },
+ "Malus royality": {
+  "matchType": "NONE"
+ },
+ "Malus sargentii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3001372,
+  "scientificName": "Malus sargentii Rehder",
+  "canonicalName": "Malus sargentii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Malus toringo (Siebold) de Vriese",
+   "canonicalName": "Malus toringo"
+  }
+ },
+ "Malus sieversii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 7864241,
+  "scientificName": "Malus sieversii (Ledeb.) Koidz.",
+  "canonicalName": "Malus sieversii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Malus domestica (Suckow) Borkh.",
+   "canonicalName": "Malus domestica"
+  }
+ },
+ "Malus spectabilis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001108,
+  "scientificName": "Malus spectabilis (Aiton) Borkh.",
+  "canonicalName": "Malus spectabilis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus sylvestris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001509,
+  "scientificName": "Malus sylvestris Mill.",
+  "canonicalName": "Malus sylvestris",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus toringo": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7848132,
+  "scientificName": "Malus toringo (Siebold) de Vriese",
+  "canonicalName": "Malus toringo",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus trilobata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3001350,
+  "scientificName": "Malus trilobata (Labill. ex Poir.) C.K.Schneid.",
+  "canonicalName": "Malus trilobata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Eriolobus trilobatus (Labill. ex Poir.) M.Roem.",
+   "canonicalName": "Eriolobus trilobatus"
+  }
+ },
+ "Malus tschonoskii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3001232,
+  "scientificName": "Malus tschonoskii (Maxim.) C.K.Schneid.",
+  "canonicalName": "Malus tschonoskii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Malus wintergold": {
+  "matchType": "NONE"
+ },
+ "Maple": {
+  "matchType": "NONE"
+ },
+ "Mehlbeere": {
+  "matchType": "NONE"
+ },
+ "Melispus": {
+  "matchType": "NONE"
+ },
+ "Mespilus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3031724,
+  "scientificName": "Mespilus L.",
+  "canonicalName": "Mespilus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Mespilus germanica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3031774,
+  "scientificName": "Mespilus germanica L.",
+  "canonicalName": "Mespilus germanica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Metasequoia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 8307747,
+  "scientificName": "Metasequoia Hu & W.C.Cheng",
+  "canonicalName": "Metasequoia",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Metasequoia glyptostroboides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284231,
+  "scientificName": "Metasequoia glyptostroboides H.H.Hu & W.C.Cheng",
+  "canonicalName": "Metasequoia glyptostroboides",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Mirabelle": {
+  "matchType": "NONE"
+ },
+ "Mirabelle von": {
+  "matchType": "NONE"
+ },
+ "Morus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984545,
+  "scientificName": "Morus L.",
+  "canonicalName": "Morus",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Morus alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361889,
+  "scientificName": "Morus alba L.",
+  "canonicalName": "Morus alba",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Morus nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361888,
+  "scientificName": "Morus nigra L.",
+  "canonicalName": "Morus nigra",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Morus rubra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361886,
+  "scientificName": "Morus rubra L.",
+  "canonicalName": "Morus rubra",
+  "family": "Moraceae",
+  "class": "Magnoliopsida"
+ },
+ "Nicht": {
+  "matchType": "NONE"
+ },
+ "Nicht fruchtende": {
+  "matchType": "NONE"
+ },
+ "Nothofagus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2874877,
+  "scientificName": "Nothofagus Blume",
+  "canonicalName": "Nothofagus",
+  "family": "Nothofagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Nothofagus antarctica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2874930,
+  "scientificName": "Nothofagus antarctica (G.Forst.) Oerst.",
+  "canonicalName": "Nothofagus antarctica",
+  "family": "Nothofagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Nut": {
+  "matchType": "NONE"
+ },
+ "Nyssa": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3082211,
+  "scientificName": "Nyssa Gronov. ex L.",
+  "canonicalName": "Nyssa",
+  "family": "Nyssaceae",
+  "class": "Magnoliopsida"
+ },
+ "Nyssa sylvatica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5383717,
+  "scientificName": "Nyssa sylvatica Marshall",
+  "canonicalName": "Nyssa sylvatica",
+  "family": "Nyssaceae",
+  "class": "Magnoliopsida"
+ },
+ "Oak": {
+  "matchType": "NONE"
+ },
+ "Obstbaum": {
+  "matchType": "NONE"
+ },
+ "Olea": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3172244,
+  "scientificName": "Olea L.",
+  "canonicalName": "Olea",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Olea europaea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5415040,
+  "scientificName": "Olea europaea L.",
+  "canonicalName": "Olea europaea",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Osmanthus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3172275,
+  "scientificName": "Osmanthus Lour.",
+  "canonicalName": "Osmanthus",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Osmanthus heterophyllus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3172276,
+  "scientificName": "Osmanthus heterophyllus (G.Don) P.S.Green",
+  "canonicalName": "Osmanthus heterophyllus",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ostrya": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 8091875,
+  "scientificName": "Ostrya Scop.",
+  "canonicalName": "Ostrya",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ostrya carpinifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5332305,
+  "scientificName": "Ostrya carpinifolia Scop.",
+  "canonicalName": "Ostrya carpinifolia",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ostrya japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5332311,
+  "scientificName": "Ostrya japonica Sarg.",
+  "canonicalName": "Ostrya japonica",
+  "family": "Betulaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pappel": {
+  "matchType": "NONE"
+ },
+ "Parrota": {
+  "matchType": "NONE"
+ },
+ "Parrota persica": {
+  "matchType": "NONE"
+ },
+ "Parrotia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3230680,
+  "scientificName": "Parrotia C.A.Mey.",
+  "canonicalName": "Parrotia",
+  "family": "Hamamelidaceae",
+  "class": "Magnoliopsida"
+ },
+ "Parrotia persica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5553951,
+  "scientificName": "Parrotia persica (DC.) C.A.Mey.",
+  "canonicalName": "Parrotia persica",
+  "family": "Hamamelidaceae",
+  "class": "Magnoliopsida"
+ },
+ "Paulownia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3170822,
+  "scientificName": "Paulownia Siebold & Zucc.",
+  "canonicalName": "Paulownia",
+  "family": "Paulowniaceae",
+  "class": "Magnoliopsida"
+ },
+ "Paulownia tomentosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3170823,
+  "scientificName": "Paulownia tomentosa (Thunb.) Steud.",
+  "canonicalName": "Paulownia tomentosa",
+  "family": "Paulowniaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pfaffenhofen": {
+  "matchType": "NONE"
+ },
+ "Pfuhl": {
+  "matchType": "NONE"
+ },
+ "Phellodendron": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190151,
+  "scientificName": "Phellodendron Rupr.",
+  "canonicalName": "Phellodendron",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida"
+ },
+ "Phellodendron amurense": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3190154,
+  "scientificName": "Phellodendron amurense Rupr.",
+  "canonicalName": "Phellodendron amurense",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida"
+ },
+ "Phellodendron japonicum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3190152,
+  "scientificName": "Phellodendron japonicum Maxim.",
+  "canonicalName": "Phellodendron japonicum",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "VARIETY",
+   "scientificName": "Phellodendron amurense var. japonicum (Maxim.) Ohwi",
+   "canonicalName": "Phellodendron amurense japonicum"
+  }
+ },
+ "Phoenix": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2732076,
+  "scientificName": "Phoenix L.",
+  "canonicalName": "Phoenix",
+  "family": "Arecaceae",
+  "class": "Liliopsida"
+ },
+ "Photinia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3000268,
+  "scientificName": "Photinia Lindl.",
+  "canonicalName": "Photinia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Photinia serratifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5364029,
+  "scientificName": "Photinia serratifolia (Desf.) Kalkman",
+  "canonicalName": "Photinia serratifolia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Picea": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 7606064,
+  "scientificName": "Picea A.Dietr.",
+  "canonicalName": "Picea",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea abies": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284884,
+  "scientificName": "Picea abies (L.) H.Karst.",
+  "canonicalName": "Picea abies",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea breweriana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284955,
+  "scientificName": "Picea breweriana S.Watson",
+  "canonicalName": "Picea breweriana",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea glauca": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284745,
+  "scientificName": "Picea glauca (Moench) Voss",
+  "canonicalName": "Picea glauca",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea omorika": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284950,
+  "scientificName": "Picea omorika (Pancic) Purk.",
+  "canonicalName": "Picea omorika",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea orientalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284794,
+  "scientificName": "Picea orientalis (L.) Peterm.",
+  "canonicalName": "Picea orientalis",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea pungens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284871,
+  "scientificName": "Picea pungens Engelm.",
+  "canonicalName": "Picea pungens",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea rubens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284717,
+  "scientificName": "Picea rubens Sarg.",
+  "canonicalName": "Picea rubens",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Picea sitchensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284827,
+  "scientificName": "Picea sitchensis (Bong.) Carrière",
+  "canonicalName": "Picea sitchensis",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinaceae": {
+  "matchType": "NONE"
+ },
+ "Pinus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684241,
+  "scientificName": "Pinus L.",
+  "canonicalName": "Pinus",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus cembra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285134,
+  "scientificName": "Pinus cembra L.",
+  "canonicalName": "Pinus cembra",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus contorta": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285750,
+  "scientificName": "Pinus contorta Douglas ex Loudon",
+  "canonicalName": "Pinus contorta",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus mugo": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285385,
+  "scientificName": "Pinus mugo Turra",
+  "canonicalName": "Pinus mugo",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284809,
+  "scientificName": "Pinus nigra J.F.Arnold",
+  "canonicalName": "Pinus nigra",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus parviflora": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285589,
+  "scientificName": "Pinus parviflora Siebold & Zucc.",
+  "canonicalName": "Pinus parviflora",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus peuce": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285079,
+  "scientificName": "Pinus peuce Griseb.",
+  "canonicalName": "Pinus peuce",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus pinea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285165,
+  "scientificName": "Pinus pinea L.",
+  "canonicalName": "Pinus pinea",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus ponderosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285053,
+  "scientificName": "Pinus ponderosa Douglas ex C.Lawson",
+  "canonicalName": "Pinus ponderosa",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus resinosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285067,
+  "scientificName": "Pinus resinosa Aiton",
+  "canonicalName": "Pinus resinosa",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus sabiniana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285255,
+  "scientificName": "Pinus sabiniana Douglas ex D.Don",
+  "canonicalName": "Pinus sabiniana",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus strobus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284982,
+  "scientificName": "Pinus strobus L.",
+  "canonicalName": "Pinus strobus",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus sylvestris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285637,
+  "scientificName": "Pinus sylvestris L.",
+  "canonicalName": "Pinus sylvestris",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pinus thunbergiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5285800,
+  "scientificName": "Pinus thunbergiana Franco",
+  "canonicalName": "Pinus thunbergiana",
+  "family": "Pinaceae",
+  "class": "Pinopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Pinus thunbergii Parl.",
+   "canonicalName": "Pinus thunbergii"
+  }
+ },
+ "Pinus wallichiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5285074,
+  "scientificName": "Pinus wallichiana A.B.Jacks.",
+  "canonicalName": "Pinus wallichiana",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Plane": {
+  "matchType": "NONE"
+ },
+ "Plantanus": {
+  "matchType": "NONE"
+ },
+ "Platanaceae": {
+  "matchType": "NONE"
+ },
+ "Platane": {
+  "matchType": "NONE"
+ },
+ "Platanus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3152811,
+  "scientificName": "Platanus L.",
+  "canonicalName": "Platanus",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida"
+ },
+ "Platanus × acerifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3152815,
+  "scientificName": "Platanus × acerifolia (Aiton) Willd.",
+  "canonicalName": "Platanus acerifolia",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Platanus ×hispanica Mill. ex Münchh.",
+   "canonicalName": "Platanus hispanica"
+  }
+ },
+ "Platanus × hispanica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7400250,
+  "scientificName": "Platanus × hispanica Mill. ex Münchh.",
+  "canonicalName": "Platanus hispanica",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida"
+ },
+ "Platanus × hybrida": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3152814,
+  "scientificName": "Platanus × hybrida Brot.",
+  "canonicalName": "Platanus hybrida",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Platanus ×hispanica Mill. ex Münchh.",
+   "canonicalName": "Platanus hispanica"
+  }
+ },
+ "Platanus acerifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3152815,
+  "scientificName": "Platanus × acerifolia (Aiton) Willd.",
+  "canonicalName": "Platanus acerifolia",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Platanus ×hispanica Mill. ex Münchh.",
+   "canonicalName": "Platanus hispanica"
+  }
+ },
+ "Platanus hispanica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7400250,
+  "scientificName": "Platanus × hispanica Mill. ex Münchh.",
+  "canonicalName": "Platanus hispanica",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida"
+ },
+ "Platanus hybrida": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3152814,
+  "scientificName": "Platanus × hybrida Brot.",
+  "canonicalName": "Platanus hybrida",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Platanus ×hispanica Mill. ex Münchh.",
+   "canonicalName": "Platanus hispanica"
+  }
+ },
+ "Platanus occidentalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152820,
+  "scientificName": "Platanus occidentalis L.",
+  "canonicalName": "Platanus occidentalis",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida"
+ },
+ "Platanus orientalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152816,
+  "scientificName": "Platanus orientalis L.",
+  "canonicalName": "Platanus orientalis",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida"
+ },
+ "Platanus racemosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8268789,
+  "scientificName": "Platanus racemosa Nutt. ex Audubon",
+  "canonicalName": "Platanus racemosa",
+  "family": "Platanaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3040183,
+  "scientificName": "Populus L.",
+  "canonicalName": "Populus",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus × berolinensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8345607,
+  "scientificName": "Populus × berolinensis K.Koch",
+  "canonicalName": "Populus berolinensis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus × canadensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8190077,
+  "scientificName": "Populus × canadensis Moench",
+  "canonicalName": "Populus canadensis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus × canescens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040185,
+  "scientificName": "Populus × canescens (Aiton) Sm.",
+  "canonicalName": "Populus canescens",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040233,
+  "scientificName": "Populus alba L.",
+  "canonicalName": "Populus alba",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus balsamifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040184,
+  "scientificName": "Populus balsamifera L.",
+  "canonicalName": "Populus balsamifera",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus berolinensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8345607,
+  "scientificName": "Populus × berolinensis K.Koch",
+  "canonicalName": "Populus berolinensis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus canadensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8190077,
+  "scientificName": "Populus × canadensis Moench",
+  "canonicalName": "Populus canadensis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus canescens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040185,
+  "scientificName": "Populus × canescens (Aiton) Sm.",
+  "canonicalName": "Populus canescens",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus deltoides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040232,
+  "scientificName": "Populus deltoides W.Bartram ex Marshall",
+  "canonicalName": "Populus deltoides",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus lasiocarpa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7266360,
+  "scientificName": "Populus lasiocarpa Oliv.",
+  "canonicalName": "Populus lasiocarpa",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040227,
+  "scientificName": "Populus nigra L.",
+  "canonicalName": "Populus nigra",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus simonii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040231,
+  "scientificName": "Populus simonii Carrière",
+  "canonicalName": "Populus simonii",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus tremula": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040249,
+  "scientificName": "Populus tremula L.",
+  "canonicalName": "Populus tremula",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus tremuloides": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3040215,
+  "scientificName": "Populus tremuloides Michx.",
+  "canonicalName": "Populus tremuloides",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Populus trichocarpa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 6362904,
+  "scientificName": "Populus trichocarpa Torr. & A.Gray ex Hook.",
+  "canonicalName": "Populus trichocarpa",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3020559,
+  "scientificName": "Prunus L.",
+  "canonicalName": "Prunus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus × hillieri": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 9560814,
+  "scientificName": "Prunus × hillieri hort.",
+  "canonicalName": "Prunus hillieri",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Prunus ×hillieri hort. ex Krssm.",
+   "canonicalName": "Prunus hillieri"
+  }
+ },
+ "Prunus × syriaca": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3021280,
+  "scientificName": "Prunus × syriaca Borkh.",
+  "canonicalName": "Prunus syriaca",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Prunus domestica subsp. syriaca (Borkh.) Janch.",
+   "canonicalName": "Prunus domestica syriaca"
+  }
+ },
+ "Prunus × yedoensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021335,
+  "scientificName": "Prunus × yedoensis Matsum.",
+  "canonicalName": "Prunus yedoensis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus armeniaca": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7818643,
+  "scientificName": "Prunus armeniaca L.",
+  "canonicalName": "Prunus armeniaca",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus avia": {
+  "matchType": "FUZZY",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3020791,
+  "scientificName": "Prunus avium (L.) L.",
+  "canonicalName": "Prunus avium",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus avium": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3020791,
+  "scientificName": "Prunus avium (L.) L.",
+  "canonicalName": "Prunus avium",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus cerasifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021730,
+  "scientificName": "Prunus cerasifera Ehrh.",
+  "canonicalName": "Prunus cerasifera",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus cerasus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021922,
+  "scientificName": "Prunus cerasus L.",
+  "canonicalName": "Prunus cerasus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus domestica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7931731,
+  "scientificName": "Prunus domestica L.",
+  "canonicalName": "Prunus domestica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus dulcis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3022502,
+  "scientificName": "Prunus dulcis (Mill.) D.A.Webb",
+  "canonicalName": "Prunus dulcis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Prunus amygdalus Batsch",
+   "canonicalName": "Prunus amygdalus"
+  }
+ },
+ "Prunus effusa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3023774,
+  "scientificName": "Prunus × effusa (Host) C.K.Schneid.",
+  "canonicalName": "Prunus effusa",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Prunus ×gondouinii (Poit. & Turpin) Rehder",
+   "canonicalName": "Prunus gondouinii"
+  }
+ },
+ "Prunus fruticosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023098,
+  "scientificName": "Prunus fruticosa Pall.",
+  "canonicalName": "Prunus fruticosa",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus hillieri": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 9560814,
+  "scientificName": "Prunus × hillieri hort.",
+  "canonicalName": "Prunus hillieri",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Prunus ×hillieri hort. ex Krssm.",
+   "canonicalName": "Prunus hillieri"
+  }
+ },
+ "Prunus insititia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3022289,
+  "scientificName": "Prunus insititia L.",
+  "canonicalName": "Prunus insititia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Prunus domestica subsp. insititia (L.) Bonnier & Layens",
+   "canonicalName": "Prunus domestica insititia"
+  }
+ },
+ "Prunus japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3020565,
+  "scientificName": "Prunus japonica Thunb.",
+  "canonicalName": "Prunus japonica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus laurocerasus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021496,
+  "scientificName": "Prunus laurocerasus L.",
+  "canonicalName": "Prunus laurocerasus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus maackii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3021586,
+  "scientificName": "Prunus maackii Rupr.",
+  "canonicalName": "Prunus maackii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Prunus glandulifolia Rupr.",
+   "canonicalName": "Prunus glandulifolia"
+  }
+ },
+ "Prunus mahaleb": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3022789,
+  "scientificName": "Prunus mahaleb L.",
+  "canonicalName": "Prunus mahaleb",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus padus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021037,
+  "scientificName": "Prunus padus L.",
+  "canonicalName": "Prunus padus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus persica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8149923,
+  "scientificName": "Prunus persica (L.) Stokes",
+  "canonicalName": "Prunus persica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus sargentii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3020955,
+  "scientificName": "Prunus sargentii Rehder",
+  "canonicalName": "Prunus sargentii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus schmittii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "DOUBTFUL",
+  "key": 3021036,
+  "scientificName": "Prunus × schmittii Rehder",
+  "canonicalName": "Prunus schmittii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus serotina": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021850,
+  "scientificName": "Prunus serotina Ehrh.",
+  "canonicalName": "Prunus serotina",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus serrula": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023582,
+  "scientificName": "Prunus serrula Franch.",
+  "canonicalName": "Prunus serrula",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus serrulata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3022609,
+  "scientificName": "Prunus serrulata Lindl.",
+  "canonicalName": "Prunus serrulata",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus spinosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023221,
+  "scientificName": "Prunus spinosa L.",
+  "canonicalName": "Prunus spinosa",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus subhirtella": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021229,
+  "scientificName": "Prunus × subhirtella Miq.",
+  "canonicalName": "Prunus subhirtella",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus triloba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3023130,
+  "scientificName": "Prunus triloba Lindl.",
+  "canonicalName": "Prunus triloba",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus virginiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3022668,
+  "scientificName": "Prunus virginiana L.",
+  "canonicalName": "Prunus virginiana",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Prunus yedoensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3021335,
+  "scientificName": "Prunus × yedoensis Matsum.",
+  "canonicalName": "Prunus yedoensis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pseudotsuga": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2685775,
+  "scientificName": "Pseudotsuga Carrière",
+  "canonicalName": "Pseudotsuga",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pseudotsuga menziesii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2685796,
+  "scientificName": "Pseudotsuga menziesii (Mirb.) Franco",
+  "canonicalName": "Pseudotsuga menziesii",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Pseudotsuga tarifolia": {
+  "matchType": "NONE"
+ },
+ "Pterocarya": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3054376,
+  "scientificName": "Pterocarya Kunth",
+  "canonicalName": "Pterocarya",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pterocarya fraxinifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8288647,
+  "scientificName": "Pterocarya fraxinifolia (Poir.) Spach",
+  "canonicalName": "Pterocarya fraxinifolia",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pterocarya pterocarpa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 4205311,
+  "scientificName": "Pterocarya pterocarpa (Michx.) Kunth ex Iljinsk.",
+  "canonicalName": "Pterocarya pterocarpa",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Pterocarya fraxinifolia (Poir.) Spach",
+   "canonicalName": "Pterocarya fraxinifolia"
+  }
+ },
+ "Pterocarya stenoptera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3054377,
+  "scientificName": "Pterocarya stenoptera C.DC.",
+  "canonicalName": "Pterocarya stenoptera",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida"
+ },
+ "Punicea": {
+  "matchType": "NONE"
+ },
+ "Pyrinae": {
+  "matchType": "NONE"
+ },
+ "Pyrus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2986532,
+  "scientificName": "Pyrus L.",
+  "canonicalName": "Pyrus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pyrus calleryana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5363119,
+  "scientificName": "Pyrus calleryana Decne.",
+  "canonicalName": "Pyrus calleryana",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pyrus caucasica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5362600,
+  "scientificName": "Pyrus caucasica Fed.",
+  "canonicalName": "Pyrus caucasica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SUBSPECIES",
+   "scientificName": "Pyrus communis subsp. caucasica (Fed.) Browicz",
+   "canonicalName": "Pyrus communis caucasica"
+  }
+ },
+ "Pyrus communis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5362573,
+  "scientificName": "Pyrus communis L.",
+  "canonicalName": "Pyrus communis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pyrus domestica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 7941434,
+  "scientificName": "Pyrus domestica (Borkh.) Borkh.",
+  "canonicalName": "Pyrus domestica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Pyrus communis L.",
+   "canonicalName": "Pyrus communis"
+  }
+ },
+ "Pyrus malus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 12128979,
+  "scientificName": "Pyrus malus Burgsd.",
+  "canonicalName": "Pyrus malus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Malus domestica (Suckow) Borkh.",
+   "canonicalName": "Malus domestica"
+  }
+ },
+ "Pyrus pyraster": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5362445,
+  "scientificName": "Pyrus pyraster (L.) Burgsd.",
+  "canonicalName": "Pyrus pyraster",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pyrus pyrifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5362786,
+  "scientificName": "Pyrus pyrifolia (Burm.fil.) Nakai",
+  "canonicalName": "Pyrus pyrifolia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pyrus regelii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5362764,
+  "scientificName": "Pyrus regelii Rehder",
+  "canonicalName": "Pyrus regelii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Pyrus salicifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5362328,
+  "scientificName": "Pyrus salicifolia Pall.",
+  "canonicalName": "Pyrus salicifolia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2877951,
+  "scientificName": "Quercus L.",
+  "canonicalName": "Quercus",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus × hispanica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2878940,
+  "scientificName": "Quercus × hispanica Lam.",
+  "canonicalName": "Quercus hispanica",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus × turneri": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7519091,
+  "scientificName": "Quercus × turneri Willd.",
+  "canonicalName": "Quercus turneri",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2879737,
+  "scientificName": "Quercus alba L.",
+  "canonicalName": "Quercus alba",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus bicolor": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2878470,
+  "scientificName": "Quercus bicolor Willd.",
+  "canonicalName": "Quercus bicolor",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus castaneifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7930013,
+  "scientificName": "Quercus castaneifolia C.A.Mey.",
+  "canonicalName": "Quercus castaneifolia",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus cerris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2880580,
+  "scientificName": "Quercus cerris L.",
+  "canonicalName": "Quercus cerris",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus coccinea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8326061,
+  "scientificName": "Quercus coccinea Münchh.",
+  "canonicalName": "Quercus coccinea",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus dentata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2879353,
+  "scientificName": "Quercus dentata Thunb.",
+  "canonicalName": "Quercus dentata",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus frainetto": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2879504,
+  "scientificName": "Quercus frainetto Ten.",
+  "canonicalName": "Quercus frainetto",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Quercus conferta Kit.",
+   "canonicalName": "Quercus conferta"
+  }
+ },
+ "Quercus hispanica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2878940,
+  "scientificName": "Quercus × hispanica Lam.",
+  "canonicalName": "Quercus hispanica",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus ilex": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2879098,
+  "scientificName": "Quercus ilex L.",
+  "canonicalName": "Quercus ilex",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus imbricaria": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2881106,
+  "scientificName": "Quercus imbricaria Michx.",
+  "canonicalName": "Quercus imbricaria",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus libani": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2880837,
+  "scientificName": "Quercus libani G.Olivier",
+  "canonicalName": "Quercus libani",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus macranthera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2878554,
+  "scientificName": "Quercus macranthera Fisch. & C.A.Mey. ex Hohen.",
+  "canonicalName": "Quercus macranthera",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus palustris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8313153,
+  "scientificName": "Quercus palustris Münchh.",
+  "canonicalName": "Quercus palustris",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus pedunculata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7576075,
+  "scientificName": "Quercus pedunculata Nee ex A.DC., 1864",
+  "canonicalName": "Quercus pedunculata",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus petraea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2880130,
+  "scientificName": "Quercus petraea (Matt.) Liebl.",
+  "canonicalName": "Quercus petraea",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus petrea": {
+  "matchType": "NONE"
+ },
+ "Quercus phellos": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2880652,
+  "scientificName": "Quercus phellos L.",
+  "canonicalName": "Quercus phellos",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus pubescens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2881283,
+  "scientificName": "Quercus pubescens Willd.",
+  "canonicalName": "Quercus pubescens",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus robur": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2878688,
+  "scientificName": "Quercus robur L.",
+  "canonicalName": "Quercus robur",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus rubra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2880539,
+  "scientificName": "Quercus rubra L.",
+  "canonicalName": "Quercus rubra",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus schochiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2880422,
+  "scientificName": "Quercus × schochiana Dieck",
+  "canonicalName": "Quercus schochiana",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus suber": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2879411,
+  "scientificName": "Quercus suber L.",
+  "canonicalName": "Quercus suber",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Quercus turneri": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7519091,
+  "scientificName": "Quercus × turneri Willd.",
+  "canonicalName": "Quercus turneri",
+  "family": "Fagaceae",
+  "class": "Magnoliopsida"
+ },
+ "Querkus": {
+  "matchType": "NONE"
+ },
+ "Raunertshofen": {
+  "matchType": "NONE"
+ },
+ "Regia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 7310574,
+  "scientificName": "Regia Loudon ex C.DC.",
+  "canonicalName": "Regia",
+  "family": "Juglandaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Juglans L.",
+   "canonicalName": "Juglans"
+  }
+ },
+ "Rhamnus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3039471,
+  "scientificName": "Rhamnus L.",
+  "canonicalName": "Rhamnus",
+  "family": "Rhamnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Rhamnus cathartica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3039491,
+  "scientificName": "Rhamnus cathartica L.",
+  "canonicalName": "Rhamnus cathartica",
+  "family": "Rhamnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Rhododendron": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2883026,
+  "scientificName": "Rhododendron L.",
+  "canonicalName": "Rhododendron",
+  "family": "Ericaceae",
+  "class": "Magnoliopsida"
+ },
+ "Rhus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190534,
+  "scientificName": "Rhus L.",
+  "canonicalName": "Rhus",
+  "family": "Anacardiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Rhus typhina": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3190538,
+  "scientificName": "Rhus typhina L.",
+  "canonicalName": "Rhus typhina",
+  "family": "Anacardiaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ribes": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2986095,
+  "scientificName": "Ribes L.",
+  "canonicalName": "Ribes",
+  "family": "Grossulariaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ribes rubrum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2986097,
+  "scientificName": "Ribes rubrum L.",
+  "canonicalName": "Ribes rubrum",
+  "family": "Grossulariaceae",
+  "class": "Magnoliopsida"
+ },
+ "Robinia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2952066,
+  "scientificName": "Robinia L.",
+  "canonicalName": "Robinia",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Robinia × slavinii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5633628,
+  "scientificName": "Robinia × slavinii Rehder",
+  "canonicalName": "Robinia slavinii",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Robinia ×margaretiae Ashe",
+   "canonicalName": "Robinia margaretiae"
+  }
+ },
+ "Robinia pseudoacacia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5352251,
+  "scientificName": "Robinia pseudoacacia L.",
+  "canonicalName": "Robinia pseudoacacia",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Robinie": {
+  "matchType": "NONE"
+ },
+ "Robur": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 4615337,
+  "scientificName": "Robur Kolesnikov, 1939",
+  "canonicalName": "Robur",
+  "family": "Trochidae",
+  "class": "Gastropoda",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Gibbula Risso, 1826",
+   "canonicalName": "Gibbula"
+  }
+ },
+ "Rosa": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 8395064,
+  "scientificName": "Rosa L.",
+  "canonicalName": "Rosa",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Rosa canina": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3002461,
+  "scientificName": "Rosa canina L.",
+  "canonicalName": "Rosa canina",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Rosaceae": {
+  "matchType": "NONE"
+ },
+ "Rosskastanie": {
+  "matchType": "NONE"
+ },
+ "Rosskastanien": {
+  "matchType": "NONE"
+ },
+ "Rotbuche": {
+  "matchType": "NONE"
+ },
+ "Rote": {
+  "matchType": "NONE"
+ },
+ "Rote sternrenette": {
+  "matchType": "NONE"
+ },
+ "Roter": {
+  "matchType": "NONE"
+ },
+ "Roter boskoop": {
+  "matchType": "NONE"
+ },
+ "Rubra": {
+  "matchType": "NONE"
+ },
+ "Salix": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3039576,
+  "scientificName": "Salix L.",
+  "canonicalName": "Salix",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix × sepulcralis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5373037,
+  "scientificName": "Salix × sepulcralis Simonk.",
+  "canonicalName": "Salix sepulcralis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix alba": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372513,
+  "scientificName": "Salix alba L.",
+  "canonicalName": "Salix alba",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix babylonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372639,
+  "scientificName": "Salix babylonica L.",
+  "canonicalName": "Salix babylonica",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix caprea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372952,
+  "scientificName": "Salix caprea L.",
+  "canonicalName": "Salix caprea",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix cinerea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372605,
+  "scientificName": "Salix cinerea L.",
+  "canonicalName": "Salix cinerea",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix elaeagnos": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 5582947,
+  "scientificName": "Salix elaeagnos Scop.",
+  "canonicalName": "Salix elaeagnos",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Salix eleagnos Scop.",
+   "canonicalName": "Salix eleagnos"
+  }
+ },
+ "Salix fragilis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372829,
+  "scientificName": "Salix fragilis L.",
+  "canonicalName": "Salix fragilis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix holosericea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7895688,
+  "scientificName": "Salix × holosericea Willd.",
+  "canonicalName": "Salix holosericea",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix integra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7266382,
+  "scientificName": "Salix integra Thunb.",
+  "canonicalName": "Salix integra",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix matsudana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372934,
+  "scientificName": "Salix matsudana Koidz.",
+  "canonicalName": "Salix matsudana",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix rubens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372512,
+  "scientificName": "Salix × rubens Schrank",
+  "canonicalName": "Salix rubens",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix sepulcralis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5373037,
+  "scientificName": "Salix × sepulcralis Simonk.",
+  "canonicalName": "Salix sepulcralis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Salix viminalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372933,
+  "scientificName": "Salix viminalis L.",
+  "canonicalName": "Salix viminalis",
+  "family": "Salicaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sambucus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2888721,
+  "scientificName": "Sambucus L.",
+  "canonicalName": "Sambucus",
+  "family": "Viburnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sambucus nigra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2888728,
+  "scientificName": "Sambucus nigra L.",
+  "canonicalName": "Sambucus nigra",
+  "family": "Viburnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sapindaceae": {
+  "matchType": "NONE"
+ },
+ "Scandosorbus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 10613241,
+  "scientificName": "Scandosorbus Sennikov",
+  "canonicalName": "Scandosorbus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Scandosorbus intermedia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 10071055,
+  "scientificName": "Scandosorbus × intermedia (Ehrh.) Sennikov",
+  "canonicalName": "Scandosorbus intermedia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sciadopitys": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684903,
+  "scientificName": "Sciadopitys Siebold & Zucc.",
+  "canonicalName": "Sciadopitys",
+  "family": "Sciadopityaceae",
+  "class": "Pinopsida"
+ },
+ "Sciadopitys verticillata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684904,
+  "scientificName": "Sciadopitys verticillata (Thunb.) Siebold & Zucc.",
+  "canonicalName": "Sciadopitys verticillata",
+  "family": "Sciadopityaceae",
+  "class": "Pinopsida"
+ },
+ "Senden": {
+  "matchType": "NONE"
+ },
+ "Sequioa": {
+  "matchType": "NONE"
+ },
+ "Sequioadendron": {
+  "matchType": "NONE"
+ },
+ "Sequoia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2683908,
+  "scientificName": "Sequoia Endl.",
+  "canonicalName": "Sequoia",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Sequoia gigantea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2683912,
+  "scientificName": "Sequoia gigantea (Lindl.) Decne.",
+  "canonicalName": "Sequoia gigantea",
+  "family": "Cupressaceae",
+  "class": "Pinopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Sequoiadendron giganteum (Lindl.) J.T.Buchholz",
+   "canonicalName": "Sequoiadendron giganteum"
+  }
+ },
+ "Sequoia sempervirens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683909,
+  "scientificName": "Sequoia sempervirens (D.Don) Endl.",
+  "canonicalName": "Sequoia sempervirens",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Sequoiadendron": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684119,
+  "scientificName": "Sequoiadendron J.Buchholz",
+  "canonicalName": "Sequoiadendron",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Sequoiadendron giganteum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684120,
+  "scientificName": "Sequoiadendron giganteum (Lindl.) J.T.Buchholz",
+  "canonicalName": "Sequoiadendron giganteum",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Sequoiadendrum": {
+  "matchType": "NONE"
+ },
+ "Sequoiadendrum giganteum": {
+  "matchType": "NONE"
+ },
+ "Sequoioidea": {
+  "matchType": "NONE"
+ },
+ "Sequoioideae": {
+  "matchType": "NONE"
+ },
+ "Serrulata": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "DOUBTFUL",
+  "key": 4210352,
+  "scientificName": "Serrulata DC., 1836",
+  "canonicalName": "Serrulata",
+  "family": "Asteraceae",
+  "class": "Magnoliopsida"
+ },
+ "Siliquastrum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 7278477,
+  "scientificName": "Siliquastrum Duhamel",
+  "canonicalName": "Siliquastrum",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Cercis L.",
+   "canonicalName": "Cercis"
+  }
+ },
+ "Slix": {
+  "matchType": "NONE"
+ },
+ "Sommerlinde": {
+  "matchType": "NONE"
+ },
+ "Sophora": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2958901,
+  "scientificName": "Sophora L.",
+  "canonicalName": "Sophora",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sophora japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 2963572,
+  "scientificName": "Sophora japonica L.",
+  "canonicalName": "Sophora japonica",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Styphnolobium japonicum (L.) Schott",
+   "canonicalName": "Styphnolobium japonicum"
+  }
+ },
+ "Sorbus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3012146,
+  "scientificName": "Sorbus L.",
+  "canonicalName": "Sorbus",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus × thuringiaca": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7707106,
+  "scientificName": "Sorbus × thuringiaca (Nyman) Schönach.",
+  "canonicalName": "Sorbus thuringiaca",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus alnifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3012762,
+  "scientificName": "Sorbus alnifolia (Siebold & Zucc.) K.Koch",
+  "canonicalName": "Sorbus alnifolia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus americana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7779378,
+  "scientificName": "Sorbus americana Marshall",
+  "canonicalName": "Sorbus americana",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus aria": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 8521735,
+  "scientificName": "Sorbus aria Wimm.",
+  "canonicalName": "Sorbus aria",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Sorbus aria Wimm. ex Nyman",
+   "canonicalName": "Sorbus aria"
+  }
+ },
+ "Sorbus aucuparia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3012167,
+  "scientificName": "Sorbus aucuparia L.",
+  "canonicalName": "Sorbus aucuparia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus austriaca": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8338335,
+  "scientificName": "Sorbus austriaca Gruppe",
+  "canonicalName": "Sorbus austriaca",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus commixta": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3012906,
+  "scientificName": "Sorbus commixta Hedl.",
+  "canonicalName": "Sorbus commixta",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus discolor": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3012641,
+  "scientificName": "Sorbus discolor (Maxim.) Maxim.",
+  "canonicalName": "Sorbus discolor",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus domestica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3013206,
+  "scientificName": "Sorbus domestica L.",
+  "canonicalName": "Sorbus domestica",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Cormus domestica (L.) Spach",
+   "canonicalName": "Cormus domestica"
+  }
+ },
+ "Sorbus hybrida": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3012400,
+  "scientificName": "Sorbus hybrida (L.) L.",
+  "canonicalName": "Sorbus hybrida",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Hedlundia hybrida (L.) Sennikov & Kurtto",
+   "canonicalName": "Hedlundia hybrida"
+  }
+ },
+ "Sorbus intermedia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 10784891,
+  "scientificName": "Sorbus intermedia Ehrh.",
+  "canonicalName": "Sorbus intermedia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Sorbus intermedia A.Blytt",
+   "canonicalName": "Sorbus intermedia"
+  }
+ },
+ "Sorbus kurzii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3013075,
+  "scientificName": "Sorbus kurzii (G.Watt ex Prain) C.K.Schneid.",
+  "canonicalName": "Sorbus kurzii",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus latifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 9547617,
+  "scientificName": "Sorbus latifolia Syme",
+  "canonicalName": "Sorbus latifolia",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Karpatiosorbus devoniensis (E.F.Warb.) Sennikov & Kurtto",
+   "canonicalName": "Karpatiosorbus devoniensis"
+  }
+ },
+ "Sorbus serotina": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3012927,
+  "scientificName": "Sorbus serotina Koehne",
+  "canonicalName": "Sorbus serotina",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Sorbus commixta Hedl.",
+   "canonicalName": "Sorbus commixta"
+  }
+ },
+ "Sorbus thuringiaca": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7707106,
+  "scientificName": "Sorbus × thuringiaca (Nyman) Schönach.",
+  "canonicalName": "Sorbus thuringiaca",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sorbus torminalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3012567,
+  "scientificName": "Sorbus torminalis (L.) Crantz",
+  "canonicalName": "Sorbus torminalis",
+  "family": "Rosaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Torminalis glaberrima (Gand.) Sennikov & Kurtto",
+   "canonicalName": "Torminalis glaberrima"
+  }
+ },
+ "Spitzahorn": {
+  "matchType": "NONE"
+ },
+ "Spruce": {
+  "matchType": "NONE"
+ },
+ "Staphylea": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190465,
+  "scientificName": "Staphylea L.",
+  "canonicalName": "Staphylea",
+  "family": "Staphyleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Staphylea pinnata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3686235,
+  "scientificName": "Staphylea pinnata L.",
+  "canonicalName": "Staphylea pinnata",
+  "family": "Staphyleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Steinheim": {
+  "matchType": "NONE"
+ },
+ "Stewartia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3189618,
+  "scientificName": "Stewartia L.",
+  "canonicalName": "Stewartia",
+  "family": "Theaceae",
+  "class": "Magnoliopsida"
+ },
+ "Stieleiche": {
+  "matchType": "NONE"
+ },
+ "Styphnolobium": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2963568,
+  "scientificName": "Styphnolobium Schott",
+  "canonicalName": "Styphnolobium",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Styphnolobium japonicum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2963569,
+  "scientificName": "Styphnolobium japonicum (L.) Schott",
+  "canonicalName": "Styphnolobium japonicum",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Styrax": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3032925,
+  "scientificName": "Styrax L.",
+  "canonicalName": "Styrax",
+  "family": "Styracaceae",
+  "class": "Magnoliopsida"
+ },
+ "Styrax japonicus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5371678,
+  "scientificName": "Styrax japonicus Siebold & Zucc.",
+  "canonicalName": "Styrax japonicus",
+  "family": "Styracaceae",
+  "class": "Magnoliopsida"
+ },
+ "Sylvatica": {
+  "matchType": "NONE"
+ },
+ "Syringa": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3172235,
+  "scientificName": "Syringa L.",
+  "canonicalName": "Syringa",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Syringa reticulata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5415038,
+  "scientificName": "Syringa reticulata (Blume) H.Hara",
+  "canonicalName": "Syringa reticulata",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Syringa vulgaris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5415039,
+  "scientificName": "Syringa vulgaris L.",
+  "canonicalName": "Syringa vulgaris",
+  "family": "Oleaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tamarix": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2874694,
+  "scientificName": "Tamarix L.",
+  "canonicalName": "Tamarix",
+  "family": "Tamaricaceae",
+  "class": "Magnoliopsida"
+ },
+ "Taxodium": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684190,
+  "scientificName": "Taxodium Rich.",
+  "canonicalName": "Taxodium",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Taxodium distichum": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684191,
+  "scientificName": "Taxodium distichum (L.) Rich.",
+  "canonicalName": "Taxodium distichum",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Taxodum": {
+  "matchType": "NONE"
+ },
+ "Taxodum distichum": {
+  "matchType": "NONE"
+ },
+ "Taxus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684902,
+  "scientificName": "Taxus L.",
+  "canonicalName": "Taxus",
+  "family": "Taxaceae",
+  "class": "Pinopsida"
+ },
+ "Taxus baccata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284517,
+  "scientificName": "Taxus baccata L.",
+  "canonicalName": "Taxus baccata",
+  "family": "Taxaceae",
+  "class": "Pinopsida"
+ },
+ "Taxus cuspidata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284524,
+  "scientificName": "Taxus cuspidata Siebold & Zucc.",
+  "canonicalName": "Taxus cuspidata",
+  "family": "Taxaceae",
+  "class": "Pinopsida"
+ },
+ "Tetradium": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3232955,
+  "scientificName": "Tetradium Lour.",
+  "canonicalName": "Tetradium",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tetradium daniellii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5594382,
+  "scientificName": "Tetradium daniellii (Benn.) T.G.Hartley",
+  "canonicalName": "Tetradium daniellii",
+  "family": "Rutaceae",
+  "class": "Magnoliopsida"
+ },
+ "Thalia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2760991,
+  "scientificName": "Thalia L.",
+  "canonicalName": "Thalia",
+  "family": "Marantaceae",
+  "class": "Liliopsida"
+ },
+ "Thuja": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684168,
+  "scientificName": "Thuja L.",
+  "canonicalName": "Thuja",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Thuja occidentalis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684178,
+  "scientificName": "Thuja occidentalis L.",
+  "canonicalName": "Thuja occidentalis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Thuja plicata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684171,
+  "scientificName": "Thuja plicata Donn ex D.Don",
+  "canonicalName": "Thuja plicata",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Thuja standishii": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684174,
+  "scientificName": "Thuja standishii (Gordon) Carrière",
+  "canonicalName": "Thuja standishii",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Thujopsis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2684101,
+  "scientificName": "Thujopsis Siebold & Zucc. ex Endl.",
+  "canonicalName": "Thujopsis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Thujopsis dolabrata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2684102,
+  "scientificName": "Thujopsis dolabrata (Thunb. ex L.f.) Siebold & Zucc.",
+  "canonicalName": "Thujopsis dolabrata",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Tibula": {
+  "matchType": "NONE"
+ },
+ "Tilia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3152041,
+  "scientificName": "Tilia L.",
+  "canonicalName": "Tilia",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia × euchlora": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7149674,
+  "scientificName": "Tilia × euchlora K.Koch",
+  "canonicalName": "Tilia euchlora",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia × europaea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152046,
+  "scientificName": "Tilia × europaea L.",
+  "canonicalName": "Tilia europaea",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia × flavescens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7812300,
+  "scientificName": "Tilia × flavescens A.Braun ex Döll",
+  "canonicalName": "Tilia flavescens",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia × intermedia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 7354260,
+  "scientificName": "Tilia × intermedia Hayne ex DC.",
+  "canonicalName": "Tilia intermedia",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Tilia ×europaea L.",
+   "canonicalName": "Tilia europaea"
+  }
+ },
+ "Tilia × vulgaris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3152045,
+  "scientificName": "Tilia × vulgaris Hill",
+  "canonicalName": "Tilia vulgaris",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Tilia ×europaea L.",
+   "canonicalName": "Tilia europaea"
+  }
+ },
+ "Tilia americana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152042,
+  "scientificName": "Tilia americana L.",
+  "canonicalName": "Tilia americana",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia cordata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152047,
+  "scientificName": "Tilia cordata Mill.",
+  "canonicalName": "Tilia cordata",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia euchlora": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7149674,
+  "scientificName": "Tilia × euchlora K.Koch",
+  "canonicalName": "Tilia euchlora",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia europaea": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152046,
+  "scientificName": "Tilia × europaea L.",
+  "canonicalName": "Tilia europaea",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia flavescens": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7812300,
+  "scientificName": "Tilia × flavescens A.Braun ex Döll",
+  "canonicalName": "Tilia flavescens",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia intermedia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 7354260,
+  "scientificName": "Tilia × intermedia Hayne ex DC.",
+  "canonicalName": "Tilia intermedia",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "SPECIES",
+   "scientificName": "Tilia ×europaea L.",
+   "canonicalName": "Tilia europaea"
+  }
+ },
+ "Tilia japonica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 4261376,
+  "scientificName": "Tilia japonica (Miq.) Simonk.",
+  "canonicalName": "Tilia japonica",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia mongolica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 4260674,
+  "scientificName": "Tilia mongolica Maxim.",
+  "canonicalName": "Tilia mongolica",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia petiolaris": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "SYNONYM",
+  "key": 3152043,
+  "scientificName": "Tilia petiolaris DC.",
+  "canonicalName": "Tilia petiolaris",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "VARIETY",
+   "scientificName": "Tilia tomentosa var. petiolaris (DC.) G.Kirchn.",
+   "canonicalName": "Tilia tomentosa petiolaris"
+  }
+ },
+ "Tilia platyphyllos": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 3152048,
+  "scientificName": "Tilia platyphyllos Scop.",
+  "canonicalName": "Tilia platyphyllos",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilia tomentosa": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 4259350,
+  "scientificName": "Tilia tomentosa Moench",
+  "canonicalName": "Tilia tomentosa",
+  "family": "Malvaceae",
+  "class": "Magnoliopsida"
+ },
+ "Tilius": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 4718562,
+  "scientificName": "Tilius Chaudoir, 1876",
+  "canonicalName": "Tilius",
+  "family": "Carabidae",
+  "class": "Insecta"
+ },
+ "Tilla": {
+  "matchType": "NONE"
+ },
+ "Tillia": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "SYNONYM",
+  "key": 4201646,
+  "scientificName": "Tillia St.-Lag.",
+  "canonicalName": "Tillia",
+  "family": "Crassulaceae",
+  "class": "Magnoliopsida",
+  "accepted": {
+   "rank": "GENUS",
+   "scientificName": "Crassula L.",
+   "canonicalName": "Crassula"
+  }
+ },
+ "Toona": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 3190471,
+  "scientificName": "Toona (Endl.) M.Roem.",
+  "canonicalName": "Toona",
+  "family": "Meliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Toona sinensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7271504,
+  "scientificName": "Toona sinensis (A.Juss.) M.Roem.",
+  "canonicalName": "Toona sinensis",
+  "family": "Meliaceae",
+  "class": "Magnoliopsida"
+ },
+ "Torreya": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2685123,
+  "scientificName": "Torreya Arn.",
+  "canonicalName": "Torreya",
+  "family": "Taxaceae",
+  "class": "Pinopsida"
+ },
+ "Torreya nucifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5284492,
+  "scientificName": "Torreya nucifera (L.) Siebold & Zucc.",
+  "canonicalName": "Torreya nucifera",
+  "family": "Taxaceae",
+  "class": "Pinopsida"
+ },
+ "Trachycarpus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2739070,
+  "scientificName": "Trachycarpus H.Wendl.",
+  "canonicalName": "Trachycarpus",
+  "family": "Arecaceae",
+  "class": "Liliopsida"
+ },
+ "Trachycarpus fortunei": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2739071,
+  "scientificName": "Trachycarpus fortunei (Hook.) H.Wendl.",
+  "canonicalName": "Trachycarpus fortunei",
+  "family": "Arecaceae",
+  "class": "Liliopsida"
+ },
+ "Trauerweide": {
+  "matchType": "NONE"
+ },
+ "Trompetenbaum": {
+  "matchType": "NONE"
+ },
+ "Tsuga": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 8527396,
+  "scientificName": "Tsuga (Endl.) Carrière",
+  "canonicalName": "Tsuga",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Tsuga canadensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2687182,
+  "scientificName": "Tsuga canadensis (L.) Carrière",
+  "canonicalName": "Tsuga canadensis",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Tsuga heterophylla": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2687210,
+  "scientificName": "Tsuga heterophylla (Raf.) Sarg.",
+  "canonicalName": "Tsuga heterophylla",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Tsuga mertensiana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2687201,
+  "scientificName": "Tsuga mertensiana (Bong.) Carrière",
+  "canonicalName": "Tsuga mertensiana",
+  "family": "Pinaceae",
+  "class": "Pinopsida"
+ },
+ "Ulmus": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984510,
+  "scientificName": "Ulmus L.",
+  "canonicalName": "Ulmus",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus × hollandica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7141604,
+  "scientificName": "Ulmus × hollandica Mill.",
+  "canonicalName": "Ulmus hollandica",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus americana": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361872,
+  "scientificName": "Ulmus americana L.",
+  "canonicalName": "Ulmus americana",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus carpinifolia": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 8053352,
+  "scientificName": "Ulmus carpinifolia Borkh.",
+  "canonicalName": "Ulmus carpinifolia",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus glabra": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361866,
+  "scientificName": "Ulmus glabra Huds.",
+  "canonicalName": "Ulmus glabra",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus hollandica": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7141604,
+  "scientificName": "Ulmus × hollandica Mill.",
+  "canonicalName": "Ulmus hollandica",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus laevis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 7303616,
+  "scientificName": "Ulmus laevis Pall.",
+  "canonicalName": "Ulmus laevis",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus minor": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361865,
+  "scientificName": "Ulmus minor Mill.",
+  "canonicalName": "Ulmus minor",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus pumila": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5361877,
+  "scientificName": "Ulmus pumila L.",
+  "canonicalName": "Ulmus pumila",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Ulmus resista": {
+  "matchType": "NONE"
+ },
+ "Ulmus resista-hybride": {
+  "matchType": "NONE"
+ },
+ "Unterelchingen": {
+  "matchType": "NONE"
+ },
+ "Viburnum": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2888580,
+  "scientificName": "Viburnum L.",
+  "canonicalName": "Viburnum",
+  "family": "Viburnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Viburnum opulus": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2888605,
+  "scientificName": "Viburnum opulus L.",
+  "canonicalName": "Viburnum opulus",
+  "family": "Viburnaceae",
+  "class": "Magnoliopsida"
+ },
+ "Vitis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 7467468,
+  "scientificName": "Vitis L.",
+  "canonicalName": "Vitis",
+  "family": "Vitaceae",
+  "class": "Magnoliopsida"
+ },
+ "Vitis vinifera": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 5372392,
+  "scientificName": "Vitis vinifera L.",
+  "canonicalName": "Vitis vinifera",
+  "family": "Vitaceae",
+  "class": "Magnoliopsida"
+ },
+ "Vogelbeere": {
+  "matchType": "NONE"
+ },
+ "Waldartiger": {
+  "matchType": "NONE"
+ },
+ "Waldartiger bestand": {
+  "matchType": "NONE"
+ },
+ "Walnuss": {
+  "matchType": "NONE"
+ },
+ "Walnut": {
+  "matchType": "NONE"
+ },
+ "Weide": {
+  "matchType": "NONE"
+ },
+ "Werdersche": {
+  "matchType": "NONE"
+ },
+ "Werdersche braune": {
+  "matchType": "NONE"
+ },
+ "Willow": {
+  "matchType": "NONE"
+ },
+ "Winterlinde": {
+  "matchType": "NONE"
+ },
+ "Wisteria": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2977309,
+  "scientificName": "Wisteria Nutt.",
+  "canonicalName": "Wisteria",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Wisteria floribunda": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2977323,
+  "scientificName": "Wisteria floribunda (Willd.) DC.",
+  "canonicalName": "Wisteria floribunda",
+  "family": "Fabaceae",
+  "class": "Magnoliopsida"
+ },
+ "Xanthocyparis": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2683893,
+  "scientificName": "Xanthocyparis Farjon & T.H.Nguyên",
+  "canonicalName": "Xanthocyparis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Xanthocyparis nootkatensis": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2683894,
+  "scientificName": "Xanthocyparis nootkatensis (D.Don) Farjon & Harder",
+  "canonicalName": "Xanthocyparis nootkatensis",
+  "family": "Cupressaceae",
+  "class": "Pinopsida"
+ },
+ "Yucca": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2775496,
+  "scientificName": "Yucca L.",
+  "canonicalName": "Yucca",
+  "family": "Asparagaceae",
+  "class": "Liliopsida"
+ },
+ "Zelkova": {
+  "matchType": "EXACT",
+  "rank": "GENUS",
+  "status": "ACCEPTED",
+  "key": 2984531,
+  "scientificName": "Zelkova Spach",
+  "canonicalName": "Zelkova",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Zelkova serrata": {
+  "matchType": "EXACT",
+  "rank": "SPECIES",
+  "status": "ACCEPTED",
+  "key": 2984532,
+  "scientificName": "Zelkova serrata (Thunb.) Makino",
+  "canonicalName": "Zelkova serrata",
+  "family": "Ulmaceae",
+  "class": "Magnoliopsida"
+ },
+ "Zierapfel": {
+  "matchType": "NONE"
+ },
+ "Zierkirsche": {
+  "matchType": "NONE"
+ },
+ "Zierpflaume": {
+  "matchType": "NONE"
+ }
+}

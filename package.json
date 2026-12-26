@@ -1,0 +1,45 @@
+{
+  "name": "osm-tree-tagging",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "bun run build:packages && bun run --cwd apps/demo build",
+    "build:packages": "bun run --cwd packages/data build",
+    "check": "bun run build:packages && bun run --parallel type-check lint format test-run && bun run check-exports",
+    "check-ci": "bun run build:packages && bun run --parallel type-check lint-check format-check test-run && bun run check-exports",
+    "check-exports": "bun run --cwd packages/data check-exports",
+    "check-pre-push": "bun run check",
+    "data-build": "bun scripts/4-build.ts",
+    "data-cultivars": "bun scripts/3-cultivars.ts",
+    "data-references": "bun scripts/2-references.ts",
+    "data-usage": "bun scripts/1-usage.ts",
+    "dev:demo": "bun run build:packages && bun run --cwd apps/demo dev",
+    "format": "oxfmt --config oxfmt.config.mjs --write .",
+    "format-check": "oxfmt --config oxfmt.config.mjs --check .",
+    "lint": "oxlint --fix --fix-dangerously --deny-warnings -c oxlint.config.mjs .",
+    "lint-check": "oxlint --deny-warnings -c oxlint.config.mjs .",
+    "prepare": "husky",
+    "release": "bun run scripts/release.ts",
+    "test-run": "bun test packages",
+    "type-check": "tsc --noEmit -p packages/data && tsc --noEmit -p scripts && tsc --noEmit -p apps/demo",
+    "version-packages": "changeset version"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@changesets/cli": "^3.0.3",
+    "@types/bun": "1.4.0",
+    "husky": "^9.1.7",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.21.1"
+  },
+  "packageManager": "bun@1.4.4"
+}

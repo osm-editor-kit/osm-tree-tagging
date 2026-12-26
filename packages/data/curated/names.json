@@ -1,0 +1,79 @@
+{
+  "about": "Decisions where the references do not agree with each other or have no name. `synonyms`: left is understood, right is written. `labels`: German and English names of species whose Wikidata item has none, by what German mappers write into species:de and nurseries say. `skip`: names that mean different things to different people. `keep`: GBIF merges it into another species, gardeners and mappers do not. `reject`: a Wikidata name that German speakers use for another tree.",
+  "synonyms": {
+    "Sophora japonica": "Styphnolobium japonicum",
+    "Cormus domestica": "Sorbus domestica",
+    "Borkhausenia intermedia": "Sorbus intermedia",
+    "Aria edulis": "Sorbus aria",
+    "Torminalis glaberrima": "Sorbus torminalis",
+    "Crataegus lavalleei": "Crataegus lavallei",
+    "Ulmus carpinifolia": "Ulmus minor",
+    "Prunus amygdalus": "Prunus dulcis",
+    "Pyrus malus": "Malus domestica",
+    "Scandosorbus intermedia": "Sorbus intermedia"
+  },
+  "skip": ["Betula alba", "Rosa canina"],
+  "labels": {
+    "Sorbus thuringiaca": [
+      "Thüringische Eberesche",
+      "Oak-leaved mountain ash",
+      ["Thüringische Mehlbeere"]
+    ],
+    "Prunus sargentii": ["Scharlach-Kirsche", "Sargent's cherry", ["Bergkirsche"]],
+    "Alnus spaethii": ["Purpur-Erle", "Späth's alder", ["Späths Erle"]],
+    "Ulmus hollandica": ["Holländische Ulme", "Dutch elm"],
+    "Crataegus lavallei": ["Lederblättriger Weißdorn", "Lavallée's hawthorn", ["Apfeldorn"]],
+    "Populus berolinensis": ["Berliner Pappel", "Berlin poplar", ["Berliner Lorbeer-Pappel"]],
+    "Crataegus persimilis": ["Pflaumenblättriger Weißdorn", "Plumleaf hawthorn"],
+    "Sorbus commixta": ["Japanische Eberesche", "Japanese rowan"],
+    "Amelanchier arborea": ["Schnee-Felsenbirne", "Downy serviceberry"],
+    "Acer freemanii": ["Freemans Ahorn", "Freeman's maple"],
+    "Magnolia soulangeana": ["Tulpen-Magnolie", "Saucer magnolia"],
+    "Prunus serrula": [
+      "Tibetische Kirsche",
+      "Tibetan cherry",
+      ["Mahagoni-Kirsche", "Tibetanische Kirsche"]
+    ],
+    "Acer ginnala": ["Feuer-Ahorn", "Amur maple"],
+    "Amelanchier laevis": ["Kahle Felsenbirne", "Smooth serviceberry"],
+    "Prunus yedoensis": ["Yoshino-Kirsche", "Yoshino cherry", ["Tokyo-Kirsche"]],
+    "Malus trilobata": ["Dreilappiger Apfel", "Lebanese wild apple"],
+    "Quercus turneri": ["Wintergrüne Eiche", "Turner's oak"],
+    "Salix sepulcralis": ["Trauer-Weide", "Weeping willow", ["Trauerweide"]],
+    "Malus toringo": ["Toringo-Apfel", "Toringo crab"],
+    "Toona sinensis": ["Chinesischer Surenbaum", "Chinese mahogany"],
+    "Hamamelis intermedia": ["Hybrid-Zaubernuss", "Hybrid witch hazel", ["Zaubernuss"]],
+    "Pyrus calleryana": [
+      "Chinesische Birne",
+      "Callery pear",
+      ["Chinesische Wildbirne", "Stadtbirne"]
+    ],
+    "Parrotia persica": ["Eisenholzbaum", "Persian ironwood", ["Parrotie"]],
+    "Ginkgo biloba": ["Ginkgo", "Ginkgo", ["Ginkgobaum", "Fächerblattbaum"]],
+    "Celtis australis": [
+      "Südlicher Zürgelbaum",
+      "European nettle tree",
+      ["Europäischer Zürgelbaum"]
+    ],
+    "Quercus schochiana": ["Weidenblättrige Sumpf-Eiche", "Schoch oak"],
+    "Malus sargentii": ["Sargents Apfel", "Sargent crab", ["Sargent-Apfel"]],
+    "Prunus schmittii": ["Schmitts Kirsche", "Schmitt's cherry"],
+    "Sorbus alnifolia": ["Erlenblättrige Mehlbeere", "Korean whitebeam"],
+    "Malus baccata": ["Beeren-Apfel", "Siberian crab apple", ["Kirschapfel"]],
+    "Malus floribunda": [
+      "Vielblütiger Apfel",
+      "Japanese flowering crabapple",
+      ["Japanischer Wildapfel"]
+    ],
+    "Cercidiphyllum japonicum": [
+      "Kuchenbaum",
+      "Katsura",
+      ["Japanischer Kuchenbaum", "Katsurabaum"]
+    ],
+    "Xanthocyparis nootkatensis": ["Nutka-Scheinzypresse", "Nootka cypress"]
+  },
+  "keep": ["Malus sargentii"],
+  "reject": {
+    "Acer pseudoplatanus": ["Blutahorn", "Blut-Ahorn"]
+  }
+}

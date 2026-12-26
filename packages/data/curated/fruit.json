@@ -1,0 +1,121 @@
+{
+  "about": "Fruit and nut trees of gardens, orchards and streets in Central Europe. Offered whatever their usage in OSM is: they are what this package is for. `de` and `en` replace the references' labels where those name the wild form or the fruit in a way nobody searches for.",
+  "species": {
+    "Malus domestica": {
+      "de": "Kulturapfel",
+      "en": "Apple",
+      "deAlso": ["Apfel", "Apfelbaum"],
+      "enAlso": ["Apple tree"]
+    },
+    "Malus sylvestris": { "de": "Holzapfel", "en": "European crab apple", "deAlso": ["Wildapfel"] },
+    "Pyrus communis": {
+      "de": "Kulturbirne",
+      "en": "Pear",
+      "deAlso": ["Birne", "Birnbaum"],
+      "enAlso": ["Pear tree", "European pear"]
+    },
+    "Pyrus pyraster": { "de": "Wildbirne", "en": "European wild pear", "deAlso": ["Holzbirne"] },
+    "Pyrus pyrifolia": {
+      "de": "Nashi-Birne",
+      "en": "Asian pear",
+      "deAlso": ["Nashi"],
+      "enAlso": ["Nashi pear"]
+    },
+    "Prunus avium": {
+      "de": "Süßkirsche",
+      "en": "Sweet cherry",
+      "deAlso": ["Vogelkirsche", "Kirsche", "Kirschbaum", "Süßkirschbaum"],
+      "enAlso": ["Wild cherry", "Cherry tree"]
+    },
+    "Prunus cerasus": {
+      "de": "Sauerkirsche",
+      "en": "Sour cherry",
+      "deAlso": ["Weichsel", "Kirsche", "Schattenmorelle"],
+      "enAlso": ["Tart cherry"]
+    },
+    "Prunus domestica": {
+      "de": "Pflaume",
+      "en": "Plum",
+      "deAlso": ["Zwetschge", "Zwetsche", "Zwetschke", "Pflaumenbaum", "Mirabelle", "Reneklode"],
+      "enAlso": ["Plum tree", "Damson", "Greengage", "Mirabelle"]
+    },
+    "Prunus cerasifera": {
+      "de": "Kirschpflaume",
+      "en": "Cherry plum",
+      "deAlso": ["Myrobalane", "Blutpflaume"]
+    },
+    "Prunus armeniaca": { "de": "Aprikose", "en": "Apricot", "deAlso": ["Marille"] },
+    "Prunus persica": {
+      "de": "Pfirsich",
+      "en": "Peach",
+      "deAlso": ["Nektarine", "Pfirsichbaum"],
+      "enAlso": ["Nectarine"]
+    },
+    "Prunus dulcis": { "de": "Mandelbaum", "en": "Almond", "deAlso": ["Mandel"] },
+    "Prunus spinosa": {
+      "de": "Schlehe",
+      "en": "Blackthorn",
+      "deAlso": ["Schlehdorn", "Schwarzdorn"],
+      "enAlso": ["Sloe"]
+    },
+    "Prunus padus": {
+      "de": "Gewöhnliche Traubenkirsche",
+      "en": "Bird cherry",
+      "deAlso": ["Traubenkirsche"]
+    },
+    "Cydonia oblonga": { "de": "Quitte", "en": "Quince" },
+    "Mespilus germanica": { "de": "Mispel", "en": "Medlar" },
+    "Juglans regia": {
+      "de": "Walnuss",
+      "en": "Common walnut",
+      "deAlso": ["Echte Walnuss", "Walnussbaum", "Nussbaum"],
+      "enAlso": ["English walnut", "Persian walnut"]
+    },
+    "Juglans nigra": { "de": "Schwarznuss", "en": "Black walnut" },
+    "Castanea sativa": {
+      "de": "Esskastanie",
+      "en": "Sweet chestnut",
+      "deAlso": ["Edelkastanie", "Marone", "Kastanie"],
+      "enAlso": ["Chestnut"]
+    },
+    "Corylus avellana": {
+      "de": "Haselnuss",
+      "en": "Common hazel",
+      "deAlso": ["Gemeine Hasel", "Hasel"],
+      "enAlso": ["Hazelnut"]
+    },
+    "Morus alba": {
+      "de": "Weiße Maulbeere",
+      "en": "White mulberry",
+      "deAlso": ["Maulbeere", "Maulbeerbaum"]
+    },
+    "Morus nigra": {
+      "de": "Schwarze Maulbeere",
+      "en": "Black mulberry",
+      "deAlso": ["Maulbeere", "Maulbeerbaum"]
+    },
+    "Ficus carica": {
+      "de": "Echte Feige",
+      "en": "Common fig",
+      "deAlso": ["Feige", "Feigenbaum"],
+      "enAlso": ["Fig tree"]
+    },
+    "Sorbus domestica": { "de": "Speierling", "en": "Service tree" },
+    "Sorbus aucuparia": {
+      "de": "Eberesche",
+      "en": "Rowan",
+      "deAlso": ["Vogelbeere", "Vogelbeerbaum"],
+      "enAlso": ["Mountain-ash"]
+    },
+    "Sambucus nigra": {
+      "de": "Schwarzer Holunder",
+      "en": "Elder",
+      "deAlso": ["Holunder"],
+      "enAlso": ["Elderberry"]
+    },
+    "Cornus mas": { "de": "Kornelkirsche", "en": "Cornelian cherry", "deAlso": ["Dirndl"] },
+    "Diospyros kaki": { "de": "Kaki", "en": "Persimmon" },
+    "Asimina triloba": { "de": "Indianerbanane", "en": "Pawpaw", "deAlso": ["Papau"] },
+    "Olea europaea": { "de": "Olivenbaum", "en": "Olive tree", "deAlso": ["Ölbaum", "Olive"] }
+  }
+}

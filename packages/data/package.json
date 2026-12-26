@@ -1,0 +1,48 @@
+{
+  "name": "@osm-editor-kit/tree-taxonomy-data",
+  "version": "0.0.0",
+  "description": "Genus, species and cultivars of trees for OpenStreetMap editors: search by everyday name, read and write the tags",
+  "keywords": [
+    "cultivar",
+    "genus",
+    "openstreetmap",
+    "osm",
+    "species",
+    "tagging",
+    "tree"
+  ],
+  "homepage": "https://github.com/osm-editor-kit/osm-tree-tagging/tree/main/packages/data#readme",
+  "bugs": {
+    "url": "https://github.com/osm-editor-kit/osm-tree-tagging/issues"
+  },
+  "license": "MIT",
+  "author": "Tobias Jordans",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/osm-editor-kit/osm-tree-tagging.git",
+    "directory": "packages/data"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "check-exports": "attw --pack . --ignore-rules cjs-resolves-to-esm no-resolution --profile node16",
+    "prepublishOnly": "bun run build"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

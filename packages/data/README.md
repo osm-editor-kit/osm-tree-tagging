@@ -1,0 +1,57 @@
+# @osm-editor-kit/tree-taxonomy-data
+
+Trees for OpenStreetMap editors: people type "Kirsche", "small-leaved lime" or "Boskoop", the tags get `genus`, `species` and `taxon:cultivar`. ESM-only, no dependencies, about 40 kB gzipped. The list is chosen for Germany, names are German and English.
+
+## How it works
+
+1. **Search by the name you know.** One search covers genera, species, cultivars and everyday words, in German and English, with synonyms and other spellings. "Kirsche" lists the cherry in general first, then sweet and sour cherry.
+2. **What you know is enough.** Every level is a complete answer:
+
+   | You know | Tags |
+   |---|---|
+   | a cherry | `genus=Prunus` `genus:de=Kirsche` |
+   | a lime | `genus=Tilia` |
+   | a small-leaved lime | `genus=Tilia` `species=Tilia cordata` |
+   | a 'Greenspire' | `genus=Tilia` `species=Tilia cordata` `taxon:cultivar=Greenspire` |
+
+3. **Changing a tree leaves nothing wrong behind.** Tags that repeat the old name (`species:de`, `species:wikidata`, …) are corrected or removed in the same change, never added.
+4. **Existing tags are understood** in the ways mappers write them, such as `Tilia x europaea` or a cultivar inside `species`.
+5. **Not in the list?** Any cultivar, and any scientific name of a known genus, can be typed.
+
+The package has no UI. An editor builds its own field on these functions; [Maid](https://github.com/osm-editor-kit/maid) does. Try it on the [preview page](https://osm-editor-kit.github.io/osm-tree-tagging/).
+
+## Install
+
+```bash
+npm install @osm-editor-kit/tree-taxonomy-data
+```
+
+## Usage
+
+```ts
+import { editsFor, nameOf, readTags, searchTrees } from '@osm-editor-kit/tree-taxonomy-data'
+
+const [hit] = searchTrees('Winterlinde', { lang: 'de' })
+editsFor(tags, hit.choice, 'de')
+// [{ key: 'genus', value: 'Tilia' }, { key: 'species', value: 'Tilia cordata' }]
+```
+
+| Function | What it does |
+|----------|--------------|
+| `searchTrees(text, { lang, limit?, within? })` | Genera, species, cultivars and groups ("Kirsche"), best first. Empty text: the most common ones. `within` a genus: its species; within a species: its cultivars |
+| `editsFor(tags, choice, lang)` | The tag changes of a choice; `value: undefined` removes the key. `choice` `undefined` clears the kind of tree |
+| `cultivarEdit(tags, name)` | A typed cultivar, also one that is not in the list |
+| `freeEdits(tags, name)` | A scientific species name that is not in the list; empty unless its genus is known |
+| `readTags(tags)` | What the tags of a tree say, also when they are written another way (`Tilia x europaea`, `Tilia cordata 'Greenspire'`, `Prunus spec.`) |
+| `nameOf(taxon, lang)`, `taxonByName(name)`, `bySpecies(species)` | The everyday name, a taxon by its scientific name, the cultivars of a species |
+| `TAXA`, `CULTIVARS`, `GROUPS`, `DATA_UNTIL` | The data itself |
+
+## What is in the list
+
+111 genera, 307 species and 831 cultivars. Trees that are common in Germany in OpenStreetMap get in, plus fruit and nut trees. Whether a name is right is decided by GBIF and Wikidata, never by how often it is mapped. The cultivars of street trees were only checked by hand.
+
+Apply all edits of a call as one change. Why these tags: [tagging](https://github.com/osm-editor-kit/osm-tree-tagging/blob/main/docs/tagging.md). Where the names come from, and what is missing: [data](https://github.com/osm-editor-kit/osm-tree-tagging/blob/main/docs/data.md).
+
+## Attribution
+
+The data contains tree counts from OpenStreetMap, © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), and names checked against the GBIF Backbone Taxonomy ([doi:10.15468/39omei](https://doi.org/10.15468/39omei), CC BY 4.0). Names and ids from Wikidata are CC0.
