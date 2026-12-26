@@ -27,7 +27,8 @@ What the community discussed, what mappers do, and what this package writes. Rea
 8. **"Kirsche" is no botanical rank.** Cherries are several species of *Prunus*, which also holds plums and almonds. `genus=Prunus` alone would lose what the mapper knew, so the word goes into `genus:de` (`genus:en=Cherry`, `genus:fr=Cerisier`: the language the mapper typed). Mappers do this already: of the trees with `genus=Prunus`, 441 have `genus:de=Kirschbaum` and 322 `genus:de=Kirsche`. It is our weakest rule, because the word is not a name of the genus. The alternative is to drop it.
 
 9. **Needles or broad leaves is the first filter, and the coarsest answer.** Who does not know the tree tags only `leaf_type`. Whether it is bare in winter is a property of the kind of tree: it is asked, and only as an extra, where the name does not say it.
-10. **The leaves follow from the name.** A choice also writes `leaf_type` and `leaf_cycle` where the name decides them, as maps and other apps read them and not the species. Where it does not (oaks as a genus, palms), nothing is written, and what followed from the old name goes. `leafless`, `semi_deciduous` and `semi_evergreen` are kept: they tell about this very tree. In tags that were there before, a contradiction is only reported (`leafConflicts`): the species may be the wrong one.
+10. **`name` is no place for the kind.** `kindInName` offers to move `name=Linde` to `genus=Tilia`, only when the whole name is a kind of tree and nothing contradicts it. It is an offer: a tree may really be called so.
+11. **The leaves follow from the name.** A choice also writes `leaf_type` and `leaf_cycle` where the name decides them, as maps and other apps read them and not the species. Where it does not (oaks as a genus, palms), nothing is written, and what followed from the old name goes. `leafless`, `semi_deciduous` and `semi_evergreen` are kept: they tell about this very tree. In tags that were there before, a contradiction is only reported (`leafConflicts`): the species may be the wrong one.
 
 ## The discussion
 
@@ -56,12 +57,24 @@ We stay with rule 6 (kept right, not added). The case for the id is spelling, an
 
 Also from the first thread:
 
-- **`name` is for a name of this very tree**, the everyday name of the kind goes into `species:en` ([#16](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/16)). At least 673 of 66,662 trees with a `name` repeat the kind that another of their tags says (Postpass, worldwide, December 2026).
+- **`name` is for a name of this very tree**, the everyday name of the kind goes into `species:en` ([#16](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/16)). About 13,800 of the 66,662 trees with a `name` have only their kind in it ("Mango", "Linde", "Дуб"), and 10,200 of these say it in no other tag (Postpass and the names of this package in all its languages, worldwide, December 2026). `kindInName` finds them, see below.
 - **`source:species`** says how the kind was determined, if someone may doubt it ([#24](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/24)). It is rare: 310 objects. We neither write nor remove it.
 - **[`ref:inaturalist.org`](https://wiki.openstreetmap.org/wiki/Key:ref:inaturalist.org)** (documented in 2026, 565 objects) lists the observations of a tree. It is disputed in [its changeset](https://www.openstreetmap.org/changeset/181894127): the list never ends, and iNaturalist can hold the link itself. We do not write it.
+- Measures change, so a tree with `height` or `circumference` is better with the date in `survey:date` ([#20](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/20)).
 - `denotation=natural_monument` marks notable trees (94,614).
 
-[DendrOSM](https://wiki.openstreetmap.org/wiki/DendrOSM) (November 2026, by ivanbranco, who is in the discussion above) checks trees for names, measures and Wikidata ids that do not fit. Its rules are worth comparing with ours.
+[DendrOSM](https://wiki.openstreetmap.org/wiki/DendrOSM) (November 2026, by ivanbranco, who is in the discussion above) checks trees for names, measures and Wikidata ids that do not fit. [Its rules](https://github.com/ivanbranco/tree-osm-qa/blob/main/docs/check.md), compared with ours in December 2026:
+
+| Its rule | Ours |
+|---|---|
+| `leaf_type` or `leaf_cycle` does not fit the species | `leafConflicts` |
+| `name` is a kind of tree, not tagged otherwise | `kindInName`. It keeps the `name`, we remove it. It also reports one that contradicts the species; we stay silent, as neither is known to be right |
+| `circumference` and `diameter` do not match (more than 20 %) | Maid's field, from 10 % |
+| `species` that is misspelled, an everyday name, with an author, a cut off or lower-case name | Not yet. The most useful next step: the search finds the right one for most |
+| `genus` differs from the genus of `species`; `species:de` names another species | Not yet. Corrected only when a choice is made |
+| `species:wikidata` does not fit `species` | Not yet; the ids are in the data |
+| Taller or thicker than the record of the species, too slender | Not here: needs its list of records. Maid's field has coarse limits |
+| Links, photos, national registers, distances to Wikidata items | Does not belong here |
 
 ### Proposals and wiki
 

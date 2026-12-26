@@ -5,6 +5,7 @@ import {
   editsFor,
   freeEdits,
   GROUPS,
+  kindInName,
   type Hit,
   type Lang,
   LANGS,
@@ -274,6 +275,37 @@ describe('reading', () => {
   test('the everyday name of a group', () => {
     expect(readTags({ genus: 'Prunus', 'genus:de': 'Kirschbaum' }).group?.id).toBe('cherry')
     expect(readTags({ genus: 'Prunus' }).group).toBeUndefined()
+  })
+})
+
+describe('the kind of tree in `name`', () => {
+  const moved = (tags: Tags) => {
+    const edits = kindInName({ natural: 'tree', ...tags })
+    return edits && Object.fromEntries(edits.map(({ key, value }) => [key, value]))
+  }
+  test('moves to its own tags', () => {
+    expect(moved({ name: 'Linde' })).toEqual({
+      name: undefined,
+      genus: 'Tilia',
+      leaf_type: 'broadleaved',
+      leaf_cycle: 'deciduous',
+    })
+    expect(moved({ name: 'Picea glauca' })).toMatchObject({ species: 'Picea glauca' })
+    expect(moved({ name: 'Kirsche' })).toMatchObject({ genus: 'Prunus', 'genus:de': 'Kirsche' })
+    expect(moved({ name: 'Winterlinde', genus: 'Tilia' })).toMatchObject({
+      species: 'Tilia cordata',
+    })
+  })
+  test('only goes where the tags say it already', () => {
+    expect(moved({ name: 'Linde', species: 'Tilia cordata' })).toEqual({ name: undefined })
+    expect(moved({ name: 'Eiche', genus: 'Quercus' })).toEqual({ name: undefined })
+  })
+  test('a name of its own, a contradiction and other things stay', () => {
+    for (const name of ['Friedenseiche', 'Dicke Eiche', 'Big Tree', 'Naturdenkmal'])
+      expect(moved({ name })).toBeUndefined()
+    expect(moved({ name: 'Linde', genus: 'Quercus' })).toBeUndefined()
+    expect(moved({ name: 'Winterlinde', species: 'Tilia platyphyllos' })).toBeUndefined()
+    expect(moved({ name: 'Linde', natural: 'peak' })).toBeUndefined()
   })
 })
 

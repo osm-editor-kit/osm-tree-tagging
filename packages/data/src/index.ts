@@ -32,4 +32,5 @@ export {
   readTags,
   splitName,
 } from './tagging.ts'
+export { kindInName } from './tree-name.ts'
 export type { Cultivar, Group, Names, TagEdit, Tags, Taxon } from './types.ts'
