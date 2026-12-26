@@ -52,7 +52,7 @@ Of the names mappers write in each language (weighted by use), the list knows:
 | French | 156 | 402 | 85 % |
 | Polish | 183 | 428 | 89 % |
 | Spanish | 187 | 452 | 90 % |
-| Japanese | 181 | 401 | 95 % |
+| Japanese | 181 | 402 | 95 % |
 | Romanian | 105 | 181 | 88 % |
 | Portuguese | 158 | 337 | 87 % |
 | Russian | 208 | 477 | 84 % |
@@ -75,7 +75,7 @@ The name GBIF accepts. The name in use stays when fewer than 20 % of the mappers
 
 ## Limits
 
-- **Germany is covered deeper than the rest.** A tree that is common in one country but has fewer than 100 uses worldwide is missing. For another country, count its use (`bun run data-usage`) and check the names.
+- **Germany is covered deeper than the rest.** A tree that is common in one country but has fewer than 100 uses worldwide is missing. Japan shows it: ヤマザクラ (*Prunus jamasakura*), ミズキ and トチノキ are written by mappers and are not in the list. For another country, count its use (`bun run data-usage`) and check the names.
 - **Names in 13 languages, of uneven depth.** Everyone else finds a tree by its scientific name. A name that is missing is left empty, the scientific one is shown.
 - **Street tree cultivars come from Germany**, fruit cultivars from Wikidata with a leaning to German ones. Any other can be typed.
 - **The worldwide counts are of June 2026**, a saved taginfo snapshot (`bun run data-usage-world`).

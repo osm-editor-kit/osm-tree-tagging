@@ -36,7 +36,7 @@ Written by `scripts/4-build.ts`; numbers in brackets are uses in OSM: worldwide 
     },
     "ja": {
       "genera": 181,
-      "species": 401,
+      "species": 402,
       "coveredNamesInOsm": 0.946
     },
     "ro": {
