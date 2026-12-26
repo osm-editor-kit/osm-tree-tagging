@@ -10,6 +10,7 @@ import { getRouteApi, Link } from '@tanstack/react-router'
 import { clsx } from 'clsx'
 import { useLayoutEffect, useRef, useState } from 'react'
 import { type Node, nodeById, pathTo, roots } from './familyTree.ts'
+import { taginfoUrl, treesOnMap } from './osmLinks.ts'
 import { applyEdits, type TagRecord } from './tags.ts'
 import { Card, ExternalLink } from './ui.tsx'
 
@@ -203,7 +204,7 @@ function NodeButton(props: {
       aria-expanded={node.children.length > 0 ? isOpen : undefined}
       aria-current={isSelected || undefined}
       onClick={props.onClick}
-      title={`${node.name}${node.uses ? `: ${node.uses.toLocaleString('en')} in OpenStreetMap` : ''}`}
+      title={`${node.name}${node.uses ? `: ${node.uses.toLocaleString('en')} ${countedIn(node)}` : ''}`}
       className="group flex w-full min-w-0 cursor-pointer items-center rounded-md py-1 text-left text-sm focus-visible:outline-2 focus-visible:outline-green-600"
     >
       <span className="flex shrink-0 justify-center" style={{ width: LABEL - 5 }}>
@@ -236,6 +237,9 @@ function NodeButton(props: {
   )
 }
 
+/** Cultivars are counted in the extract of Germany only (docs/data.md) */
+const countedIn = ({ rank }: Node) => (rank === 'cultivar' ? 'in Germany' : 'in OpenStreetMap')
+
 /** What the picked branch is, and the tags of it */
 function Details({ node, tags }: { node: Node; tags: TagRecord }) {
   const { taxon } = node
@@ -254,8 +258,9 @@ function Details({ node, tags }: { node: Node; tags: TagRecord }) {
   const below = node.children[0]?.rank
   const plural = { class: '', family: 'families', genus: 'genera', species: 'species', cultivar: 'cultivars' } // prettier-ignore
   const single = { ...plural, family: 'family', genus: 'genus', cultivar: 'cultivar' }
+  const onMap = treesOnMap(node)
   const facts = [
-    node.uses > 0 && `${node.uses.toLocaleString('en')} in OpenStreetMap`,
+    node.uses > 0 && `${node.uses.toLocaleString('en')} ${countedIn(node)}`,
     below &&
       `${node.children.length} ${(node.children.length === 1 ? single : plural)[below]} in the list`,
   ].filter(Boolean)
@@ -277,6 +282,16 @@ function Details({ node, tags }: { node: Node; tags: TagRecord }) {
             </ExternalLink>
           </>
         )}
+        {onMap && (
+          <>
+            {' · '}
+            <ExternalLink href={onMap.url}>
+              {onMap.isWorldwide
+                ? 'Show them all on a map'
+                : 'Show them on a map, section by section'}
+            </ExternalLink>
+          </>
+        )}
       </p>
       {taxon && (
         <dl className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
@@ -291,12 +306,16 @@ function Details({ node, tags }: { node: Node; tags: TagRecord }) {
       {own && (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           {Object.entries(own).map(([key, value]) => (
-            <code
+            <a
               key={key}
-              className="rounded-sm bg-white px-1.5 py-0.5 text-xs outline-1 -outline-offset-1 outline-gray-200 dark:bg-white/5 dark:outline-white/10"
+              href={taginfoUrl(key, value!)}
+              target="_blank"
+              rel="noreferrer"
+              title="Open in taginfo"
+              className="rounded-sm bg-white px-1.5 py-0.5 font-mono text-xs outline-1 -outline-offset-1 outline-gray-200 hover:text-green-700 hover:underline dark:bg-white/5 dark:outline-white/10 dark:hover:text-green-400"
             >
               {key}={value}
-            </code>
+            </a>
           ))}
           <Link
             to="/"
