@@ -156,7 +156,7 @@ $('rows').append(...table.map(({ row }) => row))
 
 const count = (rank: Taxon['rank']) => TAXA.filter((taxon) => taxon.rank === rank).length
 $('stats').textContent =
-  `${count('genus')} genera, ${count('species')} species and ${CULTIVARS.length} cultivars, chosen for Germany. Counts from ${DATA_UNTIL.slice(0, 10)}.`
+  `${count('genus')} genera, ${count('species')} species and ${CULTIVARS.length} cultivars from all over the world. Counts from ${DATA_UNTIL.slice(0, 10)}.`
 
 search.addEventListener('input', renderHits)
 search.addEventListener('keydown', (event) => {

@@ -4,7 +4,7 @@ export type Taxon = {
   /** As it is written into the tag: `Prunus avium`, `Tilia × europaea`, `Malus` */
   latin: string
   rank: 'genus' | 'species'
-  /** Trees in the region that have it */
+  /** How often OSM has it, worldwide; the order of the offers */
   uses: number
   wikidata?: string
   /** A fruit or nut tree of the curated list */
@@ -34,6 +34,6 @@ export type Group = {
   enAlso?: string[]
 }
 
-export type Data = { region: string; dataUntil: string; taxa: Taxon[]; groups: Group[] }
+export type Data = { dataUntil: string; taxa: Taxon[]; groups: Group[] }
 export type Tags = Readonly<Record<string, string | undefined>>
 export type TagEdit = { key: string; value: string | undefined }

@@ -4,16 +4,27 @@
  */
 import { existsSync } from 'node:fs'
 import fruit from '../packages/data/curated/fruit.json'
+import decisions from '../packages/data/curated/names.json'
 import { plain, pool, source, sparql } from './lib.ts'
 
 const MIN_USES = 3
+const MIN_USES_WORLD = 100
 type Usage = { genus: Record<string, number>; species: Record<string, number> }
 const usage = (await Bun.file(source('usage-de.json')).json()) as Usage
-const inUse = (counts: Record<string, number>) =>
-  Object.keys(counts).filter((name) => counts[name]! >= MIN_USES)
-const species = [...new Set([...inUse(usage.species), ...Object.keys(fruit.species)])]
+const world = (await Bun.file(source('usage-world.json')).json()) as Usage
+const inUse = (rank: 'genus' | 'species') => [
+  ...Object.keys(usage[rank]).filter((name) => usage[rank][name]! >= MIN_USES),
+  ...Object.keys(world[rank]).filter((name) => world[rank][name]! >= MIN_USES_WORLD),
+]
+const species = [
+  ...new Set([
+    ...inUse('species'),
+    ...Object.keys(fruit.species),
+    ...Object.values(decisions.synonyms),
+  ]),
+]
 const names = [
-  ...new Set([...species, ...species.map((name) => name.split(' ')[0]!), ...inUse(usage.genus)]),
+  ...new Set([...species, ...species.map((name) => name.split(' ')[0]!), ...inUse('genus')]),
 ].sort()
 
 const cached = async (file: string) =>

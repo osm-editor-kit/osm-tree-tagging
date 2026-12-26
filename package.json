@@ -18,6 +18,7 @@
     "data-cultivars": "bun scripts/3-cultivars.ts",
     "data-references": "bun scripts/2-references.ts",
     "data-usage": "bun scripts/1-usage.ts",
+    "data-usage-world": "bun scripts/1-usage-world.ts",
     "dev:demo": "bun run build:packages && bun run --cwd apps/demo dev",
     "format": "oxfmt --config oxfmt.config.mjs --write .",
     "format-check": "oxfmt --config oxfmt.config.mjs --check .",

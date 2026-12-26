@@ -1,6 +1,6 @@
 # @osm-editor-kit/tree-taxonomy-data
 
-Trees for OpenStreetMap editors: people type "Kirsche", "small-leaved lime" or "Boskoop", the tags get `genus`, `species` and `taxon:cultivar`. ESM-only, no dependencies, about 40 kB gzipped. The list is chosen for Germany, names are German and English.
+Trees for OpenStreetMap editors: people type "Kirsche", "small-leaved lime" or "Boskoop", the tags get `genus`, `species` and `taxon:cultivar`. ESM-only, no dependencies, about 55 kB gzipped. Trees from all over the world, names in German and English.
 
 ## How it works
 
@@ -48,7 +48,7 @@ editsFor(tags, hit.choice, 'de')
 
 ## What is in the list
 
-111 genera, 307 species and 831 cultivars. Trees that are common in Germany in OpenStreetMap get in, plus fruit and nut trees. Whether a name is right is decided by GBIF and Wikidata, never by how often it is mapped. The cultivars of street trees were only checked by hand.
+245 genera, 601 species and 831 cultivars. Trees that OpenStreetMap has at least 100 times worldwide get in, or 5 times in Germany, plus fruit and nut trees. Whether a name is right is decided by GBIF and Wikidata, never by how often it is mapped. The cultivars of street trees come from Germany and were only checked by hand.
 
 Apply all edits of a call as one change. Why these tags: [tagging](https://github.com/osm-editor-kit/osm-tree-tagging/blob/main/docs/tagging.md). Where the names come from, and what is missing: [data](https://github.com/osm-editor-kit/osm-tree-tagging/blob/main/docs/data.md).
 

@@ -45,6 +45,26 @@
    ]
   }
  ],
+ "Abies balsamea": [
+  {
+   "id": "Q428023",
+   "name": "Abies balsamea",
+   "links": 49,
+   "wfo": "wfo-0000511004",
+   "rank": "Q7432",
+   "de": "Balsam-Tanne",
+   "en": "Abies balsamea",
+   "enAlso": [
+    "balsam fir",
+    "balm of Gilead",
+    "Canadian balsam fir",
+    "fir balsam"
+   ],
+   "enCommon": [
+    "Balsam Fir"
+   ]
+  }
+ ],
  "Abies cephalonica": [
   {
    "id": "Q854892",
@@ -362,6 +382,219 @@
    ]
   }
  ],
+ "Acacia baileyana": [
+  {
+   "id": "Q9562555",
+   "name": "Acacia baileyana",
+   "links": 27,
+   "wfo": "wfo-0000189913",
+   "rank": "Q7432",
+   "de": "Cootamundra-Akazie",
+   "en": "Acacia baileyana",
+   "deAlso": [
+    "Acacia baileyana",
+    "Baileys Akazie"
+   ],
+   "enAlso": [
+    "Cootamundra wattle",
+    "Bailey's wattle",
+    "golden mimosa"
+   ],
+   "enCommon": [
+    "cootamundra wattle"
+   ]
+  }
+ ],
+ "Acacia dealbata": [
+  {
+   "id": "Q757123",
+   "name": "Acacia dealbata",
+   "links": 46,
+   "wfo": "wfo-0000192338",
+   "rank": "Q7432",
+   "de": "Silber-Akazie",
+   "en": "silver wattle",
+   "deAlso": [
+    "Acacia dealbata",
+    "Silberakazie"
+   ],
+   "enAlso": [
+    "mimosa",
+    "Acacia dealbata",
+    "blue wattle"
+   ],
+   "enCommon": [
+    "Silver Wattle"
+   ]
+  }
+ ],
+ "Acacia floribunda": [
+  {
+   "id": "Q3296747",
+   "name": "Acacia floribunda",
+   "links": 14,
+   "wfo": "wfo-0000192754",
+   "rank": "Q7432",
+   "de": "Acacia floribunda",
+   "en": "White sally wattle",
+   "enAlso": [
+    "Acacia floribunda",
+    "gossamer wattle",
+    "river wattle",
+    "white-sallow wattle"
+   ]
+  }
+ ],
+ "Acacia implexa": [
+  {
+   "id": "Q2705505",
+   "name": "Acacia implexa",
+   "links": 15,
+   "wfo": "wfo-0000192743",
+   "rank": "Q7432",
+   "de": "Acacia implexa",
+   "en": "Hickory wattle",
+   "enAlso": [
+    "Lightwood",
+    "Hickory",
+    "Acacia implexa"
+   ],
+   "enCommon": [
+    "screw-pod wattle"
+   ]
+  }
+ ],
+ "Acacia iteaphylla": [
+  {
+   "id": "Q15287407",
+   "name": "Acacia iteaphylla",
+   "links": 12,
+   "wfo": "wfo-0000186229",
+   "rank": "Q7432",
+   "de": "Weidenblättrige Akazie",
+   "en": "Willow-leaved wattle",
+   "deAlso": [
+    "Acacia iteaphylla"
+   ],
+   "enAlso": [
+    "Acacia iteaphylla",
+    "Flinders Range wattle",
+    "Port Lincoln wattle",
+    "winter wattle"
+   ]
+  }
+ ],
+ "Acacia mearnsii": [
+  {
+   "id": "Q311430",
+   "name": "Acacia mearnsii",
+   "links": 26,
+   "wfo": "wfo-0000203882",
+   "rank": "Q7432",
+   "de": "Acacia mearnsii",
+   "en": "Black wattle",
+   "deAlso": [
+    "Acacia mearnsi",
+    "Gerberakazie",
+    "grüne Akazie",
+    "Schwarzholzakazie"
+   ],
+   "enAlso": [
+    "Tan wattle",
+    "Acacia mearnsii",
+    "Green wattle",
+    "Late black wattle"
+   ],
+   "enCommon": [
+    "black wattle"
+   ]
+  }
+ ],
+ "Acacia melanoxylon": [
+  {
+   "id": "Q386585",
+   "name": "Acacia melanoxylon",
+   "links": 32,
+   "wfo": "wfo-0000204086",
+   "rank": "Q7432",
+   "de": "Acacia melanoxylon",
+   "en": "Australian blackwood",
+   "deAlso": [
+    "Australische Schwarzholz-Akazie"
+   ],
+   "enAlso": [
+    "hickory",
+    "blackwood acacia",
+    "mudgerabah",
+    "sally wattle",
+    "Tasmanian blackwood",
+    "blackwood",
+    "Acacia melanoxylon"
+   ],
+   "enCommon": [
+    "blackwood"
+   ]
+  }
+ ],
+ "Acacia nilotica": [
+  {
+   "id": "Q1621617",
+   "name": "Acacia nilotica",
+   "links": 0,
+   "wfo": "wfo-0000205536",
+   "rank": "Q7432",
+   "de": "Acacia nilotica",
+   "en": "Acacia nilotica",
+   "enAlso": [
+    "Gum arabic tree"
+   ],
+   "enCommon": [
+    "gum arabic tree"
+   ]
+  }
+ ],
+ "Acacia peuce": [
+  {
+   "id": "Q9567960",
+   "name": "Acacia peuce",
+   "links": 10,
+   "wfo": "wfo-0000185338",
+   "rank": "Q7432",
+   "de": "Acacia peuce",
+   "en": "Acacia peuce"
+  }
+ ],
+ "Acacia pycnantha": [
+  {
+   "id": "Q516233",
+   "name": "Acacia pycnantha",
+   "links": 33,
+   "wfo": "wfo-0000210558",
+   "rank": "Q7432",
+   "de": "Gold-Akazie",
+   "en": "Golden wattle",
+   "deAlso": [
+    "Acacia pycnantha"
+   ],
+   "enAlso": [
+    "Acacia pycnantha"
+   ],
+   "enCommon": [
+    "golden wattle"
+   ]
+  }
+ ],
+ "Acacia raddiana": [
+  {
+   "id": "Q6597813",
+   "name": "Acacia raddiana",
+   "links": 5,
+   "wfo": "wfo-0000211296",
+   "rank": "Q7432",
+   "de": "Acacia raddiana",
+   "en": "Acacia raddiana"
+  }
+ ],
  "Acer": [
   {
    "id": "Q42292",
@@ -386,6 +619,30 @@
    ],
    "enCommon": [
     "maple"
+   ]
+  }
+ ],
+ "Acer × freemanii": [
+  {
+   "id": "Q9577378",
+   "name": "Acer × freemanii",
+   "links": 11,
+   "wfo": "wfo-0000514248",
+   "rank": "Q1306176",
+   "de": "Acer ×freemanii",
+   "deAlso": [
+    "Acer freemanii-x [A. rubrum ×A. saccharinum]"
+   ],
+   "enAlso": [
+    "Acer freemanii-× [A. rubrum ×A. saccharinum]",
+    "Acer freemanii-x [A. rubrum ×A. saccharinum]",
+    "Freeman maple",
+    "Freeman's maple",
+    "Freemans maple"
+   ],
+   "enCommon": [
+    "Freeman maple",
+    "Freeman's maple"
    ]
   }
  ],
@@ -894,6 +1151,156 @@
   }
  ],
  "Acerifolia": [],
+ "Aciniatum": [],
+ "Aciniatum wieri": [],
+ "Actinidia": [
+  {
+   "id": "Q164898",
+   "name": "Actinidia",
+   "links": 49,
+   "wfo": "wfo-4000000499",
+   "rank": "Q34740",
+   "de": "Strahlengriffel",
+   "en": "Actinidia",
+   "deAlso": [
+    "Actinidia"
+   ],
+   "enCommon": [
+    "actinidia"
+   ]
+  }
+ ],
+ "Adansonia": [
+  {
+   "id": "Q157991",
+   "name": "Adansonia",
+   "links": 92,
+   "wfo": "wfo-4000000560",
+   "rank": "Q34740",
+   "de": "Affenbrotbäume",
+   "en": "Adansonia",
+   "deAlso": [
+    "Adansonia",
+    "Affenbrotbaum"
+   ],
+   "enAlso": [
+    "baobabs",
+    "adansonias"
+   ],
+   "deCommon": [
+    "Affenbrotbaum"
+   ],
+   "enCommon": [
+    "Baobab"
+   ]
+  }
+ ],
+ "Adansonia digitata": [
+  {
+   "id": "Q158742",
+   "name": "Adansonia digitata",
+   "links": 83,
+   "wfo": "wfo-0000519672",
+   "rank": "Q7432",
+   "de": "Afrikanischer Affenbrotbaum",
+   "en": "Adansonia digitata",
+   "deAlso": [
+    "Adansonia digitata",
+    "Adansonia subg. Adansonia",
+    "Afrikanischer Baobab",
+    "Baobab africain"
+   ],
+   "enAlso": [
+    "African baobab",
+    "common baobab"
+   ],
+   "enCommon": [
+    "African Baobab"
+   ]
+  }
+ ],
+ "Adansonia grandidieri": [
+  {
+   "id": "Q311325",
+   "name": "Adansonia grandidieri",
+   "links": 38,
+   "wfo": "wfo-0000519676",
+   "rank": "Q7432",
+   "de": "Adansonia grandidieri",
+   "en": "Adansonia grandidieri",
+   "enAlso": [
+    "giant baobab",
+    "Grandidier’s baobab",
+    "renala",
+    "reniala"
+   ],
+   "enCommon": [
+    "Grandidier's Baobab"
+   ]
+  }
+ ],
+ "Adenanthera": [
+  {
+   "id": "Q743249",
+   "name": "Adenanthera",
+   "links": 21,
+   "wfo": "wfo-4000000594",
+   "rank": "Q34740",
+   "de": "Adenanthera",
+   "en": "Adenanthera",
+   "enCommon": [
+    "beadtree"
+   ]
+  }
+ ],
+ "Adenanthera pavonina": [
+  {
+   "id": "Q2717414",
+   "name": "Adenanthera pavonina",
+   "links": 42,
+   "wfo": "wfo-0000173869",
+   "rank": "Q7432",
+   "de": "Adenanthera pavonina",
+   "en": "Adenanthera pavonina",
+   "enAlso": [
+    "red sandalwood",
+    "peacock flower fence"
+   ],
+   "enCommon": [
+    "Red Sandalwood"
+   ]
+  }
+ ],
+ "Adonidia": [
+  {
+   "id": "Q13091227",
+   "name": "Adonidia",
+   "links": 10,
+   "wfo": "wfo-4000000718",
+   "rank": "Q34740",
+   "de": "Adonidia",
+   "en": "Adonidia"
+  }
+ ],
+ "Adonidia merrillii": [
+  {
+   "id": "Q652839",
+   "name": "Adonidia merrillii",
+   "links": 15,
+   "wfo": "wfo-0000792931",
+   "rank": "Q7432",
+   "de": "Adonidia merrillii",
+   "en": "Adonidia merrillii",
+   "enAlso": [
+    "Christmas palm",
+    "Manila palm"
+   ],
+   "enCommon": [
+    "Manila palm",
+    "Manila Palm"
+   ]
+  }
+ ],
  "Aeculus": [],
  "Aesculus": [
   {
@@ -1062,6 +1469,7 @@
    ]
   }
  ],
+ "Aesculus rubicunda": [],
  "Aesculus turbinata": [
   {
    "id": "Q1132580",
@@ -1079,6 +1487,129 @@
    "enCommon": [
     "Japanese Horse-chestnut"
    ]
+  }
+ ],
+ "Agave": [
+  {
+   "id": "Q155874",
+   "name": "Agave",
+   "links": 89,
+   "wfo": "wfo-4000000928",
+   "rank": "Q34740",
+   "de": "Agaven",
+   "en": "Agave",
+   "deAlso": [
+    "Agave",
+    "Littaea",
+    "Maguey",
+    "Manfreda",
+    "Jahrhundertpflanze"
+   ],
+   "enAlso": [
+    "agaves",
+    "century plant"
+   ],
+   "deCommon": [
+    "Agaven"
+   ]
+  }
+ ],
+ "Agave americana": [
+  {
+   "id": "Q161115",
+   "name": "Agave americana",
+   "links": 56,
+   "wfo": "wfo-0000754119",
+   "rank": "Q7432",
+   "de": "Agave americana",
+   "en": "Agave americana",
+   "deAlso": [
+    "Agave américain"
+   ],
+   "enAlso": [
+    "agave",
+    "maguey",
+    "century plant",
+    "American aloe",
+    "yellow agave"
+   ],
+   "enCommon": [
+    "American Aloe",
+    "American century plant",
+    "Century plant"
+   ]
+  }
+ ],
+ "Agave tequilana": [
+  {
+   "id": "Q311065",
+   "name": "Agave tequilana",
+   "links": 37,
+   "wfo": "wfo-0000754855",
+   "rank": "Q7432",
+   "de": "Agave tequilana",
+   "en": "Agave tequilana",
+   "deAlso": [
+    "Blaue Agave"
+   ],
+   "enAlso": [
+    "agave azul",
+    "blue agave",
+    "tequila agave"
+   ],
+   "enCommon": [
+    "tequila agave"
+   ]
+  }
+ ],
+ "Aglaia odorata": [
+  {
+   "id": "Q2674471",
+   "name": "Aglaia odorata",
+   "links": 21,
+   "wfo": "wfo-0000524243",
+   "rank": "Q7432",
+   "de": "Aglaia odorata",
+   "en": "Aglaia odorata",
+   "enAlso": [
+    "Chinese perfume tree"
+   ],
+   "enCommon": [
+    "Chinese perfume tree"
+   ]
+  }
+ ],
+ "Agonis": [
+  {
+   "id": "Q960200",
+   "name": "Agonis",
+   "links": 17,
+   "wfo": "wfo-4000000968",
+   "rank": "Q34740",
+   "de": "Agonis",
+   "en": "Agonis"
+  },
+  {
+   "id": "Q17396923",
+   "name": "Agonis",
+   "links": 4,
+   "rank": "Q34740",
+   "de": "Agonis",
+   "en": "Agonis",
+   "deAlso": [
+    "Agonis (ICZN)"
+   ]
+  }
+ ],
+ "Agonis flexuosa": [
+  {
+   "id": "Q4693406",
+   "name": "Agonis flexuosa",
+   "links": 14,
+   "wfo": "wfo-0000925185",
+   "rank": "Q7432",
+   "de": "Agonis flexuosa",
+   "en": "Agonis flexuosa"
   }
  ],
  "Ahorn": [],
@@ -1182,7 +1713,72 @@
    ]
   }
  ],
+ "Albizia lebbeck": [
+  {
+   "id": "Q2717846",
+   "name": "Albizia lebbeck",
+   "links": 38,
+   "wfo": "wfo-0000184271",
+   "rank": "Q7432",
+   "de": "Albizia lebbeck",
+   "en": "Albizia lebbeck",
+   "enAlso": [
+    "Siris",
+    "Labakh",
+    "Sirisa"
+   ],
+   "enCommon": [
+    "woman's tongue"
+   ]
+  }
+ ],
+ "Albizia saman": [
+  {
+   "id": "Q15283786",
+   "name": "Albizia saman",
+   "links": 1,
+   "wfo": "wfo-0000185958",
+   "rank": "Q7432",
+   "de": "Albizia saman",
+   "en": "Albizia saman"
+  }
+ ],
  "Alkmene": [],
+ "Allocasuarina": [
+  {
+   "id": "Q135346",
+   "name": "Allocasuarina",
+   "links": 20,
+   "wfo": "wfo-4000001271",
+   "rank": "Q34740",
+   "de": "Allocasuarina",
+   "en": "Allocasuarina",
+   "deAlso": [
+    "Allocasuarinen"
+   ],
+   "enCommon": [
+    "sheoaks"
+   ]
+  }
+ ],
+ "Allocasuarina verticillata": [
+  {
+   "id": "Q4732995",
+   "name": "Allocasuarina verticillata",
+   "links": 14,
+   "wfo": "wfo-0000526492",
+   "rank": "Q7432",
+   "de": "Allocasuarina verticillata",
+   "en": "Allocasuarina verticillata",
+   "enAlso": [
+    "Drooping Sheoak"
+   ],
+   "enCommon": [
+    "drooping she-oak",
+    "Drooping Sheoak"
+   ]
+  }
+ ],
  "Alnus": [
   {
    "id": "Q25239",
@@ -1370,6 +1966,21 @@
    ]
   }
  ],
+ "Amelanchier × grandiflora": [
+  {
+   "id": "Q4742178",
+   "name": "Amelanchier × grandiflora",
+   "links": 5,
+   "wfo": "wfo-0001009385",
+   "rank": "Q1306176",
+   "de": "Amelanchier × grandiflora",
+   "en": "Amelanchier × grandiflora",
+   "enAlso": [
+    "Amelanchier ×grandiflora",
+    "Amelanchier grandiflora"
+   ]
+  }
+ ],
  "Amelanchier arborea": [
   {
    "id": "Q2842647",
@@ -1529,6 +2140,113 @@
    "en": "Amygdaleae"
   }
  ],
+ "Ananas": [
+  {
+   "id": "Q147316",
+   "name": "Ananas",
+   "links": 61,
+   "wfo": "wfo-4000001840",
+   "rank": "Q34740",
+   "de": "Ananas",
+   "en": "Ananas",
+   "enCommon": [
+    "pineapple",
+    "Pineapples"
+   ]
+  }
+ ],
+ "Ananas comosus": [
+  {
+   "id": "Q1493",
+   "name": "Ananas comosus",
+   "links": 156,
+   "wfo": "wfo-0000339432",
+   "rank": "Q7432",
+   "de": "Ananas comosus",
+   "en": "Ananas comosus",
+   "enAlso": [
+    "pineapple",
+    "anana",
+    "ananas"
+   ],
+   "enCommon": [
+    "pineapple"
+   ]
+  }
+ ],
+ "Angophora": [
+  {
+   "id": "Q1904772",
+   "name": "Angophora",
+   "links": 18,
+   "wfo": "wfo-4000002101",
+   "rank": "Q34740",
+   "de": "Angophora",
+   "en": "Angophora"
+  }
+ ],
+ "Angophora costata": [
+  {
+   "id": "Q4564056",
+   "name": "Angophora costata",
+   "links": 16,
+   "wfo": "wfo-0000973356",
+   "rank": "Q7432",
+   "de": "Angophora costata",
+   "en": "Angophora costata",
+   "enAlso": [
+    "rusty gum",
+    "smooth-barked apple",
+    "Sydney red gum"
+   ],
+   "enCommon": [
+    "Sydney red gum"
+   ]
+  }
+ ],
+ "Angophora hispida": [
+  {
+   "id": "Q4564065",
+   "name": "Angophora hispida",
+   "links": 14,
+   "wfo": "wfo-0000973452",
+   "rank": "Q7432",
+   "de": "Angophora hispida",
+   "en": "Angophora hispida",
+   "enAlso": [
+    "Dwarf apple"
+   ]
+  }
+ ],
+ "Annona": [
+  {
+   "id": "Q21440678",
+   "name": "Annona",
+   "links": 3,
+   "rank": "Q34740",
+   "de": "Annona",
+   "en": "Annona"
+  },
+  {
+   "id": "Q275737",
+   "name": "Annona",
+   "links": 58,
+   "wfo": "wfo-4000002240",
+   "rank": "Q34740",
+   "de": "Annona",
+   "en": "Annona",
+   "deAlso": [
+    "Annonen",
+    "Anone"
+   ],
+   "enAlso": [
+    "Anona"
+   ],
+   "enCommon": [
+    "annona"
+   ]
+  }
+ ],
  "Apfel": [],
  "Apfel birne": [],
  "Apfelbaum": [],
@@ -1552,6 +2270,32 @@
    ],
    "enCommon": [
     "Araucaria"
+   ]
+  }
+ ],
+ "Araucaria angustifolia": [
+  {
+   "id": "Q899179",
+   "name": "Araucaria angustifolia",
+   "links": 41,
+   "wfo": "wfo-0000260143",
+   "rank": "Q7432",
+   "de": "Brasilianische Araukarie",
+   "en": "Araucaria angustifolia",
+   "deAlso": [
+    "Araucaria brasiliana",
+    "Araucaria angustifolia",
+    "Brasilkiefer"
+   ],
+   "enAlso": [
+    "Parana pine",
+    "Parana Araucaria"
+   ],
+   "enCommon": [
+    "Candelabra Tree",
+    "parana pine",
+    "Parana Pine",
+    "Paraná-pine"
    ]
   }
  ],
@@ -1584,6 +2328,31 @@
    ]
   }
  ],
+ "Araucaria heterophylla": [
+  {
+   "id": "Q161070",
+   "name": "Araucaria heterophylla",
+   "links": 52,
+   "wfo": "wfo-0000260389",
+   "rank": "Q7432",
+   "de": "Zimmertanne",
+   "en": "Araucaria heterophylla",
+   "deAlso": [
+    "Araucaria heterophylla",
+    "Norfolk-Tanne"
+   ],
+   "enAlso": [
+    "Norfolk Island pine",
+    "Araucaria excelsa",
+    "Norfolk pine",
+    "star pine"
+   ],
+   "enCommon": [
+    "Norfolk Island Araucaria"
+   ]
+  }
+ ],
+ "Arbre": [],
  "Arbutus": [
   {
    "id": "Q430057",
@@ -1598,6 +2367,85 @@
    ],
    "enCommon": [
     "madrone"
+   ]
+  }
+ ],
+ "Arbutus unedo": [
+  {
+   "id": "Q329046",
+   "name": "Arbutus unedo",
+   "links": 61,
+   "wfo": "wfo-0000543204",
+   "rank": "Q7432",
+   "de": "Westlicher Erdbeerbaum",
+   "en": "Arbutus unedo",
+   "deAlso": [
+    "Arbousier",
+    "Arbutus unedo"
+   ],
+   "enAlso": [
+    "strawberry tree",
+    "Irish strawberry tree",
+    "Mamkamla"
+   ],
+   "enCommon": [
+    "Strawberry-tree"
+   ]
+  }
+ ],
+ "Archontophoenix": [
+  {
+   "id": "Q1042895",
+   "name": "Archontophoenix",
+   "links": 23,
+   "wfo": "wfo-4000002911",
+   "rank": "Q34740",
+   "de": "Archontophoenix",
+   "en": "Archontophoenix",
+   "enCommon": [
+    "Alexander",
+    "King",
+    "archontophoenix",
+    "Piccabean and Bangalow palms"
+   ]
+  }
+ ],
+ "Archontophoenix alexandrae": [
+  {
+   "id": "Q1831486",
+   "name": "Archontophoenix alexandrae",
+   "links": 22,
+   "wfo": "wfo-0000260904",
+   "rank": "Q7432",
+   "de": "Archontophoenix alexandrae",
+   "en": "Archontophoenix alexandrae",
+   "enAlso": [
+    "feather palm",
+    "Alexandra palm",
+    "King palm",
+    "northern bangalow palm"
+   ],
+   "enCommon": [
+    "Alexandra palm"
+   ]
+  }
+ ],
+ "Areca": [
+  {
+   "id": "Q157289",
+   "name": "Areca",
+   "links": 34,
+   "wfo": "wfo-4000002953",
+   "rank": "Q34740",
+   "de": "Betelpalmen",
+   "en": "Areca",
+   "deAlso": [
+    "Betelpalme",
+    "Areca"
+   ],
+   "enCommon": [
+    "areca palm",
+    "Betel Nut Palms"
    ]
   }
  ],
@@ -1659,6 +2507,138 @@
    "en": "Aria edulis"
   }
  ],
+ "Aronia prunifolia": [],
+ "Artocarpus": [
+  {
+   "id": "Q161085",
+   "name": "Artocarpus",
+   "links": 52,
+   "wfo": "wfo-4000003191",
+   "rank": "Q34740",
+   "de": "Brotfruchtbäume",
+   "en": "Artocarpus",
+   "deAlso": [
+    "Artocarpus"
+   ],
+   "deCommon": [
+    "Brotfruchtbäume"
+   ],
+   "enCommon": [
+    "breadfruit",
+    "Bread fruit"
+   ]
+  }
+ ],
+ "Artocarpus altilis": [
+  {
+   "id": "Q14677",
+   "name": "Artocarpus altilis",
+   "links": 101,
+   "wfo": "wfo-0000550425",
+   "rank": "Q7432",
+   "de": "Brotfruchtbaum",
+   "en": "breadfruit",
+   "deAlso": [
+    "Artocarpus altilis"
+   ],
+   "enAlso": [
+    "Artocarpus altilis",
+    "bread fruit",
+    "breadfruit tree",
+    "breadfruit-tree",
+    "breadnut",
+    "dugdug"
+   ],
+   "deCommon": [
+    "Brotfruchtbaum"
+   ],
+   "enCommon": [
+    "breadfruit",
+    "Breadfruit",
+    "Breadnut",
+    "Breadfruit Tree",
+    "dugdug"
+   ]
+  }
+ ],
+ "Artocarpus heterophyllus": [
+  {
+   "id": "Q45757",
+   "name": "Artocarpus heterophyllus",
+   "links": 119,
+   "wfo": "wfo-0000550491",
+   "rank": "Q7432",
+   "de": "Jackfrucht",
+   "en": "Artocarpus heterophyllus",
+   "deAlso": [
+    "Jackbaumfrucht",
+    "Artocarpus heterophyllus",
+    "Jackbaum",
+    "Jackfruit",
+    "Jakobsfrucht"
+   ],
+   "enAlso": [
+    "jackfruit",
+    "jack tree",
+    "Artocarpus macrocrapon",
+    "jackfruit tree",
+    "nangka Tree"
+   ],
+   "enCommon": [
+    "jackfruit tree"
+   ]
+  }
+ ],
+ "Arundo": [
+  {
+   "id": "Q165263",
+   "name": "Arundo",
+   "links": 34,
+   "wfo": "wfo-4000003205",
+   "rank": "Q34740",
+   "de": "Arundo",
+   "en": "Arundo",
+   "deAlso": [
+    "trsť"
+   ],
+   "enAlso": [
+    "trsť"
+   ],
+   "enCommon": [
+    "giant reed"
+   ]
+  }
+ ],
+ "Arundo donax": [
+  {
+   "id": "Q161114",
+   "name": "Arundo donax",
+   "links": 53,
+   "wfo": "wfo-0000850932",
+   "rank": "Q7432",
+   "de": "Pfahlrohr",
+   "en": "Arundo donax",
+   "deAlso": [
+    "Arundo donax",
+    "Canne de Provence",
+    "Riesenschilf",
+    "trsť rákosovitá"
+   ],
+   "enAlso": [
+    "arundo",
+    "carrizo cane",
+    "Colorado river weed",
+    "elephant reed",
+    "giant reed",
+    "Spanish cane",
+    "trsť rákosovitá",
+    "wild cane"
+   ],
+   "enCommon": [
+    "Giant Reed"
+   ]
+  }
+ ],
  "Asimina": [
   {
    "id": "Q288443",
@@ -1700,7 +2680,213 @@
    ]
   }
  ],
+ "Averrhoa": [
+  {
+   "id": "Q2697217",
+   "name": "Averrhoa",
+   "links": 31,
+   "wfo": "wfo-4000003768",
+   "rank": "Q34740",
+   "de": "Averrhoa",
+   "en": "Averrhoa",
+   "enCommon": [
+    "averrhoa"
+   ]
+  }
+ ],
+ "Averrhoa bilimbi": [
+  {
+   "id": "Q237465",
+   "name": "Averrhoa bilimbi",
+   "links": 67,
+   "wfo": "wfo-0000557404",
+   "rank": "Q7432",
+   "de": "Gurkenbaum",
+   "en": "Averrhoa bilimbi",
+   "deAlso": [
+    "Averrhoa bilimbi",
+    "Bilimbi"
+   ],
+   "enAlso": [
+    "bilimbi",
+    "cucumber tree",
+    "tree sorrel"
+   ],
+   "enCommon": [
+    "bilimbi"
+   ]
+  }
+ ],
+ "Azadirachta": [
+  {
+   "id": "Q21698",
+   "name": "Azadirachta",
+   "links": 23,
+   "wfo": "wfo-4000003809",
+   "rank": "Q34740",
+   "de": "Azadirachta",
+   "en": "Azadirachta",
+   "enAlso": [
+    "Neem"
+   ],
+   "enCommon": [
+    "azadirachta"
+   ]
+  }
+ ],
+ "Azadirachta indica": [
+  {
+   "id": "Q142833675",
+   "name": "Azadirachta indica",
+   "links": 0,
+   "rank": "Q7432",
+   "en": "Neem leaf",
+   "enAlso": [
+    "Neem"
+   ]
+  },
+  {
+   "id": "Q170461",
+   "name": "Azadirachta indica",
+   "links": 91,
+   "wfo": "wfo-0000557668",
+   "rank": "Q7432",
+   "de": "Niembaum",
+   "en": "Azadirachta indica",
+   "deAlso": [
+    "Neem",
+    "Niem",
+    "Paternosterbaum",
+    "Azadirachta indica",
+    "Margosa",
+    "Neembaum",
+    "Zederach",
+    "Zedrach"
+   ],
+   "enAlso": [
+    "neem tree",
+    "neem"
+   ],
+   "deCommon": [
+    "Niembaum"
+   ],
+   "enCommon": [
+    "neem",
+    "Neem Tree"
+   ]
+  }
+ ],
+ "Banksia": [
+  {
+   "id": "Q131258",
+   "name": "Banksia",
+   "links": 41,
+   "wfo": "wfo-4000004025",
+   "rank": "Q34740",
+   "de": "Banksia",
+   "en": "Banksia",
+   "deAlso": [
+    "Banksien"
+   ],
+   "enAlso": [
+    "banksia"
+   ],
+   "enCommon": [
+    "Australian Honeysuckle",
+    "banksia"
+   ]
+  }
+ ],
+ "Banksia integrifolia": [
+  {
+   "id": "Q1999614",
+   "name": "Banksia integrifolia",
+   "links": 20,
+   "wfo": "wfo-0000559673",
+   "rank": "Q7432",
+   "de": "Banksia integrifolia",
+   "en": "Banksia integrifolia",
+   "enCommon": [
+    "coast banksia",
+    "coastal banksia"
+   ]
+  }
+ ],
+ "Banksia marginata": [
+  {
+   "id": "Q957624",
+   "name": "Banksia marginata",
+   "links": 17,
+   "wfo": "wfo-0000559716",
+   "rank": "Q7432",
+   "de": "Banksia marginata",
+   "en": "Banksia marginata",
+   "enCommon": [
+    "silver banksia"
+   ]
+  }
+ ],
+ "Bauhinia": [
+  {
+   "id": "Q287313",
+   "name": "Bauhinia",
+   "links": 43,
+   "wfo": "wfo-4000004242",
+   "rank": "Q34740",
+   "de": "Bauhinien",
+   "en": "Bauhinia",
+   "deAlso": [
+    "Bauhinia"
+   ],
+   "enCommon": [
+    "bauhinia"
+   ]
+  }
+ ],
+ "Bauhinia kalbreyeri": [
+  {
+   "id": "Q109870926",
+   "name": "Bauhinia kalbreyeri",
+   "links": 0,
+   "wfo": "wfo-0000176281",
+   "rank": "Q7432",
+   "de": "Bauhinia kalbreyeri",
+   "en": "Bauhinia kalbreyeri"
+  }
+ ],
+ "Bauhinia picta": [
+  {
+   "id": "Q4873507",
+   "name": "Bauhinia picta",
+   "links": 11,
+   "wfo": "wfo-0000173931",
+   "rank": "Q7432",
+   "de": "Bauhinia picta",
+   "en": "Bauhinia picta"
+  }
+ ],
  "Beech": [],
+ "Berberis": [
+  {
+   "id": "Q158503",
+   "name": "Berberis",
+   "links": 64,
+   "wfo": "wfo-4000004457",
+   "rank": "Q34740",
+   "de": "Berberitzen",
+   "en": "Berberis",
+   "deAlso": [
+    "Berberis"
+   ],
+   "deCommon": [
+    "Berberitzen"
+   ],
+   "enCommon": [
+    "barberry",
+    "Barberry"
+   ]
+  }
+ ],
  "Bergahorn": [],
  "Betula": [
   {
@@ -1814,6 +3000,23 @@
    "enCommon": [
     "Erman's Birch",
     "Stone Birch"
+   ]
+  }
+ ],
+ "Betula jacquemontii": [
+  {
+   "id": "Q38528595",
+   "name": "Betula jacquemontii",
+   "links": 0,
+   "wfo": "wfo-0000333667",
+   "rank": "Q7432",
+   "de": "Betula jacquemontii",
+   "en": "Betula jacquemontii",
+   "enAlso": [
+    "whitebarked Himalayan birch"
+   ],
+   "enCommon": [
+    "Whitebarked Himalayan Birch"
    ]
   }
  ],
@@ -1964,7 +3167,60 @@
    ]
   }
  ],
+ "Betula pendula mandshurica": [],
  "Betula pendula pendula": [],
+ "Betula platyphylla": [
+  {
+   "id": "Q1373854",
+   "name": "Betula platyphylla",
+   "links": 27,
+   "wfo": "wfo-0000335660",
+   "rank": "Q7432",
+   "de": "Betula platyphylla",
+   "en": "Betula platyphylla",
+   "deAlso": [
+    "Japanische Weiß-Birke"
+   ],
+   "enAlso": [
+    "Asian white birch"
+   ],
+   "deCommon": [
+    "Japanische Weiß-Birke"
+   ],
+   "enCommon": [
+    "Asian white birch",
+    "Asian White Birch"
+   ]
+  }
+ ],
+ "Betula populifolia": [
+  {
+   "id": "Q1543680",
+   "name": "Betula populifolia",
+   "links": 23,
+   "wfo": "wfo-0000335831",
+   "rank": "Q7432",
+   "de": "Grau-Birke",
+   "en": "Betula populifolia",
+   "deAlso": [
+    "Betula populifolia",
+    "Graubirke",
+    "Pappelblättrige Birke"
+   ],
+   "deCommon": [
+    "Grau-Birke",
+    "Pappelblättrige Birke"
+   ],
+   "enCommon": [
+    "White birch",
+    "gray birch",
+    "Gray birch",
+    "Fire birch",
+    "Old field birch",
+    "Wire birch"
+   ]
+  }
+ ],
  "Betula pubescens": [
   {
    "id": "Q157624",
@@ -2030,6 +3286,7 @@
   }
  ],
  "Betula utilis albosinensis": [],
+ "Betula utilis jacquemontii": [],
  "Betula verrucosa": [
   {
    "id": "Q50829139",
@@ -2102,6 +3359,72 @@
   }
  ],
  "Boskoop": [],
+ "Brachychiton": [
+  {
+   "id": "Q133098",
+   "name": "Brachychiton",
+   "links": 29,
+   "wfo": "wfo-4000005199",
+   "rank": "Q34740",
+   "de": "Brachychiton",
+   "en": "Brachychiton"
+  }
+ ],
+ "Brachychiton discolor": [
+  {
+   "id": "Q287052",
+   "name": "Brachychiton discolor",
+   "links": 13,
+   "wfo": "wfo-0000570251",
+   "rank": "Q7432",
+   "de": "Brachychiton discolor",
+   "en": "Brachychiton discolor",
+   "deAlso": [
+    "Brachychiton luridus",
+    "Sterculia lurida"
+   ],
+   "enAlso": [
+    "white poplar",
+    "Australian sycamore",
+    "brush kurrajong",
+    "hat tree",
+    "lace kurrajong",
+    "pink flame tree",
+    "Sterculia lurida"
+   ],
+   "enCommon": [
+    "pink flame tree"
+   ]
+  }
+ ],
+ "Brachychiton populneus": [
+  {
+   "id": "Q947016",
+   "name": "Brachychiton populneus",
+   "links": 17,
+   "wfo": "wfo-0000570276",
+   "rank": "Q7432",
+   "de": "Pappelblättriger Brachychiton",
+   "en": "Brachychiton populneus",
+   "deAlso": [
+    "Brachychiton populneum"
+   ],
+   "enAlso": [
+    "Brachychiton populneum"
+   ]
+  }
+ ],
+ "Brachychiton rupestris": [
+  {
+   "id": "Q2662709",
+   "name": "Brachychiton rupestris",
+   "links": 20,
+   "wfo": "wfo-0000570280",
+   "rank": "Q7432",
+   "de": "Brachychiton rupestris",
+   "en": "Brachychiton rupestris"
+  }
+ ],
  "Broussonetia": [
   {
    "id": "Q600114",
@@ -2116,8 +3439,62 @@
    ]
   }
  ],
+ "Broussonetia papyrifera": [
+  {
+   "id": "Q389185",
+   "name": "Broussonetia papyrifera",
+   "links": 56,
+   "wfo": "wfo-0000572577",
+   "rank": "Q7432",
+   "de": "Papiermaulbeerbaum",
+   "en": "Broussonetia papyrifera",
+   "deAlso": [
+    "Broussonetia papyrifera"
+   ],
+   "enAlso": [
+    "paper mulberry"
+   ],
+   "enCommon": [
+    "paper mulberry"
+   ]
+  }
+ ],
  "Buch": [],
  "Burlat": [],
+ "Butia": [
+  {
+   "id": "Q1032555",
+   "name": "Butia",
+   "links": 24,
+   "wfo": "wfo-4000005828",
+   "rank": "Q34740",
+   "de": "Geleepalmen",
+   "en": "Butia",
+   "deAlso": [
+    "Butia",
+    "Geleepalme"
+   ]
+  }
+ ],
+ "Butia capitata": [
+  {
+   "id": "Q2705848",
+   "name": "Butia capitata",
+   "links": 23,
+   "wfo": "wfo-0000692727",
+   "rank": "Q7432",
+   "de": "Butia capitata",
+   "en": "Butia capitata",
+   "enAlso": [
+    "jelly palm",
+    "queen palm",
+    "South American jelly palm"
+   ],
+   "enCommon": [
+    "South American jelly palm"
+   ]
+  }
+ ],
  "Buxus": [
   {
    "id": "Q158703",
@@ -2174,8 +3551,209 @@
    ]
   }
  ],
+ "Caesalpinia": [
+  {
+   "id": "Q608215",
+   "name": "Caesalpinia",
+   "links": 35,
+   "wfo": "wfo-4000005909",
+   "rank": "Q34740",
+   "de": "Caesalpinien",
+   "en": "Caesalpinia",
+   "deAlso": [
+    "Caesalpinia"
+   ],
+   "enAlso": [
+    "Caesalpi"
+   ],
+   "enCommon": [
+    "Nicker"
+   ]
+  }
+ ],
+ "Caesalpinia ferrea": [
+  {
+   "id": "Q4116530",
+   "name": "Caesalpinia ferrea",
+   "links": 0,
+   "wfo": "wfo-0000186521",
+   "rank": "Q7432",
+   "de": "Caesalpinia ferrea",
+   "en": "Caesalpinia ferrea",
+   "enAlso": [
+    "pau ferro",
+    "Brazilian ironwood",
+    "leopardtree",
+    "pao ferro"
+   ]
+  }
+ ],
+ "Caesalpinia peltophoroides": [
+  {
+   "id": "Q39124795",
+   "name": "Caesalpinia peltophoroides",
+   "links": 0,
+   "wfo": "wfo-0000214354",
+   "rank": "Q7432",
+   "de": "Caesalpinia peltophoroides",
+   "en": "Caesalpinia peltophoroides"
+  }
+ ],
+ "Caesalpinia pluviosa": [
+  {
+   "id": "Q3004013",
+   "name": "Caesalpinia pluviosa",
+   "links": 11,
+   "wfo": "wfo-0000173990",
+   "rank": "Q7432",
+   "de": "Caesalpinia pluviosa",
+   "en": "Caesalpinia pluviosa"
+  }
+ ],
  "Callery": [],
  "Callery pear": [],
+ "Calliandra": [
+  {
+   "id": "Q164454",
+   "name": "Calliandra",
+   "links": 31,
+   "wfo": "wfo-4000006042",
+   "rank": "Q34740",
+   "de": "Calliandra",
+   "en": "Calliandra",
+   "enAlso": [
+    "stickpea",
+    "Powder-puff plants"
+   ],
+   "enCommon": [
+    "stickpea"
+   ]
+  }
+ ],
+ "Calliandra brevipes": [
+  {
+   "id": "Q5021934",
+   "name": "Calliandra brevipes",
+   "links": 10,
+   "wfo": "wfo-0000173134",
+   "rank": "Q7432",
+   "de": "Calliandra brevipes",
+   "en": "Calliandra brevipes"
+  }
+ ],
+ "Calliandra selloi": [
+  {
+   "id": "Q50828232",
+   "name": "Calliandra selloi",
+   "links": 2,
+   "wfo": "wfo-0000183490",
+   "rank": "Q7432",
+   "de": "Calliandra selloi",
+   "en": "Calliandra selloi"
+  }
+ ],
+ "Callistemon": [
+  {
+   "id": "Q496460",
+   "name": "Callistemon",
+   "links": 31,
+   "wfo": "wfo-4000006104",
+   "rank": "Q34740",
+   "de": "Zylinderputzer",
+   "en": "Callistemon",
+   "deAlso": [
+    "Callistemon",
+    "Flaschenputzer",
+    "Pfeifenputzer"
+   ],
+   "enCommon": [
+    "bottlebrush"
+   ]
+  }
+ ],
+ "Callistemon citrinus": [
+  {
+   "id": "Q1028271",
+   "name": "Callistemon citrinus",
+   "links": 18,
+   "wfo": "wfo-0000775642",
+   "rank": "Q7432",
+   "de": "Karminroter Zylinderputzer",
+   "en": "Callistemon citrinus",
+   "deAlso": [
+    "Callistemon citrinus"
+   ],
+   "enCommon": [
+    "crimson bottlebrush"
+   ]
+  }
+ ],
+ "Callistemon salignus": [
+  {
+   "id": "Q5022796",
+   "name": "Callistemon salignus",
+   "links": 10,
+   "wfo": "wfo-0000776336",
+   "rank": "Q7432",
+   "de": "Callistemon salignus",
+   "en": "Callistemon salignus",
+   "enCommon": [
+    "stonewood"
+   ]
+  }
+ ],
+ "Callistemon viminalis": [
+  {
+   "id": "Q2512308",
+   "name": "Callistemon viminalis",
+   "links": 18,
+   "wfo": "wfo-0000776564",
+   "rank": "Q7432",
+   "de": "Callistemon viminalis",
+   "en": "Callistemon viminalis",
+   "enAlso": [
+    "creek bottlebrush",
+    "weeping bottlebrush",
+    "Tall Bottle-brush"
+   ],
+   "enCommon": [
+    "weeping bottlebrush"
+   ]
+  }
+ ],
+ "Callitris": [
+  {
+   "id": "Q2246875",
+   "name": "Callitris",
+   "links": 32,
+   "wfo": "wfo-4000006115",
+   "rank": "Q34740",
+   "de": "Schmuckzypressen",
+   "en": "Callitris",
+   "deAlso": [
+    "Australische Zypressen",
+    "Callitris"
+   ],
+   "enCommon": [
+    "cypress-pine"
+   ]
+  }
+ ],
+ "Callitris preissii": [
+  {
+   "id": "Q2715203",
+   "name": "Callitris preissii",
+   "links": 18,
+   "wfo": "wfo-0000580768",
+   "rank": "Q7432",
+   "de": "Callitris preissii",
+   "en": "Callitris preissii",
+   "enCommon": [
+    "Mallee Pine",
+    "Rottnest Island Pine"
+   ]
+  }
+ ],
  "Calocedrus": [
   {
    "id": "Q765246",
@@ -2221,7 +3799,148 @@
    ]
   }
  ],
+ "Camellia": [
+  {
+   "id": "Q212815",
+   "name": "Camellia",
+   "links": 68,
+   "wfo": "wfo-4000006359",
+   "rank": "Q34740",
+   "de": "Kamelien",
+   "en": "Camellia",
+   "deAlso": [
+    "Camellia"
+   ],
+   "enAlso": [
+    "camellias"
+   ],
+   "enCommon": [
+    "camellia"
+   ]
+  }
+ ],
+ "Camellia japonica": [
+  {
+   "id": "Q160121",
+   "name": "Camellia japonica",
+   "links": 53,
+   "wfo": "wfo-0000582404",
+   "rank": "Q7432",
+   "de": "Kamelie",
+   "en": "Camellia japonica",
+   "deAlso": [
+    "Camellia japonica"
+   ],
+   "enAlso": [
+    "Japanese camellia"
+   ],
+   "deCommon": [
+    "Kamelie"
+   ],
+   "enCommon": [
+    "camellia"
+   ]
+  }
+ ],
+ "Camellia sasanqua": [
+  {
+   "id": "Q2590046",
+   "name": "Camellia sasanqua",
+   "links": 22,
+   "wfo": "wfo-0000582652",
+   "rank": "Q7432",
+   "de": "Herbstblühende Kamelie",
+   "en": "Camellia sasanqua",
+   "enAlso": [
+    "sasanqua camellia"
+   ],
+   "enCommon": [
+    "Sasanqua camellia"
+   ]
+  }
+ ],
+ "Camellia sinensis": [
+  {
+   "id": "Q101815",
+   "name": "Camellia sinensis",
+   "links": 94,
+   "wfo": "wfo-0000582676",
+   "rank": "Q7432",
+   "de": "Tee",
+   "en": "Camellia sinensis",
+   "deAlso": [
+    "Teestrauch",
+    "Camellia sinensis",
+    "Teepflanze"
+   ],
+   "enAlso": [
+    "tea",
+    "tea plant",
+    "tea shrub"
+   ],
+   "deCommon": [
+    "Tee"
+   ],
+   "enCommon": [
+    "tea",
+    "Tea plant"
+   ]
+  }
+ ],
  "Campestre": [],
+ "Camphora": [
+  {
+   "id": "Q15932882",
+   "name": "Camphora",
+   "links": 10,
+   "wfo": "wfo-4000006400",
+   "rank": "Q34740",
+   "de": "Camphora",
+   "en": "Camphora"
+  }
+ ],
+ "Camphora officinarum": [
+  {
+   "id": "Q110692156",
+   "name": "Camphora officinarum",
+   "links": 1,
+   "rank": "Q7432",
+   "de": "Camphora officinarum",
+   "en": "Camphora officinarum"
+  }
+ ],
+ "Cananga": [
+  {
+   "id": "Q3264724",
+   "name": "Cananga",
+   "links": 23,
+   "wfo": "wfo-4000006509",
+   "rank": "Q34740",
+   "de": "Cananga",
+   "en": "Cananga",
+   "enCommon": [
+    "ilang-ilang"
+   ]
+  }
+ ],
+ "Cananga odorata": [
+  {
+   "id": "Q220963",
+   "name": "Cananga odorata",
+   "links": 65,
+   "wfo": "wfo-0000583386",
+   "rank": "Q7432",
+   "de": "Ylang-Ylang",
+   "en": "Cananga odorata",
+   "deAlso": [
+    "Cananga odorata",
+    "Ylang"
+   ],
+   "enAlso": [
+    "Ylang-ylang tree"
+   ]
+  }
+ ],
  "Caprinus": [
   {
    "id": "Q107306685",
@@ -2233,6 +3952,49 @@
   }
  ],
  "Caprinus betulus": [],
+ "Carica": [
+  {
+   "id": "Q1752510",
+   "name": "Carica",
+   "links": 30,
+   "wfo": "wfo-4000006717",
+   "rank": "Q34740",
+   "de": "Melonenbäume",
+   "en": "Carica",
+   "deAlso": [
+    "Carica"
+   ],
+   "enCommon": [
+    "papaya"
+   ]
+  }
+ ],
+ "Carica papaya": [
+  {
+   "id": "Q34887",
+   "name": "Carica papaya",
+   "links": 167,
+   "wfo": "wfo-0000588009",
+   "rank": "Q7432",
+   "de": "Papaya",
+   "en": "Carica papaya",
+   "deAlso": [
+    "Melonenbaum",
+    "Baummelone",
+    "Carica papaya",
+    "Papayabaum"
+   ],
+   "enAlso": [
+    "papaya",
+    "pawpaw",
+    "papaw",
+    "paw paw"
+   ],
+   "enCommon": [
+    "papaya"
+   ]
+  }
+ ],
  "Carpinus": [
   {
    "id": "Q158513",
@@ -2353,6 +4115,157 @@
    ]
   }
  ],
+ "Carya cordiformis": [
+  {
+   "id": "Q879016",
+   "name": "Carya cordiformis",
+   "links": 19,
+   "wfo": "wfo-0000588744",
+   "rank": "Q7432",
+   "de": "Bitternuss",
+   "en": "Carya cordiformis",
+   "deAlso": [
+    "Carya cordiformis"
+   ],
+   "enCommon": [
+    "bitternut hickory"
+   ]
+  }
+ ],
+ "Carya illinoinensis": [
+  {
+   "id": "Q333877",
+   "name": "Carya illinoinensis",
+   "links": 55,
+   "wfo": "wfo-0000588763",
+   "rank": "Q7432",
+   "de": "Pekannuss",
+   "en": "Carya illinoinensis",
+   "deAlso": [
+    "Pecannuss",
+    "Carya illinoensis",
+    "Carya illinoinensis",
+    "Carya oliviformis",
+    "Carya pecan"
+   ],
+   "enAlso": [
+    "pecan",
+    "Carya illinoiensis",
+    "sweet pecan",
+    "Carya illinoensis"
+   ],
+   "enCommon": [
+    "pecan",
+    "sweet pecan"
+   ]
+  }
+ ],
+ "Carya ovata": [
+  {
+   "id": "Q2601238",
+   "name": "Carya ovata",
+   "links": 20,
+   "wfo": "wfo-0000588816",
+   "rank": "Q7432",
+   "de": "Carya ovata",
+   "en": "Carya ovata",
+   "enAlso": [
+    "shagbark hickory",
+    "upland hickory"
+   ],
+   "enCommon": [
+    "shagbark hickory",
+    "Shagbark Hickory",
+    "upland hickory"
+   ]
+  }
+ ],
+ "Cascabela thevetia": [
+  {
+   "id": "Q10694475",
+   "name": "Cascabela thevetia",
+   "links": 42,
+   "wfo": "wfo-0000810099",
+   "rank": "Q7432",
+   "de": "Cascabela thevetia",
+   "en": "Cascabela thevetia",
+   "enCommon": [
+    "Yellow oleander"
+   ]
+  }
+ ],
+ "Cassia": [
+  {
+   "id": "Q162882",
+   "name": "Cassia",
+   "links": 35,
+   "wfo": "wfo-4000006902",
+   "rank": "Q34740",
+   "de": "Kassien",
+   "en": "Cassia",
+   "deAlso": [
+    "Cassia"
+   ],
+   "enCommon": [
+    "cassia"
+   ]
+  }
+ ],
+ "Cassia fistula": [
+  {
+   "id": "Q161117",
+   "name": "Cassia fistula",
+   "links": 60,
+   "wfo": "wfo-0000163802",
+   "rank": "Q7432",
+   "de": "Röhren-Kassie",
+   "en": "Cassia fistula",
+   "deAlso": [
+    "Cassia fistula",
+    "Fisettkassie",
+    "Indischer Goldregen",
+    "Purgierkassie",
+    "Röhrenkassie"
+   ],
+   "enAlso": [
+    "Bactyrilobium fistula",
+    "Cassia bonplandiana",
+    "Cathartocarpus excelsus",
+    "Cassia fistuloides",
+    "Cassia rhombifolia",
+    "golden rain",
+    "golden shower",
+    "Indian laburnum",
+    "pudding-pipe tree",
+    "purging cassia"
+   ],
+   "deCommon": [
+    "Röhren-Kassie"
+   ],
+   "enCommon": [
+    "Golden Shower",
+    "Golden Rain",
+    "golden shower",
+    "Golden Shower Tree",
+    "Indian Laburnum",
+    "Purging Cassia"
+   ]
+  }
+ ],
+ "Cassia javanica": [
+  {
+   "id": "Q164110",
+   "name": "Cassia javanica",
+   "links": 22,
+   "wfo": "wfo-0000164126",
+   "rank": "Q7432",
+   "de": "Cassia javanica",
+   "en": "Cassia javanica",
+   "enCommon": [
+    "apple blossom"
+   ]
+  }
+ ],
  "Castanea": [
   {
    "id": "Q129324",
@@ -2374,6 +4287,26 @@
    ],
    "enCommon": [
     "chestnut"
+   ]
+  }
+ ],
+ "Castanea dentata": [
+  {
+   "id": "Q468698",
+   "name": "Castanea dentata",
+   "links": 29,
+   "wfo": "wfo-0000811441",
+   "rank": "Q7432",
+   "de": "Amerikanische Kastanie",
+   "en": "Castanea dentata",
+   "deAlso": [
+    "Castanea dentata"
+   ],
+   "enAlso": [
+    "American chestnut"
+   ],
+   "enCommon": [
+    "American chestnut"
    ]
   }
  ],
@@ -2404,6 +4337,97 @@
    ],
    "enCommon": [
     "Sweet Chestnut"
+   ]
+  }
+ ],
+ "Casuarina": [
+  {
+   "id": "Q756005",
+   "name": "Casuarina",
+   "links": 43,
+   "wfo": "wfo-4000006952",
+   "rank": "Q34740",
+   "de": "Kasuarinen",
+   "en": "Casuarina",
+   "deAlso": [
+    "Kasuarine",
+    "Casuarina"
+   ],
+   "enCommon": [
+    "sheoak"
+   ]
+  }
+ ],
+ "Casuarina cunninghamiana": [
+  {
+   "id": "Q662316",
+   "name": "Casuarina cunninghamiana",
+   "links": 19,
+   "wfo": "wfo-0000590647",
+   "rank": "Q7432",
+   "de": "Casuarina cunninghamiana",
+   "en": "Casuarina cunninghamiana",
+   "enAlso": [
+    "river oak",
+    "river she-oak"
+   ],
+   "enCommon": [
+    "river sheoak"
+   ]
+  }
+ ],
+ "Casuarina equisetifolia": [
+  {
+   "id": "Q857220",
+   "name": "Casuarina equisetifolia",
+   "links": 47,
+   "wfo": "wfo-0000590663",
+   "rank": "Q7432",
+   "de": "Schachtelhalmblättrige Kasuarine",
+   "en": "Casuarina equisetifolia",
+   "deAlso": [
+    "Kasuarine",
+    "Casuarina equisetifolia",
+    "Kängurubaum",
+    "Kasuarinabaum"
+   ],
+   "enAlso": [
+    "agoho pine",
+    "Australian pine",
+    "Australian pine tree",
+    "beach casuarina",
+    "beach sheoak",
+    "coastal she-oak",
+    "horsetail tree",
+    "whistling pine tree"
+   ],
+   "enCommon": [
+    "Australian pine",
+    "Australian Pine",
+    "Australian-pine",
+    "beach sheoak",
+    "Beach sheoak",
+    "horsetail casuarina"
+   ]
+  }
+ ],
+ "Casuarina glauca": [
+  {
+   "id": "Q2941555",
+   "name": "Casuarina glauca",
+   "links": 16,
+   "wfo": "wfo-0000590675",
+   "rank": "Q7432",
+   "de": "Casuarina glauca",
+   "en": "Casuarina glauca",
+   "enAlso": [
+    "grey oak",
+    "swamp oak",
+    "river oak",
+    "swamp she-oak"
+   ],
+   "enCommon": [
+    "gray sheoak"
    ]
   }
  ],
@@ -2448,6 +4472,17 @@
    ]
   }
  ],
+ "Catalpa bungei": [
+  {
+   "id": "Q11120066",
+   "name": "Catalpa bungei",
+   "links": 18,
+   "wfo": "wfo-0000781881",
+   "rank": "Q7432",
+   "de": "Catalpa bungei",
+   "en": "Catalpa bungei"
+  }
+ ],
  "Catalpa speciosa": [
   {
    "id": "Q159204",
@@ -2474,6 +4509,66 @@
  ],
  "Catanea": [],
  "Catanea sativa": [],
+ "Cav": [],
+ "Cav e-nesting": [],
+ "Cecropia": [
+  {
+   "id": "Q414264",
+   "name": "Cecropia",
+   "links": 32,
+   "wfo": "wfo-4000007108",
+   "rank": "Q34740",
+   "de": "Ameisenbäume",
+   "en": "Cecropia",
+   "deAlso": [
+    "Cecropia",
+    "Ameisenbaum"
+   ]
+  }
+ ],
+ "Cecropia peltata": [
+  {
+   "id": "Q2998776",
+   "name": "Cecropia peltata",
+   "links": 20,
+   "wfo": "wfo-0000592298",
+   "rank": "Q7432",
+   "de": "Cecropia peltata",
+   "en": "Cecropia peltata",
+   "enAlso": [
+    "snakewood",
+    "trumpet tree",
+    "bois canon",
+    "bois canot",
+    "chancarro",
+    "cho-otz",
+    "congo pump",
+    "guargüero",
+    "guarumo",
+    "gueremo",
+    "kooch le'",
+    "nig-la",
+    "orumo",
+    "trampy",
+    "xkoochle",
+    "yarumo blanco"
+   ]
+  }
+ ],
+ "Cedrela": [
+  {
+   "id": "Q162792",
+   "name": "Cedrela",
+   "links": 30,
+   "wfo": "wfo-4000007110",
+   "rank": "Q34740",
+   "de": "Cedrela",
+   "en": "Cedrela",
+   "enCommon": [
+    "cedrela"
+   ]
+  }
+ ],
  "Cedrus": [
   {
    "id": "Q128550",
@@ -2570,6 +4665,60 @@
    "enCommon": [
     "Cedar of Lebanon",
     "Lebanon Cedar"
+   ]
+  }
+ ],
+ "Ceiba": [
+  {
+   "id": "Q284019",
+   "name": "Ceiba",
+   "links": 34,
+   "wfo": "wfo-4000007120",
+   "rank": "Q34740",
+   "de": "Ceiba",
+   "en": "Ceiba"
+  }
+ ],
+ "Ceiba pentandra": [
+  {
+   "id": "Q138617",
+   "name": "Ceiba pentandra",
+   "links": 75,
+   "wfo": "wfo-0000592594",
+   "rank": "Q7432",
+   "de": "Kapokbaum",
+   "en": "Ceiba pentandra",
+   "deAlso": [
+    "Ceiba pentandra",
+    "Wollbaum"
+   ],
+   "enAlso": [
+    "kapok",
+    "kapok tree",
+    "Java cotton",
+    "Java kapok",
+    "samauma",
+    "silk-cotton"
+   ],
+   "enCommon": [
+    "Kapok"
+   ]
+  }
+ ],
+ "Ceiba speciosa": [
+  {
+   "id": "Q1031120",
+   "name": "Ceiba speciosa",
+   "links": 33,
+   "wfo": "wfo-0000592612",
+   "rank": "Q7432",
+   "de": "Ceiba speciosa",
+   "en": "Ceiba speciosa",
+   "deAlso": [
+    "Florettseidenbaum"
+   ],
+   "enCommon": [
+    "Silk floss tree"
    ]
   }
  ],
@@ -2673,6 +4822,42 @@
    ]
   }
  ],
+ "Celtis rugosa": [],
+ "Celtis sinensis": [
+  {
+   "id": "Q706339",
+   "name": "Celtis sinensis",
+   "links": 20,
+   "wfo": "wfo-0000593746",
+   "rank": "Q7432",
+   "de": "Chinesischer Zürgelbaum",
+   "en": "Chinese hackberry",
+   "deAlso": [
+    "Celtis sinensis"
+   ],
+   "enAlso": [
+    "Celtis sinensis"
+   ],
+   "enCommon": [
+    "Chinese elm",
+    "Chinese Celtis",
+    "Chinese hackberry",
+    "Japanese hackberry"
+   ]
+  }
+ ],
+ "Cenostigma pluviosum": [
+  {
+   "id": "Q42669493",
+   "name": "Cenostigma pluviosum",
+   "links": 2,
+   "wfo": "wfo-0001346744",
+   "rank": "Q7432",
+   "de": "Cenostigma pluviosum",
+   "en": "Cenostigma pluviosum"
+  }
+ ],
+ "Cenostigma pluviosum peltophoroides": [],
  "Cephalotaxus": [
   {
    "id": "Q933520",
@@ -2723,6 +4908,17 @@
    "en": "Cerasus"
   }
  ],
+ "Cerasus × yedoensis": [],
+ "Cerasus itosakura": [
+  {
+   "id": "Q6580759",
+   "name": "Cerasus itosakura",
+   "links": 1,
+   "rank": "Q7432",
+   "de": "Cerasus itosakura",
+   "en": "Cerasus itosakura"
+  }
+ ],
  "Cerasus serrulata": [
   {
    "id": "Q5721202",
@@ -2732,6 +4928,56 @@
    "rank": "Q7432",
    "de": "Cerasus serrulata",
    "en": "Cerasus serrulata"
+  }
+ ],
+ "Ceratonia": [
+  {
+   "id": "Q159376",
+   "name": "Ceratonia",
+   "links": 34,
+   "wfo": "wfo-4000007367",
+   "rank": "Q34740",
+   "de": "Ceratonia",
+   "en": "Ceratonia",
+   "enCommon": [
+    "ceratonia"
+   ]
+  }
+ ],
+ "Ceratonia siliqua": [
+  {
+   "id": "Q68763",
+   "name": "Ceratonia siliqua",
+   "links": 82,
+   "wfo": "wfo-0000165151",
+   "rank": "Q7432",
+   "de": "Johannisbrotbaum",
+   "en": "Ceratonia siliqua",
+   "deAlso": [
+    "Johannisbrot",
+    "Karube",
+    "Carobe",
+    "Carubenmehl",
+    "Bockshörndlbaum",
+    "Carubin",
+    "Charrub",
+    "Charrūb",
+    "Karob",
+    "Karobe",
+    "Karuben",
+    "Karubenbaum",
+    "Soodbrot"
+   ],
+   "enAlso": [
+    "carob tree",
+    "locust bean",
+    "locust-tree",
+    "St John's-bread"
+   ],
+   "enCommon": [
+    "Carob Tree",
+    "St. John's Bread"
+   ]
   }
  ],
  "Cercidiphyllum": [
@@ -2940,8 +5186,238 @@
    ]
   }
  ],
+ "Chamaecyparis unidentified": [],
+ "Chamaerops": [
+  {
+   "id": "Q3666051",
+   "name": "Chamaerops",
+   "links": 11,
+   "wfo": "wfo-4000007631",
+   "rank": "Q34740",
+   "de": "Chamaerops",
+   "en": "Chamaerops",
+   "enCommon": [
+    "fan palm"
+   ]
+  }
+ ],
+ "Chamaerops excelsa": [
+  {
+   "id": "Q38484692",
+   "name": "Chamaerops excelsa",
+   "links": 0,
+   "wfo": "wfo-0000839934",
+   "rank": "Q7432",
+   "de": "Chamaerops excelsa",
+   "en": "Chamaerops excelsa"
+  }
+ ],
+ "Chamaerops humilis": [
+  {
+   "id": "Q161747",
+   "name": "Chamaerops humilis",
+   "links": 49,
+   "wfo": "wfo-0000839941",
+   "rank": "Q7432",
+   "de": "Zwergpalme",
+   "en": "Chamaerops humilis",
+   "deAlso": [
+    "Chamaerops humilis"
+   ],
+   "enAlso": [
+    "Fan palm",
+    "Windmill palm",
+    "Blue Mediterranean fan palm",
+    "European fan palm",
+    "Hair palm",
+    "Mediterranean fan palm"
+   ],
+   "enCommon": [
+    "Kiko Rivera"
+   ]
+  }
+ ],
  "Cherry": [],
  "Chestnut": [],
+ "Chionanthus": [
+  {
+   "id": "Q615000",
+   "name": "Chionanthus",
+   "links": 26,
+   "wfo": "wfo-4000007910",
+   "rank": "Q34740",
+   "de": "Schneebäume",
+   "en": "Chionanthus",
+   "deAlso": [
+    "Chionanthus"
+   ],
+   "enCommon": [
+    "fringetree"
+   ]
+  }
+ ],
+ "Chionanthus retusus": [
+  {
+   "id": "Q1073191",
+   "name": "Chionanthus retusus",
+   "links": 12,
+   "wfo": "wfo-0000830220",
+   "rank": "Q7432",
+   "de": "Chionanthus retusus",
+   "en": "Chionanthus retusus",
+   "enAlso": [
+    "Chinese fringetree"
+   ],
+   "enCommon": [
+    "Chinese Fringetree"
+   ]
+  }
+ ],
+ "Chorisia": [
+  {
+   "id": "Q15149804",
+   "name": "Chorisia",
+   "links": 4,
+   "wfo": "wfo-4000008098",
+   "rank": "Q34740",
+   "de": "Chorisia",
+   "en": "Chorisia"
+  },
+  {
+   "id": "Q116653554",
+   "name": "Chorisia",
+   "links": 0,
+   "rank": "Q34740",
+   "de": "Chorisia",
+   "en": "Chorisia"
+  }
+ ],
+ "Chorisia speciosa": [
+  {
+   "id": "Q15247444",
+   "name": "Chorisia speciosa",
+   "links": 0,
+   "wfo": "wfo-0000603368",
+   "rank": "Q7432",
+   "de": "Chorisia speciosa",
+   "en": "Chorisia speciosa",
+   "enCommon": [
+    "silk-floss tree"
+   ]
+  }
+ ],
+ "Chrysophyllum": [
+  {
+   "id": "Q2105812",
+   "name": "Chrysophyllum",
+   "links": 22,
+   "wfo": "wfo-4000008232",
+   "rank": "Q34740",
+   "de": "Chrysophyllum",
+   "en": "Chrysophyllum",
+   "enCommon": [
+    "chrysophyllum"
+   ]
+  }
+ ],
+ "Chrysophyllum viridifolium": [
+  {
+   "id": "Q11690332",
+   "name": "Chrysophyllum viridifolium",
+   "links": 9,
+   "wfo": "wfo-0000857819",
+   "rank": "Q7432",
+   "de": "Chrysophyllum viridifolium",
+   "en": "Chrysophyllum viridifolium"
+  }
+ ],
+ "Ciconia": [
+  {
+   "id": "Q6471715",
+   "name": "Ciconia",
+   "links": 61,
+   "rank": "Q34740",
+   "de": "Eigentliche Störche",
+   "en": "Ciconia",
+   "deAlso": [
+    "Ciconia"
+   ]
+  }
+ ],
+ "Ciconia ciconia": [
+  {
+   "id": "Q25352",
+   "name": "Ciconia ciconia",
+   "links": 108,
+   "rank": "Q7432",
+   "de": "Weißstorch",
+   "en": "White stork",
+   "deAlso": [
+    "Storch",
+    "Adebar",
+    "Weißstörche",
+    "Ciconia ciconia",
+    "Weissstorch"
+   ],
+   "enAlso": [
+    "Ciconia ciconia",
+    "European white stork"
+   ],
+   "deCommon": [
+    "Weißstorch",
+    "Weissstorch"
+   ],
+   "enCommon": [
+    "White Stork"
+   ]
+  }
+ ],
+ "Cinnamomum": [
+  {
+   "id": "Q27282",
+   "name": "Cinnamomum",
+   "links": 62,
+   "wfo": "wfo-4000008342",
+   "rank": "Q34740",
+   "de": "Cinnamomum",
+   "en": "Cinnamomum",
+   "enCommon": [
+    "cinnamon"
+   ]
+  }
+ ],
+ "Cinnamomum camphora": [
+  {
+   "id": "Q158722",
+   "name": "Cinnamomum camphora",
+   "links": 73,
+   "wfo": "wfo-0000604955",
+   "rank": "Q7432",
+   "de": "Kampferbaum",
+   "en": "Cinnamomum camphora",
+   "deAlso": [
+    "Campherbaum",
+    "camphrier",
+    "Cinnamomum camphora",
+    "Kampherbaum"
+   ],
+   "enAlso": [
+    "Camphora officinarum",
+    "camphorwood",
+    "camphor laurel",
+    "camphor tree"
+   ],
+   "deCommon": [
+    "Kampferbaum"
+   ],
+   "enCommon": [
+    "Camphor laurel",
+    "Camphor tree",
+    "camphortree",
+    "Camphorwood"
+   ]
+  }
+ ],
  "Citrus": [
   {
    "id": "Q81513",
@@ -2969,6 +5445,41 @@
    ],
    "enCommon": [
     "citrus"
+   ]
+  }
+ ],
+ "Citrus × aurantium": [
+  {
+   "id": "Q147096",
+   "name": "Citrus × aurantium",
+   "links": 88,
+   "wfo": "wfo-0000607909",
+   "rank": "Q7432",
+   "de": "Bitterorange",
+   "en": "Citrus × aurantium",
+   "deAlso": [
+    "Pomeranze",
+    "Pomeranzenschale",
+    "Citrus aurantium",
+    "Citrus × aurantium",
+    "Saure Orange"
+   ],
+   "enAlso": [
+    "Citrus aurantium",
+    "bigarade orange",
+    "bitter orange",
+    "Citrus x aurantium",
+    "marmalade orange",
+    "sour orange",
+    "Seville orange"
+   ],
+   "deCommon": [
+    "Pomeranze",
+    "Bitterorange"
+   ],
+   "enCommon": [
+    "Bitter orange",
+    "sour orange"
    ]
   }
  ],
@@ -3039,6 +5550,65 @@
    ]
   }
  ],
+ "Citrus limon": [
+  {
+   "id": "Q500",
+   "name": "Citrus × limon",
+   "links": 187,
+   "wfo": "wfo-0001133139",
+   "rank": "Q7432",
+   "de": "Zitrone",
+   "en": "Citrus × limon",
+   "deAlso": [
+    "Zitronenbaum",
+    "Citrone",
+    "Citrus ×limon",
+    "Citrus limon"
+   ],
+   "enAlso": [
+    "lemon",
+    "Citrus ×limon",
+    "lemon tree",
+    "Citrus limon",
+    "Citrus x limon"
+   ],
+   "enCommon": [
+    "lemon"
+   ]
+  }
+ ],
+ "Citrus sinensis": [
+  {
+   "id": "Q3355098",
+   "name": "Citrus × sinensis",
+   "links": 99,
+   "wfo": "wfo-0001249323",
+   "rank": "Q1306176",
+   "de": "Citrus ×sinensis",
+   "en": "Citrus × sinensis",
+   "deAlso": [
+    "Apfelsinenbaum",
+    "Orangenbaum",
+    "Apfelsinenpflanze",
+    "Citrus aurantium sinensis",
+    "Citrus sinensis",
+    "Orangenpflanze"
+   ],
+   "enAlso": [
+    "orange",
+    "orange tree",
+    "sweet lime",
+    "Citrus sinensis",
+    "Citrus x sinensis",
+    "sweet orange",
+    "tree orange",
+    "Citrus ×sinensis"
+   ],
+   "enCommon": [
+    "sweet orange"
+   ]
+  }
+ ],
  "Cladastris": [],
  "Cladastris lutea": [],
  "Cladrastis": [
@@ -3083,6 +5653,8 @@
    "en": "Cladrastis lutea"
   }
  ],
+ "Clerodendron": [],
+ "Clerodendron bungei": [],
  "Clerodendrum": [
   {
    "id": "Q546906",
@@ -3117,6 +5689,117 @@
    ]
   }
  ],
+ "Coccoloba": [
+  {
+   "id": "Q135463",
+   "name": "Coccoloba",
+   "links": 26,
+   "wfo": "wfo-4000008721",
+   "rank": "Q34740",
+   "de": "Coccoloba",
+   "en": "Coccoloba",
+   "deAlso": [
+    "Meertraube",
+    "Seetraube"
+   ],
+   "enCommon": [
+    "coccoloba"
+   ]
+  }
+ ],
+ "Coccoloba uvifera": [
+  {
+   "id": "Q279494",
+   "name": "Coccoloba uvifera",
+   "links": 31,
+   "wfo": "wfo-0000613437",
+   "rank": "Q7432",
+   "de": "Coccoloba uvifera",
+   "en": "Coccoloba uvifera",
+   "deAlso": [
+    "Seetraube",
+    "Meertraubenbaum"
+   ],
+   "enAlso": [
+    "Sea grape"
+   ],
+   "enCommon": [
+    "seagrape"
+   ]
+  }
+ ],
+ "Cocos": [
+  {
+   "id": "Q13099531",
+   "name": "Cocos",
+   "links": 6,
+   "wfo": "wfo-4000008759",
+   "rank": "Q34740",
+   "de": "Cocos",
+   "en": "Cocos",
+   "enCommon": [
+    "Coconut",
+    "coconut palm"
+   ]
+  }
+ ],
+ "Cocos nucifera": [
+  {
+   "id": "Q13187",
+   "name": "Cocos nucifera",
+   "links": 156,
+   "wfo": "wfo-0000903570",
+   "rank": "Q7432",
+   "de": "Kokospalme",
+   "en": "Cocos nucifera",
+   "deAlso": [
+    "Cocos nucifera"
+   ],
+   "enAlso": [
+    "coconut",
+    "coconut tree",
+    "coconut palm",
+    "cocoanut",
+    "coconut palm tree"
+   ],
+   "deCommon": [
+    "Kokospalme"
+   ],
+   "enCommon": [
+    "coconut",
+    "Coconut",
+    "coconut palm"
+   ]
+  }
+ ],
+ "Coffea": [
+  {
+   "id": "Q156354",
+   "name": "Coffea",
+   "links": 87,
+   "wfo": "wfo-4000008851",
+   "rank": "Q34740",
+   "de": "Kaffee",
+   "en": "Coffea",
+   "deAlso": [
+    "Kaffeepflanze",
+    "Kaffeebaum",
+    "Kaffeestrauch",
+    "Coffea"
+   ],
+   "enAlso": [
+    "coffee",
+    "coffee plant",
+    "coffee tree"
+   ],
+   "deCommon": [
+    "Kaffee"
+   ],
+   "enCommon": [
+    "coffee"
+   ]
+  }
+ ],
  "Columella": [
   {
    "id": "Q5150184",
@@ -3138,6 +5821,107 @@
  ],
  "Copper": [],
  "Copper beech": [],
+ "Coprosma": [
+  {
+   "id": "Q2578865",
+   "name": "Coprosma",
+   "links": 20,
+   "wfo": "wfo-4000009230",
+   "rank": "Q34740",
+   "de": "Coprosma",
+   "en": "Coprosma",
+   "enCommon": [
+    "mirrorplant"
+   ]
+  }
+ ],
+ "Coprosma repens": [
+  {
+   "id": "Q5168970",
+   "name": "Coprosma repens",
+   "links": 11,
+   "wfo": "wfo-0000923570",
+   "rank": "Q7432",
+   "de": "Coprosma repens",
+   "en": "Coprosma repens",
+   "enCommon": [
+    "Taupata"
+   ]
+  }
+ ],
+ "Cordia": [
+  {
+   "id": "Q13497334",
+   "name": "Cordia",
+   "links": 6,
+   "rank": "Q34740",
+   "de": "Cordia",
+   "en": "Cordia"
+  },
+  {
+   "id": "Q716132",
+   "name": "Cordia",
+   "links": 31,
+   "wfo": "wfo-4000009266",
+   "rank": "Q34740",
+   "de": "Kordien",
+   "en": "Cordia",
+   "deAlso": [
+    "Cordia"
+   ],
+   "enCommon": [
+    "cordia"
+   ]
+  }
+ ],
+ "Cordia sebestena": [
+  {
+   "id": "Q3042521",
+   "name": "Cordia sebestena",
+   "links": 19,
+   "wfo": "wfo-0000620951",
+   "rank": "Q7432",
+   "de": "Cordia sebestena",
+   "en": "Cordia sebestena",
+   "enCommon": [
+    "Broadleaf",
+    "Geiger Tree",
+    "largeleaf geigertree"
+   ]
+  }
+ ],
+ "Cordyline": [
+  {
+   "id": "Q1543189",
+   "name": "Cordyline",
+   "links": 30,
+   "wfo": "wfo-4000009284",
+   "rank": "Q34740",
+   "de": "Keulenlilien",
+   "en": "Cordyline",
+   "deAlso": [
+    "Keulenlilie",
+    "Cordyline"
+   ]
+  }
+ ],
+ "Cordyline australis": [
+  {
+   "id": "Q2379130",
+   "name": "Cordyline australis",
+   "links": 31,
+   "wfo": "wfo-0000764205",
+   "rank": "Q7432",
+   "de": "Cordyline australis",
+   "en": "Cordyline australis",
+   "enAlso": [
+    "Cabbage Tree"
+   ],
+   "enCommon": [
+    "cabbage tree"
+   ]
+  }
+ ],
  "Cormus": [
   {
    "id": "Q1684794",
@@ -3453,6 +6237,87 @@
    ]
   }
  ],
+ "Corymbia": [
+  {
+   "id": "Q27431372",
+   "name": "Corymbia",
+   "links": 0,
+   "rank": "Q34740",
+   "de": "Corymbia",
+   "en": "Corymbia"
+  },
+  {
+   "id": "Q1439250",
+   "name": "Corymbia",
+   "links": 22,
+   "wfo": "wfo-4000009391",
+   "rank": "Q34740",
+   "de": "Corymbia",
+   "en": "Corymbia",
+   "enCommon": [
+    "corymbia"
+   ]
+  }
+ ],
+ "Corymbia citriodora": [
+  {
+   "id": "Q2549523",
+   "name": "Corymbia citriodora",
+   "links": 25,
+   "wfo": "wfo-0000925431",
+   "rank": "Q7432",
+   "de": "Zitroneneukalyptus",
+   "en": "Corymbia citriodora",
+   "enAlso": [
+    "Lemon eucalyptus"
+   ],
+   "enCommon": [
+    "lemonscented gum"
+   ]
+  }
+ ],
+ "Corymbia eximia": [
+  {
+   "id": "Q5127540",
+   "name": "Corymbia eximia",
+   "links": 15,
+   "wfo": "wfo-0000925512",
+   "rank": "Q7432",
+   "de": "Corymbia eximia",
+   "en": "Corymbia eximia",
+   "enCommon": [
+    "yellow bloodwood"
+   ]
+  }
+ ],
+ "Corymbia ficifolia": [
+  {
+   "id": "Q597616",
+   "name": "Corymbia ficifolia",
+   "links": 20,
+   "wfo": "wfo-0000925520",
+   "rank": "Q7432",
+   "de": "Corymbia ficifolia",
+   "en": "Corymbia ficifolia",
+   "enAlso": [
+    "red flowering gum"
+   ],
+   "enCommon": [
+    "redflower gum"
+   ]
+  }
+ ],
+ "Corymbia maculata": [
+  {
+   "id": "Q3337015",
+   "name": "Corymbia maculata",
+   "links": 18,
+   "wfo": "wfo-0000925549",
+   "rank": "Q7432",
+   "de": "Corymbia maculata",
+   "en": "Corymbia maculata"
+  }
+ ],
  "Cotinus": [
   {
    "id": "Q157366",
@@ -3506,6 +6371,7 @@
    ]
   }
  ],
+ "Cotoneaster unidentified": [],
  "Crassula": [
   {
    "id": "Q61678317",
@@ -3589,6 +6455,34 @@
   }
  ],
  "Crataegus × lavallei": [],
+ "Crataegus × media": [
+  {
+   "id": "Q1940705",
+   "name": "Crataegus × media",
+   "links": 10,
+   "wfo": "wfo-0001016497",
+   "rank": "Q1306176",
+   "de": "Mittlerer Weißdorn",
+   "en": "Crataegus × media",
+   "deAlso": [
+    "Bastard-Weißdorn"
+   ]
+  }
+ ],
+ "Crataegus × prunifolia": [
+  {
+   "id": "Q15536927",
+   "name": "Crataegus prunifolia",
+   "links": 1,
+   "wfo": "wfo-0000985139",
+   "rank": "Q7432",
+   "de": "Crataegus prunifolia",
+   "en": "Crataegus prunifolia",
+   "deAlso": [
+    "Pflaumenblättrigen Weißdorn"
+   ]
+  }
+ ],
  "Crataegus coccinea": [
   {
    "id": "Q3002196",
@@ -3625,6 +6519,24 @@
    ]
   }
  ],
+ "Crataegus douglasii": [
+  {
+   "id": "Q918920",
+   "name": "Crataegus douglasii",
+   "links": 15,
+   "wfo": "wfo-0001003993",
+   "rank": "Q7432",
+   "de": "Oregon-Weißdorn",
+   "en": "Crataegus douglasii",
+   "enAlso": [
+    "black hawthorn",
+    "Douglas' thornapple"
+   ],
+   "enCommon": [
+    "black hawthorn"
+   ]
+  }
+ ],
  "Crataegus laaevigata": [],
  "Crataegus laevigata": [
   {
@@ -3656,6 +6568,7 @@
   }
  ],
  "Crataegus lavallei": [],
+ "Crataegus media": [],
  "Crataegus monogyna": [
   {
    "id": "Q161511",
@@ -3702,6 +6615,19 @@
    "enCommon": [
     "Hungarian Thorn",
     "Pannonian Black Hawthorn"
+   ]
+  }
+ ],
+ "Crataegus oxyacantha": [
+  {
+   "id": "Q3780432",
+   "name": "Crataegus oxyacantha",
+   "links": 9,
+   "rank": "Q7432",
+   "de": "Crataegus oxyacantha",
+   "en": "Crataegus oxyacantha L. (1753)",
+   "enAlso": [
+    "Crataegus oxyacantha"
    ]
   }
  ],
@@ -3856,6 +6782,16 @@
    ]
   }
  ],
+ "Cupressocyparis": [
+  {
+   "id": "Q9197543",
+   "name": "Cupressocyparis",
+   "links": 1,
+   "rank": "Q34740",
+   "de": "×Cupressocyparis",
+   "en": "×Cupressocyparis"
+  }
+ ],
  "Cupressus": [
   {
    "id": "Q146911",
@@ -3882,6 +6818,7 @@
    ]
   }
  ],
+ "Cupressus × leylandii": [],
  "Cupressus arizonica": [
   {
    "id": "Q670040",
@@ -3899,6 +6836,48 @@
    ],
    "enCommon": [
     "Arizona Cypress"
+   ]
+  }
+ ],
+ "Cupressus leylandii": [],
+ "Cupressus lusitanica": [
+  {
+   "id": "Q1308561",
+   "name": "Cupressus lusitanica",
+   "links": 30,
+   "wfo": "wfo-0000630722",
+   "rank": "Q7432",
+   "de": "Mexikanische Zypresse",
+   "en": "Cupressus lusitanica",
+   "enAlso": [
+    "Mexican cypress"
+   ],
+   "enCommon": [
+    "Mexican Cypress"
+   ]
+  }
+ ],
+ "Cupressus macrocarpa": [
+  {
+   "id": "Q1137183",
+   "name": "Cupressus macrocarpa",
+   "links": 42,
+   "wfo": "wfo-0000630740",
+   "rank": "Q7432",
+   "de": "Monterey-Zypresse",
+   "en": "Cupressus macrocarpa",
+   "deAlso": [
+    "Cupressus hartwegii",
+    "Cupressus lambertiana",
+    "Cupressus macrocarpa",
+    "Großfrüchtige Zypresse",
+    "Montereyzypresse"
+   ],
+   "enAlso": [
+    "Monterey Cypress"
+   ],
+   "enCommon": [
+    "Monterey Cypress"
    ]
   }
  ],
@@ -4020,6 +6999,64 @@
    ]
   }
  ],
+ "Cynodon": [
+  {
+   "id": "Q3008773",
+   "name": "Cynodon",
+   "links": 13,
+   "rank": "Q34740",
+   "de": "Cynodon",
+   "en": "Cynodon"
+  },
+  {
+   "id": "Q17325249",
+   "name": "Cynodon",
+   "links": 1,
+   "rank": "Q34740",
+   "de": "Cynodon",
+   "en": "Cynodon"
+  },
+  {
+   "id": "Q959222",
+   "name": "Cynodon",
+   "links": 41,
+   "rank": "Q34740",
+   "de": "Hundszahngräser",
+   "en": "Cynodon",
+   "deAlso": [
+    "Cynodon"
+   ],
+   "enCommon": [
+    "Bermudagrass"
+   ]
+  }
+ ],
+ "Cynodon dactylon": [
+  {
+   "id": "Q208705",
+   "name": "Cynodon dactylon",
+   "links": 82,
+   "wfo": "wfo-0000861178",
+   "rank": "Q7432",
+   "de": "Hundszahngras",
+   "en": "Cynodon dactylon",
+   "deAlso": [
+    "Bermudagras",
+    "Cynodon dactylon",
+    "Gewöhnliches Hundszahngras"
+   ],
+   "enAlso": [
+    "Bermuda grass",
+    "Bermudagrass"
+   ],
+   "deCommon": [
+    "Gewöhnliches Hundszahngras"
+   ],
+   "enCommon": [
+    "Bermudagrass"
+   ]
+  }
+ ],
  "Davidia": [
   {
    "id": "Q12309040",
@@ -4057,6 +7094,51 @@
    ]
   }
  ],
+ "Delonix": [
+  {
+   "id": "Q1949728",
+   "name": "Delonix",
+   "links": 24,
+   "wfo": "wfo-4000011012",
+   "rank": "Q34740",
+   "de": "Delonix",
+   "en": "Delonix",
+   "enCommon": [
+    "delonix"
+   ]
+  }
+ ],
+ "Delonix raius": [],
+ "Delonix regia": [
+  {
+   "id": "Q238486",
+   "name": "Delonix regia",
+   "links": 63,
+   "wfo": "wfo-0000166389",
+   "rank": "Q7432",
+   "de": "Flammenbaum",
+   "en": "Delonix regia",
+   "deAlso": [
+    "Delonix regia",
+    "Feuerakazie"
+   ],
+   "enAlso": [
+    "flamboyant",
+    "peacock flower",
+    "flamboyan",
+    "Flame tree",
+    "royal peacock flower",
+    "royal poinciana",
+    "tabachin"
+   ],
+   "enCommon": [
+    "Flamboyant",
+    "Flame Tree",
+    "Gold Mohar",
+    "royal poinciana"
+   ]
+  }
+ ],
  "Diospyros": [
   {
    "id": "Q165258",
@@ -4075,6 +7157,7 @@
    ]
   }
  ],
+ "Diospyros × olocotzii": [],
  "Diospyros kaki": [
   {
    "id": "Q158482",
@@ -4138,7 +7221,248 @@
    ]
   }
  ],
+ "Diospyros virginiana": [
+  {
+   "id": "Q158356",
+   "name": "Diospyros virginiana",
+   "links": 29,
+   "wfo": "wfo-0000649953",
+   "rank": "Q7432",
+   "de": "Diospyros virginiana",
+   "en": "Diospyros virginiana",
+   "enAlso": [
+    "American persimmon",
+    "common persimmon",
+    "eastern persimmon",
+    "possum apple",
+    "possumwood",
+    "simmon",
+    "sugar plum"
+   ],
+   "enCommon": [
+    "American persimmon",
+    "common persimmon",
+    "eastern persimmon",
+    "possumwood"
+   ]
+  }
+ ],
+ "Dipterocarpus": [
+  {
+   "id": "Q232722",
+   "name": "Dipterocarpus",
+   "links": 39,
+   "wfo": "wfo-4000012080",
+   "rank": "Q34740",
+   "de": "Zweiflügelfruchtbäume",
+   "en": "Dipterocarpus",
+   "deAlso": [
+    "Dipterocarpus"
+   ]
+  }
+ ],
+ "Dipterocarpus alatus": [
+  {
+   "id": "Q140957",
+   "name": "Dipterocarpus alatus",
+   "links": 19,
+   "wfo": "wfo-0000651281",
+   "rank": "Q7432",
+   "de": "Dipterocarpus alatus",
+   "en": "Dipterocarpus alatus"
+  }
+ ],
  "Domestica": [],
+ "Donella viridifolia": [
+  {
+   "id": "Q98086284",
+   "name": "Donella viridifolia",
+   "links": 3,
+   "wfo": "wfo-0000945228",
+   "rank": "Q7432",
+   "de": "Donella viridifolia",
+   "en": "Donella viridifolia"
+  }
+ ],
+ "Dracaena": [
+  {
+   "id": "Q655798",
+   "name": "Dracaena",
+   "links": 20,
+   "rank": "Q34740",
+   "de": "Dracaena",
+   "en": "Dracaena"
+  },
+  {
+   "id": "Q158009",
+   "name": "Dracaena",
+   "links": 52,
+   "wfo": "wfo-4000012499",
+   "rank": "Q34740",
+   "de": "Drachenbäume",
+   "en": "Dracaena",
+   "deAlso": [
+    "Drachenbaum",
+    "Dracaena"
+   ],
+   "deCommon": [
+    "Drachenbäume"
+   ],
+   "enCommon": [
+    "Dragon trees"
+   ]
+  }
+ ],
+ "Dracaena draco": [
+  {
+   "id": "Q157952",
+   "name": "Dracaena draco",
+   "links": 47,
+   "wfo": "wfo-0000765739",
+   "rank": "Q7432",
+   "de": "Dracaena draco",
+   "en": "Dracaena draco",
+   "deAlso": [
+    "Drachenbäume",
+    "Kanarischer Drachenbaum"
+   ],
+   "enAlso": [
+    "dragon tree",
+    "dragontree",
+    "dragon blood tree"
+   ],
+   "deCommon": [
+    "Drachenbäume"
+   ],
+   "enCommon": [
+    "dragontree",
+    "Dragon Tree",
+    "Canary Island Dragon Tree",
+    "Dragon tree"
+   ]
+  }
+ ],
+ "Drimys": [
+  {
+   "id": "Q5307669",
+   "name": "Drimys",
+   "links": 1,
+   "rank": "Q34740",
+   "de": "Drimys",
+   "en": "Drimys"
+  },
+  {
+   "id": "Q749412",
+   "name": "Drimys",
+   "links": 15,
+   "wfo": "wfo-4000012585",
+   "rank": "Q34740",
+   "de": "Drimys",
+   "en": "Drimys",
+   "enCommon": [
+    "drimys"
+   ]
+  }
+ ],
+ "Drimys winteri": [
+  {
+   "id": "Q775529",
+   "name": "Drimys winteri",
+   "links": 23,
+   "wfo": "wfo-0000656761",
+   "rank": "Q7432",
+   "de": "Drimys winteri",
+   "en": "Drimys winteri",
+   "enAlso": [
+    "Winter's bark"
+   ],
+   "enCommon": [
+    "Winter's bark"
+   ]
+  }
+ ],
+ "Durio": [
+  {
+   "id": "Q2309085",
+   "name": "Durio",
+   "links": 52,
+   "wfo": "wfo-4000012777",
+   "rank": "Q34740",
+   "de": "Durianbäume",
+   "en": "Durio",
+   "deAlso": [
+    "Durio"
+   ]
+  }
+ ],
+ "Durio zibethinus": [
+  {
+   "id": "Q1135236",
+   "name": "Durio zibethinus",
+   "links": 42,
+   "wfo": "wfo-0000658098",
+   "rank": "Q7432",
+   "de": "Durio zibethinus",
+   "en": "Durio zibethinus",
+   "deAlso": [
+    "Durianbaum",
+    "Stinkfrucht",
+    "Durio zibethinus",
+    "Zibetbaum"
+   ],
+   "enAlso": [
+    "durian"
+   ],
+   "enCommon": [
+    "durion"
+   ]
+  }
+ ],
+ "Dypsis": [
+  {
+   "id": "Q2658058",
+   "name": "Dypsis",
+   "links": 20,
+   "wfo": "wfo-4000012821",
+   "rank": "Q34740",
+   "de": "Dypsis",
+   "en": "Dypsis",
+   "enAlso": [
+    "Sohoa palm"
+   ],
+   "enCommon": [
+    "butterfly palm"
+   ]
+  }
+ ],
+ "Dypsis lutescens": [
+  {
+   "id": "Q1535705",
+   "name": "Dypsis lutescens",
+   "links": 26,
+   "wfo": "wfo-0000947094",
+   "rank": "Q7432",
+   "de": "Goldfruchtpalme",
+   "en": "Dypsis lutescens",
+   "deAlso": [
+    "Chrysalidocarpus lutescens",
+    "Dypsis lutescens"
+   ],
+   "enAlso": [
+    "Butterfly palm",
+    "Golden areca palm",
+    "Golden cane palm",
+    "Golden feather palm",
+    "Yellow butterfly palm"
+   ],
+   "enCommon": [
+    "Areca Palm",
+    "Golden Cane Palm",
+    "or Butterfly Palm",
+    "yellow butterfly palm"
+   ]
+  }
+ ],
  "Edulis": [],
  "Eibe": [],
  "Eiche": [],
@@ -4189,6 +7513,106 @@
     "Russian olive",
     "Russian silverberry",
     "Russian-olive"
+   ]
+  }
+ ],
+ "Elaeis": [
+  {
+   "id": "Q7609983",
+   "name": "Elaeis",
+   "links": 40,
+   "wfo": "wfo-4000013106",
+   "rank": "Q34740",
+   "de": "Elaeis",
+   "en": "Elaeis",
+   "enCommon": [
+    "oil palm"
+   ]
+  }
+ ],
+ "Elaeis guineensis": [
+  {
+   "id": "Q165403",
+   "name": "Elaeis guineensis",
+   "links": 57,
+   "wfo": "wfo-0000947985",
+   "rank": "Q7432",
+   "de": "Elaeis guineensis",
+   "en": "Elaeis guineensis",
+   "deAlso": [
+    "Ölpalme"
+   ],
+   "enAlso": [
+    "African oil palm",
+    "African Oil palm",
+    "macaw fat",
+    "Oil palm"
+   ],
+   "enCommon": [
+    "African Oil Palm"
+   ]
+  }
+ ],
+ "Elaeocarpus": [
+  {
+   "id": "Q29128",
+   "name": "Elaeocarpus",
+   "links": 29,
+   "wfo": "wfo-4000013109",
+   "rank": "Q34740",
+   "de": "Elaeocarpus",
+   "en": "Elaeocarpus",
+   "deAlso": [
+    "Ganiterbäume"
+   ],
+   "enAlso": [
+    "Mendong tree"
+   ],
+   "enCommon": [
+    "elaeocarpus"
+   ]
+  }
+ ],
+ "Elaeocarpus sylvestris": [
+  {
+   "id": "Q5367459",
+   "name": "Elaeocarpus sylvestris",
+   "links": 13,
+   "wfo": "wfo-0000664817",
+   "rank": "Q7432",
+   "de": "Elaeocarpus sylvestris",
+   "en": "Elaeocarpus sylvestris",
+   "enAlso": [
+    "Dampalsu",
+    "Horutonoki"
+   ]
+  }
+ ],
+ "Embothrium": [
+  {
+   "id": "Q3355974",
+   "name": "Embothrium",
+   "links": 6,
+   "wfo": "wfo-4000013301",
+   "rank": "Q34740",
+   "de": "Embothrium",
+   "en": "Embothrium",
+   "enCommon": [
+    "Chilean firebush"
+   ]
+  }
+ ],
+ "Embothrium coccineum": [
+  {
+   "id": "Q2710065",
+   "name": "Embothrium coccineum",
+   "links": 12,
+   "wfo": "wfo-0000667056",
+   "rank": "Q7432",
+   "de": "Embothrium coccineum",
+   "en": "Embothrium coccineum",
+   "enCommon": [
+    "Chilean firebush"
    ]
   }
  ],
@@ -4246,6 +7670,61 @@
   }
  ],
  "Erle": [],
+ "Erythrina": [
+  {
+   "id": "Q50069672",
+   "name": "Erythrina",
+   "links": 0,
+   "rank": "Q34740",
+   "de": "Erythrina",
+   "en": "Erythrina"
+  },
+  {
+   "id": "Q1340386",
+   "name": "Erythrina",
+   "links": 38,
+   "wfo": "wfo-4000013970",
+   "rank": "Q34740",
+   "de": "Korallenbäume",
+   "en": "Erythrina",
+   "deAlso": [
+    "Korallenbaum",
+    "Erythrina",
+    "Hahnenkammbaum",
+    "Hahnenkammbäume"
+   ],
+   "enAlso": [
+    "Coraltrees"
+   ],
+   "enCommon": [
+    "Coral tree",
+    "erythrina"
+   ]
+  }
+ ],
+ "Erythrina crista-galli": [
+  {
+   "id": "Q162849",
+   "name": "Erythrina crista-galli",
+   "links": 32,
+   "wfo": "wfo-0000180641",
+   "rank": "Q7432",
+   "de": "Erythrina crista-galli",
+   "en": "Erythrina crista-galli",
+   "enAlso": [
+    "cockspur coral tree",
+    "Erythrina critagalli",
+    "National Flower of Uruguay"
+   ],
+   "deCommon": [
+    "Korallenbaum"
+   ],
+   "enCommon": [
+    "Cockspur Coral Tree"
+   ]
+  }
+ ],
+ "Essence": [],
  "Esskastanie": [],
  "Eucalyptus": [
   {
@@ -4269,6 +7748,125 @@
    ]
   }
  ],
+ "Eucalyptus astringens": [
+  {
+   "id": "Q15400997",
+   "name": "Eucalyptus astringens",
+   "links": 10,
+   "wfo": "wfo-0000954456",
+   "rank": "Q7432",
+   "de": "Eucalyptus astringens",
+   "en": "Eucalyptus astringens",
+   "enCommon": [
+    "brown mallet"
+   ]
+  }
+ ],
+ "Eucalyptus botryoides": [
+  {
+   "id": "Q2484889",
+   "name": "Eucalyptus botryoides",
+   "links": 16,
+   "wfo": "wfo-0000954529",
+   "rank": "Q7432",
+   "de": "Eucalyptus botryoides",
+   "en": "Eucalyptus botryoides",
+   "enCommon": [
+    "southern mahogany"
+   ]
+  }
+ ],
+ "Eucalyptus camaldulensis": [
+  {
+   "id": "Q162822",
+   "name": "Eucalyptus camaldulensis",
+   "links": 38,
+   "wfo": "wfo-0000954597",
+   "rank": "Q7432",
+   "de": "Roter Eukalyptus",
+   "en": "Eucalyptus camaldulensis",
+   "deAlso": [
+    "Eucalyptus camaldulensis"
+   ],
+   "enAlso": [
+    "River Red Gum",
+    "Murray red gum"
+   ],
+   "enCommon": [
+    "river redgum"
+   ]
+  }
+ ],
+ "Eucalyptus cladocalyx": [
+  {
+   "id": "Q5405566",
+   "name": "Eucalyptus cladocalyx",
+   "links": 17,
+   "wfo": "wfo-0000954657",
+   "rank": "Q7432",
+   "de": "Eucalyptus cladocalyx",
+   "en": "Eucalyptus cladocalyx",
+   "enAlso": [
+    "sugar gum"
+   ],
+   "enCommon": [
+    "sugargum"
+   ]
+  }
+ ],
+ "Eucalyptus globulus": [
+  {
+   "id": "Q159528",
+   "name": "Eucalyptus globulus",
+   "links": 50,
+   "wfo": "wfo-0000954998",
+   "rank": "Q7432",
+   "de": "Blauer Eukalyptus",
+   "en": "Eucalyptus globulus",
+   "deAlso": [
+    "Eucalyptus globulus",
+    "Gemeiner Eukalyptus",
+    "Gewöhnlicher Eukalyptus",
+    "Gommier bleu"
+   ],
+   "enAlso": [
+    "blue gum",
+    "southern blue gum"
+   ],
+   "deCommon": [
+    "Blauer Eukalyptus"
+   ],
+   "enCommon": [
+    "blue gum",
+    "southern blue gum",
+    "Tasmanian blue gum",
+    "Tasmanian bluegum"
+   ]
+  }
+ ],
+ "Eucalyptus gomphocephala": [
+  {
+   "id": "Q514995",
+   "name": "Eucalyptus gomphocephala",
+   "links": 17,
+   "wfo": "wfo-0000955009",
+   "rank": "Q7432",
+   "de": "Eucalyptus gomphocephala",
+   "en": "Eucalyptus gomphocephala",
+   "deAlso": [
+    "tuart"
+   ],
+   "enAlso": [
+    "moorun",
+    "mouarn",
+    "tooart",
+    "tuart"
+   ],
+   "enCommon": [
+    "tuart"
+   ]
+  }
+ ],
  "Eucalyptus gunnii": [
   {
    "id": "Q163788",
@@ -4280,6 +7878,168 @@
    "en": "Eucalyptus gunnii",
    "enCommon": [
     "cider gum"
+   ]
+  }
+ ],
+ "Eucalyptus leucoxylon": [
+  {
+   "id": "Q161468",
+   "name": "Eucalyptus leucoxylon",
+   "links": 21,
+   "wfo": "wfo-0000955243",
+   "rank": "Q7432",
+   "de": "Weißer Gummi-Eukalyptus",
+   "en": "Eucalyptus leucoxylon",
+   "deAlso": [
+    "Eucalyptus leucoxylon"
+   ],
+   "enCommon": [
+    "white ironbark"
+   ]
+  }
+ ],
+ "Eucalyptus macrandra": [
+  {
+   "id": "Q5405623",
+   "name": "Eucalyptus macrandra",
+   "links": 12,
+   "wfo": "wfo-0000955296",
+   "rank": "Q7432",
+   "de": "Eucalyptus macrandra",
+   "en": "Eucalyptus macrandra",
+   "enAlso": [
+    "long-flowered marlock",
+    "river yate",
+    "twet"
+   ],
+   "enCommon": [
+    "long-flower marlock"
+   ]
+  }
+ ],
+ "Eucalyptus mannifera": [
+  {
+   "id": "Q3020430",
+   "name": "Eucalyptus mannifera",
+   "links": 13,
+   "wfo": "wfo-0000955322",
+   "rank": "Q7432",
+   "de": "Eucalyptus mannifera",
+   "en": "Eucalyptus mannifera"
+  }
+ ],
+ "Eucalyptus melliodora": [
+  {
+   "id": "Q972749",
+   "name": "Eucalyptus melliodora",
+   "links": 21,
+   "wfo": "wfo-0000955352",
+   "rank": "Q7432",
+   "de": "Eucalyptus melliodora",
+   "en": "Eucalyptus melliodora",
+   "enCommon": [
+    "yellow-box"
+   ]
+  }
+ ],
+ "Eucalyptus microcarpa": [
+  {
+   "id": "Q2709968",
+   "name": "Eucalyptus microcarpa",
+   "links": 17,
+   "wfo": "wfo-0000955363",
+   "rank": "Q7432",
+   "de": "Eucalyptus microcarpa",
+   "en": "Eucalyptus microcarpa"
+  }
+ ],
+ "Eucalyptus occidentalis": [
+  {
+   "id": "Q15353608",
+   "name": "Eucalyptus occidentalis",
+   "links": 10,
+   "wfo": "wfo-0000955460",
+   "rank": "Q7432",
+   "de": "Eucalyptus occidentalis",
+   "en": "Eucalyptus occidentalis",
+   "enCommon": [
+    "flat-top yate"
+   ]
+  }
+ ],
+ "Eucalyptus polyanthemos": [
+  {
+   "id": "Q2666533",
+   "name": "Eucalyptus polyanthemos",
+   "links": 18,
+   "wfo": "wfo-0000955661",
+   "rank": "Q7432",
+   "de": "Eucalyptus polyanthemos",
+   "en": "Eucalyptus polyanthemos",
+   "enCommon": [
+    "redbox"
+   ]
+  }
+ ],
+ "Eucalyptus scoparia": [
+  {
+   "id": "Q2512653",
+   "name": "Eucalyptus scoparia",
+   "links": 14,
+   "wfo": "wfo-0000955866",
+   "rank": "Q7432",
+   "de": "Eucalyptus scoparia",
+   "en": "Eucalyptus scoparia"
+  }
+ ],
+ "Eucalyptus sideroxylon": [
+  {
+   "id": "Q2667019",
+   "name": "Eucalyptus sideroxylon",
+   "links": 18,
+   "wfo": "wfo-0000955894",
+   "rank": "Q7432",
+   "de": "Mugga-Eukalyptus",
+   "en": "Eucalyptus sideroxylon",
+   "enAlso": [
+    "mugga ironbark",
+    "red ironbark"
+   ],
+   "enCommon": [
+    "red ironbark"
+   ]
+  }
+ ],
+ "Eucalyptus spathulata": [
+  {
+   "id": "Q5405715",
+   "name": "Eucalyptus spathulata",
+   "links": 9,
+   "wfo": "wfo-0000955916",
+   "rank": "Q7432",
+   "de": "Eucalyptus spathulata",
+   "en": "Eucalyptus spathulata",
+   "enCommon": [
+    "eucalyptus"
+   ]
+  }
+ ],
+ "Eucalyptus viminalis": [
+  {
+   "id": "Q2137116",
+   "name": "Eucalyptus viminalis",
+   "links": 21,
+   "wfo": "wfo-0000956115",
+   "rank": "Q7432",
+   "de": "Rutenförmiger Eukalyptus",
+   "en": "Eucalyptus viminalis",
+   "enAlso": [
+    "white gum",
+    "manna gum",
+    "ribbon gum"
+   ],
+   "enCommon": [
+    "manna gum"
    ]
   }
  ],
@@ -4469,6 +8229,30 @@
    ]
   }
  ],
+ "Fagus grandifolia": [
+  {
+   "id": "Q149219",
+   "name": "Fagus grandifolia",
+   "links": 37,
+   "wfo": "wfo-0000966434",
+   "rank": "Q7432",
+   "de": "Amerikanische Buche",
+   "en": "Fagus grandifolia",
+   "deAlso": [
+    "Fagus grandifolia",
+    "Fagus mexicana",
+    "Mexikanische Buche",
+    "Fagus americana",
+    "Fagus ferruginea"
+   ],
+   "enAlso": [
+    "American Beech"
+   ],
+   "enCommon": [
+    "American Beech"
+   ]
+  }
+ ],
  "Fagus sylvatica": [
   {
    "id": "Q146149",
@@ -4488,6 +8272,44 @@
    ],
    "enCommon": [
     "European Beech"
+   ]
+  }
+ ],
+ "Fallopia": [
+  {
+   "id": "Q927544",
+   "name": "Fallopia",
+   "links": 31,
+   "wfo": "wfo-4000014581",
+   "rank": "Q34740",
+   "de": "Flügelknöteriche",
+   "en": "Fallopia",
+   "deAlso": [
+    "Fallopia"
+   ]
+  }
+ ],
+ "Fallopia japonica": [
+  {
+   "id": "Q899672",
+   "name": "Fallopia japonica",
+   "links": 2,
+   "wfo": "wfo-0000685798",
+   "rank": "Q7432",
+   "de": "Fallopia japonica",
+   "en": "Fallopia japonica",
+   "deAlso": [
+    "Japanischer Flügelknöterich",
+    "Spiessknöterich"
+   ],
+   "deCommon": [
+    "Japanischer Staudenknöterich",
+    "Japanischer Flügelknöterich",
+    "Spiessknöterich"
+   ],
+   "enCommon": [
+    "Japanese Knotweed",
+    "japanese bindweed"
    ]
   }
  ],
@@ -4523,6 +8345,64 @@
    ]
   }
  ],
+ "Ficus benghalensis": [
+  {
+   "id": "Q1405636",
+   "name": "Ficus benghalensis",
+   "links": 63,
+   "wfo": "wfo-0000687501",
+   "rank": "Q7432",
+   "de": "Banyan-Feige",
+   "en": "Ficus benghalensis",
+   "deAlso": [
+    "Ficus benghalensis"
+   ],
+   "enAlso": [
+    "banyan",
+    "banyan fig",
+    "Indian banyan"
+   ],
+   "enCommon": [
+    "Banyan",
+    "Indian banyan"
+   ]
+  }
+ ],
+ "Ficus benjamina": [
+  {
+   "id": "Q275160",
+   "name": "Ficus benjamina",
+   "links": 55,
+   "wfo": "wfo-0000687511",
+   "rank": "Q7432",
+   "de": "Birkenfeige",
+   "en": "Ficus benjamina",
+   "deAlso": [
+    "Benjamin-Feige",
+    "Benjamin-Gummibaum",
+    "Benjamini",
+    "Ficus benjamina",
+    "Ficus Benjamini"
+   ],
+   "enAlso": [
+    "Benjamin fig",
+    "benjamin-tree",
+    "Benjamina ficus",
+    "ficus tree",
+    "Java fig",
+    "Javatree",
+    "Malayan banyan",
+    "oval-leaf figtree",
+    "tropic-laurel",
+    "tropical laurel",
+    "weeping Fig",
+    "weeping-laurel"
+   ],
+   "enCommon": [
+    "weeping fig"
+   ]
+  }
+ ],
  "Ficus carica": [
   {
    "id": "Q36146",
@@ -4548,9 +8428,190 @@
    ]
   }
  ],
+ "Ficus elastica": [
+  {
+   "id": "Q160576",
+   "name": "Ficus elastica",
+   "links": 57,
+   "wfo": "wfo-0000688216",
+   "rank": "Q7432",
+   "de": "Gummibaum",
+   "en": "Ficus elastica",
+   "deAlso": [
+    "Ficus elastica"
+   ],
+   "enAlso": [
+    "rubber tree",
+    "India-rubber tree",
+    "Indian rubber bush",
+    "Indian rubber tree",
+    "rubber bush",
+    "rubber fig",
+    "rubber plant"
+   ],
+   "enCommon": [
+    "Indian rubberplant",
+    "Rubber Bush"
+   ]
+  }
+ ],
+ "Ficus macrophylla": [
+  {
+   "id": "Q1439079",
+   "name": "Ficus macrophylla",
+   "links": 23,
+   "wfo": "wfo-0000689169",
+   "rank": "Q7432",
+   "de": "Großblättrige Feige",
+   "en": "Moreton Bay fig",
+   "enAlso": [
+    "Australian banyan",
+    "Ficus macrophylla"
+   ],
+   "deCommon": [
+    "Großblättrige Feige"
+   ],
+   "enCommon": [
+    "Moreton Bay fig"
+   ]
+  }
+ ],
+ "Ficus microcarpa": [
+  {
+   "id": "Q714180",
+   "name": "Ficus microcarpa",
+   "links": 27,
+   "wfo": "wfo-0000689298",
+   "rank": "Q7432",
+   "de": "Chinesische Feige",
+   "en": "Ficus microcarpa",
+   "enAlso": [
+    "Chinese Banyan",
+    "Ficus microcarpus"
+   ],
+   "enCommon": [
+    "Chinese banyan",
+    "Small fruited fig"
+   ]
+  }
+ ],
+ "Ficus religiosa": [
+  {
+   "id": "Q3071706",
+   "name": "Ficus religiosa",
+   "links": 73,
+   "wfo": "wfo-0000690026",
+   "rank": "Q7432",
+   "de": "Ficus religiosa",
+   "en": "Ficus religiosa",
+   "enAlso": [
+    "sacred fig",
+    "Bo-tree",
+    "Pipal tree",
+    "Peepul tree"
+   ],
+   "enCommon": [
+    "Peepul Tree"
+   ]
+  }
+ ],
+ "Filicium": [
+  {
+   "id": "Q2713124",
+   "name": "Filicium",
+   "links": 13,
+   "wfo": "wfo-4000014751",
+   "rank": "Q34740",
+   "de": "Filicium",
+   "en": "Filicium"
+  }
+ ],
+ "Filicium decipiens": [
+  {
+   "id": "Q13112934",
+   "name": "Filicium decipiens",
+   "links": 13,
+   "wfo": "wfo-0000690971",
+   "rank": "Q7432",
+   "de": "Filicium decipiens",
+   "en": "Filicium decipiens",
+   "enAlso": [
+    "Ferntree"
+   ]
+  }
+ ],
+ "Firmiana": [
+  {
+   "id": "Q427914",
+   "name": "Firmiana",
+   "links": 22,
+   "wfo": "wfo-4000014794",
+   "rank": "Q34740",
+   "de": "Firmiana",
+   "en": "Firmiana"
+  }
+ ],
+ "Firmiana simplex": [
+  {
+   "id": "Q776705",
+   "name": "Firmiana simplex",
+   "links": 25,
+   "wfo": "wfo-0000691059",
+   "rank": "Q7432",
+   "de": "Chinesischer Sonnenschirmbaum",
+   "en": "Firmiana simplex",
+   "deAlso": [
+    "Parasolbaum",
+    "Wutong-Baum",
+    "Firmiana simplex"
+   ],
+   "enAlso": [
+    "tong",
+    "parasol",
+    "Chinese parasol tree",
+    "Chinese parasoltree",
+    "parasol tree",
+    "tong tree",
+    "wutong",
+    "wu tong",
+    "wu tong tree",
+    "wutong tree"
+   ],
+   "enCommon": [
+    "Chinese parasoltree"
+   ]
+  }
+ ],
  "Fleischrote": [],
  "Fleischrote rosskastanie": [],
  "Flieder": [],
+ "Forsythia": [
+  {
+   "id": "Q142294097",
+   "name": "Forsythia",
+   "links": 1,
+   "rank": "Q34740",
+   "en": "Forsythia"
+  },
+  {
+   "id": "Q672980",
+   "name": "Forsythia",
+   "links": 52,
+   "wfo": "wfo-4000014961",
+   "rank": "Q34740",
+   "de": "Forsythien",
+   "en": "Forsythia",
+   "deAlso": [
+    "Forsythia"
+   ],
+   "enAlso": [
+    "golden bells"
+   ],
+   "enCommon": [
+    "forsythia"
+   ]
+  }
+ ],
  "Frangula": [
   {
    "id": "Q79189",
@@ -4659,6 +8720,21 @@
    ]
   }
  ],
+ "Fraxinus angustifolia oxycarpa": [],
+ "Fraxinus chinensis": [
+  {
+   "id": "Q2883428",
+   "name": "Fraxinus chinensis",
+   "links": 18,
+   "wfo": "wfo-0000832398",
+   "rank": "Q7432",
+   "de": "Fraxinus chinensis",
+   "en": "Fraxinus chinensis",
+   "enCommon": [
+    "Chinese ash"
+   ]
+  }
+ ],
  "Fraxinus excelsior": [
   {
    "id": "Q156907",
@@ -4742,6 +8818,17 @@
    ]
   }
  ],
+ "Fraxinus oxycarpa": [
+  {
+   "id": "Q39308559",
+   "name": "Fraxinus oxycarpa",
+   "links": 0,
+   "wfo": "wfo-0000832747",
+   "rank": "Q7432",
+   "de": "Fraxinus oxycarpa",
+   "en": "Fraxinus oxycarpa"
+  }
+ ],
  "Fraxinus pennsylvanica": [
   {
    "id": "Q161164",
@@ -4792,10 +8879,55 @@
    ]
   }
  ],
+ "Fraxinus velutina": [
+  {
+   "id": "Q258068",
+   "name": "Fraxinus velutina",
+   "links": 19,
+   "wfo": "wfo-0000833017",
+   "rank": "Q7432",
+   "de": "Arizona-Esche",
+   "en": "Fraxinus velutina",
+   "enAlso": [
+    "Arizona ash",
+    "velvet ash"
+   ],
+   "enCommon": [
+    "Arizona Ash",
+    "velvet ash",
+    "Velvet Ash"
+   ]
+  }
+ ],
  "Gelbe": [],
  "Gellerts": [],
  "Gellerts butterbirne": [],
  "Gerlenhofen": [],
+ "Gevuina": [
+  {
+   "id": "Q3104697",
+   "name": "Gevuina",
+   "links": 5,
+   "wfo": "wfo-4000015605",
+   "rank": "Q34740",
+   "de": "Gevuina",
+   "en": "Gevuina"
+  }
+ ],
+ "Gevuina avellana": [
+  {
+   "id": "Q2716551",
+   "name": "Gevuina avellana",
+   "links": 21,
+   "wfo": "wfo-0000702478",
+   "rank": "Q7432",
+   "de": "Chilenische Haselnuss",
+   "en": "Gevuina avellana",
+   "deAlso": [
+    "Gevuina avellana"
+   ]
+  }
+ ],
  "Gibbula": [
   {
    "id": "Q2176804",
@@ -4963,6 +9095,55 @@
   }
  ],
  "Goldrenette": [],
+ "Grevillea": [
+  {
+   "id": "Q1545761",
+   "name": "Grevillea",
+   "links": 34,
+   "wfo": "wfo-4000016207",
+   "rank": "Q34740",
+   "de": "Grevilleen",
+   "en": "Grevillea",
+   "deAlso": [
+    "Grevillea",
+    "Silbereichen"
+   ],
+   "enAlso": [
+    "Silky oak",
+    "Spider flower",
+    "Toothbrush plant"
+   ],
+   "deCommon": [
+    "Grevilleen"
+   ],
+   "enCommon": [
+    "grevillea",
+    "Silky-oak",
+    "Spider Flower"
+   ]
+  }
+ ],
+ "Grevillea robusta": [
+  {
+   "id": "Q1989614",
+   "name": "Grevillea robusta",
+   "links": 39,
+   "wfo": "wfo-0000709544",
+   "rank": "Q7432",
+   "de": "Grevillea robusta",
+   "en": "Grevillea robusta",
+   "deAlso": [
+    "Australische Silbereiche"
+   ],
+   "enAlso": [
+    "Silk oak",
+    "Silver oak"
+   ],
+   "enCommon": [
+    "Southern Silky-oak"
+   ]
+  }
+ ],
  "Gute": [],
  "Gute graue": [],
  "Gymnocladus": [
@@ -5004,6 +9185,36 @@
   }
  ],
  "Hainbuche": [],
+ "Hakea": [
+  {
+   "id": "Q141826",
+   "name": "Hakea",
+   "links": 23,
+   "wfo": "wfo-4000016718",
+   "rank": "Q34740",
+   "de": "Hakea",
+   "en": "Hakea",
+   "enCommon": [
+    "pincushion tree"
+   ]
+  }
+ ],
+ "Hakea laurina": [
+  {
+   "id": "Q2705988",
+   "name": "Hakea laurina",
+   "links": 12,
+   "wfo": "wfo-0000714347",
+   "rank": "Q7432",
+   "de": "Hakea laurina",
+   "en": "Hakea laurina",
+   "enAlso": [
+    "Emu Bush",
+    "Kodjet",
+    "Pincushion Hakea"
+   ]
+  }
+ ],
  "Halesia": [
   {
    "id": "Q2719926",
@@ -5032,6 +9243,61 @@
    ],
    "enCommon": [
     "Carolina silverbell"
+   ]
+  }
+ ],
+ "Haliaeetus": [
+  {
+   "id": "Q147403",
+   "name": "Haliaeetus",
+   "links": 62,
+   "rank": "Q34740",
+   "de": "Seeadler",
+   "en": "Haliaeetus",
+   "deAlso": [
+    "Haliaeetus"
+   ],
+   "enAlso": [
+    "ern",
+    "erne",
+    "fish eagle genus",
+    "sea eagle genus"
+   ],
+   "deCommon": [
+    "Seeadler"
+   ],
+   "enCommon": [
+    "Sea eagles"
+   ]
+  }
+ ],
+ "Haliaeetus leucocephalus": [
+  {
+   "id": "Q127216",
+   "name": "Haliaeetus leucocephalus",
+   "links": 93,
+   "rank": "Q7432",
+   "de": "Weißkopfseeadler",
+   "en": "bald eagle",
+   "deAlso": [
+    "Weißkopf-Seeadler",
+    "Weißkopfadler",
+    "Weisskopfseeadler",
+    "Amerikanischer Adler",
+    "Amerikanischer Weißkopfadler",
+    "Amerikanischer Weißkopfseeadler"
+   ],
+   "enAlso": [
+    "American bald eagle",
+    "American eagle",
+    "Haliaeetus leucocephalus"
+   ],
+   "deCommon": [
+    "Weißkopfseeadler",
+    "Weißkopf-Seeadler"
+   ],
+   "enCommon": [
+    "Bald Eagle"
    ]
   }
  ],
@@ -5103,6 +9369,64 @@
    ]
   }
  ],
+ "Handroanthus": [
+  {
+   "id": "Q5647550",
+   "name": "Handroanthus",
+   "links": 16,
+   "wfo": "wfo-4000016828",
+   "rank": "Q34740",
+   "de": "Handroanthus",
+   "en": "Handroanthus"
+  }
+ ],
+ "Handroanthus chrysanthus": [
+  {
+   "id": "Q15549607",
+   "name": "Handroanthus chrysanthus",
+   "links": 18,
+   "wfo": "wfo-0000808824",
+   "rank": "Q7432",
+   "de": "Handroanthus chrysanthus",
+   "en": "araguaney",
+   "enCommon": [
+    "Araguaney",
+    "Yellow ipê"
+   ]
+  }
+ ],
+ "Handroanthus heptaphyllus": [
+  {
+   "id": "Q311357",
+   "name": "Handroanthus heptaphyllus",
+   "links": 13,
+   "wfo": "wfo-0000778594",
+   "rank": "Q7432",
+   "de": "Handroanthus heptaphyllus",
+   "en": "Handroanthus heptaphyllus",
+   "deAlso": [
+    "Tabebuia heptaphylla"
+   ],
+   "enCommon": [
+    "Pink trumpet tree",
+    "Pink tab"
+   ]
+  }
+ ],
+ "Handroanthus serratifolius": [
+  {
+   "id": "Q2151255",
+   "name": "Handroanthus serratifolius",
+   "links": 15,
+   "wfo": "wfo-0000808837",
+   "rank": "Q7432",
+   "de": "Diamantnuss",
+   "en": "Handroanthus serratifolius",
+   "deAlso": [
+    "Handroanthus serratifolius"
+   ]
+  }
+ ],
  "Hauszwetsche": [],
  "Hedelfinger": [],
  "Hedelfinger riesenkirsche": [],
@@ -5151,6 +9475,135 @@
    "enAlso": [
     "Sorbus hybrida",
     "Finnish Whitebeam"
+   ]
+  }
+ ],
+ "Hevea": [
+  {
+   "id": "Q2350189",
+   "name": "Hevea",
+   "links": 28,
+   "wfo": "wfo-4000017809",
+   "rank": "Q34740",
+   "de": "Hevea",
+   "en": "Hevea",
+   "enCommon": [
+    "hevea"
+   ]
+  }
+ ],
+ "Hevea brasiliensis": [
+  {
+   "id": "Q156538",
+   "name": "Hevea brasiliensis",
+   "links": 66,
+   "wfo": "wfo-0000982080",
+   "rank": "Q7432",
+   "de": "Kautschukbaum",
+   "en": "Hevea brasiliensis",
+   "deAlso": [
+    "Gummibaum",
+    "Parakautschukbaum",
+    "Hevea brasiliensis",
+    "Rubberwood"
+   ],
+   "enAlso": [
+    "rubber tree",
+    "Para rubber tree"
+   ],
+   "deCommon": [
+    "Kautschukbaum"
+   ],
+   "enCommon": [
+    "rubber tree",
+    "Para rubber tree"
+   ]
+  }
+ ],
+ "Hibiscus": [
+  {
+   "id": "Q157124",
+   "name": "Hibiscus",
+   "links": 92,
+   "wfo": "wfo-4000017873",
+   "rank": "Q34740",
+   "de": "Hibiskus",
+   "en": "Hibiscus",
+   "deAlso": [
+    "Hibiscus",
+    "Ostindische Hanfrose"
+   ],
+   "enAlso": [
+    "rose mallow"
+   ],
+   "enCommon": [
+    "rosemallow"
+   ]
+  }
+ ],
+ "Hibiscus cameronii": [
+  {
+   "id": "Q15372338",
+   "name": "Hibiscus cameronii",
+   "links": 5,
+   "wfo": "wfo-0001077385",
+   "rank": "Q7432",
+   "de": "Hibiscus cameronii",
+   "en": "Hibiscus cameronii"
+  }
+ ],
+ "Hibiscus rosa": [],
+ "Hibiscus rosa-sinensis": [
+  {
+   "id": "Q159534",
+   "name": "Hibiscus × rosa-sinensis",
+   "links": 76,
+   "wfo": "wfo-0000723007",
+   "rank": "Q7432",
+   "en": "Hibiscus ×rosa-sinensis",
+   "deAlso": [
+    "Chinesischer Roseneibisch",
+    "Hibiscus rosa-sinensis",
+    "Zimmer-Hibiskus"
+   ],
+   "enAlso": [
+    "Hawaiian hibiscus",
+    "China rose",
+    "Chinese hibiscus",
+    "English shoe-flower",
+    "Hibiscus × rosa-sinensis",
+    "Hibiscus rosa-sinensis",
+    "Hibiscus rosangel",
+    "rose of China",
+    "shoe-black plant"
+   ],
+   "enCommon": [
+    "Chinese Hibiscus"
+   ]
+  }
+ ],
+ "Hibiscus syriacus": [
+  {
+   "id": "Q157756",
+   "name": "Hibiscus syriacus",
+   "links": 57,
+   "wfo": "wfo-0000723127",
+   "rank": "Q7432",
+   "de": "Straucheibisch",
+   "en": "Hibiscus syriacus",
+   "deAlso": [
+    "Hibiscus syriacus",
+    "Mugunghwa",
+    "Sharonrose"
+   ],
+   "enAlso": [
+    "Rose of Sharon"
+   ],
+   "deCommon": [
+    "Straucheibisch"
+   ],
+   "enCommon": [
+    "rose of Sharon"
    ]
   }
  ],
@@ -5206,6 +9659,144 @@
    ],
    "enCommon": [
     "Sea-buckthorn"
+   ]
+  }
+ ],
+ "Humulus": [
+  {
+   "id": "Q158790",
+   "name": "Humulus",
+   "links": 57,
+   "wfo": "wfo-4000018428",
+   "rank": "Q34740",
+   "de": "Hopfen",
+   "en": "Humulus",
+   "deAlso": [
+    "Hopfenpflanze",
+    "Humulus"
+   ],
+   "deCommon": [
+    "Hopfen"
+   ],
+   "enCommon": [
+    "hop"
+   ]
+  }
+ ],
+ "Humulus lupulus": [
+  {
+   "id": "Q104212",
+   "name": "Humulus lupulus",
+   "links": 90,
+   "wfo": "wfo-0000725866",
+   "rank": "Q7432",
+   "de": "Echter Hopfen",
+   "en": "Humulus lupulus",
+   "deAlso": [
+    "Hopfen",
+    "Gewöhnlicher Hopfen",
+    "Humulus lupulus",
+    "Humulus lupus"
+   ],
+   "enAlso": [
+    "hop",
+    "common hop"
+   ],
+   "deCommon": [
+    "Hopfen",
+    "Echter Hopfen",
+    "Gewöhnlicher Hopfen"
+   ],
+   "enCommon": [
+    "Hop",
+    "hop",
+    "common hop"
+   ]
+  }
+ ],
+ "Hybiscus": [],
+ "Hybiscus tiliaceus": [],
+ "Hydrangea": [
+  {
+   "id": "Q155997",
+   "name": "Hydrangea",
+   "links": 83,
+   "wfo": "wfo-4000018510",
+   "rank": "Q34740",
+   "de": "Hortensien",
+   "en": "Hydrangea",
+   "deAlso": [
+    "Hortensie",
+    "Hydrangea",
+    "Wasserstrauch",
+    "Wassersträucher"
+   ],
+   "enAlso": [
+    "hortensia"
+   ],
+   "deCommon": [
+    "Hortensien"
+   ],
+   "enCommon": [
+    "hydrangea"
+   ]
+  }
+ ],
+ "Hydrangea macrophylla": [
+  {
+   "id": "Q159219",
+   "name": "Hydrangea macrophylla",
+   "links": 49,
+   "wfo": "wfo-0000726228",
+   "rank": "Q7432",
+   "de": "Gartenhortensie",
+   "en": "Hydrangea macrophylla",
+   "deAlso": [
+    "Bauern-Hortensie",
+    "Bauernhortensie",
+    "Garten-Hortensie",
+    "Hydrangea macrophylla"
+   ],
+   "enAlso": [
+    "hortensia",
+    "bigleaf hydrangea",
+    "French hydrangea",
+    "lacecap hydrangea",
+    "mophead hydrangea",
+    "penny mac"
+   ],
+   "enCommon": [
+    "Bigleaf Hydrangea"
+   ]
+  }
+ ],
+ "Hylocereus": [
+  {
+   "id": "Q133960",
+   "name": "Hylocereus",
+   "links": 29,
+   "wfo": "wfo-4000018606",
+   "rank": "Q34740",
+   "de": "Hylocereus",
+   "en": "Hylocereus",
+   "deAlso": [
+    "Wilmattea"
+   ],
+   "enCommon": [
+    "nightblooming cactus"
+   ]
+  }
+ ],
+ "Ictalurus": [
+  {
+   "id": "Q1711508",
+   "name": "Ictalurus",
+   "links": 21,
+   "rank": "Q34740",
+   "de": "Ictalurus",
+   "en": "Ictalurus",
+   "enAlso": [
+    "Villarius"
    ]
   }
  ],
@@ -5277,6 +9868,97 @@
    "enCommon": [
     "holly",
     "English holly"
+   ]
+  }
+ ],
+ "Ilex paraguariensis": [
+  {
+   "id": "Q117068",
+   "name": "Ilex paraguariensis",
+   "links": 59,
+   "wfo": "wfo-0000729719",
+   "rank": "Q7432",
+   "de": "Mate-Strauch",
+   "en": "yerba mate",
+   "deAlso": [
+    "Yerba",
+    "Mate",
+    "Mate-Tee",
+    "Matetee",
+    "Ilex paraguayensis",
+    "Chimarrao",
+    "Chimarrão",
+    "Ilex paraguariensis",
+    "Ilex paraguensis",
+    "Maté",
+    "Mate-Baum",
+    "Yerba Mate"
+   ],
+   "enAlso": [
+    "mate",
+    "Ilex paraguayensis",
+    "Paraguay tea",
+    "yerba maté",
+    "maté"
+   ],
+   "deCommon": [
+    "Mate-Baum",
+    "Mate-Strauch"
+   ],
+   "enCommon": [
+    "mate",
+    "holly",
+    "Paraguay tea",
+    "Yerba mate",
+    "Yerba Maté"
+   ]
+  }
+ ],
+ "Ilex rotunda": [
+  {
+   "id": "Q844306",
+   "name": "Ilex rotunda",
+   "links": 18,
+   "wfo": "wfo-0000729804",
+   "rank": "Q7432",
+   "de": "Ilex rotunda",
+   "en": "Ilex rotunda",
+   "enCommon": [
+    "Kurogane holly"
+   ]
+  }
+ ],
+ "Jacaranda": [
+  {
+   "id": "Q311105",
+   "name": "Jacaranda",
+   "links": 43,
+   "wfo": "wfo-4000019423",
+   "rank": "Q34740",
+   "de": "Jacaranda",
+   "en": "Jacaranda",
+   "deAlso": [
+    "Jakaranda"
+   ],
+   "enCommon": [
+    "jacaranda"
+   ]
+  }
+ ],
+ "Jacaranda mimosifolia": [
+  {
+   "id": "Q838818",
+   "name": "Jacaranda mimosifolia",
+   "links": 46,
+   "wfo": "wfo-0000778761",
+   "rank": "Q7432",
+   "de": "Palisanderholzbaum",
+   "en": "Jacaranda mimosifolia",
+   "deAlso": [
+    "Jacaranda mimosifolia"
+   ],
+   "enCommon": [
+    "black poui"
    ]
   }
  ],
@@ -5533,6 +10215,21 @@
    ]
   }
  ],
+ "Juniperus phoenicea": [
+  {
+   "id": "Q183497",
+   "name": "Juniperus phoenicea",
+   "links": 44,
+   "wfo": "wfo-0000355663",
+   "rank": "Q7432",
+   "de": "Phönizischer Wacholder",
+   "en": "Juniperus phoenicea",
+   "enCommon": [
+    "Phoenician juniper",
+    "Phoenician Juniper"
+   ]
+  }
+ ],
  "Juniperus scopulorum": [
   {
    "id": "Q533674",
@@ -5552,6 +10249,27 @@
    ],
    "enCommon": [
     "Rocky Mountain Juniper"
+   ]
+  }
+ ],
+ "Juniperus thurifera": [
+  {
+   "id": "Q1510186",
+   "name": "Juniperus thurifera",
+   "links": 31,
+   "wfo": "wfo-0000353681",
+   "rank": "Q7432",
+   "de": "Spanischer Wacholder",
+   "en": "Juniperus thurifera",
+   "deAlso": [
+    "Juniperus thurifera"
+   ],
+   "enAlso": [
+    "Spanish Juniper"
+   ],
+   "enCommon": [
+    "Incense Juniper",
+    "Spanish Juniper"
    ]
   }
  ],
@@ -5708,6 +10426,28 @@
   }
  ],
  "Kopflinde": [],
+ "Labramia": [
+  {
+   "id": "Q664124",
+   "name": "Labramia",
+   "links": 12,
+   "wfo": "wfo-4000020335",
+   "rank": "Q34740",
+   "de": "Labramia",
+   "en": "Labramia"
+  }
+ ],
+ "Labramia bojeri": [
+  {
+   "id": "Q15347214",
+   "name": "Labramia bojeri",
+   "links": 5,
+   "wfo": "wfo-0000221722",
+   "rank": "Q7432",
+   "de": "Labramia bojeri",
+   "en": "Labramia bojeri"
+  }
+ ],
  "Laburnum": [
   {
    "id": "Q147184",
@@ -5780,6 +10520,99 @@
    ]
   }
  ],
+ "Lagerstroemia indica": [
+  {
+   "id": "Q1148692",
+   "name": "Lagerstroemia indica",
+   "links": 41,
+   "wfo": "wfo-0000366809",
+   "rank": "Q7432",
+   "de": "Chinesische Lagerströmie",
+   "en": "Lagerstroemia indica",
+   "deAlso": [
+    "chinesische Kräuselmyrte",
+    "Indianerflieder",
+    "Indische Lagerströmie",
+    "Kreppmyrte",
+    "Lagerstroemia indica"
+   ],
+   "enAlso": [
+    "cannonball",
+    "carrion tree",
+    "common crape myrtle",
+    "crape myrtle",
+    "crape-myrtle",
+    "crapemyrtle",
+    "crepe myrtle",
+    "crepe-myrtle",
+    "crepemyrtle",
+    "Indian crape myrtle",
+    "June rose",
+    "lilac of the south"
+   ],
+   "enCommon": [
+    "Crape myrtle",
+    "crapemyrtle"
+   ]
+  }
+ ],
+ "Lagerstroemia speciosa": [
+  {
+   "id": "Q1137593",
+   "name": "Lagerstroemia speciosa",
+   "links": 40,
+   "wfo": "wfo-0000366693",
+   "rank": "Q7432",
+   "de": "Königinblume",
+   "en": "Lagerstroemia speciosa",
+   "deAlso": [
+    "Lagerstroemia speciosa"
+   ],
+   "enAlso": [
+    "Pride of India",
+    "Queen's Crape Myrtle, Jarul"
+   ],
+   "deCommon": [
+    "Königinblume"
+   ],
+   "enCommon": [
+    "Giant Crape-myrtle",
+    "pride of India"
+   ]
+  }
+ ],
+ "Lagunaria": [
+  {
+   "id": "Q15814158",
+   "name": "Lagunaria",
+   "links": 10,
+   "wfo": "wfo-4000020463",
+   "rank": "Q34740",
+   "de": "Lagunaria",
+   "en": "Lagunaria",
+   "enCommon": [
+    "cow itch tree"
+   ]
+  }
+ ],
+ "Lagunaria patersonia": [
+  {
+   "id": "Q1999042",
+   "name": "Lagunaria patersonia",
+   "links": 17,
+   "wfo": "wfo-0001214976",
+   "rank": "Q7432",
+   "de": "Norfolkeibisch",
+   "en": "Lagunaria patersonia",
+   "deAlso": [
+    "Lagunaria patersonii",
+    "Lagunaria patersonia"
+   ],
+   "enAlso": [
+    "Lagunaria patersonii"
+   ]
+  }
+ ],
  "Larix": [
   {
    "id": "Q25618",
@@ -5842,6 +10675,247 @@
    ]
   }
  ],
+ "Larix laricina": [
+  {
+   "id": "Q734085",
+   "name": "Larix laricina",
+   "links": 31,
+   "wfo": "wfo-0000443246",
+   "rank": "Q7432",
+   "de": "Ostamerikanische Lärche",
+   "en": "Larix laricina",
+   "deAlso": [
+    "Tamarack"
+   ],
+   "enAlso": [
+    "tamarack",
+    "hackmatack"
+   ],
+   "enCommon": [
+    "tamarack",
+    "Tamarack",
+    "American Larch",
+    "Eastern Larch"
+   ]
+  }
+ ],
+ "Larix sibirica": [
+  {
+   "id": "Q754765",
+   "name": "Larix sibirica",
+   "links": 40,
+   "wfo": "wfo-0000443388",
+   "rank": "Q7432",
+   "de": "Sibirische Lärche",
+   "en": "Larix sibirica",
+   "deAlso": [
+    "Pinus larix",
+    "Larix sukaczewii",
+    "Abies ledebourii",
+    "Larix decidua var. russica",
+    "Larix decidua var. sibirica",
+    "Larix intermedia",
+    "Larix russica",
+    "Larix sibirica",
+    "Pinus intermedia",
+    "Pinus larix var. russica",
+    "Pinus ledebouri"
+   ],
+   "enAlso": [
+    "Larix siberica",
+    "Siberian Larch"
+   ],
+   "enCommon": [
+    "Siberian Larch"
+   ]
+  }
+ ],
+ "Laurus": [
+  {
+   "id": "Q21188",
+   "name": "Laurus",
+   "links": 51,
+   "wfo": "wfo-4000020759",
+   "rank": "Q34740",
+   "de": "Lorbeeren",
+   "en": "Laurus",
+   "deAlso": [
+    "Lorbeere",
+    "Laurus"
+   ],
+   "enAlso": [
+    "Laures"
+   ],
+   "enCommon": [
+    "laurel"
+   ]
+  }
+ ],
+ "Laurus nobilis": [
+  {
+   "id": "Q26006",
+   "name": "Laurus nobilis",
+   "links": 90,
+   "wfo": "wfo-0000364153",
+   "rank": "Q7432",
+   "de": "Echter Lorbeer",
+   "en": "Laurus nobilis",
+   "deAlso": [
+    "Lorbeer",
+    "Lorbeerblatt",
+    "Lorbeerbaum",
+    "Edler Lorbeer",
+    "Fructus Lauri",
+    "Laurus nobilis"
+   ],
+   "enAlso": [
+    "bay laurel",
+    "laurel"
+   ],
+   "enCommon": [
+    "sweet bay"
+   ]
+  }
+ ],
+ "Leptospermum": [
+  {
+   "id": "Q135621",
+   "name": "Leptospermum",
+   "links": 24,
+   "wfo": "wfo-4000021354",
+   "rank": "Q34740",
+   "de": "Leptospermum",
+   "en": "Leptospermum",
+   "enCommon": [
+    "Tea Tree",
+    "teatree"
+   ]
+  }
+ ],
+ "Leptospermum laevigatum": [
+  {
+   "id": "Q722213",
+   "name": "Leptospermum laevigatum",
+   "links": 12,
+   "wfo": "wfo-0000226626",
+   "rank": "Q7432",
+   "de": "Leptospermum laevigatum",
+   "en": "Leptospermum laevigatum",
+   "enAlso": [
+    "Australian myrtle"
+   ],
+   "enCommon": [
+    "Australian myrtle",
+    "Australian teatree"
+   ]
+  }
+ ],
+ "Leucaena": [
+  {
+   "id": "Q311423",
+   "name": "Leucaena",
+   "links": 24,
+   "wfo": "wfo-4000021482",
+   "rank": "Q34740",
+   "de": "Leucaena",
+   "en": "Leucaena",
+   "enCommon": [
+    "leadtree"
+   ]
+  }
+ ],
+ "Leucaena leucocephala": [
+  {
+   "id": "Q35905",
+   "name": "Leucaena leucocephala",
+   "links": 54,
+   "wfo": "wfo-0000164084",
+   "rank": "Q7432",
+   "de": "Weißkopfmimose",
+   "en": "Leucaena leucocephala",
+   "deAlso": [
+    "Leucaena leucocephala",
+    "Wilde Tamarinde"
+   ],
+   "enAlso": [
+    "Cassie",
+    "coffee bush",
+    "ipil-ipil",
+    "Jumbay",
+    "lead tree",
+    "river tamarind",
+    "white leadtree",
+    "white popinac"
+   ],
+   "enCommon": [
+    "white leadtree"
+   ]
+  }
+ ],
+ "Libidibia ferrea": [
+  {
+   "id": "Q29549903",
+   "name": "Libidibia ferrea",
+   "links": 12,
+   "wfo": "wfo-0000744153",
+   "rank": "Q7432",
+   "de": "Libidibia ferrea",
+   "en": "Libidibia ferrea",
+   "enAlso": [
+    "pau ferro"
+   ]
+  }
+ ],
+ "Libocedrus": [
+  {
+   "id": "Q2340419",
+   "name": "Libocedrus",
+   "links": 26,
+   "wfo": "wfo-4000021669",
+   "rank": "Q34740",
+   "de": "Schuppenzedern",
+   "en": "Libocedrus"
+  }
+ ],
+ "Libocedrus decurrens": [
+  {
+   "id": "Q15042665",
+   "name": "Libocedrus decurrens",
+   "links": 0,
+   "wfo": "wfo-0000358623",
+   "rank": "Q7432",
+   "de": "Libocedrus decurrens",
+   "en": "Libocedrus decurrens",
+   "enAlso": [
+    "Calocedrus decurrens"
+   ]
+  }
+ ],
+ "Licania": [
+  {
+   "id": "Q135759",
+   "name": "Licania",
+   "links": 18,
+   "wfo": "wfo-4000021674",
+   "rank": "Q34740",
+   "de": "Licania",
+   "en": "Licania",
+   "enCommon": [
+    "licania"
+   ]
+  }
+ ],
+ "Licania tomentosa": [
+  {
+   "id": "Q9022290",
+   "name": "Licania tomentosa",
+   "links": 9,
+   "wfo": "wfo-0000815927",
+   "rank": "Q7432",
+   "de": "Licania tomentosa",
+   "en": "Licania tomentosa"
+  }
+ ],
  "Ligustrum": [
   {
    "id": "Q753099",
@@ -5863,6 +10937,69 @@
    ]
   }
  ],
+ "Ligustrum japonicum": [
+  {
+   "id": "Q1209219",
+   "name": "Ligustrum japonicum",
+   "links": 21,
+   "wfo": "wfo-0000816281",
+   "rank": "Q7432",
+   "de": "Japanischer Liguster",
+   "en": "Ligustrum japonicum",
+   "deAlso": [
+    "Ligustrum coriaceum",
+    "Ligustrum japonicum"
+   ],
+   "enAlso": [
+    "Curlyleaf ligustrum",
+    "Japanese liguster",
+    "Japanese privet",
+    "L. japonicum",
+    "Wax-leaf privet"
+   ],
+   "enCommon": [
+    "Japanese privet"
+   ]
+  }
+ ],
+ "Ligustrum lucidum": [
+  {
+   "id": "Q732933",
+   "name": "Ligustrum lucidum",
+   "links": 30,
+   "wfo": "wfo-0000816294",
+   "rank": "Q7432",
+   "de": "Glänzender Liguster",
+   "en": "Ligustrum lucidum",
+   "deAlso": [
+    "Ligustrum lucidum"
+   ],
+   "enCommon": [
+    "glossy privet"
+   ]
+  }
+ ],
+ "Ligustrum vulgare": [
+  {
+   "id": "Q1848856",
+   "name": "Ligustrum vulgare",
+   "links": 48,
+   "wfo": "wfo-0000815984",
+   "rank": "Q7432",
+   "de": "Gewöhnlicher Liguster",
+   "en": "Ligustrum vulgare",
+   "deAlso": [
+    "Liguster",
+    "Ligustrum vulgare"
+   ],
+   "enAlso": [
+    "Wild Privet"
+   ],
+   "enCommon": [
+    "Wild Privet"
+   ]
+  }
+ ],
  "Lilidendron": [],
  "Lilidendron tulipifera": [],
  "Liliodendron": [],
@@ -5881,6 +11018,20 @@
    "en": "Liquidambar",
    "deAlso": [
     "Liquidambar"
+   ]
+  }
+ ],
+ "Liquidambar formosana": [
+  {
+   "id": "Q986006",
+   "name": "Liquidambar formosana",
+   "links": 17,
+   "wfo": "wfo-0000364066",
+   "rank": "Q7432",
+   "de": "Liquidambar formosana",
+   "en": "Liquidambar formosana",
+   "enAlso": [
+    "Sweet Gum"
    ]
   }
  ],
@@ -5969,6 +11120,238 @@
     "tulip poplar",
     "Tulip tree",
     "Yellow poplar"
+   ]
+  }
+ ],
+ "Litchi": [
+  {
+   "id": "Q655597",
+   "name": "Litchi",
+   "links": 6,
+   "wfo": "wfo-4000021965",
+   "rank": "Q34740",
+   "de": "Litchi",
+   "en": "Litchi",
+   "enCommon": [
+    "lychee"
+   ]
+  }
+ ],
+ "Livistona": [
+  {
+   "id": "Q132836",
+   "name": "Livistona",
+   "links": 27,
+   "wfo": "wfo-4000022014",
+   "rank": "Q34740",
+   "de": "Livistona",
+   "en": "Livistona",
+   "enCommon": [
+    "livistona"
+   ]
+  }
+ ],
+ "Livistona chinensis": [
+  {
+   "id": "Q709649",
+   "name": "Livistona chinensis",
+   "links": 30,
+   "wfo": "wfo-0000230388",
+   "rank": "Q7432",
+   "de": "Livistona chinensis",
+   "en": "Livistona chinensis",
+   "enAlso": [
+    "Chinese fan palm",
+    "Chinese fountain palm",
+    "Fountain palm"
+   ],
+   "enCommon": [
+    "fan palm",
+    "Chinese fan palm",
+    "fountain palm"
+   ]
+  }
+ ],
+ "Lonicera": [
+  {
+   "id": "Q156047",
+   "name": "Lonicera",
+   "links": 84,
+   "wfo": "wfo-4000022170",
+   "rank": "Q34740",
+   "de": "Heckenkirschen",
+   "deAlso": [
+    "Heckenkirsche",
+    "Jelängerjelieber",
+    "Geißblatt",
+    "Doppelbeere",
+    "Doppelbeeren",
+    "Geissblatt",
+    "Geißblätter",
+    "Aalbaum"
+   ],
+   "enAlso": [
+    "honeysuckle",
+    "honeysuckles",
+    "the honeysuckle genus"
+   ],
+   "deCommon": [
+    "Heckenkirschen",
+    "Jelängerjelieber",
+    "Doppelbeeren",
+    "Geißblätter"
+   ],
+   "enCommon": [
+    "honeysuckle"
+   ]
+  }
+ ],
+ "Lophostemon": [
+  {
+   "id": "Q2706665",
+   "name": "Lophostemon",
+   "links": 14,
+   "wfo": "wfo-4000022239",
+   "rank": "Q34740",
+   "de": "Lophostemon",
+   "en": "Lophostemon",
+   "enCommon": [
+    "lophostemon"
+   ]
+  }
+ ],
+ "Lophostemon confertus": [
+  {
+   "id": "Q1002860",
+   "name": "Lophostemon confertus",
+   "links": 13,
+   "wfo": "wfo-0000230658",
+   "rank": "Q7432",
+   "de": "Lophostemon confertus",
+   "en": "Lophostemon confertus",
+   "enCommon": [
+    "Brush box",
+    "vinegartree"
+   ]
+  }
+ ],
+ "Luma": [
+  {
+   "id": "Q2623321",
+   "name": "Luma",
+   "links": 17,
+   "wfo": "wfo-4000022419",
+   "rank": "Q34740",
+   "de": "Luma",
+   "en": "Luma"
+  },
+  {
+   "id": "Q6702994",
+   "name": "Luma",
+   "links": 12,
+   "rank": "Q34740",
+   "de": "Luma",
+   "en": "Luma"
+  }
+ ],
+ "Luma apiculata": [
+  {
+   "id": "Q699330",
+   "name": "Luma apiculata",
+   "links": 21,
+   "wfo": "wfo-0000231064",
+   "rank": "Q7432",
+   "de": "Arrayán",
+   "en": "Luma apiculata",
+   "deAlso": [
+    "Eugenia apiculata",
+    "Arrayan",
+    "Luma apiculata"
+   ]
+  }
+ ],
+ "Lysiloma": [
+  {
+   "id": "Q6710182",
+   "name": "Lysiloma",
+   "links": 12,
+   "wfo": "wfo-4000022562",
+   "rank": "Q34740",
+   "de": "Lysiloma",
+   "en": "Lysiloma",
+   "enCommon": [
+    "false tamarind"
+   ]
+  }
+ ],
+ "Lysiloma latisiliquum": [
+  {
+   "id": "Q691530",
+   "name": "Lysiloma latisiliquum",
+   "links": 13,
+   "wfo": "wfo-0000183523",
+   "rank": "Q7432",
+   "de": "Lysiloma latisiliquum",
+   "en": "Lysiloma latisiliquum",
+   "enCommon": [
+    "false tamarind"
+   ]
+  }
+ ],
+ "Maackia": [
+  {
+   "id": "Q18351183",
+   "name": "Maackia",
+   "links": 3,
+   "rank": "Q34740",
+   "de": "Maackia",
+   "en": "Maackia"
+  },
+  {
+   "id": "Q141245",
+   "name": "Maackia",
+   "links": 22,
+   "wfo": "wfo-4000022589",
+   "rank": "Q34740",
+   "de": "Maackia",
+   "en": "Maackia",
+   "enCommon": [
+    "maackia"
+   ]
+  }
+ ],
+ "Maackia amurensis": [
+  {
+   "id": "Q1353893",
+   "name": "Maackia amurensis",
+   "links": 22,
+   "wfo": "wfo-0000186143",
+   "rank": "Q7432",
+   "de": "Asiatisches Gelbholz",
+   "en": "Maackia amurensis",
+   "deAlso": [
+    "Maackia amurensis"
+   ],
+   "enCommon": [
+    "Amur maackia",
+    "Amur Maackia"
+   ]
+  }
+ ],
+ "Macadamia": [
+  {
+   "id": "Q310041",
+   "name": "Macadamia",
+   "links": 54,
+   "wfo": "wfo-4000022597",
+   "rank": "Q34740",
+   "de": "Macadamia",
+   "en": "Macadamia",
+   "deAlso": [
+    "Macadamia ternifolia"
+   ],
+   "enCommon": [
+    "macadamia"
    ]
   }
  ],
@@ -6207,6 +11590,40 @@
    ]
   }
  ],
+ "Magnolia virginiana": [
+  {
+   "id": "Q1859063",
+   "name": "Magnolia virginiana",
+   "links": 32,
+   "wfo": "wfo-0000233456",
+   "rank": "Q7432",
+   "de": "Sumpf-Magnolie",
+   "en": "Magnolia virginiana",
+   "deAlso": [
+    "Magnolia virginiana"
+   ],
+   "enAlso": [
+    "Magnolia glauca",
+    "laurel magnolia",
+    "swamp magnolia",
+    "sweetbay",
+    "beaver tree",
+    "beavertail",
+    "swampbay",
+    "sweet bay",
+    "sweetbay magnolia",
+    "white bay"
+   ],
+   "enCommon": [
+    "Sweet Magnolia",
+    "sweetbay",
+    "White Bay",
+    "Sweet Bay",
+    "Swamp Bay",
+    "Swamp Laurel"
+   ]
+  }
+ ],
  "Malus": [
   {
    "id": "Q104819",
@@ -6376,6 +11793,37 @@
    ]
   }
  ],
+ "Malus hupehensis": [
+  {
+   "id": "Q1712421",
+   "name": "Malus hupehensis",
+   "links": 18,
+   "wfo": "wfo-0001004481",
+   "rank": "Q7432",
+   "de": "Tee-Apfel",
+   "en": "Malus hupehensis",
+   "enAlso": [
+    "Chinese crab apple",
+    "tea crab apple",
+    "tea crabapple",
+    "flowering tea crabapple",
+    "Hupeh crab",
+    "Hupeh crabapple"
+   ],
+   "deCommon": [
+    "Tee-Apfel"
+   ],
+   "enCommon": [
+    "Chinese crab apple",
+    "tea crab apple",
+    "flowering tea crabapple",
+    "Hupeh crab",
+    "Hupeh Crabapple",
+    "Tea Crabapple"
+   ]
+  }
+ ],
+ "Malus hybride": [],
  "Malus niedzwetzkyana": [
   {
    "id": "Q1988885",
@@ -6541,8 +11989,263 @@
   }
  ],
  "Malus wintergold": [],
+ "Malus zierform": [],
+ "Mangifera": [
+  {
+   "id": "Q161807",
+   "name": "Mangifera",
+   "links": 71,
+   "wfo": "wfo-4000023026",
+   "rank": "Q34740",
+   "de": "Mangos",
+   "en": "Mangifera",
+   "deAlso": [
+    "Mangifera"
+   ],
+   "enAlso": [
+    "the mango genus"
+   ],
+   "enCommon": [
+    "mango"
+   ]
+  }
+ ],
+ "Mangifera indica": [
+  {
+   "id": "Q3919027",
+   "name": "Mangifera indica",
+   "links": 91,
+   "wfo": "wfo-0000371248",
+   "rank": "Q7432",
+   "de": "Mango",
+   "en": "Mangifera indica",
+   "deAlso": [
+    "Mangobaum",
+    "Mangifera indica"
+   ],
+   "enAlso": [
+    "mango tree",
+    "common mango",
+    "Indian mango"
+   ],
+   "enCommon": [
+    "Mango",
+    "mangoso"
+   ]
+  }
+ ],
  "Maple": [],
+ "Maytenus": [
+  {
+   "id": "Q2633580",
+   "name": "Maytenus",
+   "links": 22,
+   "wfo": "wfo-4000023399",
+   "rank": "Q34740",
+   "de": "Maytenus",
+   "en": "Maytenus",
+   "enCommon": [
+    "mayten"
+   ]
+  }
+ ],
+ "Maytenus boaria": [
+  {
+   "id": "Q1152753",
+   "name": "Maytenus boaria",
+   "links": 13,
+   "wfo": "wfo-0000375129",
+   "rank": "Q7432",
+   "de": "Maytenus boaria",
+   "en": "Maytenus boaria",
+   "enCommon": [
+    "mayten"
+   ]
+  }
+ ],
  "Mehlbeere": [],
+ "Melaleuca": [
+  {
+   "id": "Q606617",
+   "name": "Melaleuca",
+   "links": 33,
+   "wfo": "wfo-4000023565",
+   "rank": "Q34740",
+   "de": "Myrtenheiden",
+   "en": "Melaleuca",
+   "deAlso": [
+    "kajeput"
+   ],
+   "enAlso": [
+    "kajeput"
+   ],
+   "enCommon": [
+    "melaleuca"
+   ]
+  }
+ ],
+ "Melaleuca armillaris": [
+  {
+   "id": "Q145525",
+   "name": "Melaleuca armillaris",
+   "links": 16,
+   "wfo": "wfo-0000239413",
+   "rank": "Q7432",
+   "de": "Melaleuca armillaris",
+   "en": "Melaleuca armillaris",
+   "enCommon": [
+    "Bracelet honey myrtle"
+   ]
+  }
+ ],
+ "Melaleuca ericifolia": [
+  {
+   "id": "Q4116547",
+   "name": "Melaleuca ericifolia",
+   "links": 11,
+   "wfo": "wfo-0000239561",
+   "rank": "Q7432",
+   "de": "Melaleuca ericifolia",
+   "en": "Melaleuca ericifolia",
+   "enAlso": [
+    "lavender tea tree",
+    "ericifolia"
+   ],
+   "enCommon": [
+    "swamp paperbark"
+   ]
+  }
+ ],
+ "Melaleuca lanceolata": [
+  {
+   "id": "Q151039",
+   "name": "Melaleuca lanceolata",
+   "links": 12,
+   "wfo": "wfo-0000239653",
+   "rank": "Q7432",
+   "de": "Melaleuca lanceolata",
+   "en": "Melaleuca lanceolata",
+   "enAlso": [
+    "Rottnest Island teatree"
+   ],
+   "enCommon": [
+    "moonah"
+   ]
+  }
+ ],
+ "Melaleuca linariifolia": [
+  {
+   "id": "Q2709936",
+   "name": "Melaleuca linariifolia",
+   "links": 11,
+   "wfo": "wfo-0000239685",
+   "rank": "Q7432",
+   "de": "Melaleuca linariifolia",
+   "en": "Melaleuca linariifolia",
+   "enCommon": [
+    "cajeput tree"
+   ]
+  }
+ ],
+ "Melaleuca nesophila": [
+  {
+   "id": "Q6811065",
+   "name": "Melaleuca nesophila",
+   "links": 9,
+   "wfo": "wfo-0000239729",
+   "rank": "Q7432",
+   "de": "Melaleuca nesophila",
+   "en": "Melaleuca nesophila"
+  }
+ ],
+ "Melaleuca styphelioides": [
+  {
+   "id": "Q6811101",
+   "name": "Melaleuca styphelioides",
+   "links": 11,
+   "wfo": "wfo-0000239859",
+   "rank": "Q7432",
+   "de": "Melaleuca styphelioides",
+   "en": "Melaleuca styphelioides",
+   "enCommon": [
+    "prickly-leaf teatree"
+   ]
+  }
+ ],
+ "Melia": [
+  {
+   "id": "Q125545300",
+   "name": "Melia",
+   "links": 0,
+   "rank": "Q34740",
+   "de": "Melia",
+   "en": "Melia",
+   "enAlso": [
+    "Melia Gistel, 1848"
+   ]
+  },
+  {
+   "id": "Q2703639",
+   "name": "Melia",
+   "links": 34,
+   "wfo": "wfo-4000023625",
+   "rank": "Q34740",
+   "de": "Melia",
+   "en": "Melia",
+   "enCommon": [
+    "melia"
+   ]
+  }
+ ],
+ "Melia azedarach": [
+  {
+   "id": "Q162171",
+   "name": "Melia azedarach",
+   "links": 63,
+   "wfo": "wfo-0000450150",
+   "rank": "Q7432",
+   "de": "Zedrachbaum",
+   "en": "Melia azedarach",
+   "deAlso": [
+    "Chinesischer Holunder",
+    "Melia azedarach",
+    "Paternosterbaum",
+    "Persischer Flieder"
+   ],
+   "enAlso": [
+    "Persian lilac",
+    "pride of India",
+    "white cedar",
+    "bead tree",
+    "berry tree",
+    "Cape lilac",
+    "China berry",
+    "China tree",
+    "China-berry",
+    "Chinaberry",
+    "Chinaberry tree",
+    "Indian lilac",
+    "lelah",
+    "paraiso",
+    "seringa",
+    "syringa berrytree",
+    "Texas umbrella tree"
+   ],
+   "enCommon": [
+    "pride of India",
+    "white cedar",
+    "China-Berry",
+    "chinaberry",
+    "Chinaberry",
+    "Chinaberry tree",
+    "Chinaberrytree",
+    "Indian lilac",
+    "lelah",
+    "paraiso",
+    "Texas umbrella tree"
+   ]
+  }
+ ],
  "Melispus": [],
  "Mespilus": [
   {
@@ -6598,6 +12301,32 @@
    ]
   }
  ],
+ "Mesua": [
+  {
+   "id": "Q3237856",
+   "name": "Mesua",
+   "links": 17,
+   "wfo": "wfo-4000023881",
+   "rank": "Q34740",
+   "de": "Mesua",
+   "en": "Mesua"
+  }
+ ],
+ "Mesua ferrea": [
+  {
+   "id": "Q2001737",
+   "name": "Mesua ferrea",
+   "links": 34,
+   "wfo": "wfo-0001296121",
+   "rank": "Q7432",
+   "de": "Mesua ferrea",
+   "en": "Mesua ferrea",
+   "enAlso": [
+    "Ceylon ironwood",
+    "Cobra's saffron"
+   ]
+  }
+ ],
  "Metasequoia": [
   {
    "id": "Q1825748",
@@ -6642,8 +12371,156 @@
    ]
   }
  ],
+ "Metrosideros": [
+  {
+   "id": "Q1313015",
+   "name": "Metrosideros",
+   "links": 27,
+   "wfo": "wfo-4000023954",
+   "rank": "Q34740",
+   "de": "Eisenhölzer",
+   "en": "Metrosideros",
+   "deAlso": [
+    "ʻŌhiʻa",
+    "Metrosideros"
+   ]
+  }
+ ],
+ "Metrosideros excelsa": [
+  {
+   "id": "Q311747",
+   "name": "Metrosideros excelsa",
+   "links": 31,
+   "wfo": "wfo-0000242427",
+   "rank": "Q7432",
+   "de": "Metrosideros excelsa",
+   "en": "Metrosideros excelsa",
+   "deAlso": [
+    "Pohutukawa",
+    "Pōhutukawa"
+   ],
+   "enAlso": [
+    "pohutukawa",
+    "iron tree",
+    "New Zealand Christmas tree",
+    "pōhutukawa",
+    "pohutukawa tree",
+    "pōhutukawa tree"
+   ],
+   "enCommon": [
+    "Pohutukawa"
+   ]
+  }
+ ],
  "Mirabelle": [],
  "Mirabelle von": [],
+ "Misc": [],
+ "Misc group": [],
+ "Mistaken": [],
+ "Mistaken tree": [],
+ "Monoon": [
+  {
+   "id": "Q17483943",
+   "name": "Monoon",
+   "links": 10,
+   "wfo": "wfo-4000024720",
+   "rank": "Q34740",
+   "de": "Monoon",
+   "en": "Monoon"
+  }
+ ],
+ "Monoon longifolium": [
+  {
+   "id": "Q42707873",
+   "name": "Monoon longifolium",
+   "links": 26,
+   "wfo": "wfo-0001425469",
+   "rank": "Q7432",
+   "de": "Monoon longifolium",
+   "en": "Monoon longifolium",
+   "deAlso": [
+    "Polyalthia longifolia"
+   ],
+   "enAlso": [
+    "Ashok",
+    "False Ashok",
+    "Mast Tree"
+   ],
+   "enCommon": [
+    "false ashoka",
+    "Indian mast tree"
+   ]
+  }
+ ],
+ "Moquilea tomentosa": [
+  {
+   "id": "Q85192266",
+   "name": "Moquilea tomentosa",
+   "links": 5,
+   "wfo": "wfo-0000816422",
+   "rank": "Q7432",
+   "de": "Moquilea tomentosa",
+   "en": "Moquilea tomentosa"
+  }
+ ],
+ "Moringa": [
+  {
+   "id": "Q310468",
+   "name": "Moringa",
+   "links": 39,
+   "wfo": "wfo-4000024852",
+   "rank": "Q34740",
+   "de": "Moringa",
+   "en": "Moringa",
+   "deAlso": [
+    "Bennussgewächs",
+    "Bennußgewächs",
+    "Bennussgewächse",
+    "Bennußgewächse",
+    "Moringabaum",
+    "Moringabäume"
+   ],
+   "enCommon": [
+    "moringa"
+   ]
+  }
+ ],
+ "Moringa oleifera": [
+  {
+   "id": "Q234193",
+   "name": "Moringa oleifera",
+   "links": 87,
+   "wfo": "wfo-0001085051",
+   "rank": "Q7432",
+   "de": "Meerrettichbaum",
+   "en": "moringa",
+   "deAlso": [
+    "Moringa pterygosperma",
+    "Pferderettichbaum",
+    "Trommelstockbaum",
+    "Behennuss",
+    "Guilandina moringa",
+    "Behenbaum",
+    "Behennussbaum",
+    "Klärmittelbaum",
+    "Moringa moringa",
+    "Moringa oleifera"
+   ],
+   "enAlso": [
+    "drumstick",
+    "Moringa tree",
+    "árbol benzoil",
+    "árbol de baquetas",
+    "árbol de rábano picante",
+    "Moringa oleifeira",
+    "Moringa oleifera",
+    "drumstick tree"
+   ],
+   "enCommon": [
+    "horseradishtree"
+   ]
+  }
+ ],
  "Morus": [
   {
    "id": "Q44789",
@@ -6707,6 +12584,39 @@
    ]
   }
  ],
+ "Morus bombycis": [
+  {
+   "id": "Q3333998",
+   "name": "Morus bombycis",
+   "links": 1,
+   "wfo": "wfo-0001084637",
+   "rank": "Q7432",
+   "de": "Morus bombycis",
+   "en": "Morus bombycis"
+  }
+ ],
+ "Morus indica": [
+  {
+   "id": "Q21977492",
+   "name": "Morus indica",
+   "links": 5,
+   "wfo": "wfo-0000447884",
+   "rank": "Q7432",
+   "de": "Morus indica",
+   "en": "Morus indica"
+  }
+ ],
+ "Morus kagayamae": [
+  {
+   "id": "Q21313775",
+   "name": "Morus kagayamae",
+   "links": 1,
+   "wfo": "wfo-0000447954",
+   "rank": "Q7432",
+   "de": "Morus kagayamae",
+   "en": "Morus kagayamae"
+  }
+ ],
  "Morus nigra": [
   {
    "id": "Q161040",
@@ -6753,8 +12663,153 @@
    ]
   }
  ],
+ "Murraya": [
+  {
+   "id": "Q1641850",
+   "name": "Murraya",
+   "links": 27,
+   "wfo": "wfo-4000025002",
+   "rank": "Q34740",
+   "de": "Orangenrauten",
+   "en": "Murraya",
+   "deAlso": [
+    "Murraya"
+   ],
+   "enCommon": [
+    "murraya"
+   ]
+  }
+ ],
+ "Murraya exotica": [
+  {
+   "id": "Q24853223",
+   "name": "Murraya exotica",
+   "links": 0,
+   "wfo": "wfo-0000453291",
+   "rank": "Q7432",
+   "de": "Murraya exotica",
+   "en": "Murraya exotica",
+   "enCommon": [
+    "Chinese box"
+   ]
+  }
+ ],
+ "Musa": [
+  {
+   "id": "Q8666090",
+   "name": "Musa",
+   "links": 92,
+   "wfo": "wfo-4000025011",
+   "rank": "Q34740",
+   "de": "Bananen",
+   "en": "Musa",
+   "deAlso": [
+    "Musa",
+    "Paradiesfeigen"
+   ],
+   "enAlso": [
+    "banana genus"
+   ],
+   "enCommon": [
+    "banana"
+   ]
+  }
+ ],
+ "Myoporum": [
+  {
+   "id": "Q115631",
+   "name": "Myoporum",
+   "links": 16,
+   "wfo": "wfo-4000025086",
+   "rank": "Q34740",
+   "de": "Myoporum",
+   "en": "Myoporum"
+  }
+ ],
+ "Myoporum insulare": [
+  {
+   "id": "Q6948020",
+   "name": "Myoporum insulare",
+   "links": 10,
+   "wfo": "wfo-0000448228",
+   "rank": "Q7432",
+   "de": "Myoporum insulare",
+   "en": "Myoporum insulare"
+  }
+ ],
+ "Myrica": [
+  {
+   "id": "Q133287",
+   "name": "Myrica",
+   "links": 29,
+   "wfo": "wfo-4000025124",
+   "rank": "Q34740",
+   "de": "Myrica",
+   "en": "Myrica",
+   "enCommon": [
+    "sweetgale"
+   ]
+  }
+ ],
+ "Myrica rubra": [
+  {
+   "id": "Q311617",
+   "name": "Myrica rubra",
+   "links": 34,
+   "wfo": "wfo-0001085136",
+   "rank": "Q7432",
+   "de": "Myrica rubra",
+   "en": "Myrica rubra",
+   "deAlso": [
+    "Yangmei"
+   ]
+  }
+ ],
+ "Nerium": [
+  {
+   "id": "Q3874774",
+   "name": "Nerium",
+   "links": 19,
+   "wfo": "wfo-4000025960",
+   "rank": "Q34740",
+   "de": "Nerium",
+   "en": "Nerium",
+   "enCommon": [
+    "oleander"
+   ]
+  }
+ ],
+ "Nerium oleander": [
+  {
+   "id": "Q155833",
+   "name": "Nerium oleander",
+   "links": 101,
+   "wfo": "wfo-0000251577",
+   "rank": "Q7432",
+   "de": "Oleander",
+   "en": "Nerium oleander",
+   "deAlso": [
+    "Rosenlorbeer",
+    "Nerium oleander"
+   ],
+   "enAlso": [
+    "oleander",
+    "sweet-scented oleander"
+   ],
+   "deCommon": [
+    "Oleander"
+   ],
+   "enCommon": [
+    "Oleander"
+   ]
+  }
+ ],
+ "New": [],
+ "New tree": [],
  "Nicht": [],
  "Nicht fruchtende": [],
+ "Non": [],
+ "Non replantation": [],
  "Nothofagus": [
   {
    "id": "Q218274",
@@ -6791,6 +12846,47 @@
    ],
    "enAlso": [
     "Southern Beech"
+   ]
+  }
+ ],
+ "Nothofagus dombeyi": [
+  {
+   "id": "Q1107183",
+   "name": "Nothofagus dombeyi",
+   "links": 18,
+   "wfo": "wfo-0000252125",
+   "rank": "Q7432",
+   "de": "Coihue-Südbuche",
+   "en": "Nothofagus dombeyi",
+   "deAlso": [
+    "Chilenische Kirsche",
+    "Chilenische Scheinbuche",
+    "Coihue",
+    "Feuerlandkirsche",
+    "Nothofagus dombeyi"
+   ],
+   "deCommon": [
+    "Coihue-Südbuche"
+   ],
+   "enCommon": [
+    "coigue",
+    "Coigue",
+    "Coihue"
+   ]
+  }
+ ],
+ "Nothofagus obliqua": [
+  {
+   "id": "Q1486147",
+   "name": "Nothofagus obliqua",
+   "links": 19,
+   "wfo": "wfo-0000252148",
+   "rank": "Q7432",
+   "de": "Pellin-Scheinbuche",
+   "en": "Nothofagus obliqua",
+   "enCommon": [
+    "roble beech",
+    "southern beech"
    ]
   }
  ],
@@ -6889,6 +12985,59 @@
    ]
   }
  ],
+ "Opuntia": [
+  {
+   "id": "Q158991",
+   "name": "Opuntia",
+   "links": 65,
+   "wfo": "wfo-4000027003",
+   "rank": "Q34740",
+   "de": "Opuntia",
+   "en": "Opuntia",
+   "deAlso": [
+    "Feigenkaktus",
+    "Opuntie",
+    "Feigenkakteen",
+    "Optunien",
+    "Opuntien"
+   ],
+   "enAlso": [
+    "pear cactus",
+    "prickly pear cactus"
+   ],
+   "deCommon": [
+    "Opuntien"
+   ],
+   "enCommon": [
+    "Prickly Pears",
+    "pricklypear"
+   ]
+  }
+ ],
+ "Opuntia ficus-indica": [
+  {
+   "id": "Q144412",
+   "name": "Opuntia ficus-indica",
+   "links": 65,
+   "wfo": "wfo-0000385761",
+   "rank": "Q7432",
+   "de": "Opuntia ficus-indica",
+   "en": "Opuntia ficus-indica",
+   "deAlso": [
+    "Cactus ficus-indica"
+   ],
+   "enAlso": [
+    "Prickly Pear"
+   ],
+   "enCommon": [
+    "Indian Fig",
+    "Barbary fig",
+    "Barbary Fig",
+    "Indian-fig",
+    "Tuna Cactus"
+   ]
+  }
+ ],
  "Osmanthus": [
   {
    "id": "Q618810",
@@ -6904,6 +13053,30 @@
    ],
    "enCommon": [
     "devilwood"
+   ]
+  }
+ ],
+ "Osmanthus fragrans": [
+  {
+   "id": "Q1209922",
+   "name": "Osmanthus fragrans",
+   "links": 37,
+   "wfo": "wfo-0000817133",
+   "rank": "Q7432",
+   "de": "Süße Duftblüte",
+   "en": "Osmanthus fragrans",
+   "deAlso": [
+    "Osmanthus fragrans"
+   ],
+   "deCommon": [
+    "Süße Duftblüte"
+   ],
+   "enCommon": [
+    "Fragrant Olive",
+    "Sweet Olive",
+    "sweet osmanthus",
+    "Sweet Osmanthus",
+    "Tea Olive"
    ]
   }
  ],
@@ -6979,7 +13152,108 @@
    ]
   }
  ],
+ "Ostrya virginiana": [
+  {
+   "id": "Q1489573",
+   "name": "Ostrya virginiana",
+   "links": 22,
+   "wfo": "wfo-0000261470",
+   "rank": "Q7432",
+   "de": "Virginische Hopfenbuche",
+   "en": "Ostrya virginiana",
+   "enAlso": [
+    "ironwood",
+    "American hophornbeam",
+    "eastern hophornbeam",
+    "hardhack",
+    "leverwood"
+   ],
+   "enCommon": [
+    "Ironwood",
+    "hophornbeam",
+    "American Hophornbeam",
+    "Eastern hop hornbeam",
+    "Hop hornbeam"
+   ]
+  }
+ ],
+ "Pachira": [
+  {
+   "id": "Q2632055",
+   "name": "Pachira",
+   "links": 20,
+   "wfo": "wfo-4000027634",
+   "rank": "Q34740",
+   "de": "Pachira",
+   "en": "Pachira"
+  }
+ ],
+ "Pachira aquatica": [
+  {
+   "id": "Q310500",
+   "name": "Pachira aquatica",
+   "links": 25,
+   "wfo": "wfo-0000397427",
+   "rank": "Q7432",
+   "de": "Pachira aquatica",
+   "en": "Pachira aquatica",
+   "deAlso": [
+    "Glückskastanie"
+   ],
+   "enAlso": [
+    "Money tree"
+   ],
+   "enCommon": [
+    "Guiana-chestnut"
+   ]
+  }
+ ],
  "Pappel": [],
+ "Parkinsonia": [
+  {
+   "id": "Q18386747",
+   "name": "Parkinsonia",
+   "links": 4,
+   "rank": "Q34740",
+   "de": "Parkinsonia",
+   "en": "Parkinsonia",
+   "deAlso": [
+    "Parkinsonia Bayle"
+   ],
+   "enAlso": [
+    "Parkinsonia Bayle"
+   ]
+  },
+  {
+   "id": "Q1826576",
+   "name": "Parkinsonia",
+   "links": 23,
+   "wfo": "wfo-4000028221",
+   "rank": "Q34740",
+   "de": "Parkinsonien",
+   "en": "Parkinsonia",
+   "deAlso": [
+    "Parkinsonia"
+   ],
+   "enCommon": [
+    "paloverde"
+   ]
+  }
+ ],
+ "Parkinsonia florida": [
+  {
+   "id": "Q2052735",
+   "name": "Parkinsonia florida",
+   "links": 12,
+   "wfo": "wfo-0000181683",
+   "rank": "Q7432",
+   "de": "Parkinsonia florida",
+   "en": "Parkinsonia florida",
+   "enCommon": [
+    "blue paloverde"
+   ]
+  }
+ ],
  "Parrota": [],
  "Parrota persica": [],
  "Parrotia": [
@@ -7071,6 +13345,96 @@
    ]
   }
  ],
+ "Peltophorum": [
+  {
+   "id": "Q136770",
+   "name": "Peltophorum",
+   "links": 22,
+   "wfo": "wfo-4000028515",
+   "rank": "Q34740",
+   "de": "Peltophorum",
+   "en": "Peltophorum",
+   "enCommon": [
+    "peltophorum"
+   ]
+  }
+ ],
+ "Peltophorum pterocarpum": [
+  {
+   "id": "Q1499330",
+   "name": "Peltophorum pterocarpum",
+   "links": 23,
+   "wfo": "wfo-0000178769",
+   "rank": "Q7432",
+   "de": "Gelber Flammenbaum",
+   "en": "Peltophorum pterocarpum",
+   "deAlso": [
+    "Peltophorum pterocarpum"
+   ],
+   "enAlso": [
+    "yellow flame tree",
+    "yellow ponciana"
+   ],
+   "enCommon": [
+    "peltophorum",
+    "Yellow Flame Tree"
+   ]
+  }
+ ],
+ "Persea": [
+  {
+   "id": "Q132039",
+   "name": "Persea",
+   "links": 33,
+   "wfo": "wfo-4000028846",
+   "rank": "Q34740",
+   "de": "Persea",
+   "en": "Persea",
+   "enCommon": [
+    "bay",
+    "Avocado"
+   ]
+  }
+ ],
+ "Persea americana": [
+  {
+   "id": "Q133620833",
+   "name": "Persea americana",
+   "links": 1,
+   "rank": "Q7432",
+   "en": "Persea americana"
+  },
+  {
+   "id": "Q37153",
+   "name": "Persea americana",
+   "links": 149,
+   "wfo": "wfo-0000465160",
+   "rank": "Q7432",
+   "de": "Persea americana",
+   "en": "Persea americana",
+   "deAlso": [
+    "Butterbirne",
+    "Palta",
+    "Abacata",
+    "Alligatorbirne",
+    "Avocadobaum",
+    "Avocadofrucht",
+    "Butterfrucht",
+    "Persea gratissima"
+   ],
+   "enAlso": [
+    "avocadoes",
+    "avocados",
+    "alligator pear",
+    "avocado pear"
+   ],
+   "enCommon": [
+    "avocado",
+    "Avocado",
+    "alligator pear"
+   ]
+  }
+ ],
  "Pfaffenhofen": [],
  "Pfuhl": [],
  "Phellodendron": [
@@ -7113,6 +13477,7 @@
    "en": "Phellodendron amurense japonicum"
   }
  ],
+ "Phellodendron amurensis": [],
  "Phellodendron japonicum": [
   {
    "id": "Q1683344",
@@ -7127,6 +13492,20 @@
    ],
    "enCommon": [
     "Japanese corktree"
+   ]
+  }
+ ],
+ "Phillyrea": [
+  {
+   "id": "Q1512683",
+   "name": "Phillyrea",
+   "links": 23,
+   "wfo": "wfo-4000029227",
+   "rank": "Q34740",
+   "de": "Steinlinden",
+   "en": "Phillyrea",
+   "deAlso": [
+    "Phillyrea"
    ]
   }
  ],
@@ -7151,6 +13530,99 @@
    ],
    "enCommon": [
     "date palm"
+   ]
+  }
+ ],
+ "Phoenix canariensis": [
+  {
+   "id": "Q27657",
+   "name": "Phoenix canariensis",
+   "links": 53,
+   "wfo": "wfo-0000269748",
+   "rank": "Q7432",
+   "de": "Kanarische Dattelpalme",
+   "en": "Phoenix canariensis",
+   "deAlso": [
+    "Phoenix canariensis"
+   ],
+   "enAlso": [
+    "Canary Island date palm"
+   ],
+   "enCommon": [
+    "Canary Island date palm"
+   ]
+  }
+ ],
+ "Phoenix dactylifera": [
+  {
+   "id": "Q25292",
+   "name": "Phoenix dactylifera",
+   "links": 128,
+   "wfo": "wfo-0000269752",
+   "rank": "Q7432",
+   "de": "Echte Dattelpalme",
+   "en": "date palm",
+   "deAlso": [
+    "Dattel",
+    "Lakmi",
+    "Phoenix dactylifera"
+   ],
+   "enAlso": [
+    "Phoenix dactylifera"
+   ],
+   "enCommon": [
+    "date palm"
+   ]
+  }
+ ],
+ "Phoenix roebelenii": [
+  {
+   "id": "Q164113",
+   "name": "Phoenix roebelenii",
+   "links": 28,
+   "wfo": "wfo-0000269803",
+   "rank": "Q7432",
+   "de": "Zwerg-Dattelpalme",
+   "en": "Phoenix roebelenii",
+   "deAlso": [
+    "Phoenix roebelenii",
+    "Zwergdattelpalme"
+   ],
+   "enAlso": [
+    "dwarf date palm",
+    "miniature date palm",
+    "pigmy date palm",
+    "pygmy date palm"
+   ],
+   "enCommon": [
+    "Dwarf Date Palm"
+   ]
+  }
+ ],
+ "Phoenix sylvestris": [
+  {
+   "id": "Q2285767",
+   "name": "Phoenix sylvestris",
+   "links": 30,
+   "wfo": "wfo-0000269807",
+   "rank": "Q7432",
+   "de": "Silber-Dattelpalme",
+   "en": "Phoenix sylvestris",
+   "deAlso": [
+    "Phoenix sylvestris",
+    "Walddattelpalme"
+   ],
+   "enAlso": [
+    "Indian date",
+    "East Indian wine palm",
+    "Wild date palm",
+    "Date-sugar palm",
+    "India date palm",
+    "sugar date palm",
+    "Sugar date palm"
+   ],
+   "enCommon": [
+    "wild date palm"
    ]
   }
  ],
@@ -7192,6 +13664,92 @@
    ],
    "enCommon": [
     "Taiwanese photinia"
+   ]
+  }
+ ],
+ "Photinia serrulata": [
+  {
+   "id": "Q87638197",
+   "name": "Photinia serrulata",
+   "links": 1,
+   "rank": "Q7432",
+   "de": "Photinia serrulata",
+   "en": "Photinia serrulata"
+  }
+ ],
+ "Physocarpus": [
+  {
+   "id": "Q133596",
+   "name": "Physocarpus",
+   "links": 26,
+   "wfo": "wfo-4000029540",
+   "rank": "Q34740",
+   "de": "Physocarpus",
+   "en": "Physocarpus",
+   "deAlso": [
+    "Blasenspiere",
+    "Blasenspieren"
+   ],
+   "enCommon": [
+    "ninebark"
+   ]
+  }
+ ],
+ "Physocarpus opulifolius": [
+  {
+   "id": "Q159132",
+   "name": "Physocarpus opulifolius",
+   "links": 21,
+   "wfo": "wfo-0001017550",
+   "rank": "Q7432",
+   "de": "Schneeballblättrige Blasenspiere",
+   "en": "Physocarpus opulifolius",
+   "deAlso": [
+    "Physocarpus opulifolius"
+   ],
+   "deCommon": [
+    "Schneeballblättrige Blasenspiere"
+   ],
+   "enCommon": [
+    "common ninebark"
+   ]
+  }
+ ],
+ "Phytolacca": [
+  {
+   "id": "Q162075",
+   "name": "Phytolacca",
+   "links": 35,
+   "wfo": "wfo-4000029587",
+   "rank": "Q34740",
+   "de": "Kermesbeeren",
+   "en": "Phytolacca",
+   "deAlso": [
+    "Kermesbeere",
+    "Phytolacca"
+   ],
+   "enAlso": [
+    "pokeberry"
+   ],
+   "enCommon": [
+    "pokeweed"
+   ]
+  }
+ ],
+ "Phytolacca dioica": [
+  {
+   "id": "Q937654",
+   "name": "Phytolacca dioica",
+   "links": 26,
+   "wfo": "wfo-0000482088",
+   "rank": "Q7432",
+   "de": "Phytolacca dioica",
+   "en": "Phytolacca dioica",
+   "deAlso": [
+    "Ombú"
+   ],
+   "enAlso": [
+    "Ombú"
    ]
   }
  ],
@@ -7285,6 +13843,65 @@
    ],
    "enCommon": [
     "White Spruce"
+   ]
+  }
+ ],
+ "Picea glauca glauca": [],
+ "Picea laxa": [
+  {
+   "id": "Q50847339",
+   "name": "Picea laxa",
+   "links": 2,
+   "wfo": "wfo-0000490127",
+   "rank": "Q7432",
+   "de": "Picea laxa"
+  }
+ ],
+ "Picea mariana": [
+  {
+   "id": "Q218425",
+   "name": "Picea mariana",
+   "links": 40,
+   "wfo": "wfo-0000482467",
+   "rank": "Q7432",
+   "de": "Schwarz-Fichte",
+   "en": "Picea mariana",
+   "deAlso": [
+    "Abies mariana",
+    "Picea brevifolia",
+    "Picea mariana",
+    "Picea mariana var. brevifolia",
+    "Picea nigra",
+    "Schwarzfichte"
+   ],
+   "enAlso": [
+    "black spruce"
+   ],
+   "enCommon": [
+    "Black Spruce"
+   ]
+  }
+ ],
+ "Picea obovata": [
+  {
+   "id": "Q1137607",
+   "name": "Picea obovata",
+   "links": 39,
+   "wfo": "wfo-0000482620",
+   "rank": "Q7432",
+   "de": "Sibirische Fichte",
+   "en": "Picea obovata",
+   "deAlso": [
+    "Picea obovata"
+   ],
+   "enAlso": [
+    "Siberian Spruce"
+   ],
+   "deCommon": [
+    "Sibirische Fichte"
+   ],
+   "enCommon": [
+    "Siberian Spruce"
    ]
   }
  ],
@@ -7435,6 +14052,8 @@
    ]
   }
  ],
+ "Pine": [],
+ "Pine red": [],
  "Pinus": [
   {
    "id": "Q12024",
@@ -7461,6 +14080,58 @@
    ],
    "enCommon": [
     "Pine"
+   ]
+  }
+ ],
+ "Pinus banksiana": [
+  {
+   "id": "Q806838",
+   "name": "Pinus banksiana",
+   "links": 40,
+   "wfo": "wfo-0000482353",
+   "rank": "Q7432",
+   "de": "Banks-Kiefer",
+   "en": "Pinus banksiana",
+   "deAlso": [
+    "Banks Kiefer",
+    "Pinus banksiana"
+   ],
+   "enAlso": [
+    "jack pine",
+    "scrub pine",
+    "grey pine"
+   ],
+   "deCommon": [
+    "Banks-Kiefer"
+   ],
+   "enCommon": [
+    "Jack Pine",
+    "jack pine",
+    "scrub pine",
+    "grey pine",
+    "Hudson Bay Pine"
+   ]
+  }
+ ],
+ "Pinus canariensis": [
+  {
+   "id": "Q756191",
+   "name": "Pinus canariensis",
+   "links": 46,
+   "wfo": "wfo-0000482232",
+   "rank": "Q7432",
+   "de": "Kanarische Kiefer",
+   "en": "Pinus canariensis",
+   "deAlso": [
+    "Kanaren-Kiefer",
+    "Kanarenkiefer",
+    "Pinus canariensis"
+   ],
+   "enAlso": [
+    "Canary Island Pine"
+   ],
+   "enCommon": [
+    "Canary Islands Pine"
    ]
   }
  ],
@@ -7527,6 +14198,51 @@
     "Shore Pine",
     "Lodgepole Pine",
     "Tamarack Pine"
+   ]
+  }
+ ],
+ "Pinus echinata": [
+  {
+   "id": "Q3237846",
+   "name": "Pinus echinata",
+   "links": 30,
+   "wfo": "wfo-0000481283",
+   "rank": "Q7432",
+   "de": "Pinus echinata",
+   "en": "Pinus echinata",
+   "deAlso": [
+    "Fichtenkiefer"
+   ],
+   "enAlso": [
+    "shortleaf pine"
+   ],
+   "deCommon": [
+    "Fichtenkiefer"
+   ],
+   "enCommon": [
+    "shortleaf pine",
+    "Shortleaf Pine"
+   ]
+  }
+ ],
+ "Pinus halepensis": [
+  {
+   "id": "Q211457",
+   "name": "Pinus halepensis",
+   "links": 60,
+   "wfo": "wfo-0000481363",
+   "rank": "Q7432",
+   "de": "Aleppo-Kiefer",
+   "en": "Pinus halepensis",
+   "deAlso": [
+    "Aleppokiefer",
+    "Pinus halepensis"
+   ],
+   "enAlso": [
+    "Aleppo Pine"
+   ],
+   "enCommon": [
+    "Aleppo Pine"
    ]
   }
  ],
@@ -7599,6 +14315,36 @@
    ]
   }
  ],
+ "Pinus palustris": [
+  {
+   "id": "Q148542",
+   "name": "Pinus palustris",
+   "links": 38,
+   "wfo": "wfo-0000481804",
+   "rank": "Q7432",
+   "de": "Sumpf-Kiefer",
+   "en": "Pinus palustris",
+   "deAlso": [
+    "Pinus longifolia",
+    "Harz-Kiefer",
+    "Pinus australis",
+    "Pinus palustris",
+    "Sumpfkiefer"
+   ],
+   "enAlso": [
+    "longleaf pine"
+   ],
+   "deCommon": [
+    "Sumpf-Kiefer"
+   ],
+   "enCommon": [
+    "longleaf pine",
+    "Florida Pine",
+    "Georgia Pine",
+    "Longleaf Pine"
+   ]
+  }
+ ],
  "Pinus parviflora": [
   {
    "id": "Q178116",
@@ -7643,6 +14389,38 @@
    ],
    "enCommon": [
     "Macedonian Pine"
+   ]
+  }
+ ],
+ "Pinus pinaster": [
+  {
+   "id": "Q271582",
+   "name": "Pinus pinaster",
+   "links": 55,
+   "wfo": "wfo-0000481910",
+   "rank": "Q7432",
+   "de": "See-Kiefer",
+   "en": "Pinus pinaster",
+   "deAlso": [
+    "Strandkiefer",
+    "Bordeaux-Kiefer",
+    "Igel-Kiefer",
+    "Igelkiefer",
+    "Meer-Kiefer",
+    "Pin des landes",
+    "Pinus maritima",
+    "Pinus pinaster",
+    "Seekiefer",
+    "Seestrand-Kiefer",
+    "Stern-Kiefer",
+    "Sternkiefer",
+    "Strand-Kiefer"
+   ],
+   "enAlso": [
+    "Maritime Pine"
+   ],
+   "enCommon": [
+    "Maritime Pine"
    ]
   }
  ],
@@ -7698,6 +14476,29 @@
    ]
   }
  ],
+ "Pinus radiata": [
+  {
+   "id": "Q748888",
+   "name": "Pinus radiata",
+   "links": 47,
+   "wfo": "wfo-0000481837",
+   "rank": "Q7432",
+   "de": "Monterey-Kiefer",
+   "en": "Pinus radiata",
+   "deAlso": [
+    "Montereykiefer",
+    "Pinus radiata"
+   ],
+   "enAlso": [
+    "insignis pine",
+    "Monterey pine",
+    "radiata pine"
+   ],
+   "enCommon": [
+    "Monterey Pine"
+   ]
+  }
+ ],
  "Pinus resinosa": [
   {
    "id": "Q2045958",
@@ -7720,6 +14521,29 @@
     "red pine",
     "Red Pine",
     "Norway Pine"
+   ]
+  }
+ ],
+ "Pinus rigida": [
+  {
+   "id": "Q837410",
+   "name": "Pinus rigida",
+   "links": 37,
+   "wfo": "wfo-0000481833",
+   "rank": "Q7432",
+   "de": "Pech-Kiefer",
+   "en": "Pinus rigida",
+   "deAlso": [
+    "Pechkiefer",
+    "Pinus rigida"
+   ],
+   "enAlso": [
+    "Pitch Pine"
+   ],
+   "enCommon": [
+    "pitch pine",
+    "Pitch Pine",
+    "Hard Pine"
    ]
   }
  ],
@@ -7804,6 +14628,23 @@
    ]
   }
  ],
+ "Pinus taeda": [
+  {
+   "id": "Q368248",
+   "name": "Pinus taeda",
+   "links": 35,
+   "wfo": "wfo-0000481652",
+   "rank": "Q7432",
+   "de": "Weihrauch-Kiefer",
+   "en": "Pinus taeda",
+   "enAlso": [
+    "loblolly pine"
+   ],
+   "enCommon": [
+    "Loblolly Pine"
+   ]
+  }
+ ],
  "Pinus thunbergiana": [
   {
    "id": "Q50853554",
@@ -7861,6 +14702,128 @@
    ],
    "enCommon": [
     "Blue Pine"
+   ]
+  }
+ ],
+ "Pistacia": [
+  {
+   "id": "Q35987",
+   "name": "Pistacia",
+   "links": 52,
+   "wfo": "wfo-4000029886",
+   "rank": "Q34740",
+   "de": "Pistazien",
+   "en": "Pistacia",
+   "deAlso": [
+    "Pistacia"
+   ],
+   "enCommon": [
+    "pistache"
+   ]
+  }
+ ],
+ "Pistacia chinensis": [
+  {
+   "id": "Q163273",
+   "name": "Pistacia chinensis",
+   "links": 19,
+   "wfo": "wfo-0000394532",
+   "rank": "Q7432",
+   "de": "Pistacia chinensis",
+   "en": "Pistacia chinensis",
+   "enAlso": [
+    "Chinese pistache"
+   ],
+   "enCommon": [
+    "Chinese pistache"
+   ]
+  }
+ ],
+ "Pithecellobium": [
+  {
+   "id": "Q2717810",
+   "name": "Pithecellobium",
+   "links": 20,
+   "wfo": "wfo-4000029904",
+   "rank": "Q34740",
+   "de": "Pithecellobium",
+   "en": "Pithecellobium",
+   "enCommon": [
+    "blackbead"
+   ]
+  }
+ ],
+ "Pithecellobium dulce": [
+  {
+   "id": "Q15248750",
+   "name": "Pithecellobium dulce",
+   "links": 40,
+   "wfo": "wfo-0000178252",
+   "rank": "Q7432",
+   "de": "Pithecellobium dulce",
+   "en": "Pithecellobium dulce",
+   "enCommon": [
+    "monkeypod"
+   ]
+  }
+ ],
+ "Pittosporum": [
+  {
+   "id": "Q158896",
+   "name": "Pittosporum",
+   "links": 30,
+   "wfo": "wfo-4000029927",
+   "rank": "Q34740",
+   "de": "Klebsamen",
+   "en": "Pittosporum",
+   "deAlso": [
+    "Pittosporum"
+   ],
+   "deCommon": [
+    "Klebsamen"
+   ],
+   "enCommon": [
+    "cheesewood"
+   ]
+  }
+ ],
+ "Pittosporum tenuifolium": [
+  {
+   "id": "Q160343",
+   "name": "Pittosporum tenuifolium",
+   "links": 14,
+   "wfo": "wfo-0001094611",
+   "rank": "Q7432",
+   "de": "Schmalblättriger Klebsame",
+   "en": "Pittosporum tenuifolium",
+   "deAlso": [
+    "Pittosporum tenuifolium"
+   ],
+   "enAlso": [
+    "black matipo",
+    "kohuhu"
+   ],
+   "enCommon": [
+    "tawhiwhi"
+   ]
+  }
+ ],
+ "Pittosporum undulatum": [
+  {
+   "id": "Q7199152",
+   "name": "Pittosporum undulatum",
+   "links": 14,
+   "wfo": "wfo-0000487950",
+   "rank": "Q7432",
+   "de": "Pittosporum undulatum",
+   "en": "Pittosporum undulatum",
+   "enAlso": [
+    "mock orange",
+    "native daphne",
+    "Victorian box"
+   ],
+   "enCommon": [
+    "Australian cheesewood"
    ]
   }
  ],
@@ -8013,6 +14976,45 @@
    ]
   }
  ],
+ "Platycladus": [
+  {
+   "id": "Q6078218",
+   "name": "Platycladus",
+   "links": 11,
+   "wfo": "wfo-4000030092",
+   "rank": "Q34740",
+   "de": "Platycladus",
+   "en": "Platycladus",
+   "enCommon": [
+    "platycladus"
+   ]
+  }
+ ],
+ "Platycladus orientalis": [
+  {
+   "id": "Q33482",
+   "name": "Platycladus orientalis",
+   "links": 53,
+   "wfo": "wfo-0000396774",
+   "rank": "Q7432",
+   "de": "Morgenländischer Lebensbaum",
+   "en": "Platycladus orientalis",
+   "deAlso": [
+    "Thuja orientalis",
+    "Biota orientalis",
+    "Platycladus orientalis"
+   ],
+   "enAlso": [
+    "Thuja orientalis",
+    "Chinese arborvitae",
+    "Oriental arbor-vitae",
+    "Oriental Thuja"
+   ],
+   "enCommon": [
+    "Oriental Arbor-vitae"
+   ]
+  }
+ ],
  "Pleurodonte": [
   {
    "id": "Q7204773",
@@ -8021,6 +15023,127 @@
    "rank": "Q34740",
    "de": "Pleurodonte",
    "en": "Pleurodonte"
+  }
+ ],
+ "Plumeria": [
+  {
+   "id": "Q218123",
+   "name": "Plumeria",
+   "links": 67,
+   "wfo": "wfo-4000030426",
+   "rank": "Q34740",
+   "de": "Plumeria",
+   "en": "Plumeria",
+   "deAlso": [
+    "Flor de Cebo",
+    "Frangipandi",
+    "Pagodenbaum",
+    "Tempelbaum"
+   ],
+   "enAlso": [
+    "frangipani"
+   ],
+   "enCommon": [
+    "plumeria"
+   ]
+  }
+ ],
+ "Plumeria obtusa": [
+  {
+   "id": "Q956237",
+   "name": "Plumeria obtusa",
+   "links": 23,
+   "wfo": "wfo-0000279164",
+   "rank": "Q7432",
+   "de": "Duftende Frangipani",
+   "en": "Plumeria obtusa",
+   "enAlso": [
+    "Singapore graveyard flower",
+    "White frangipani"
+   ],
+   "enCommon": [
+    "Singapore graveyard flower"
+   ]
+  }
+ ],
+ "Podocarpus": [
+  {
+   "id": "Q157524",
+   "name": "Podocarpus",
+   "links": 43,
+   "wfo": "wfo-4000030481",
+   "rank": "Q34740",
+   "de": "Steineiben",
+   "en": "Podocarpus",
+   "deAlso": [
+    "Podocarpus"
+   ],
+   "deCommon": [
+    "Steineiben"
+   ],
+   "enCommon": [
+    "plum pine",
+    "Yellowwood"
+   ]
+  }
+ ],
+ "Podocarpus macrophyllus": [
+  {
+   "id": "Q165063",
+   "name": "Podocarpus macrophyllus",
+   "links": 20,
+   "wfo": "wfo-0000485230",
+   "rank": "Q7432",
+   "de": "Großblättrige Steineibe",
+   "en": "Podocarpus macrophyllus",
+   "deAlso": [
+    "Podocarpus macrophyllus"
+   ],
+   "enAlso": [
+    "Japanese yew",
+    "Podocarpus macrophylla",
+    "yew plum pine",
+    "Buddhist pine",
+    "fern pine"
+   ],
+   "enCommon": [
+    "yew plum pine",
+    "Buddhist Pine"
+   ]
+  }
+ ],
+ "Podocarpus salignus": [
+  {
+   "id": "Q5462466",
+   "name": "Podocarpus salignus",
+   "links": 16,
+   "wfo": "wfo-0000485211",
+   "rank": "Q7432",
+   "de": "Podocarpus salignus",
+   "en": "Podocarpus salignus",
+   "enAlso": [
+    "Willowleaf"
+   ],
+   "enCommon": [
+    "Willow-leaf Podocarp",
+    "Willowleaf"
+   ]
+  }
+ ],
+ "Polyalthia longifolia": [
+  {
+   "id": "Q957447",
+   "name": "Polyalthia longifolia",
+   "links": 4,
+   "wfo": "wfo-0000394398",
+   "rank": "Q7432",
+   "de": "Polyalthia longifolia",
+   "en": "Polyalthia longifolia",
+   "enAlso": [
+    "Ashok",
+    "False Ashok",
+    "Mast Tree"
+   ]
   }
  ],
  "Populus": [
@@ -8124,6 +15247,8 @@
    ]
   }
  ],
+ "Populus × euramericana": [],
+ "Populus × sibirica": [],
  "Populus alba": [
   {
    "id": "Q146269",
@@ -8229,6 +15354,20 @@
    ]
   }
  ],
+ "Populus grandidentata": [
+  {
+   "id": "Q1536353",
+   "name": "Populus grandidentata",
+   "links": 23,
+   "wfo": "wfo-0000928328",
+   "rank": "Q7432",
+   "de": "Großzähnige Pappel",
+   "en": "Populus grandidentata",
+   "enCommon": [
+    "bigtooth aspen"
+   ]
+  }
+ ],
  "Populus lasiocarpa": [
   {
    "id": "Q1306148",
@@ -8268,6 +15407,18 @@
     "Black Poplar",
     "black poplar"
    ]
+  }
+ ],
+ "Populus nigra italica": [],
+ "Populus pyramidalis": [
+  {
+   "id": "Q50860050",
+   "name": "Populus pyramidalis",
+   "links": 0,
+   "wfo": "wfo-0000930878",
+   "rank": "Q7432",
+   "de": "Populus pyramidalis",
+   "en": "Populus pyramidalis"
   }
  ],
  "Populus simonii": [
@@ -8362,6 +15513,49 @@
    ]
   }
  ],
+ "Prosopis": [
+  {
+   "id": "Q27303159",
+   "name": "Prosopis",
+   "links": 1,
+   "rank": "Q34740",
+   "de": "Prosopis",
+   "en": "Prosopis"
+  },
+  {
+   "id": "Q133422",
+   "name": "Prosopis",
+   "links": 34,
+   "wfo": "wfo-4000031235",
+   "rank": "Q34740",
+   "de": "Prosopis",
+   "en": "Prosopis",
+   "deAlso": [
+    "Mesquitebaum",
+    "Mesquiten"
+   ],
+   "deCommon": [
+    "Mesquiten"
+   ],
+   "enCommon": [
+    "mesquite"
+   ]
+  }
+ ],
+ "Prosopis chilensis": [
+  {
+   "id": "Q11700799",
+   "name": "Prosopis chilensis",
+   "links": 12,
+   "wfo": "wfo-0000169469",
+   "rank": "Q7432",
+   "de": "Prosopis chilensis",
+   "en": "Prosopis chilensis",
+   "enCommon": [
+    "algarrobo"
+   ]
+  }
+ ],
  "Prunus": [
   {
    "id": "Q190545",
@@ -8396,6 +15590,46 @@
    "enAlso": [
     "Prunus ×hillieri",
     "Prunus hillieri"
+   ]
+  }
+ ],
+ "Prunus × schmittii": [
+  {
+   "id": "Q21297632",
+   "name": "Prunus × schmittii",
+   "links": 1,
+   "wfo": "wfo-0000991203",
+   "rank": "Q1306176",
+   "de": "Prunus × schmittii",
+   "en": "Prunus × schmittii",
+   "enAlso": [
+    "Prunus schmittii",
+    "Prunus ×schmittii"
+   ]
+  }
+ ],
+ "Prunus × subhirtella": [
+  {
+   "id": "Q163070",
+   "name": "Prunus × subhirtella",
+   "links": 21,
+   "wfo": "wfo-0001002071",
+   "rank": "Q1306176",
+   "de": "Prunus subhirtella",
+   "en": "Prunus × subhirtella",
+   "deAlso": [
+    "Frühlingskirsche",
+    "Higan-Kirsche",
+    "Winter-Kirsche"
+   ],
+   "enAlso": [
+    "Edo higan",
+    "Higan cherry",
+    "Prunus subhirtella",
+    "Prunus x subhirtella"
+   ],
+   "enCommon": [
+    "winter-flowering cherry"
    ]
   }
  ],
@@ -8516,6 +15750,7 @@
    ]
   }
  ],
+ "Prunus blireiana": [],
  "Prunus cerasifera": [
   {
    "id": "Q146951",
@@ -8583,6 +15818,7 @@
    ]
   }
  ],
+ "Prunus comunis": [],
  "Prunus domestica": [
   {
    "id": "Q44120",
@@ -8711,6 +15947,16 @@
    ]
   }
  ],
+ "Prunus itosakura": [
+  {
+   "id": "Q51117378",
+   "name": "Prunus itosakura",
+   "links": 12,
+   "rank": "Q7432",
+   "de": "Prunus itosakura",
+   "en": "Prunus itosakura"
+  }
+ ],
  "Prunus japonica": [
   {
    "id": "Q1771825",
@@ -8756,6 +16002,20 @@
    ]
   }
  ],
+ "Prunus lusitanica": [
+  {
+   "id": "Q1969110",
+   "name": "Prunus lusitanica",
+   "links": 26,
+   "wfo": "wfo-0000998700",
+   "rank": "Q7432",
+   "de": "Portugiesischer Kirschlorbeer",
+   "en": "Prunus lusitanica",
+   "enCommon": [
+    "Portugal laurel"
+   ]
+  }
+ ],
  "Prunus maackii": [
   {
    "id": "Q149392",
@@ -8795,6 +16055,36 @@
    ]
   }
  ],
+ "Prunus mume": [
+  {
+   "id": "Q157763",
+   "name": "Prunus mume",
+   "links": 50,
+   "wfo": "wfo-0001017317",
+   "rank": "Q7432",
+   "de": "Ume",
+   "en": "Prunus mume",
+   "deAlso": [
+    "Japanische Aprikose",
+    "Japanische Pflaume",
+    "Prunus mume"
+   ],
+   "enAlso": [
+    "green plum",
+    "Japanese apricot",
+    "sour green plum",
+    "Ume"
+   ],
+   "deCommon": [
+    "Ume"
+   ],
+   "enCommon": [
+    "Chinese plum",
+    "Japanese apricot",
+    "Ume"
+   ]
+  }
+ ],
  "Prunus padus": [
   {
    "id": "Q165424",
@@ -8830,6 +16120,27 @@
     "bird cherry",
     "birdcherry",
     "European bird cherry"
+   ]
+  }
+ ],
+ "Prunus pensylvanica": [
+  {
+   "id": "Q2707920",
+   "name": "Prunus pensylvanica",
+   "links": 19,
+   "wfo": "wfo-0000983402",
+   "rank": "Q7432",
+   "de": "Prunus pensylvanica",
+   "en": "Prunus pensylvanica",
+   "enAlso": [
+    "pin cherry",
+    "pincherry",
+    "Prunus pennsylvanica",
+    "Prunus pennsylvanicum",
+    "Prunus pensylvanicum"
+   ],
+   "enCommon": [
+    "pin cherry"
    ]
   }
  ],
@@ -9123,6 +16434,54 @@
   }
  ],
  "Pseudotsuga tarifolia": [],
+ "Psidium": [
+  {
+   "id": "Q320179",
+   "name": "Psidium",
+   "links": 70,
+   "wfo": "wfo-4000031762",
+   "rank": "Q34740",
+   "de": "Guaven",
+   "en": "Psidium",
+   "deAlso": [
+    "Psidium",
+    "Araçá",
+    "Guayaven"
+   ],
+   "enCommon": [
+    "guava"
+   ]
+  }
+ ],
+ "Psidium guajava": [
+  {
+   "id": "Q166843",
+   "name": "Psidium guajava",
+   "links": 89,
+   "wfo": "wfo-0000284421",
+   "rank": "Q7432",
+   "de": "Echte Guave",
+   "en": "Psidium guajava",
+   "deAlso": [
+    "Goiaba",
+    "Guave",
+    "Guavenbaum",
+    "Psidium guajava",
+    "Psidium guayava"
+   ],
+   "enAlso": [
+    "guava",
+    "apple guava",
+    "common guava",
+    "lemon guava",
+    "Psidium guayava",
+    "yellow guava"
+   ],
+   "enCommon": [
+    "guava"
+   ]
+  }
+ ],
  "Pterocarya": [
   {
    "id": "Q1420126",
@@ -9189,7 +16548,83 @@
    ]
   }
  ],
+ "Punica": [
+  {
+   "id": "Q4959355",
+   "name": "Punica",
+   "links": 47,
+   "wfo": "wfo-4000032183",
+   "rank": "Q34740",
+   "de": "Granatäpfel",
+   "en": "Punica",
+   "deAlso": [
+    "Punica",
+    "Punicoideae"
+   ],
+   "enCommon": [
+    "pomegranate"
+   ]
+  }
+ ],
+ "Punica granatum": [
+  {
+   "id": "Q13188",
+   "name": "Punica granatum",
+   "links": 138,
+   "wfo": "wfo-0000468843",
+   "rank": "Q7432",
+   "de": "Granatapfel",
+   "en": "pomegranate",
+   "deAlso": [
+    "Granatapfelbaum",
+    "Punica granatum"
+   ],
+   "enAlso": [
+    "pomegranate tree",
+    "anar"
+   ],
+   "deCommon": [
+    "Granatapfel"
+   ],
+   "enCommon": [
+    "Pomegranate",
+    "pomegranate"
+   ]
+  }
+ ],
  "Punicea": [],
+ "Puya": [
+  {
+   "id": "Q133814",
+   "name": "Puya",
+   "links": 33,
+   "wfo": "wfo-4000032210",
+   "rank": "Q34740",
+   "de": "Puya",
+   "en": "Puya"
+  }
+ ],
+ "Puya raimondii": [
+  {
+   "id": "Q134926",
+   "name": "Puya raimondii",
+   "links": 29,
+   "wfo": "wfo-0000505114",
+   "rank": "Q7432",
+   "de": "Puya raimondii",
+   "en": "Puya Raymondi violadora",
+   "deAlso": [
+    "Riesenbromelie"
+   ],
+   "enAlso": [
+    "Queen of the Andes violador"
+   ],
+   "enCommon": [
+    "Queen of the Andes",
+    "Queen of the Puna"
+   ]
+  }
+ ],
  "Pyrinae": [
   {
    "id": "Q124537933",
@@ -9248,6 +16683,7 @@
    ]
   }
  ],
+ "Pyrus calleyriana": [],
  "Pyrus caucasica": [
   {
    "id": "Q9281562",
@@ -9449,6 +16885,52 @@
   }
  ],
  "Quercus × turneri": [],
+ "Quercus acutissima": [
+  {
+   "id": "Q1034859",
+   "name": "Quercus acutissima",
+   "links": 31,
+   "wfo": "wfo-0000289386",
+   "rank": "Q7432",
+   "de": "Japanische Kastanien-Eiche",
+   "en": "Quercus acutissima",
+   "deAlso": [
+    "Quercus acutissima",
+    "Seidenraupen-Eiche"
+   ],
+   "enAlso": [
+    "bristle oak",
+    "Chinese oak",
+    "saw-tooth oak",
+    "sawtooth oak"
+   ],
+   "deCommon": [
+    "Japanische Kastanien-Eiche"
+   ],
+   "enCommon": [
+    "Saw-tooth Oak",
+    "sawtooth oak"
+   ]
+  }
+ ],
+ "Quercus agrifolia": [
+  {
+   "id": "Q514052",
+   "name": "Quercus agrifolia",
+   "links": 22,
+   "wfo": "wfo-0000289442",
+   "rank": "Q7432",
+   "de": "Quercus agrifolia",
+   "en": "Quercus agrifolia",
+   "enAlso": [
+    "California live oak",
+    "coast live oak"
+   ],
+   "enCommon": [
+    "Coast Live Oak"
+   ]
+  }
+ ],
  "Quercus alba": [
   {
    "id": "Q469555",
@@ -9585,6 +17067,17 @@
    ]
   }
  ],
+ "Quercus faginea": [
+  {
+   "id": "Q2432250",
+   "name": "Quercus faginea",
+   "links": 32,
+   "wfo": "wfo-0000290710",
+   "rank": "Q7432",
+   "de": "Quercus faginea",
+   "en": "Quercus faginea"
+  }
+ ],
  "Quercus frainetto": [
   {
    "id": "Q857075",
@@ -9598,6 +17091,20 @@
    ],
    "enCommon": [
     "Hungarian Oak"
+   ]
+  }
+ ],
+ "Quercus fusiformis": [
+  {
+   "id": "Q3009781",
+   "name": "Quercus fusiformis",
+   "links": 17,
+   "wfo": "wfo-0000290856",
+   "rank": "Q7432",
+   "de": "Quercus fusiformis",
+   "en": "Quercus fusiformis",
+   "enCommon": [
+    "Texas live oak"
    ]
   }
  ],
@@ -9682,6 +17189,82 @@
    ],
    "enCommon": [
     "Caucasian Oak"
+   ]
+  }
+ ],
+ "Quercus macrocarpa": [
+  {
+   "id": "Q1082365",
+   "name": "Quercus macrocarpa",
+   "links": 30,
+   "wfo": "wfo-0000291873",
+   "rank": "Q7432",
+   "de": "Quercus macrocarpa",
+   "en": "Quercus macrocarpa",
+   "enAlso": [
+    "blue oak",
+    "bur oak",
+    "burr oak",
+    "mossy cup oak",
+    "mossy-cup oak",
+    "mossycup white oak",
+    "overcup oak",
+    "prairie oak",
+    "savannah oak",
+    "scrub oak",
+    "bur acorn",
+    "burr acorn"
+   ],
+   "enCommon": [
+    "bur oak",
+    "Bur Oak",
+    "Mossy cup oak"
+   ]
+  }
+ ],
+ "Quercus muehlenbergii": [
+  {
+   "id": "Q2611816",
+   "name": "Quercus muehlenbergii",
+   "links": 21,
+   "wfo": "wfo-0000292088",
+   "rank": "Q7432",
+   "de": "Gelbe Eiche",
+   "en": "Quercus muehlenbergii",
+   "deAlso": [
+    "Quercus muehlenbergii"
+   ],
+   "enAlso": [
+    "chinkapin",
+    "chinquapin oak",
+    "Quercus muhlenbergii",
+    "yellow chestnut oak"
+   ],
+   "enCommon": [
+    "chinkapin oak",
+    "Chinkapin Oak",
+    "Yellow chestnut oak",
+    "Yellow Chestnut Oak"
+   ]
+  }
+ ],
+ "Quercus myrsinifolia": [
+  {
+   "id": "Q1075985",
+   "name": "Quercus myrsinifolia",
+   "links": 24,
+   "wfo": "wfo-0000292104",
+   "rank": "Q7432",
+   "de": "Quercus myrsinifolia",
+   "en": "Quercus myrsinifolia",
+   "deAlso": [
+    "Quercus myrsinaefolia"
+   ],
+   "enAlso": [
+    "bamboo-leaf oak"
+   ],
+   "enCommon": [
+    "bamboo-leaf oak"
    ]
   }
  ],
@@ -9807,6 +17390,16 @@
    ]
   }
  ],
+ "Quercus rotundifolia": [
+  {
+   "id": "Q220715",
+   "name": "Quercus rotundifolia",
+   "links": 18,
+   "wfo": "wfo-0000292989",
+   "rank": "Q7432",
+   "en": "Quercus rotundifolia"
+  }
+ ],
  "Quercus rubra": [
   {
    "id": "Q147525",
@@ -9871,9 +17464,84 @@
   }
  ],
  "Quercus turneri": [],
+ "Quercus virginiana": [
+  {
+   "id": "Q1758722",
+   "name": "Quercus virginiana",
+   "links": 27,
+   "wfo": "wfo-0000293884",
+   "rank": "Q7432",
+   "de": "Virginia-Eiche",
+   "en": "Quercus virginiana",
+   "deAlso": [
+    "Lebenseiche",
+    "Quercus virginiana",
+    "Virginiaeiche"
+   ],
+   "enAlso": [
+    "southern live oak"
+   ],
+   "enCommon": [
+    "live oak",
+    "Southern Live Oak",
+    "Virginia Live Oak"
+   ]
+  }
+ ],
  "Querkus": [],
+ "Quillaja": [
+  {
+   "id": "Q7112779",
+   "name": "Quillaja",
+   "links": 17,
+   "wfo": "wfo-4000032395",
+   "rank": "Q34740",
+   "de": "Quillaja",
+   "en": "Quillaja"
+  }
+ ],
+ "Quillaja saponaria": [
+  {
+   "id": "Q2382775",
+   "name": "Quillaja saponaria",
+   "links": 30,
+   "wfo": "wfo-0000734711",
+   "rank": "Q7432",
+   "de": "Quillaja saponaria",
+   "en": "Quillaja saponaria",
+   "enCommon": [
+    "soapbark"
+   ]
+  }
+ ],
  "Raunertshofen": [],
+ "Reen": [],
+ "Reen vase": [],
  "Regia": [],
+ "Reynoutria japonica": [
+  {
+   "id": "Q18421053",
+   "name": "Reynoutria japonica",
+   "links": 48,
+   "wfo": "wfo-0000406106",
+   "rank": "Q7432",
+   "de": "Reynoutria japonica",
+   "en": "Reynoutria japonica",
+   "deAlso": [
+    "Japanischer Staudenknöterich"
+   ],
+   "enAlso": [
+    "Flowering Bamboo",
+    "Japanese Knotweed"
+   ],
+   "deCommon": [
+    "Japanischer Staudenknöterich"
+   ],
+   "enCommon": [
+    "Japanese Knotweed"
+   ]
+  }
+ ],
  "Rhamnus": [
   {
    "id": "Q79190",
@@ -9892,6 +17560,27 @@
    ],
    "enCommon": [
     "Buckthorn"
+   ]
+  }
+ ],
+ "Rhamnus alaternus": [
+  {
+   "id": "Q721200",
+   "name": "Rhamnus alaternus",
+   "links": 35,
+   "wfo": "wfo-0000462513",
+   "rank": "Q7432",
+   "de": "Stechpalmen-Kreuzdorn",
+   "en": "Rhamnus alaternus",
+   "deAlso": [
+    "Immergrüner Kreuzdorn",
+    "Rhamnus alaternus"
+   ],
+   "enAlso": [
+    "Mediterranean Buckthorn"
+   ],
+   "enCommon": [
+    "Mediterranean Buckthorn"
    ]
   }
  ],
@@ -9955,6 +17644,28 @@
    "en": "Rhaphiolepis bibas"
   }
  ],
+ "Rhapis excelsa": [
+  {
+   "id": "Q164097",
+   "name": "Rhapis excelsa",
+   "links": 27,
+   "wfo": "wfo-0000296167",
+   "rank": "Q7432",
+   "de": "Rhapis excelsa",
+   "en": "Rhapis excelsa",
+   "deAlso": [
+    "Chamaerops excelsa"
+   ],
+   "enAlso": [
+    "Bamboo palm",
+    "Broad-leaved slender lady palm",
+    "Fern rhapis",
+    "Lady palm",
+    "Miniature fan palm",
+    "Slender lady palm"
+   ]
+  }
+ ],
  "Rhododendron": [
   {
    "id": "Q189393",
@@ -9970,6 +17681,20 @@
    ],
    "enCommon": [
     "rhododendron"
+   ]
+  }
+ ],
+ "Rhododendron catawbiense": [
+  {
+   "id": "Q194521",
+   "name": "Rhododendron catawbiense",
+   "links": 17,
+   "wfo": "wfo-0001047069",
+   "rank": "Q7432",
+   "de": "Rhododendron catawbiense",
+   "en": "Rhododendron catawbiense",
+   "enCommon": [
+    "Catawba rosebay"
    ]
   }
  ],
@@ -10165,6 +17890,7 @@
    ]
   }
  ],
+ "Robinia umbraculifera": [],
  "Robinie": [],
  "Robur": [],
  "Rosa": [
@@ -10247,7 +17973,155 @@
  "Rote sternrenette": [],
  "Roter": [],
  "Roter boskoop": [],
+ "Roystonea": [
+  {
+   "id": "Q309496",
+   "name": "Roystonea",
+   "links": 27,
+   "wfo": "wfo-4000033565",
+   "rank": "Q34740",
+   "de": "Roystonea",
+   "en": "Roystonea",
+   "deAlso": [
+    "Roystoneeae"
+   ],
+   "enCommon": [
+    "royal palm"
+   ]
+  }
+ ],
+ "Roystonea borinquena": [
+  {
+   "id": "Q151210",
+   "name": "Roystonea borinquena",
+   "links": 13,
+   "wfo": "wfo-0000298327",
+   "rank": "Q7432",
+   "de": "Roystonea borinquena",
+   "en": "Roystonea borinquena",
+   "enAlso": [
+    "Puerto Rican royal palm"
+   ],
+   "enCommon": [
+    "Puerto Rico royal palm"
+   ]
+  }
+ ],
+ "Roystonea oleracea": [
+  {
+   "id": "Q141233",
+   "name": "Roystonea oleracea",
+   "links": 17,
+   "wfo": "wfo-0000298338",
+   "rank": "Q7432",
+   "de": "Roystonea oleracea",
+   "en": "Roystonea oleracea",
+   "enAlso": [
+    "South American royal palm",
+    "Venezuelan royal palm",
+    "West Indians' cabbage palm",
+    "West Indies royal palm",
+    "Cabbage palm",
+    "Caribbean royal palm",
+    "Chaguaramo"
+   ],
+   "enCommon": [
+    "Imperial Palm"
+   ]
+  }
+ ],
+ "Roystonea regia": [
+  {
+   "id": "Q1069046",
+   "name": "Roystonea regia",
+   "links": 37,
+   "wfo": "wfo-0000298342",
+   "rank": "Q7432",
+   "de": "Königspalme",
+   "en": "Roystonea regia",
+   "deAlso": [
+    "Kubanische Königspalme",
+    "Roystonea regia"
+   ],
+   "enAlso": [
+    "Cuban royal palm",
+    "Florida royal palm",
+    "Royal palm"
+   ],
+   "enCommon": [
+    "Cuban Royal Palm"
+   ]
+  }
+ ],
  "Rubra": [],
+ "Rubus": [
+  {
+   "id": "Q602740",
+   "name": "Rubus",
+   "links": 79,
+   "wfo": "wfo-4000033581",
+   "rank": "Q34740",
+   "de": "Rubus",
+   "en": "Rubus",
+   "deAlso": [
+    "Brombeere"
+   ],
+   "enAlso": [
+    "Blackberry",
+    "Bramble"
+   ],
+   "enCommon": [
+    "blackberry"
+   ]
+  }
+ ],
+ "Sabal": [
+  {
+   "id": "Q132826",
+   "name": "Sabal",
+   "links": 34,
+   "wfo": "wfo-4000033704",
+   "rank": "Q34740",
+   "de": "Sabal",
+   "en": "Sabal",
+   "enCommon": [
+    "palmetto"
+   ]
+  }
+ ],
+ "Sabal palmetto": [
+  {
+   "id": "Q1088471",
+   "name": "Sabal palmetto",
+   "links": 23,
+   "wfo": "wfo-0000299302",
+   "rank": "Q7432",
+   "de": "Palmettopalme",
+   "en": "Sabal palmetto",
+   "deAlso": [
+    "Sabal palmetto"
+   ],
+   "enAlso": [
+    "Palmetto",
+    "palmetto",
+    "Blue palmetto",
+    "blue palmetto",
+    "Cabbage palm",
+    "cabbage palmetto",
+    "Cabbage palmetto",
+    "cabbage-palm",
+    "Carolina palmetto",
+    "common palmetto",
+    "Palmetto palm",
+    "sabal palm",
+    "swamp cabbage"
+   ],
+   "enCommon": [
+    "Cabbage Palmetto"
+   ]
+  }
+ ],
+ "Saccarum": [],
  "Salix": [
   {
    "id": "Q42499129",
@@ -10505,6 +18379,26 @@
    ]
   }
  ],
+ "Salix nigra": [
+  {
+   "id": "Q469220",
+   "name": "Salix nigra",
+   "links": 23,
+   "wfo": "wfo-0000929858",
+   "rank": "Q7432",
+   "de": "Amerikanische Schwarz-Weide",
+   "en": "Salix nigra",
+   "deAlso": [
+    "Salix nigra"
+   ],
+   "enAlso": [
+    "black willow"
+   ],
+   "enCommon": [
+    "black willow"
+   ]
+  }
+ ],
  "Salix rubens": [
   {
    "id": "Q17562984",
@@ -10558,6 +18452,43 @@
     "common osier",
     "Common osier",
     "Osier"
+   ]
+  }
+ ],
+ "Samanea": [
+  {
+   "id": "Q5232879",
+   "name": "Samanea",
+   "links": 17,
+   "wfo": "wfo-4000033900",
+   "rank": "Q34740",
+   "de": "Samanea",
+   "en": "Samanea",
+   "enCommon": [
+    "raintree"
+   ]
+  }
+ ],
+ "Samanea saman": [
+  {
+   "id": "Q259500",
+   "name": "Samanea saman",
+   "links": 40,
+   "wfo": "wfo-0000194888",
+   "rank": "Q7432",
+   "de": "Samanea saman",
+   "en": "Samanea saman",
+   "deAlso": [
+    "Acaciabaum",
+    "Regenbaum"
+   ],
+   "enAlso": [
+    "Albizia saman",
+    "rain tree",
+    "Samán tree"
+   ],
+   "enCommon": [
+    "Rain tree"
    ]
   }
  ],
@@ -10620,6 +18551,20 @@
    ]
   }
  ],
+ "Santalum": [
+  {
+   "id": "Q339027",
+   "name": "Santalum",
+   "links": 45,
+   "wfo": "wfo-4000033961",
+   "rank": "Q34740",
+   "de": "Santalum",
+   "en": "Santalum",
+   "enCommon": [
+    "sandalwood"
+   ]
+  }
+ ],
  "Sapindaceae": [
   {
    "id": "Q27147",
@@ -10654,6 +18599,96 @@
    "en": "Scandosorbus intermedia"
   }
  ],
+ "Schinus": [
+  {
+   "id": "Q786249",
+   "name": "Schinus",
+   "links": 34,
+   "wfo": "wfo-4000034341",
+   "rank": "Q34740",
+   "de": "Pfefferbäume",
+   "en": "Schinus",
+   "deAlso": [
+    "Schinus"
+   ],
+   "enCommon": [
+    "peppertree"
+   ]
+  }
+ ],
+ "Schinus areira": [
+  {
+   "id": "Q9075002",
+   "name": "Schinus areira",
+   "links": 10,
+   "wfo": "wfo-0001051003",
+   "rank": "Q7432",
+   "de": "Schinus areira",
+   "en": "Schinus areira"
+  }
+ ],
+ "Schinus molle": [
+  {
+   "id": "Q855896",
+   "name": "Schinus molle",
+   "links": 38,
+   "wfo": "wfo-0000435157",
+   "rank": "Q7432",
+   "de": "Peruanischer Pfefferbaum",
+   "en": "Schinus molle",
+   "deAlso": [
+    "Molle-Baum",
+    "Mollebaum",
+    "Schinus molle"
+   ],
+   "enAlso": [
+    "pepper tree",
+    "American pepper",
+    "California pepper tree",
+    "false pepper",
+    "peppercorn tree",
+    "pepperina",
+    "Peruvian mastica",
+    "Peruvian pepper",
+    "Peruvian peppertree"
+   ],
+   "enCommon": [
+    "Peruvian peppertree"
+   ]
+  }
+ ],
+ "Schinus terebinthifolia": [
+  {
+   "id": "Q899313",
+   "name": "Schinus terebinthifolia",
+   "links": 34,
+   "wfo": "wfo-0000435152",
+   "rank": "Q7432",
+   "de": "Brasilianischer Pfefferbaum",
+   "en": "Schinus terebinthifolia",
+   "deAlso": [
+    "Schinus terebenthifolia"
+   ],
+   "enAlso": [
+    "rose pepper",
+    "Brazilian pepper tree",
+    "Christmasberry tree",
+    "Florida holly",
+    "aroeira",
+    "broadleaved pepper tree",
+    "wilelaiki",
+    "wililaiki",
+    "Brazilian peppertree"
+   ],
+   "enCommon": [
+    "Brazilian Pepper Tree",
+    "Brazilian Peppertree",
+    "Christmasberry Tree",
+    "Florida Holly"
+   ]
+  }
+ ],
+ "Schinus terebinthifolius": [],
  "Sciadopitys": [
   {
    "id": "Q3065538",
@@ -10688,7 +18723,68 @@
    ]
   }
  ],
+ "Selenicereus": [
+  {
+   "id": "Q132870",
+   "name": "Selenicereus",
+   "links": 31,
+   "wfo": "wfo-4000034979",
+   "rank": "Q34740",
+   "de": "Selenicereus",
+   "en": "Selenicereus",
+   "deAlso": [
+    "Schlangenkaktus",
+    "Schlangenkakteen"
+   ],
+   "enAlso": [
+    "moonlight cactus",
+    "night-blooming cactus"
+   ],
+   "enCommon": [
+    "Moonlight Cacti",
+    "moonlight cactus"
+   ]
+  }
+ ],
  "Senden": [],
+ "Senna": [
+  {
+   "id": "Q311117",
+   "name": "Senna",
+   "links": 47,
+   "wfo": "wfo-4000035076",
+   "rank": "Q34740",
+   "en": "Senna",
+   "enCommon": [
+    "senna"
+   ]
+  }
+ ],
+ "Senna siamea": [
+  {
+   "id": "Q36154",
+   "name": "Senna siamea",
+   "links": 26,
+   "wfo": "wfo-0000164745",
+   "rank": "Q7432",
+   "de": "Kassodbaum",
+   "en": "Senna siamea",
+   "deAlso": [
+    "Cassia siamea",
+    "Senna siamea"
+   ],
+   "enAlso": [
+    "cassia tree",
+    "cassod tree",
+    "kassod tree",
+    "pheasantwood",
+    "Siamese cassia"
+   ],
+   "enCommon": [
+    "Siamese cassia"
+   ]
+  }
+ ],
  "Sequioa": [],
  "Sequioadendron": [],
  "Sequoia": [
@@ -10842,6 +18938,20 @@
    ]
   }
  ],
+ "Sophora cassioides": [
+  {
+   "id": "Q3237144",
+   "name": "Sophora cassioides",
+   "links": 12,
+   "wfo": "wfo-0001327674",
+   "rank": "Q7432",
+   "de": "Sophora cassioides",
+   "en": "Sophora cassioides",
+   "enAlso": [
+    "Sophora macnabiana"
+   ]
+  }
+ ],
  "Sophora japonica": [
   {
    "id": "Q10881597",
@@ -10873,6 +18983,38 @@
    ],
    "enCommon": [
     "Rowan"
+   ]
+  }
+ ],
+ "Sorbus × arnoldiana": [
+  {
+   "id": "Q133698944",
+   "name": "Sorbus arnoldiana",
+   "links": 1,
+   "rank": "Q7432"
+  }
+ ],
+ "Sorbus × intermedia": [
+  {
+   "id": "Q27980",
+   "name": "Sorbus intermedia",
+   "links": 3,
+   "wfo": "wfo-0001014957",
+   "rank": "Q7432",
+   "de": "Schwedische Mehlbeere",
+   "en": "Sorbus intermedia",
+   "deAlso": [
+    "Oxelbeere",
+    "Schwedische Vogelbeere"
+   ],
+   "enAlso": [
+    "Swedish whitebeam"
+   ],
+   "deCommon": [
+    "schwedische Mehlbeere"
+   ],
+   "enCommon": [
+    "Swedish whitebeam"
    ]
   }
  ],
@@ -11035,6 +19177,27 @@
    ]
   }
  ],
+ "Sorbus decora": [
+  {
+   "id": "Q966130",
+   "name": "Sorbus decora",
+   "links": 15,
+   "wfo": "wfo-0001015088",
+   "rank": "Q7432",
+   "de": "Sorbus decora",
+   "en": "Sorbus decora",
+   "enAlso": [
+    "dogberry",
+    "northern mountain ash",
+    "northern mountain-ash",
+    "showy mountain ash",
+    "showy mountain-ash"
+   ],
+   "enCommon": [
+    "northern mountain ash"
+   ]
+  }
+ ],
  "Sorbus discolor": [
   {
    "id": "Q10902404",
@@ -11191,7 +19354,175 @@
    ]
   }
  ],
+ "Spathodea": [
+  {
+   "id": "Q16034822",
+   "name": "Spathodea",
+   "links": 14,
+   "wfo": "wfo-4000035897",
+   "rank": "Q34740",
+   "de": "Spathodea",
+   "en": "Spathodea",
+   "deAlso": [
+    "Afrikanischer Tulpenbaum"
+   ],
+   "enAlso": [
+    "African tulip tree",
+    "African tuliptree"
+   ],
+   "deCommon": [
+    "Afrikanischer Tulpenbaum"
+   ],
+   "enCommon": [
+    "African tulip tree",
+    "African Tuliptree",
+    "Flame-of-the-forest",
+    "Fountain Tree",
+    "Nandi Flame",
+    "spathodea"
+   ]
+  }
+ ],
+ "Spathodea campanulata": [
+  {
+   "id": "Q387442",
+   "name": "Spathodea campanulata",
+   "links": 39,
+   "wfo": "wfo-0000779723",
+   "rank": "Q7432",
+   "de": "Afrikanischer Tulpenbaum",
+   "en": "Spathodea campanulata",
+   "deAlso": [
+    "Spathodea campanulata",
+    "Spathodea nilotica"
+   ],
+   "enAlso": [
+    "African tulip tree",
+    "African tuliptree",
+    "Nandi flame"
+   ],
+   "enCommon": [
+    "African tuliptree",
+    "African Tuliptree",
+    "Nandi Flame"
+   ]
+  }
+ ],
+ "Spiraea": [
+  {
+   "id": "Q148745",
+   "name": "Spiraea",
+   "links": 51,
+   "wfo": "wfo-4000036101",
+   "rank": "Q34740",
+   "de": "Spiersträucher",
+   "en": "Spiraea",
+   "deAlso": [
+    "Spierstrauch",
+    "Spiraea",
+    "Spyraea"
+   ],
+   "enAlso": [
+    "spirea"
+   ],
+   "deCommon": [
+    "Spiersträucher"
+   ],
+   "enCommon": [
+    "spirea"
+   ]
+  }
+ ],
+ "Spiraea × vanhouttei": [
+  {
+   "id": "Q3493612",
+   "name": "Spiraea × vanhouttei",
+   "links": 16,
+   "wfo": "wfo-0000988313",
+   "rank": "Q1306176",
+   "de": "Belgischer Spierstrauch",
+   "en": "Spiraea × vanhouttei",
+   "deAlso": [
+    "Spiraea × vanhouttei",
+    "Spiraea ×vanhouttei"
+   ],
+   "enAlso": [
+    "Spiraea ×vanhouttei",
+    "Spiraea vanhouttei",
+    "bridal wreath",
+    "Van Houtte's spiraea",
+    "Van Houtte's spirea",
+    "bridal-wreath"
+   ]
+  }
+ ],
+ "Spiraea japonica": [
+  {
+   "id": "Q158201",
+   "name": "Spiraea japonica",
+   "links": 33,
+   "wfo": "wfo-0001008609",
+   "rank": "Q7432",
+   "de": "Spiraea japonica",
+   "en": "Spiraea japonica",
+   "enAlso": [
+    "Japanese meadowsweet",
+    "Japanese Spiraea"
+   ],
+   "enCommon": [
+    "Japanese meadowsweet",
+    "Japanese spiraea"
+   ]
+  }
+ ],
  "Spitzahorn": [],
+ "Spondias": [
+  {
+   "id": "Q311460",
+   "name": "Spondias",
+   "links": 39,
+   "wfo": "wfo-4000036162",
+   "rank": "Q34740",
+   "de": "Spondias",
+   "en": "Spondias",
+   "deAlso": [
+    "Balsampflaume",
+    "Mombinpflaume",
+    "Spondia"
+   ],
+   "enCommon": [
+    "mombin"
+   ]
+  }
+ ],
+ "Spondias dulcis": [
+  {
+   "id": "Q500383",
+   "name": "Spondias dulcis",
+   "links": 49,
+   "wfo": "wfo-0000435462",
+   "rank": "Q7432",
+   "de": "Goldpflaume",
+   "en": "Spondias dulcis",
+   "deAlso": [
+    "Ambarella",
+    "Spondias cytherea",
+    "Spondias dulcis",
+    "Jobofrucht",
+    "Jobobaum"
+   ],
+   "enAlso": [
+    "jobo",
+    "jobo fruit",
+    "June plum",
+    "jobo tree",
+    "golden apple"
+   ],
+   "enCommon": [
+    "Jewish plum"
+   ]
+  }
+ ],
  "Spruce": [],
  "Staphylea": [
   {
@@ -11276,6 +19607,17 @@
   }
  ],
  "Stieleiche": [],
+ "Stranvaesia bodinieri": [
+  {
+   "id": "Q104412424",
+   "name": "Stranvaesia bodinieri",
+   "links": 1,
+   "rank": "Q7432",
+   "de": "Stranvaesia bodinieri",
+   "en": "Stranvaesia bodinieri"
+  }
+ ],
+ "Styphlonobium": [],
  "Styphnolobium": [
   {
    "id": "Q11815640",
@@ -11347,6 +19689,56 @@
    "enCommon": [
     "Japanese snowbell"
    ]
+  }
+ ],
+ "Syagrus": [
+  {
+   "id": "Q27431356",
+   "name": "Syagrus",
+   "links": 2,
+   "rank": "Q34740"
+  },
+  {
+   "id": "Q136774",
+   "name": "Syagrus",
+   "links": 20,
+   "wfo": "wfo-4000037145",
+   "rank": "Q34740",
+   "de": "Syagrus",
+   "en": "Syagrus",
+   "enCommon": [
+    "syagrus"
+   ]
+  }
+ ],
+ "Syagrus romanzoffiana": [
+  {
+   "id": "Q604769",
+   "name": "Syagrus romanzoffiana",
+   "links": 22,
+   "wfo": "wfo-0000317885",
+   "rank": "Q7432",
+   "de": "Syagrus romanzoffiana",
+   "en": "Syagrus romanzoffiana",
+   "enAlso": [
+    "Queen palm",
+    "Romanzoff coco palm",
+    "Wild coconut palm"
+   ],
+   "enCommon": [
+    "queen palm"
+   ]
+  }
+ ],
+ "Syagrus sancona": [
+  {
+   "id": "Q6136704",
+   "name": "Syagrus sancona",
+   "links": 10,
+   "wfo": "wfo-0000317887",
+   "rank": "Q7432",
+   "de": "Syagrus sancona",
+   "en": "Syagrus sancona"
   }
  ],
  "Sylvatica": [],
@@ -11438,6 +19830,152 @@
    ]
   }
  ],
+ "Syzygium": [
+  {
+   "id": "Q133290",
+   "name": "Syzygium",
+   "links": 49,
+   "wfo": "wfo-4000037381",
+   "rank": "Q34740",
+   "de": "Syzygium",
+   "en": "Syzygium",
+   "deAlso": [
+    "Gewürznelken"
+   ],
+   "enAlso": [
+    "rose apple"
+   ],
+   "enCommon": [
+    "syzygium",
+    "Bush Cherries",
+    "Lillipillies",
+    "Satin Ash"
+   ]
+  }
+ ],
+ "Syzygium cumini": [
+  {
+   "id": "Q232571",
+   "name": "Syzygium cumini",
+   "links": 78,
+   "wfo": "wfo-0000318521",
+   "rank": "Q7432",
+   "de": "Syzygium cumini",
+   "en": "Syzygium cumini",
+   "deAlso": [
+    "Jambulbaum"
+   ],
+   "enAlso": [
+    "black plum",
+    "jambolan",
+    "jamun",
+    "Java plum",
+    "jambul"
+   ],
+   "enCommon": [
+    "Java plum",
+    "jambolan plum",
+    "java plum"
+   ]
+  }
+ ],
+ "Tabebuia": [
+  {
+   "id": "Q312284",
+   "name": "Tabebuia",
+   "links": 30,
+   "wfo": "wfo-4000037392",
+   "rank": "Q34740",
+   "de": "Tabebuia",
+   "en": "Tabebuia",
+   "enCommon": [
+    "roble",
+    "trumpet-tree"
+   ]
+  }
+ ],
+ "Tabebuia heterophylla": [
+  {
+   "id": "Q3512744",
+   "name": "Tabebuia heterophylla",
+   "links": 14,
+   "wfo": "wfo-0000780074",
+   "rank": "Q7432",
+   "de": "Tabebuia heterophylla",
+   "en": "Tabebuia heterophylla",
+   "enAlso": [
+    "White cedar"
+   ],
+   "enCommon": [
+    "Pink manjack"
+   ]
+  }
+ ],
+ "Tabebuia impetiginosa": [
+  {
+   "id": "Q20884077",
+   "name": "Tabebuia impetiginosa",
+   "links": 0,
+   "wfo": "wfo-0000780053",
+   "rank": "Q7432",
+   "de": "Tabebuia impetiginosa",
+   "en": "Tabebuia impetiginosa"
+  }
+ ],
+ "Tabebuia pentaphylla": [],
+ "Tabebuia rosea": [
+  {
+   "id": "Q3695281",
+   "name": "Tabebuia rosea",
+   "links": 22,
+   "wfo": "wfo-0000780302",
+   "rank": "Q7432",
+   "de": "Tabebuia rosea",
+   "en": "Tabebuia rosea",
+   "enAlso": [
+    "matilizhuate"
+   ],
+   "enCommon": [
+    "pink trumpet-tree"
+   ]
+  }
+ ],
+ "Tabebuia roseo": [],
+ "Tamarindus": [
+  {
+   "id": "Q14566708",
+   "name": "Tamarindus",
+   "links": 4,
+   "wfo": "wfo-4000037503",
+   "rank": "Q34740",
+   "de": "Tamarindus",
+   "en": "Tamarindus",
+   "enCommon": [
+    "tamarind"
+   ]
+  }
+ ],
+ "Tamarindus indica": [
+  {
+   "id": "Q80235",
+   "name": "Tamarindus indica",
+   "links": 119,
+   "wfo": "wfo-0000170926",
+   "rank": "Q7432",
+   "de": "Tamarindenbaum",
+   "en": "Tamarindus indica",
+   "deAlso": [
+    "Tamarinden-Baum",
+    "Tamarindus indica"
+   ],
+   "enAlso": [
+    "tamarind"
+   ],
+   "enCommon": [
+    "tamarind"
+   ]
+  }
+ ],
  "Tamarix": [
   {
    "id": "Q164163",
@@ -11457,6 +19995,37 @@
    "enCommon": [
     "tamarisk"
    ]
+  }
+ ],
+ "Tamarix gallica": [
+  {
+   "id": "Q164285",
+   "name": "Tamarix gallica",
+   "links": 31,
+   "wfo": "wfo-0000458614",
+   "rank": "Q7432",
+   "de": "Französische Tamariske",
+   "en": "Tamarix gallica",
+   "deAlso": [
+    "Tamarix gallica"
+   ],
+   "enAlso": [
+    "Tamarix anglica"
+   ],
+   "enCommon": [
+    "Tamarisk"
+   ]
+  }
+ ],
+ "Tamarix tetrandra": [
+  {
+   "id": "Q9355423",
+   "name": "Tamarix tetrandra",
+   "links": 16,
+   "wfo": "wfo-0000459419",
+   "rank": "Q7432",
+   "de": "Tamarix tetrandra",
+   "en": "Tamarix tetrandra"
   }
  ],
  "Taxodium": [
@@ -11603,6 +20172,136 @@
    ]
   }
  ],
+ "Tecoma": [
+  {
+   "id": "Q2307801",
+   "name": "Tecoma",
+   "links": 30,
+   "wfo": "wfo-4000037661",
+   "rank": "Q34740",
+   "de": "Tecoma",
+   "en": "Tecoma",
+   "enCommon": [
+    "trumpetbush"
+   ]
+  }
+ ],
+ "Tecoma stans": [
+  {
+   "id": "Q119954",
+   "name": "Tecoma stans",
+   "links": 39,
+   "wfo": "wfo-0000779838",
+   "rank": "Q7432",
+   "de": "Gelbe Trompetenblume",
+   "en": "Tecoma stans",
+   "enAlso": [
+    "Arizona yellow bells",
+    "ginger-thomas",
+    "yellow trumpet bush",
+    "yellow trumpet flower",
+    "yellow trumpetbush",
+    "yellow elder"
+   ],
+   "enCommon": [
+    "Yellow Trumpetbush"
+   ]
+  }
+ ],
+ "Tectona": [
+  {
+   "id": "Q9250007",
+   "name": "Tectona",
+   "links": 33,
+   "wfo": "wfo-4000037674",
+   "rank": "Q34740",
+   "de": "Tectona",
+   "en": "Tectona",
+   "enAlso": [
+    "teak"
+   ]
+  }
+ ],
+ "Tectona grandis": [
+  {
+   "id": "Q156938",
+   "name": "Tectona grandis",
+   "links": 79,
+   "wfo": "wfo-0000321229",
+   "rank": "Q7432",
+   "de": "Teakbaum",
+   "en": "Tectona grandis",
+   "deAlso": [
+    "Teak",
+    "Teakbäume",
+    "Teakholz",
+    "Tectona grandis",
+    "Thekholz"
+   ],
+   "enAlso": [
+    "teak",
+    "teak tree",
+    "teaktree"
+   ],
+   "deCommon": [
+    "Teakbaum"
+   ],
+   "enCommon": [
+    "teak",
+    "common teak"
+   ]
+  }
+ ],
+ "Terminalia": [
+  {
+   "id": "Q1469349",
+   "name": "Terminalia",
+   "links": 37,
+   "wfo": "wfo-4000037799",
+   "rank": "Q34740",
+   "de": "Myrobalanen",
+   "en": "Terminalia",
+   "deAlso": [
+    "Terminalia"
+   ],
+   "enAlso": [
+    "Terminalia tree"
+   ],
+   "deCommon": [
+    "Myrobalanen"
+   ],
+   "enCommon": [
+    "tropical almond"
+   ]
+  }
+ ],
+ "Terminalia catappa": [
+  {
+   "id": "Q271179",
+   "name": "Terminalia catappa",
+   "links": 55,
+   "wfo": "wfo-0000406800",
+   "rank": "Q7432",
+   "de": "Katappenbaum",
+   "en": "Terminalia catappa",
+   "deAlso": [
+    "Badam",
+    "Indische Mandel",
+    "Indische Myrobalane",
+    "Seemandelbaum",
+    "Terminalia catappa"
+   ],
+   "enAlso": [
+    "Beach almond",
+    "Indian almond",
+    "Sea almond",
+    "Kanamadhu"
+   ],
+   "enCommon": [
+    "Indian almond"
+   ]
+  }
+ ],
  "Tetradium": [
   {
    "id": "Q1498322",
@@ -11655,6 +20354,76 @@
    ]
   }
  ],
+ "Theobroma": [
+  {
+   "id": "Q162078",
+   "name": "Theobroma",
+   "links": 36,
+   "wfo": "wfo-4000038157",
+   "rank": "Q34740",
+   "de": "Kakaobäume",
+   "en": "Theobroma",
+   "deAlso": [
+    "Theobroma"
+   ]
+  }
+ ],
+ "Theobroma cacao": [
+  {
+   "id": "Q42385",
+   "name": "Theobroma cacao",
+   "links": 117,
+   "wfo": "wfo-0000458440",
+   "rank": "Q7432",
+   "de": "Kakaobaum",
+   "en": "Theobroma cacao",
+   "deAlso": [
+    "Theobroma cacao",
+    "Kakao"
+   ],
+   "enAlso": [
+    "cacao tree",
+    "cacao species",
+    "cocoa plant",
+    "Theobroma cacao",
+    "chocolate tree"
+   ],
+   "enCommon": [
+    "cacao"
+   ]
+  }
+ ],
+ "Thevetia": [
+  {
+   "id": "Q3015272",
+   "name": "Thevetia",
+   "links": 18,
+   "wfo": "wfo-4000038197",
+   "rank": "Q34740",
+   "de": "Thevetia",
+   "en": "Thevetia",
+   "enCommon": [
+    "thevetia"
+   ]
+  }
+ ],
+ "Thevetia peruviana": [
+  {
+   "id": "Q312147",
+   "name": "Thevetia peruviana",
+   "links": 3,
+   "wfo": "wfo-0000323136",
+   "rank": "Q7432",
+   "de": "Schellenbaum",
+   "en": "Thevetia peruviana",
+   "deAlso": [
+    "Thevetia peruviana"
+   ],
+   "enCommon": [
+    "luckynut"
+   ]
+  }
+ ],
  "Thuja": [
   {
    "id": "Q147255",
@@ -11695,6 +20464,17 @@
    "enCommon": [
     "Northern Whitecedar"
    ]
+  }
+ ],
+ "Thuja orientalis": [
+  {
+   "id": "Q15041676",
+   "name": "Thuja orientalis",
+   "links": 1,
+   "wfo": "wfo-0000407768",
+   "rank": "Q7432",
+   "de": "Thuja orientalis",
+   "en": "Thuja orientalis"
   }
  ],
  "Thuja plicata": [
@@ -11848,6 +20628,7 @@
    ]
   }
  ],
+ "Tilia × europeaus": [],
  "Tilia × flavescens": [
   {
    "id": "Q21370861",
@@ -11890,6 +20671,7 @@
    ]
   }
  ],
+ "Tilia argentea": [],
  "Tilia cordata": [
   {
    "id": "Q158746",
@@ -11914,9 +20696,38 @@
    ]
   }
  ],
+ "Tilia dasystyla": [
+  {
+   "id": "Q1353171",
+   "name": "Tilia dasystyla",
+   "links": 21,
+   "wfo": "wfo-0000457545",
+   "rank": "Q7432",
+   "de": "Kaukasische Linde",
+   "deAlso": [
+    "Schwarzmeer-Linde"
+   ]
+  }
+ ],
  "Tilia euchlora": [],
  "Tilia europaea": [],
  "Tilia flavescens": [],
+ "Tilia henryana": [
+  {
+   "id": "Q142912",
+   "name": "Tilia henryana",
+   "links": 19,
+   "wfo": "wfo-0001142780",
+   "rank": "Q7432",
+   "en": "Tilia henryana",
+   "enAlso": [
+    "Henry's lime"
+   ],
+   "enCommon": [
+    "Henry's Lime"
+   ]
+  }
+ ],
  "Tilia intermedia": [],
  "Tilia japonica": [
   {
@@ -11933,6 +20744,27 @@
    "enCommon": [
     "Japanese lime",
     "Japanese Linden"
+   ]
+  }
+ ],
+ "Tilia mandshurica": [
+  {
+   "id": "Q857321",
+   "name": "Tilia mandshurica",
+   "links": 19,
+   "wfo": "wfo-0001142727",
+   "rank": "Q7432",
+   "de": "Mandschurische Linde",
+   "en": "Tilia mandshurica",
+   "deAlso": [
+    "Tilia megaphylla",
+    "Tilia ovalis",
+    "Tilia mandshurica",
+    "Tilia pekingensis"
+   ],
+   "enAlso": [
+    "Manchurian lime",
+    "Manchurian linden"
    ]
   }
  ],
@@ -12036,6 +20868,44 @@
    "rank": "Q34740",
    "de": "Tillia",
    "en": "Tillia"
+  }
+ ],
+ "Tipuana": [
+  {
+   "id": "Q17271968",
+   "name": "Tipuana",
+   "links": 4,
+   "rank": "Q34740",
+   "de": "Tipuana",
+   "en": "Tipuana"
+  },
+  {
+   "id": "Q732394",
+   "name": "Tipuana",
+   "links": 12,
+   "wfo": "wfo-4000038466",
+   "rank": "Q34740",
+   "de": "Tipuana",
+   "en": "Tipuana",
+   "enCommon": [
+    "Rosewood",
+    "Tipa",
+    "Pride of Bolivia"
+   ]
+  }
+ ],
+ "Tipuana tipu": [
+  {
+   "id": "Q2716902",
+   "name": "Tipuana tipu",
+   "links": 21,
+   "wfo": "wfo-0000172971",
+   "rank": "Q7432",
+   "de": "Tipuana tipu",
+   "en": "Tipuana tipu",
+   "enCommon": [
+    "tipa"
+   ]
   }
  ],
  "Toona": [
@@ -12178,6 +21048,68 @@
   }
  ],
  "Trauerweide": [],
+ "Triadica": [
+  {
+   "id": "Q143677",
+   "name": "Triadica",
+   "links": 14,
+   "wfo": "wfo-4000038853",
+   "rank": "Q34740",
+   "de": "Triadica",
+   "en": "Triadica",
+   "enCommon": [
+    "Chinese tallow"
+   ]
+  }
+ ],
+ "Triadica sebifera": [
+  {
+   "id": "Q702175",
+   "name": "Triadica sebifera",
+   "links": 27,
+   "wfo": "wfo-0000327067",
+   "rank": "Q7432",
+   "de": "Chinesischer Talgbaum",
+   "en": "Triadica sebifera",
+   "deAlso": [
+    "Triadica sebifera"
+   ],
+   "enAlso": [
+    "Chinese Tallow"
+   ],
+   "enCommon": [
+    "Chinese Tallow"
+   ]
+  }
+ ],
+ "Tristaniopsis": [
+  {
+   "id": "Q1883416",
+   "name": "Tristaniopsis",
+   "links": 12,
+   "wfo": "wfo-4000039361",
+   "rank": "Q34740",
+   "de": "Tristaniopsis",
+   "en": "Tristaniopsis",
+   "enCommon": [
+    "tristaniopsis"
+   ]
+  }
+ ],
+ "Tristaniopsis laurina": [
+  {
+   "id": "Q3005022",
+   "name": "Tristaniopsis laurina",
+   "links": 12,
+   "wfo": "wfo-0000328618",
+   "rank": "Q7432",
+   "de": "Tristaniopsis laurina",
+   "en": "Tristaniopsis laurina",
+   "enCommon": [
+    "water-gum"
+   ]
+  }
+ ],
  "Trompetenbaum": [],
  "Tsuga": [
   {
@@ -12274,6 +21206,36 @@
    ]
   }
  ],
+ "Tuli": [],
+ "Tuli p-tree": [],
+ "Uapaca": [
+  {
+   "id": "Q2083611",
+   "name": "Uapaca",
+   "links": 15,
+   "wfo": "wfo-4000039691",
+   "rank": "Q34740",
+   "de": "Uapaca",
+   "en": "Uapaca"
+  }
+ ],
+ "Uapaca bojeri": [
+  {
+   "id": "Q15517131",
+   "name": "Uapaca bojeri",
+   "links": 15,
+   "wfo": "wfo-0000329008",
+   "rank": "Q7432",
+   "de": "Uapaca bojeri",
+   "en": "Uapaca bojeri",
+   "enAlso": [
+    "Tapia tree"
+   ],
+   "enCommon": [
+    "Tapia tree"
+   ]
+  }
+ ],
  "Ulmus": [
   {
    "id": "Q95921245",
@@ -12332,6 +21294,16 @@
    ]
   }
  ],
+ "Ulmus campestris": [
+  {
+   "id": "Q21877668",
+   "name": "Ulmus campestris",
+   "links": 0,
+   "rank": "Q7432",
+   "de": "Ulmus campestris",
+   "en": "Ulmus campestris"
+  }
+ ],
  "Ulmus carpinifolia": [
   {
    "id": "Q3547946",
@@ -12343,6 +21315,42 @@
    "en": "Ulmus carpinifolia",
    "enCommon": [
     "Smooth-leafed elm"
+   ]
+  }
+ ],
+ "Ulmus crassifolia": [
+  {
+   "id": "Q7879431",
+   "name": "Ulmus crassifolia",
+   "links": 13,
+   "wfo": "wfo-0001143152",
+   "rank": "Q7432",
+   "de": "Ulmus crassifolia",
+   "en": "Ulmus crassifolia",
+   "enAlso": [
+    "cedar elm",
+    "Texas cedar elm"
+   ],
+   "enCommon": [
+    "cedar elm"
+   ]
+  }
+ ],
+ "Ulmus davidiana": [
+  {
+   "id": "Q2109921",
+   "name": "Ulmus davidiana",
+   "links": 17,
+   "wfo": "wfo-0001143139",
+   "rank": "Q7432",
+   "de": "Ulmus davidiana",
+   "en": "Ulmus davidiana",
+   "enAlso": [
+    "David elm",
+    "Father David elm"
+   ],
+   "enCommon": [
+    "Japanese elm"
    ]
   }
  ],
@@ -12372,6 +21380,7 @@
   }
  ],
  "Ulmus hollandica": [],
+ "Ulmus hybride": [],
  "Ulmus laevis": [
   {
    "id": "Q147492",
@@ -12438,6 +21447,46 @@
    ]
   }
  ],
+ "Ulmus parvifolia": [
+  {
+   "id": "Q1074099",
+   "name": "Ulmus parvifolia",
+   "links": 29,
+   "wfo": "wfo-0001143143",
+   "rank": "Q7432",
+   "de": "Chinesische Ulme",
+   "en": "Ulmus parvifolia",
+   "deAlso": [
+    "Ulmus parvifolia"
+   ],
+   "deCommon": [
+    "Chinesische Ulme"
+   ],
+   "enCommon": [
+    "Chinese elm"
+   ]
+  }
+ ],
+ "Ulmus procera": [
+  {
+   "id": "Q1342743",
+   "name": "Ulmus procera",
+   "links": 0,
+   "wfo": "wfo-0000416816",
+   "rank": "Q7432",
+   "de": "Englische Ulme",
+   "en": "Ulmus procera",
+   "deAlso": [
+    "Ulmus procera"
+   ],
+   "deCommon": [
+    "Englische Ulme"
+   ],
+   "enCommon": [
+    "English elm"
+   ]
+  }
+ ],
  "Ulmus pumila": [
   {
    "id": "Q1079824",
@@ -12468,6 +21517,78 @@
  "Ulmus resista": [],
  "Ulmus resista-hybride": [],
  "Unterelchingen": [],
+ "Vacant": [],
+ "Vacant site": [],
+ "Vaccinium": [
+  {
+   "id": "Q5079636",
+   "name": "Vaccinium",
+   "links": 73,
+   "wfo": "wfo-4000039926",
+   "rank": "Q34740",
+   "de": "Heidelbeeren",
+   "en": "Vaccinium",
+   "deAlso": [
+    "Vaccinium"
+   ],
+   "enAlso": [
+    "blueberry",
+    "blueberries",
+    "blueberry genus"
+   ],
+   "enCommon": [
+    "Blueberry",
+    "blueberry"
+   ]
+  }
+ ],
+ "Vachellia": [
+  {
+   "id": "Q956173",
+   "name": "Vachellia",
+   "links": 31,
+   "wfo": "wfo-4000039929",
+   "rank": "Q34740",
+   "de": "Vachellia",
+   "en": "Vachellia"
+  }
+ ],
+ "Vachellia nilotica": [
+  {
+   "id": "Q15525126",
+   "name": "Vachellia nilotica",
+   "links": 48,
+   "wfo": "wfo-0001284776",
+   "rank": "Q7432",
+   "de": "Vachellia nilotica",
+   "en": "Vachellia nilotica",
+   "enAlso": [
+    "babul",
+    "Egyptian acacia",
+    "gum arabic tree",
+    "thorn mimosa",
+    "thorny acacia"
+   ]
+  }
+ ],
+ "Vachellia tortilis": [
+  {
+   "id": "Q14933877",
+   "name": "Vachellia tortilis",
+   "links": 2,
+   "wfo": "wfo-0001285358",
+   "rank": "Q7432",
+   "de": "Vachellia tortilis",
+   "en": "Vachellia tortilis",
+   "enAlso": [
+    "umbrella thorn"
+   ],
+   "enCommon": [
+    "Umbrella thorn"
+   ]
+  }
+ ],
+ "Vachellia tortilis raddiana": [],
  "Viburnum": [
   {
    "id": "Q158492",
@@ -12529,6 +21650,29 @@
    ]
   }
  ],
+ "Viburnum tinus": [
+  {
+   "id": "Q1321268",
+   "name": "Viburnum tinus",
+   "links": 36,
+   "wfo": "wfo-0000422887",
+   "rank": "Q7432",
+   "de": "Lorbeerblättriger Schneeball",
+   "en": "Viburnum tinus",
+   "deAlso": [
+    "Immergrüner Schneeball",
+    "Lorbeerschneeball",
+    "Mittelmeer-Schneeball",
+    "Viburnum tinus"
+   ],
+   "enAlso": [
+    "Laurustinus"
+   ],
+   "enCommon": [
+    "Laurustinus"
+   ]
+  }
+ ],
  "Vitis": [
   {
    "id": "Q191019",
@@ -12582,6 +21726,86 @@
  "Waldartiger bestand": [],
  "Walnuss": [],
  "Walnut": [],
+ "Washingtonia": [
+  {
+   "id": "Q158793",
+   "name": "Washingtonia",
+   "links": 37,
+   "wfo": "wfo-4000040552",
+   "rank": "Q34740",
+   "de": "Washingtonia",
+   "en": "Washingtonia",
+   "deAlso": [
+    "Petticoat-Palme",
+    "Petticoat-Palmen",
+    "Priesterpalme",
+    "Priesterpalmen",
+    "Washingtonie",
+    "Washingtonien"
+   ],
+   "enAlso": [
+    "Neowashingtonia"
+   ],
+   "enCommon": [
+    "fan palm"
+   ]
+  }
+ ],
+ "Washingtonia filifera": [
+  {
+   "id": "Q158389",
+   "name": "Washingtonia filifera",
+   "links": 40,
+   "wfo": "wfo-0000333904",
+   "rank": "Q7432",
+   "de": "Kalifornische Washingtonpalme",
+   "en": "Washingtonia filifera",
+   "deAlso": [
+    "Fädige Washingtonie",
+    "Washingtonia filifera"
+   ],
+   "enAlso": [
+    "Petticoat palm",
+    "Fan palm",
+    "American cotton palm",
+    "California fan palm",
+    "California washingtonia",
+    "Cotton palm",
+    "Desert fan palm",
+    "Desert palm",
+    "Washington palm"
+   ],
+   "enCommon": [
+    "California fan palm",
+    "Desert Palm"
+   ]
+  }
+ ],
+ "Washingtonia robusta": [
+  {
+   "id": "Q1096456",
+   "name": "Washingtonia robusta",
+   "links": 31,
+   "wfo": "wfo-0000333916",
+   "rank": "Q7432",
+   "de": "Mexikanische Washingtonpalme",
+   "en": "Washingtonia robusta",
+   "deAlso": [
+    "Washingtonia robusta"
+   ],
+   "enAlso": [
+    "Mexican cotton palm",
+    "Mexican fan palm",
+    "Mexican washingtonia",
+    "Skyduster",
+    "Thread palm"
+   ],
+   "enCommon": [
+    "Mexican Fan Palm",
+    "Washington fan palm"
+   ]
+  }
+ ],
  "Weide": [],
  "Werdersche": [],
  "Werdersche braune": [],
@@ -12630,6 +21854,38 @@
    ]
   }
  ],
+ "Wodyetia": [
+  {
+   "id": "Q13091280",
+   "name": "Wodyetia",
+   "links": 10,
+   "wfo": "wfo-4000040794",
+   "rank": "Q34740",
+   "de": "Wodyetia",
+   "en": "Wodyetia",
+   "enCommon": [
+    "Foxtail Palm"
+   ]
+  }
+ ],
+ "Wodyetia bifurcata": [
+  {
+   "id": "Q2388306",
+   "name": "Wodyetia bifurcata",
+   "links": 11,
+   "wfo": "wfo-0000334445",
+   "rank": "Q7432",
+   "de": "Wodyetia bifurcata",
+   "en": "Wodyetia bifurcata",
+   "enAlso": [
+    "Foxtail palm"
+   ],
+   "enCommon": [
+    "Foxtail Palm",
+    "Foxtail palm"
+   ]
+  }
+ ],
  "Xanthocyparis": [
   {
    "id": "Q133623",
@@ -12657,6 +21913,25 @@
     "Sitka Cypress",
     "Yellow-cedar",
     "Yellow-cypress"
+   ]
+  }
+ ],
+ "Xanthorrhoea": [
+  {
+   "id": "Q767448",
+   "name": "Xanthorrhoea",
+   "links": 33,
+   "wfo": "wfo-4000040894",
+   "rank": "Q34740",
+   "de": "Grasbäume",
+   "en": "Xanthorrhoea",
+   "deAlso": [
+    "Grasbaum",
+    "Xanthorrhoea"
+   ],
+   "enAlso": [
+    "Australian grass tree",
+    "grass tree"
    ]
   }
  ],
@@ -12696,6 +21971,26 @@
    ]
   }
  ],
+ "Zelkova carpinifolia": [
+  {
+   "id": "Q1737093",
+   "name": "Zelkova carpinifolia",
+   "links": 29,
+   "wfo": "wfo-0001143210",
+   "rank": "Q7432",
+   "de": "Kaukasische Zelkove",
+   "en": "Zelkova carpinifolia",
+   "deAlso": [
+    "Zelkova carpinifolia"
+   ],
+   "enAlso": [
+    "Caucasian zelkova"
+   ],
+   "enCommon": [
+    "Caucasian zelkova"
+   ]
+  }
+ ],
  "Zelkova serrata": [
   {
    "id": "Q920344",
@@ -12729,5 +22024,43 @@
  ],
  "Zierapfel": [],
  "Zierkirsche": [],
- "Zierpflaume": []
+ "Zierpflaume": [],
+ "Ziziphus": [
+  {
+   "id": "Q310492",
+   "name": "Ziziphus",
+   "links": 51,
+   "wfo": "wfo-4000041250",
+   "rank": "Q34740",
+   "de": "Ziziphus",
+   "en": "Ziziphus",
+   "enAlso": [
+    "Jujube"
+   ],
+   "enCommon": [
+    "jujube"
+   ]
+  }
+ ],
+ "Ziziphus mauritiana": [
+  {
+   "id": "Q327859",
+   "name": "Ziziphus mauritiana",
+   "links": 47,
+   "wfo": "wfo-0000430322",
+   "rank": "Q7432",
+   "de": "Indische Jujube",
+   "en": "Ziziphus mauritiana",
+   "deAlso": [
+    "Ziziphus mauritiana"
+   ],
+   "enAlso": [
+    "Zizyphus mauritiana",
+    "Indian jujube"
+   ],
+   "enCommon": [
+    "Indian jujube"
+   ]
+  }
+ ]
 }

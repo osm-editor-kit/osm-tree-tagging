@@ -244,6 +244,37 @@ describe('reading', () => {
   })
 })
 
+describe('worldwide', () => {
+  test.each([
+    ['Kokospalme', 'Cocos'],
+    ['Coconut', 'Cocos'],
+    ['Avocado', 'Persea'],
+    ['Aleppo-Kiefer', 'Pinus halepensis'],
+    ['Coast Live Oak', 'Quercus agrifolia'],
+    ['Leyland cypress', 'Cupressus × leylandii'],
+    ['Camphora officinarum', 'Cinnamomum camphora'],
+    ['Jacaranda', 'Jacaranda'],
+  ])('%s', (text, first) => {
+    expect(found(text)[0]).toBe(first)
+  })
+  test('a palm is many trees: no single one is what the word means', () => {
+    const hits = searchTrees('Palme', { lang: 'de', limit: 6 })
+    expect(hits.length).toBe(6)
+    expect(hits.every(({ name }) => name.toLowerCase().endsWith('palme'))).toBe(true)
+  })
+  test('no crops, garden shrubs or animals', () => {
+    for (const name of ['Ananas comosus', 'Agave americana', 'Ciconia ciconia', 'Humulus lupulus'])
+      expect(taxonByName(name)).toBeUndefined()
+  })
+  test('old names that meant several trees are not turned into one of them', () => {
+    for (const name of ['Ulmus campestris', 'Crataegus oxyacantha', 'Tabebuia pentaphylla'])
+      expect(taxonByName(name)).toBeUndefined()
+  })
+  test('every name stands once', () => {
+    expect(new Set(TAXA.map((taxon) => taxon.latin.replace('× ', ''))).size).toBe(TAXA.length)
+  })
+})
+
 describe('found by the review of December 2026', () => {
   const apply = (tags: Tags, edits: { key: string; value: string | undefined }[]) =>
     Object.fromEntries(
@@ -310,7 +341,6 @@ describe('found by the review of December 2026', () => {
   test.each([
     ['Kastanie', 'Aesculus'],
     ['Edelkastanie', 'Castanea'],
-    ['Palme', 'Trachycarpus'],
     ['Blutbuche', "Fagus sylvatica 'Purpurea'"],
     ['Kugelahorn', "Acer platanoides 'Globosum'"],
     ['Säuleneiche', "Quercus robur 'Fastigiata'"],
