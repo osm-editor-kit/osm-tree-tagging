@@ -26,6 +26,8 @@ What the community discussed, what mappers do, and what this package writes. Rea
 7. **Accepted names are written, synonyms are understood.** The exceptions are in [data.md](data.md#which-scientific-name).
 8. **"Kirsche" is no botanical rank.** Cherries are several species of *Prunus*, which also holds plums and almonds. `genus=Prunus` alone would lose what the mapper knew, so the word goes into `genus:de` (`genus:en=Cherry`, `genus:fr=Cerisier`: the language the mapper typed). Mappers do this already: of the trees with `genus=Prunus`, 441 have `genus:de=Kirschbaum` and 322 `genus:de=Kirsche`. It is our weakest rule, because the word is not a name of the genus. The alternative is to drop it.
 
+9. **The leaves follow from the name.** A choice also writes `leaf_type` and `leaf_cycle` where the name decides them, as maps and other apps read them and not the species. Where it does not (oaks as a genus, palms), nothing is written, and what followed from the old name goes. `leafless`, `semi_deciduous` and `semi_evergreen` are kept: they tell about this very tree. In tags that were there before, a contradiction is only reported (`leafConflicts`): the species may be the wrong one.
+
 ## The discussion
 
 [A better way to tag taxonomic ranks](https://community.openstreetmap.org/t/a-better-way-to-tag-taxonomic-ranks/137216) (forum, from 2025-10-25, 19 posts). It is about ranks below and beside the species. The positions:

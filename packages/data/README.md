@@ -41,6 +41,9 @@ editsFor(tags, hit.choice, 'de')
 | `searchTrees(text, { lang, also?, limit?, within? })` | Genera, species, cultivars and groups ("Kirsche"), best first. Names are shown in `lang`; those of `also` are found as well (default: German and English). Empty text: the most common ones. `within` a genus: its species; within a species: its cultivars |
 | `loadNames(lang)` | Adds the names of a language, see below |
 | `editsFor(tags, choice, lang)` | The tag changes of a choice; `value: undefined` removes the key. `choice` `undefined` clears the kind of tree |
+| `withLeaves(tags, edits)` | The edits of a choice and `leaf_type`, `leaf_cycle` with them, as one change. For trees and tree rows, not for a stump |
+| `leavesOf(tags)` | What the name says about the leaves; a key is missing where it says nothing |
+| `leafConflicts(tags)`, `leafEdits(tags)` | The leaf tags that contradict the name, and the edits that add and correct them |
 | `cultivarEdit(tags, name)` | A typed cultivar, also one that is not in the list |
 | `freeEdits(tags, name)` | A scientific species name that is not in the list; empty unless its genus is known |
 | `readTags(tags)` | What the tags of a tree say, also when they are written another way (`Tilia x europaea`, `Tilia cordata 'Greenspire'`, `Prunus spec.`) |

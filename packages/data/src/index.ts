@@ -1,5 +1,14 @@
 export { BASE_LANGS, type Lang, LANGS, MORE_LANGS } from './languages.ts'
 export {
+  LEAF_KEYS,
+  leafConflicts,
+  leafEdits,
+  type LeafKey,
+  type Leaves,
+  leavesOf,
+  withLeaves,
+} from './leaves.ts'
+export {
   bySpecies,
   CULTIVARS,
   DATA_UNTIL,

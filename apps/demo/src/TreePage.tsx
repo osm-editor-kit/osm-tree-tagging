@@ -2,6 +2,7 @@ import {
   type Choice,
   CULTIVARS,
   editsFor,
+  withLeaves,
   LANGS,
   readTags,
   sameText,
@@ -253,8 +254,8 @@ function Details({ node, tags }: { node: Node; tags: TagRecord }) {
           )!,
         }
       : undefined
-  const written = choice && applyEdits(tags, editsFor(tags, choice, 'en'))
-  const own = choice && applyEdits({}, editsFor({}, choice, 'en'))
+  const written = choice && applyEdits(tags, withLeaves(tags, editsFor(tags, choice, 'en')))
+  const own = choice && applyEdits({}, withLeaves({}, editsFor({}, choice, 'en')))
   const below = node.children[0]?.rank
   const plural = { class: '', family: 'families', genus: 'genera', species: 'species', cultivar: 'cultivars' } // prettier-ignore
   const single = { ...plural, family: 'family', genus: 'genus', cultivar: 'cultivar' }

@@ -11,6 +11,9 @@ import {
   loadedLangs,
   loadNames,
   MORE_LANGS,
+  leafConflicts,
+  leafEdits,
+  leavesOf,
   nameOf,
   readTags,
   searchTrees,
@@ -18,6 +21,7 @@ import {
   TAXA,
   taxonByName,
   cultivarEdit,
+  withLeaves,
 } from './index.ts'
 
 const latin = ({ choice }: Hit) =>
@@ -422,4 +426,55 @@ test('an empty cultivar takes the old one out of every tag', () => {
     { key: 'taxon', value: 'Quercus rubra' },
     { key: 'taxon:cultivar', value: undefined },
   ])
+})
+
+describe('leaves', () => {
+  test.each([
+    [{ species: 'Prunus avium' }, 'broadleaved', 'deciduous'],
+    [{ species: 'Prunus laurocerasus' }, 'broadleaved', 'evergreen'],
+    [{ species: 'Larix decidua' }, 'needleleaved', 'deciduous'],
+    [{ genus: 'Pinus' }, 'needleleaved', 'evergreen'],
+    [{ species: "Tilia x europaea 'Pallida'" }, 'broadleaved', 'deciduous'],
+    // the genus does not say: there are evergreen oaks and cherries
+    [{ genus: 'Quercus' }, 'broadleaved', undefined],
+    [{ genus: 'Prunus' }, 'broadleaved', undefined],
+    [{ species: 'Fraxinus uhdei' }, 'broadleaved', undefined],
+    // mappers tag palms in two ways
+    [{ genus: 'Phoenix' }, undefined, 'evergreen'],
+    // not in the list, but a lime
+    [{ genus: 'Tilia', species: 'Tilia insularis' }, 'broadleaved', 'deciduous'],
+    [{ natural: 'tree' }, undefined, undefined],
+  ] as [Tags, string | undefined, string | undefined][])('%j', (tags, type, cycle) => {
+    const { leaf_type, leaf_cycle } = leavesOf(tags)
+    expect([leaf_type, leaf_cycle]).toEqual([type, cycle])
+  })
+  test('what contradicts the name is found and corrected, what is missing added', () => {
+    const cherry = { genus: 'Prunus', species: 'Prunus avium' }
+    expect(leafConflicts({ ...cherry, leaf_type: 'needleleaved' })).toEqual(['leaf_type'])
+    expect(leafEdits({ ...cherry, leaf_type: 'needleleaved' })).toEqual([
+      { key: 'leaf_type', value: 'broadleaved' },
+      { key: 'leaf_cycle', value: 'deciduous' },
+    ])
+    // a dead tree, a mild winter
+    expect(leafEdits({ ...cherry, leaf_type: 'leafless', leaf_cycle: 'semi_deciduous' })).toEqual(
+      [],
+    )
+  })
+  const chosen = (tags: Tags, name: string) =>
+    withLeaves(tags, editsFor(tags, { kind: 'taxon', taxon: taxonByName(name)! }, 'de'))
+  const larch = { genus: 'Larix', leaf_type: 'needleleaved', leaf_cycle: 'deciduous' }
+  test('another tree brings its leaves, and takes along what followed from the old name', () => {
+    expect(chosen(larch, 'Picea abies')).toContainEqual({ key: 'leaf_cycle', value: 'evergreen' })
+    expect(chosen(larch, 'Quercus')).toEqual([
+      { key: 'genus', value: 'Quercus' },
+      { key: 'leaf_type', value: 'broadleaved' },
+      { key: 'leaf_cycle', value: undefined },
+    ])
+  })
+  test('only the genus instead of the species: the leaves are still those', () => {
+    const oak = { genus: 'Quercus', species: 'Quercus robur', leaf_type: 'broadleaved', leaf_cycle: 'deciduous' } // prettier-ignore
+    expect(chosen(oak, 'Quercus')).toEqual([{ key: 'species', value: undefined }])
+    expect(chosen(oak, 'Quercus faginea')).toContainEqual({ key: 'leaf_cycle', value: undefined })
+    expect(withLeaves(oak, editsFor(oak, undefined, 'de')).map(({ key }) => key)).toEqual(['genus', 'species']) // prettier-ignore
+  })
 })

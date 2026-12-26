@@ -15,6 +15,7 @@ import {
   type Reading,
   sameText,
   searchTrees,
+  withLeaves,
   type TagEdit,
   type Taxon,
   taxonByName,
@@ -51,7 +52,8 @@ export function TaggingPage() {
       replace,
       resetScroll: false,
     })
-  const write = (list: TagEdit[]) => {
+  const write = (choice: TagEdit[]) => {
+    const list = withLeaves(tags, choice)
     setEdits(list)
     void setTags(applyEdits(tags, list), false)
   }

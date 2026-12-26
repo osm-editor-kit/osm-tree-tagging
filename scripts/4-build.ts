@@ -323,6 +323,34 @@ for (const taxon of taxa)
   }
 taxa.sort((a, b) => b.uses - a.uses || a.latin.localeCompare(b.latin))
 
+// --- leaves: what the name says about them
+const leafFile = (await Bun.file(`${ROOT}packages/data/curated/leaves.json`).json()) as Record<'typeOpen' | 'cycleOpen' | 'deciduous' | 'evergreen', string[]> // prettier-ignore
+for (const name of [leafFile.typeOpen, leafFile.cycleOpen, leafFile.deciduous, leafFile.evergreen].flat())
+  if (!taxa.some(({ latin }) => latin === name)) throw new Error(`curated/leaves.json: ${name} is not in the list`) // prettier-ignore
+for (const taxon of taxa) {
+  const genus = taxon.latin.split(' ')[0]!
+  const { class: of, family } = gbif[genus] ?? gbif[taxon.latin] ?? ({} as Partial<Gbif>)
+  // the species says more than its genus
+  const cycleOf = (name: string) =>
+    leafFile.cycleOpen.includes(name)
+      ? 'open'
+      : (['deciduous', 'evergreen'] as const).find((cycle) => leafFile[cycle].includes(name))
+  const type =
+    leafFile.typeOpen.includes(taxon.latin) || leafFile.typeOpen.includes(genus)
+      ? undefined
+      : of === 'Pinopsida'
+        ? 'needleleaved'
+        : of === 'Magnoliopsida' || of === 'Ginkgoopsida'
+          ? 'broadleaved'
+          : undefined
+  const cycle =
+    cycleOf(taxon.latin) ??
+    cycleOf(genus) ??
+    (of === 'Pinopsida' || family === 'Arecaceae' ? 'evergreen' : undefined)
+  if (type) taxon.leafType = type
+  if (cycle && cycle !== 'open') taxon.leafCycle = cycle
+}
+
 // --- cultivars
 const known = new Map(taxa.map((taxon) => [plain(taxon.latin), taxon]))
 const fold = (text: string) =>

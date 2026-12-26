@@ -12,6 +12,9 @@ export type Taxon = {
   wikidata?: string
   /** A fruit or nut tree of the curated list */
   fruit?: true
+  /** What follows from the name; missing where it does not, as for the oaks as a genus */
+  leafType?: 'broadleaved' | 'needleleaved'
+  leafCycle?: 'deciduous' | 'evergreen'
   /** German and English from the start, the other languages after `loadNames` */
   names: Names
   /** Other scientific names of it: understood, never written */

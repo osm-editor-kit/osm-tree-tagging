@@ -3,6 +3,7 @@ import {
   bySpecies,
   DATA_UNTIL,
   editsFor,
+  withLeaves,
   type Lang,
   LANGS,
   TAXA,
@@ -106,7 +107,9 @@ const Row = memo(function Row({ taxon, lang }: { taxon: Taxon; lang: Lang }) {
       <td className={cell}>
         <Link
           to="/"
-          search={{ tags: applyEdits({}, editsFor({}, { kind: 'taxon', taxon }, 'en')) }}
+          search={{
+            tags: applyEdits({}, withLeaves({}, editsFor({}, { kind: 'taxon', taxon }, 'en'))),
+          }}
           title="Try its tags"
           className="italic hover:underline"
         >
