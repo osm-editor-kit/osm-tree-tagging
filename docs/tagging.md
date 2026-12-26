@@ -45,6 +45,26 @@ The [poll](https://community.openstreetmap.org/t/a-better-way-to-tag-taxonomic-r
 
 The same author asked the [Dutch community](https://community.openstreetmap.org/t/voorstel-introduceren-tag-voor-taxonomische-rang/137259) (2025-10-26, 8 posts). Friendly_Ghost was against tags that describe other tags.
 
+### Wikidata ids and links to iNaturalist
+
+Read in December 2026, after the rules above were set. Two groups see it differently:
+
+- **The name is enough**: Jarek ([#24](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/24), 2026-07) in [Mapping observations of notable trees](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410) (from 2023-12-24): `species` is meant to be unambiguous, `species:wikidata` is for the rare names that are not. No link to a taxon page of iNaturalist either: Wikidata has it.
+- **The id is the better key**: Sylvain_M in the French thread on [hybrids and the London plane](https://forum.openstreetmap.fr/t/28078) (from 2024-10-17, 44 posts). `x` and `×`, `hispanica` and `acerifolia` split one tree into many values, and names change, so he added `species:wikidata=Q161374` to the planes of France. bibi agrees and wants editors to help. Others there call `species` the one key that counts.
+
+We stay with rule 6 (kept right, not added). The case for the id is spelling, and an editor that writes one spelling from a list does not have that problem. It is a choice, not a consensus: `species:wikidata` is on 593,387 objects, `species` on 2,245,191 (taginfo, December 2026).
+
+Also from the first thread:
+
+- **`name` is for a name of this very tree**, the everyday name of the kind goes into `species:en` ([#16](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/16)). At least 673 of 66,662 trees with a `name` repeat the kind that another of their tags says (Postpass, worldwide, December 2026).
+- **`source:species`** says how the kind was determined, if someone may doubt it ([#24](https://community.openstreetmap.org/t/mapping-observations-of-notable-trees-on-both-inaturalist-and-openstreetmap/107410/24)). It is rare: 310 objects. We neither write nor remove it.
+- **[`ref:inaturalist.org`](https://wiki.openstreetmap.org/wiki/Key:ref:inaturalist.org)** (documented in 2026, 565 objects) lists the observations of a tree. It is disputed in [its changeset](https://www.openstreetmap.org/changeset/181894127): the list never ends, and iNaturalist can hold the link itself. We do not write it.
+- `denotation=natural_monument` marks notable trees (94,614).
+
+[DendrOSM](https://wiki.openstreetmap.org/wiki/DendrOSM) (November 2026, by ivanbranco, who is in the discussion above) checks trees for names, measures and Wikidata ids that do not fit. Its rules are worth comparing with ours.
+
+### Proposals and wiki
+
 Proposals:
 
 | Proposal | State |
@@ -90,4 +110,5 @@ The hybrid sign is the open point: `x` 39,329 against `×` 3,668. 33,970 of the 
 ## When to look at this again
 
 - A proposal goes to a vote, or the wiki pages of `species` or `taxon:cultivar` change.
+- More communities ask editors for `species:wikidata`, as the French one does.
 - Mappers object to `×` or to `genus:de=Kirsche`.
