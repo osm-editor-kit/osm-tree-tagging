@@ -1,6 +1,6 @@
 {
   "name": "@osm-editor-kit/tree-taxonomy-data",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Genus, species and cultivars of trees for OpenStreetMap editors: search by everyday name, read and write the tags",
   "keywords": [
     "cultivar",
