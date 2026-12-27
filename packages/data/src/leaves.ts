@@ -13,11 +13,12 @@ export type Leaves = Partial<Record<LeafKey, string>>
 /** What the name of the tree says about its leaves. A key is missing where the name does not say it */
 export function leavesOf(tags: Tags): Leaves {
   const { taxon, species } = readTags(tags)
-  // a species that is not in the list is still one of its genus
-  const known = taxon ?? (species ? taxonByName(genusOf(species)) : undefined)
+  // a species that is not in the list has the leaves of its genus, but not its winter: most maples are bare, Acer
+  // sempervirens is not
+  const leafType = (taxon ?? (species ? taxonByName(genusOf(species)) : undefined))?.leafType
   return {
-    ...(known?.leafType && { leaf_type: known.leafType }),
-    ...(known?.leafCycle && { leaf_cycle: known.leafCycle }),
+    ...(leafType && { leaf_type: leafType }),
+    ...(taxon?.leafCycle && { leaf_cycle: taxon.leafCycle }),
   }
 }
 

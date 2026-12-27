@@ -501,8 +501,8 @@ describe('leaves', () => {
     [{ species: 'Fraxinus uhdei' }, 'broadleaved', undefined],
     // mappers tag palms in two ways
     [{ genus: 'Phoenix' }, undefined, 'evergreen'],
-    // not in the list, but a lime
-    [{ genus: 'Tilia', species: 'Tilia insularis' }, 'broadleaved', 'deciduous'],
+    // not in the list, but a lime: the leaves of the genus, not its winter
+    [{ genus: 'Tilia', species: 'Tilia insularis' }, 'broadleaved', undefined],
     [{ natural: 'tree' }, undefined, undefined],
   ] as [Tags, string | undefined, string | undefined][])('%j', (tags, type, cycle) => {
     const { leaf_type, leaf_cycle } = leavesOf(tags)
@@ -615,4 +615,94 @@ test('no cultivar has a name of another one as its other name', () => {
   for (const { species, also = [] } of CULTIVARS)
     for (const other of also)
       expect(bySpecies(species).find(({ name }) => name === other)).toBeUndefined()
+})
+
+describe('what is known about a tree stays', () => {
+  const apply = (tags: Tags, edits: readonly { key: string; value: string | undefined }[]) => {
+    const next: Record<string, string | undefined> = { ...tags }
+    for (const { key, value } of edits) next[key] = value
+    return Object.fromEntries(Object.entries(next).filter(([, value]) => value !== undefined))
+  }
+  test('a species that is not in the list does not get the winter of its genus', () => {
+    const tags = { species: 'Acer sempervirens', leaf_cycle: 'evergreen' }
+    expect(leavesOf(tags)).toEqual({ leaf_type: 'broadleaved' })
+    expect(leafConflicts(tags)).toEqual([])
+    expect(leafEdits(tags)).toEqual([{ key: 'leaf_type', value: 'broadleaved' }])
+    // the genus alone says it, and so does a species in the list
+    expect(leavesOf({ genus: 'Acer' }).leaf_cycle).toBe('deciduous')
+    expect(leafConflicts({ species: 'Acer campestre', leaf_cycle: 'evergreen' })).toEqual(['leaf_cycle']) // prettier-ignore
+  })
+  test('a cultivar keeps the variety in taxon, and so does taking it away', () => {
+    const variety = 'Gleditsia triacanthos var. inermis'
+    const tags = { genus: 'Gleditsia', species: 'Gleditsia triacanthos', taxon: variety }
+    const named = apply(tags, cultivarEdit(tags, 'Skyline'))
+    expect(named).toEqual({ ...tags, taxon: `${variety} 'Skyline'`, 'taxon:cultivar': 'Skyline' })
+    expect(apply(named, cultivarEdit(named, ''))).toEqual(tags)
+    const listed = { kind: 'cultivar', cultivar: { species: tags.species, name: 'Skyline', uses: 0 } } as const // prettier-ignore
+    expect(apply(tags, editsFor(tags, listed, 'de'))).toEqual(named)
+    // the same species again changes nothing, another one takes it away
+    expect(editsFor(tags, { kind: 'taxon', taxon: taxonByName(tags.species)! }, 'de')).toEqual([])
+    expect(after(tags, 'Winterlinde')['taxon']).toBe('Tilia cordata')
+  })
+  test('a cultivar leaves the spelling of the species alone', () => {
+    for (const species of ['Platanus × acerifolia', 'Platanus x hispanica']) {
+      const tags = { genus: 'Platanus', species, taxon: species, 'genus:de': 'Platane' }
+      const named = apply(tags, cultivarEdit(tags, 'Pyramidalis'))
+      expect(named).toEqual({ ...tags, taxon: `${species} 'Pyramidalis'`, 'taxon:cultivar': 'Pyramidalis' }) // prettier-ignore
+      expect(apply(named, cultivarEdit(named, ''))).toEqual(tags)
+    }
+    // a cultivar inside `species` still moves to its own key
+    const inside = { species: "Platanus × acerifolia 'Pyramidalis'" }
+    expect(apply(inside, cultivarEdit(inside, 'Tremonia'))).toEqual({
+      genus: 'Platanus',
+      species: 'Platanus × acerifolia',
+      'taxon:cultivar': 'Tremonia',
+    })
+    // choosing the species is another matter: the accepted name is written
+    expect(after({ species: 'Platanus × acerifolia' }, 'Platanus hispanica').species).toBe('Platanus × hispanica') // prettier-ignore
+  })
+  test('an old name of another genus keeps its genus', () => {
+    const old = TAXA.flatMap((taxon) =>
+      taxon.rank === 'species'
+        ? (taxon.synonyms ?? [])
+            .filter((name) => name.split(' ')[0] !== taxon.latin.split(' ')[0])
+            .map((name) => name)
+        : [],
+    )
+    expect(old.length).toBeGreaterThan(5)
+    for (const species of old) {
+      const tags = { genus: species.split(' ')[0]!, species, 'genus:de': 'Etwas' }
+      const next = apply(tags, cultivarEdit(tags, 'Neu'))
+      expect(next).toEqual({ ...tags, 'taxon:cultivar': 'Neu' })
+    }
+  })
+})
+
+describe('kindInName: words that do not tell the kind, and translations', () => {
+  const of = (tags: Tags) => kindInName({ natural: 'tree', ...tags })
+  test('a word for several genera, or for what the tree is to people, is left alone', () => {
+    for (const name of [
+      'Christmas tree',
+      'Cedar',
+      'Alerce',
+      'Lebensbaum',
+      'Acacia',
+      'Big Tree',
+      'Locust',
+    ])
+      // prettier-ignore
+      expect([name, of({ name })]).toEqual([name, undefined])
+    // the exact name still says it
+    expect(of({ name: 'Cedrus libani' })).toBeDefined()
+    expect(of({ name: 'Atlas-Zeder' })).toBeDefined()
+  })
+  test('name:de and name:en go with the name', () => {
+    const keys = (tags: Tags) => of(tags)?.flatMap(({ key, value }) => (value === undefined ? [key] : [])) // prettier-ignore
+    expect(keys({ name: 'Linde', 'name:de': 'Linde', 'name:en': 'Lime tree' })).toEqual(['name', 'name:de', 'name:en']) // prettier-ignore
+    expect(keys({ name: 'Oak', genus: 'Quercus', 'name:de': 'Eiche' })).toEqual(['name', 'name:de'])
+    // Welsh is not among the languages: not known, so not removed
+    expect(keys({ name: 'Oak', 'name:cy': 'Derwen', 'name:etymology': 'x' })).toEqual(['name'])
+    expect(of({ name: 'Eiche', 'name:de': 'Friedenseiche' })).toBeUndefined()
+    expect(of({ name: 'Eiche', 'name:en': 'Lime tree' })).toBeUndefined()
+  })
 })

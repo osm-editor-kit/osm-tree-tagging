@@ -1,11 +1,32 @@
 import type { Lang } from './languages.ts'
 import { withLeaves } from './leaves.ts'
-import { findTaxon, fold, genusOf, GROUPS, loadedLangs, TAXA, UNSPECIFIC } from './lookup.ts'
+import {
+  findTaxon,
+  fold,
+  genusOf,
+  GROUPS,
+  loadedLangs,
+  sameText,
+  TAXA,
+  UNSPECIFIC,
+} from './lookup.ts'
 import { type Choice, editsFor, readTags } from './tagging.ts'
 import type { Names, TagEdit, Tags } from './types.ts'
 
-/** A name of the giant sequoia, but on a tree it says only that it is big */
-const SAYS_NOTHING = new Set(['big tree'])
+/**
+ * Words that are in the data, but do not tell the genus of a tree that has them as its name. Folded (`fold`).
+ * They still find the tree in the search, where a person chooses.
+ */
+const SAYS_NOTHING = new Set([
+  // what the tree is to people, not what it is
+  ...['big tree', 'christmas tree', 'kaiserbaum', 'lebensbaum', 'arbol de la vida', 'arbre de vie'],
+  // one word for trees of several genera, more of them than the references name
+  ...['cedar', 'cedars', 'cedre', 'cedro', 'cypress', 'cypresses', 'cypress trees', 'cipres'],
+  ...['acacia', 'akacja', 'mimosa', 'mimose', 'locust', 'gum', 'gum tree', 'golden rain'],
+  ...['flame tree', 'flammenbaum', 'bottle tree', 'flaschenbaum', 'umbrella tree'],
+  // in South America other trees than in Spain
+  ...['alerce', 'canelo', 'laurel', 'roble'],
+])
 
 type Named = { choice: Choice; genus: string; lang: Lang }
 let index = new Map<string, Named[]>()
@@ -27,12 +48,12 @@ function meanings(text: string): readonly Named[] {
     for (const group of GROUPS) add(group.names, { kind: 'group', group }, group.genus)
     for (const taxon of TAXA) add(taxon.names, { kind: 'taxon', taxon }, genusOf(taxon.latin))
   }
-  const folded = fold(text)
-  return SAYS_NOTHING.has(folded) ? [] : (index.get(folded) ?? [])
+  return index.get(fold(text)) ?? []
 }
 
 /** The kind of tree a text names as a whole, in the loaded languages. A word for several genera names none */
 function kindNamed(text: string): { choice: Choice; lang?: Lang } | undefined {
+  if (SAYS_NOTHING.has(fold(text))) return undefined
   const latin = findTaxon(text.replace(UNSPECIFIC, ''))
   if (latin) return { choice: { kind: 'taxon', taxon: latin } }
   const found = meanings(text)
@@ -42,6 +63,26 @@ function kindNamed(text: string): { choice: Choice; lang?: Lang } | undefined {
   // "Mango" is the genus and its best-known species: only the genus is sure
   const taxon = findTaxon(first.genus)
   return taxon && { choice: { kind: 'taxon', taxon }, lang: first.lang }
+}
+
+const TRANSLATED = /^name:([a-z]{2,3})([-_][A-Za-z]+)?$/
+
+/**
+ * The translations of a `name` that is only a kind of tree (`name:en=Lime`): they go with it. One in a language that is not
+ * loaded cannot be judged and stays. Undefined where one is a name of its own: then `name` may be one too.
+ */
+function translationsOf(tags: Tags, genus: string): string[] | undefined {
+  const langs: readonly string[] = loadedLangs()
+  const gone: string[] = []
+  for (const [key, value] of Object.entries(tags)) {
+    const lang = TRANSLATED.exec(key)?.[1]
+    if (!lang || !value) continue
+    const choice = kindNamed(value)?.choice
+    const of = choice?.kind === 'group' ? choice.group.genus : choice?.kind === 'taxon' && genusOf(choice.taxon.latin) // prettier-ignore
+    if (of === genus || sameText(value, tags.name!)) gone.push(key)
+    else if (langs.includes(lang)) return undefined
+  }
+  return gone
 }
 
 /**
@@ -55,11 +96,13 @@ export function kindInName(tags: Tags): TagEdit[] | undefined {
   const named = kindNamed(name)
   if (!named) return undefined
   const { choice, lang } = named
-  const gone: TagEdit = { key: 'name', value: undefined }
   const said = readTags(tags)
   const kind = choice.kind === 'taxon' ? choice.taxon : undefined
   const genus = choice.kind === 'group' ? choice.group.genus : kind && genusOf(kind.latin)
-  if (said.genus && said.genus !== genus) return undefined
+  if (!genus || (said.genus && said.genus !== genus)) return undefined
+  const translations = translationsOf(tags, genus)
+  if (!translations) return undefined
+  const gone: TagEdit[] = ['name', ...translations].map((key) => ({ key, value: undefined }))
   if (said.species && kind?.rank === 'species' && said.taxon !== kind) return undefined
   const below = choice.kind === 'group' && choice.group.species ? choice.group : undefined
   if (below && said.species && said.taxon?.latin !== below.species) return undefined
@@ -70,6 +113,6 @@ export function kindInName(tags: Tags): TagEdit[] | undefined {
     (said.genus && kind?.rank === 'genus') ||
     (said.group && !kind && !below)
   )
-    return [gone]
-  return [...withLeaves(tags, editsFor(tags, choice, lang ?? 'en')), gone]
+    return gone
+  return [...withLeaves(tags, editsFor(tags, choice, lang ?? 'en')), ...gone]
 }

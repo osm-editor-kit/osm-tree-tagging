@@ -100,6 +100,17 @@ function groupOf(tags: Tags, genus: string) {
   return GROUPS.find((group) => !group.species && group.genus === genus && isNamed(group, said))
 }
 
+/** `Gleditsia triacanthos var. inermis` → `Gleditsia triacanthos` */
+const BELOW_SPECIES = /\s(subsp|ssp|var|f|forma)\.?\s+[a-z-]+$/
+
+/** A name in the tags that means this species, or something below it that `species` has no room for */
+function nameFor(species: Taxon, value: string | undefined) {
+  const { name } = splitName(value)
+  return name && [name, name.replace(BELOW_SPECIES, '')].some((text) => taxonByName(text) === species) // prettier-ignore
+    ? name
+    : undefined
+}
+
 const groupWords = GROUPS.flatMap(({ names }) => Object.values(names).flat())
 /** "Kirsche" is the name of a group, not of its genus: wrong beside a plum */
 const isGroupWord = (value: string | undefined) =>
@@ -134,7 +145,14 @@ const stays = (before: Reading, chosen: Taxon) =>
 export const editsFor = (tags: Tags, choice: Choice | undefined, lang: Lang): TagEdit[] =>
   changes(tags, readTags(tags), choice, lang)
 
-function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: Lang): TagEdit[] {
+/** `isOnlyCultivar`: the species was not chosen, so the spelling it has in the tags stays */
+function changes(
+  tags: Tags,
+  before: Reading,
+  choice: Choice | undefined,
+  lang: Lang,
+  isOnlyCultivar = choice?.kind === 'cultivar',
+): TagEdit[] {
   const next: Record<string, string | undefined> = {}
   for (const key of [
     'genus',
@@ -153,22 +171,23 @@ function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: 
         : choice.kind === 'group' && choice.group.species
           ? findTaxon(choice.group.species)
           : undefined
+  const kept = species && isOnlyCultivar ? nameFor(species, tags.species) : undefined
   const genus = !choice
     ? undefined
     : choice.kind === 'group' && !species
       ? taxonByName(choice.group.genus)
       : species
-        ? taxonByName(genusOf(species.latin))
+        ? taxonByName(genusOf(kept ?? species.latin))
         : choice.kind === 'taxon'
           ? choice.taxon
           : undefined
   const genusName = species
-    ? genusOf(species.latin)
+    ? genusOf(kept ?? species.latin)
     : choice?.kind === 'group'
       ? choice.group.genus
       : genus?.latin
   if (genusName) next.genus = genusName
-  if (species) next.species = species.latin
+  if (species) next.species = kept ?? species.latin
   // the same species again (another spelling, or a cultivar added): what is known about the tree stays
   const cultivar =
     choice?.kind === 'cultivar'
@@ -189,15 +208,19 @@ function changes(tags: Tags, before: Reading, choice: Choice | undefined, lang: 
         ? before.group
         : undefined
   const isOurs = before.group?.taxon !== undefined && groupByTaxon(splitName(tags.taxon).name) === before.group // prettier-ignore
-  const taxonName = below?.taxon ?? (tags.taxon !== undefined && !isOurs ? (species ?? genus)?.latin : undefined) // prettier-ignore
+  // the variety of a honey locust is known, and only `taxon` says it
+  const exact = species && before.taxon === species && !isOurs ? nameFor(species, tags.taxon) : undefined // prettier-ignore
+  const isExact = exact !== undefined && (isOnlyCultivar || BELOW_SPECIES.test(exact))
+  const taxonName = below?.taxon ?? (isExact ? exact : tags.taxon !== undefined && !isOurs ? (species ?? genus)?.latin : undefined) // prettier-ignore
   if (taxonName) next.taxon = `${taxonName}${cultivar ? ` '${cultivar}'` : ''}`
   for (const [rank, taxon, was] of [
     ['species', species, before.species ? taxonByName(before.species) : undefined],
     ['genus', genus, before.genus ? taxonByName(before.genus) : undefined],
   ] as const) {
     for (const key of Object.keys(tags).filter((name) => name.startsWith(`${rank}:`))) {
-      if (!taxon) continue
-      if (taxon === was) next[key] = tags[key]
+      // `taxon` is missing for a genus that is only in an old name of the species (`kept`)
+      if (!taxon && !(rank === 'genus' && kept && genusName === before.genus)) continue
+      if (!taxon || taxon === was) next[key] = tags[key]
       else if (key === `${rank}:wikidata`) next[key] = taxon.wikidata
       else if (NO_COMMON_NAME.has(taxon.latin)) next[key] = undefined
       else {
@@ -252,6 +275,7 @@ export function cultivarEdit(tags: Tags, typed: string): TagEdit[] {
           ? { kind: 'group', group: reading.group }
           : { kind: 'taxon', taxon: species },
       'de',
+      true,
     )
   return [{ key: 'taxon:cultivar', value: name || undefined }]
 }
