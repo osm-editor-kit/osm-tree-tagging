@@ -13,6 +13,7 @@ import {
   groupName,
   GROUPS,
   sameText,
+  speciesAbove,
   taxonById,
   taxonByName,
   UNSPECIFIC,
@@ -100,15 +101,10 @@ function groupOf(tags: Tags, genus: string) {
   return GROUPS.find((group) => !group.species && group.genus === genus && isNamed(group, said))
 }
 
-/** `Gleditsia triacanthos var. inermis` → `Gleditsia triacanthos` */
-const BELOW_SPECIES = /\s(subsp|ssp|var|f|forma)\.?\s+[a-z-]+$/
-
 /** A name in the tags that means this species, or something below it that `species` has no room for */
 function nameFor(species: Taxon, value: string | undefined) {
   const { name } = splitName(value)
-  return name && [name, name.replace(BELOW_SPECIES, '')].some((text) => taxonByName(text) === species) // prettier-ignore
-    ? name
-    : undefined
+  return name && (taxonByName(name) ?? speciesAbove(name)) === species ? name : undefined
 }
 
 const groupWords = GROUPS.flatMap(({ names }) => Object.values(names).flat())
@@ -172,17 +168,20 @@ function changes(
           ? findTaxon(choice.group.species)
           : undefined
   const kept = species && isOnlyCultivar ? nameFor(species, tags.species) : undefined
+  // the genus beside it stays too, whether it has the old name (`Sophora`) or the accepted one (`Styphnolobium`)
+  const taggedGenus = kept && splitName(tags.genus).name
+  const keptGenus = taggedGenus && (taggedGenus === genusOf(kept) || taxonByName(taggedGenus) === taxonByName(genusOf(species!.latin))) ? taggedGenus : undefined // prettier-ignore
   const genus = !choice
     ? undefined
     : choice.kind === 'group' && !species
       ? taxonByName(choice.group.genus)
       : species
-        ? taxonByName(genusOf(kept ?? species.latin))
+        ? taxonByName(keptGenus ?? genusOf(species.latin))
         : choice.kind === 'taxon'
           ? choice.taxon
           : undefined
   const genusName = species
-    ? genusOf(kept ?? species.latin)
+    ? (keptGenus ?? genusOf(species.latin))
     : choice?.kind === 'group'
       ? choice.group.genus
       : genus?.latin
@@ -210,7 +209,7 @@ function changes(
   const isOurs = before.group?.taxon !== undefined && groupByTaxon(splitName(tags.taxon).name) === before.group // prettier-ignore
   // the variety of a honey locust is known, and only `taxon` says it
   const exact = species && before.taxon === species && !isOurs ? nameFor(species, tags.taxon) : undefined // prettier-ignore
-  const isExact = exact !== undefined && (isOnlyCultivar || BELOW_SPECIES.test(exact))
+  const isExact = exact !== undefined && (isOnlyCultivar || taxonByName(exact) !== species)
   const taxonName = below?.taxon ?? (isExact ? exact : tags.taxon !== undefined && !isOurs ? (species ?? genus)?.latin : undefined) // prettier-ignore
   if (taxonName) next.taxon = `${taxonName}${cultivar ? ` '${cultivar}'` : ''}`
   for (const [rank, taxon, was] of [
@@ -218,8 +217,8 @@ function changes(
     ['genus', genus, before.genus ? taxonByName(before.genus) : undefined],
   ] as const) {
     for (const key of Object.keys(tags).filter((name) => name.startsWith(`${rank}:`))) {
-      // `taxon` is missing for a genus that is only in an old name of the species (`kept`)
-      if (!taxon && !(rank === 'genus' && kept && genusName === before.genus)) continue
+      // `taxon` is missing for a genus that is only in an old name of the species
+      if (!taxon && !(rank === 'genus' && keptGenus)) continue
       if (!taxon || taxon === was) next[key] = tags[key]
       else if (key === `${rank}:wikidata`) next[key] = taxon.wikidata
       else if (NO_COMMON_NAME.has(taxon.latin)) next[key] = undefined

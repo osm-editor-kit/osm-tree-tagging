@@ -661,6 +661,28 @@ describe('what is known about a tree stays', () => {
     // choosing the species is another matter: the accepted name is written
     expect(after({ species: 'Platanus × acerifolia' }, 'Platanus hispanica').species).toBe('Platanus × hispanica') // prettier-ignore
   })
+  test('a cultivar leaves the genus alone, also beside an old name of the species', () => {
+    for (const [genus, species] of [
+      ['Styphnolobium', 'Sophora japonica'],
+      ['Prunus', 'Cerasus serrulata'],
+      ['Tilia', 'tilia cordata'],
+    ] as const) {
+      const tags = { genus, species, 'genus:de': 'Etwas', 'genus:wikidata': 'Q1' }
+      const named = apply(tags, cultivarEdit(tags, 'Neu'))
+      expect(named).toEqual({ ...tags, 'taxon:cultivar': 'Neu' })
+      expect(apply(named, cultivarEdit(named, ''))).toEqual(tags)
+    }
+    // a missing genus is added by its accepted name
+    expect(apply({ species: 'Sophora japonica' }, cultivarEdit({ species: 'Sophora japonica' }, 'Neu')).genus).toBe('Styphnolobium') // prettier-ignore
+  })
+  test('a variety is one of its species, with or without the rank word', () => {
+    for (const species of ['Gleditsia triacanthos var. inermis', 'Gleditsia triacanthos inermis']) {
+      expect(leavesOf({ species }).leaf_cycle).toBe('deciduous')
+      const tags = { genus: 'Gleditsia', species: 'Gleditsia triacanthos', taxon: species }
+      expect(apply(tags, cultivarEdit(tags, 'Neu')).taxon).toBe(`${species} 'Neu'`)
+    }
+    expect(leavesOf({ species: 'Acer sempervirens' }).leaf_cycle).toBeUndefined()
+  })
   test('an old name of another genus keeps its genus', () => {
     const old = TAXA.flatMap((taxon) =>
       taxon.rank === 'species'
@@ -704,5 +726,13 @@ describe('kindInName: words that do not tell the kind, and translations', () => 
     expect(keys({ name: 'Oak', 'name:cy': 'Derwen', 'name:etymology': 'x' })).toEqual(['name'])
     expect(of({ name: 'Eiche', 'name:de': 'Friedenseiche' })).toBeUndefined()
     expect(of({ name: 'Eiche', 'name:en': 'Lime tree' })).toBeUndefined()
+    // more exact, or another kind: it would be lost
+    expect(of({ name: 'Linde', 'name:de': 'Winterlinde' })).toBeUndefined()
+    expect(of({ name: 'Prunus', 'name:de': 'Mirabelle' })).toBeUndefined()
+    expect(of({ name: 'Kirsche', 'name:en': 'Plum' })).toBeUndefined()
+    expect(of({ name: 'Linde', species: 'Tilia cordata', 'name:de': 'Sommerlinde' })).toBeUndefined() // prettier-ignore
+    expect(keys({ name: 'Kirsche', 'name:en': 'Cherry' })).toEqual(['name', 'name:en'])
+    // a vague word beside a clear one of the same genus
+    expect(keys({ name: 'Zeder', 'name:en': 'Cedar' })).toEqual(['name', 'name:en'])
   })
 })

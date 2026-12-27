@@ -2,7 +2,7 @@
  * `leaf_type` and `leaf_cycle`: a sweet cherry has broad leaves and is bare in winter, nobody has to be asked. Which trees
  * this is known for: curated/leaves.json; the rules: docs/tagging.md.
  */
-import { genusOf, taxonByName } from './lookup.ts'
+import { genusOf, speciesAbove, taxonByName } from './lookup.ts'
 import { readTags } from './tagging.ts'
 import type { TagEdit, Tags } from './types.ts'
 
@@ -12,7 +12,8 @@ export type Leaves = Partial<Record<LeafKey, string>>
 
 /** What the name of the tree says about its leaves. A key is missing where the name does not say it */
 export function leavesOf(tags: Tags): Leaves {
-  const { taxon, species } = readTags(tags)
+  const { taxon: listed, species } = readTags(tags)
+  const taxon = listed ?? (species ? speciesAbove(species) : undefined)
   // a species that is not in the list has the leaves of its genus, but not its winter: most maples are bare, Acer
   // sempervirens is not
   const leafType = (taxon ?? (species ? taxonByName(genusOf(species)) : undefined))?.leafType

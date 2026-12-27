@@ -93,6 +93,11 @@ for (const [key, taxon] of byName) {
 export const taxonByName = (name: string) =>
   byName.get(nameKey(name)) ?? byLooseName.get(looseKey(name))
 export const findTaxon = taxonByName
+/** `Gleditsia triacanthos var. inermis`, also without the rank word → the species, for a name the data does not have itself */
+export function speciesAbove(name: string) {
+  const above = taxonByName(name.replace(/\s((subsp|ssp|var|f|forma)\.?\s+)?[a-z-]+$/, ''))
+  return above?.rank === 'species' ? above : undefined
+}
 
 const cultivarsOf = Map.groupBy(CULTIVARS, ({ species }) => species)
 export const bySpecies = (latin: string): readonly Cultivar[] => cultivarsOf.get(latin) ?? []

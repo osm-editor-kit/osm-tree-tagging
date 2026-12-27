@@ -69,20 +69,27 @@ const TRANSLATED = /^name:([a-z]{2,3})([-_][A-Za-z]+)?$/
 
 /**
  * The translations of a `name` that is only a kind of tree (`name:en=Lime`): they go with it. One in a language that is not
- * loaded cannot be judged and stays. Undefined where one is a name of its own: then `name` may be one too.
+ * loaded cannot be judged and stays. Undefined where one says something else: a name of its own, another kind, or a more exact
+ * one ("Winterlinde" beside "Linde"), which would be lost.
  */
-function translationsOf(tags: Tags, genus: string): string[] | undefined {
+function translationsOf(tags: Tags, kind: Choice, genus: string): string[] | undefined {
   const langs: readonly string[] = loadedLangs()
   const gone: string[] = []
   for (const [key, value] of Object.entries(tags)) {
     const lang = TRANSLATED.exec(key)?.[1]
     if (!lang || !value) continue
-    const choice = kindNamed(value)?.choice
-    const of = choice?.kind === 'group' ? choice.group.genus : choice?.kind === 'taxon' && genusOf(choice.taxon.latin) // prettier-ignore
-    if (of === genus || sameText(value, tags.name!)) gone.push(key)
-    else if (langs.includes(lang)) return undefined
+    if (sameText(value, tags.name!) || saysNoMore(value, kind, genus)) gone.push(key)
+    else if (langs.includes(lang) || kindNamed(value)) return undefined
   }
   return gone
+}
+
+/** Whether a text is the same kind, only its genus, or a vague word for it ("Cedar" beside "Zeder") */
+function saysNoMore(text: string, kind: Choice, genus: string) {
+  if (SAYS_NOTHING.has(fold(text))) return meanings(text).some((named) => named.genus === genus)
+  const other = kindNamed(text)?.choice
+  if (other?.kind === 'group') return kind.kind === 'group' && kind.group === other.group
+  return other?.kind === 'taxon' && (other.taxon.latin === genus || (kind.kind === 'taxon' && kind.taxon === other.taxon)) // prettier-ignore
 }
 
 /**
@@ -100,7 +107,7 @@ export function kindInName(tags: Tags): TagEdit[] | undefined {
   const kind = choice.kind === 'taxon' ? choice.taxon : undefined
   const genus = choice.kind === 'group' ? choice.group.genus : kind && genusOf(kind.latin)
   if (!genus || (said.genus && said.genus !== genus)) return undefined
-  const translations = translationsOf(tags, genus)
+  const translations = translationsOf(tags, choice, genus)
   if (!translations) return undefined
   const gone: TagEdit[] = ['name', ...translations].map((key) => ({ key, value: undefined }))
   if (said.species && kind?.rank === 'species' && said.taxon !== kind) return undefined
