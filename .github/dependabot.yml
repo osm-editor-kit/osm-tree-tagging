@@ -23,8 +23,6 @@ updates:
       security-dev-tools:
         applies-to: security-updates
         patterns:
-          - 'oxlint*'
-          - 'oxfmt*'
           - 'husky*'
           - '@types/*'
           - 'typescript'
@@ -33,9 +31,8 @@ updates:
         applies-to: version-updates
         group-by: dependency-name
         patterns:
-          - 'oxlint*'
-          - 'oxfmt*'
           - '@types/bun'
+          - 'bun-types'
           - '@changesets/*'
 
       dev-minor-patch:
@@ -43,8 +40,6 @@ updates:
         patterns:
           - '@arethetypeswrong/*'
           - 'husky'
-          - 'oxfmt'
-          - 'oxlint*'
           - 'vite'
           - '@types/*'
           - 'typescript'
