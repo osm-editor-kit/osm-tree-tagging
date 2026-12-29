@@ -1,4 +1,4 @@
-import { loadNames, LANGS } from '@osm-editor-kit/tree-taxonomy-data'
+import { LANGS, loadNames } from '@osm-editor-kit/tree-taxonomy-data'
 import { RouterProvider } from '@tanstack/react-router'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

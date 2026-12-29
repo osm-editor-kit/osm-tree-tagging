@@ -7,19 +7,19 @@ import {
   freeEdits,
   genusOf,
   groupName,
-  latinOfGroup,
   type Hit,
   type Lang,
   LANGS,
+  latinOfGroup,
   nameOf,
-  readTags,
   type Reading,
+  readTags,
   sameText,
   searchTrees,
-  withLeaves,
   type TagEdit,
   type Taxon,
   taxonByName,
+  withLeaves,
 } from '@osm-editor-kit/tree-taxonomy-data'
 import { getRouteApi, Link } from '@tanstack/react-router'
 import { useRef, useState } from 'react'

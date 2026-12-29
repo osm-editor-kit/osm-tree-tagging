@@ -2,10 +2,10 @@ import {
   type Choice,
   CULTIVARS,
   editsFor,
-  withLeaves,
   LANGS,
   readTags,
   sameText,
+  withLeaves,
 } from '@osm-editor-kit/tree-taxonomy-data'
 import { getRouteApi, Link } from '@tanstack/react-router'
 import { clsx } from 'clsx'

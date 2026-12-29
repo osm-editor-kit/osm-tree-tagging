@@ -1,13 +1,13 @@
 import {
-  CULTIVARS,
   bySpecies,
+  CULTIVARS,
   DATA_UNTIL,
   editsFor,
-  withLeaves,
   type Lang,
   LANGS,
   TAXA,
   type Taxon,
+  withLeaves,
 } from '@osm-editor-kit/tree-taxonomy-data'
 import { getRouteApi, Link } from '@tanstack/react-router'
 import { memo, useDeferredValue } from 'react'

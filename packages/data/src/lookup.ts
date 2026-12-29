@@ -1,6 +1,6 @@
 import cultivarJson from './generated/cultivars.json' with { type: 'json' }
 import taxaJson from './generated/taxa.json' with { type: 'json' }
-import { BASE_LANGS, LANGS, type Lang, type MoreLang } from './languages.ts'
+import { BASE_LANGS, type Lang, LANGS, type MoreLang } from './languages.ts'
 import type { Cultivar, Data, Group, Names, Taxon } from './types.ts'
 
 const data = taxaJson as Data
